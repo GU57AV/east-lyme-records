@@ -1,0 +1,29 @@
+{
+  "board": "pension-board",
+  "kind": "other",
+  "year": "2025",
+  "subcommittee": false,
+  "link_text": "Town of East Lyme Pension Plan Document - January 7, 2025 (pdf)",
+  "filename": "Updated-Pension-Plan-Document-01-07-2025.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2025/01/Updated-Pension-Plan-Document-01-07-2025.pdf",
+  "listing_page": "https://eltownhall.com/government/boards-commissions/pension-board/",
+  "upload_folder": "2025-01",
+  "first_seen_utc": "2026-11-28T21:24:11+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "34bd8c01e63929bd0d3f6e3edc07c7cdc8086192fd11bd6c5dfd10ce9f794318",
+  "bytes": 2076018,
+  "pages": 0,
+  "http_last_modified": "Wed, 08 Jan 2025 20:32:50 GMT",
+  "etag": "\"16c0056-1fad72-62b37c3e4a080\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/pension-board-2025/2025-01-07_Updated-Pension-Plan-Document-01-07-2025--34bd8c01e639.pdf",
+  "versions": [
+    {
+      "sha256": "34bd8c01e63929bd0d3f6e3edc07c7cdc8086192fd11bd6c5dfd10ce9f794318",
+      "bytes": 2076018,
+      "retrieved_utc": "2026-11-28T21:24:11+00:00",
+      "http_last_modified": "Wed, 08 Jan 2025 20:32:50 GMT"
+    }
+  ]
+}

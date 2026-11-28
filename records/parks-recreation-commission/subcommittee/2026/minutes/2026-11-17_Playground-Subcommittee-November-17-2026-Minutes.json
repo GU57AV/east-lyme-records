@@ -1,0 +1,29 @@
+{
+  "board": "parks-recreation-commission",
+  "kind": "minutes",
+  "year": "2026",
+  "subcommittee": true,
+  "link_text": "Playground Subcommittee November 17 2026 Minutes (pdf)",
+  "filename": "Playground-Subcommittee-November-17-2026-Minutes.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2026/11/Playground-Subcommittee-November-17-2026-Minutes.pdf",
+  "listing_page": "https://eltownhall.com/government/boards-commissions/parks-recreation-commission/parks-recreation-commission-subcommittee-2026-minutes/",
+  "upload_folder": "2026-11",
+  "first_seen_utc": "2026-11-28T20:53:15+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "1e6555a992e318bf9c46d7ddea3e70299ecd0875c0b195f8eb29ec3ba1316200",
+  "bytes": 90930,
+  "pages": 0,
+  "http_last_modified": "Thu, 19 Nov 2026 16:29:50 GMT",
+  "etag": "\"17c0087-16332-660a3a2fe3c56\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/parks-recreation-commission-2026/2026-11-17_Playground-Subcommittee-November-17-2026-Minutes--1e6555a992e3.pdf",
+  "versions": [
+    {
+      "sha256": "1e6555a992e318bf9c46d7ddea3e70299ecd0875c0b195f8eb29ec3ba1316200",
+      "bytes": 90930,
+      "retrieved_utc": "2026-11-28T20:53:15+00:00",
+      "http_last_modified": "Thu, 19 Nov 2026 16:29:50 GMT"
+    }
+  ]
+}

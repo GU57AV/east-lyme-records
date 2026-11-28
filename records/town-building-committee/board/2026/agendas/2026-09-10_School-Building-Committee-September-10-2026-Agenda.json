@@ -1,0 +1,29 @@
+{
+  "board": "town-building-committee",
+  "kind": "agendas",
+  "year": "2026",
+  "subcommittee": false,
+  "link_text": "School Building Committee September 10 2026 Agenda (pdf)",
+  "filename": "School-Building-Committee-September-10-2026-Agenda.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2026/09/School-Building-Committee-September-10-2026-Agenda.pdf",
+  "listing_page": "https://eltownhall.com/government/boards-commissions/town-building-committee/town-building-committee-2026-agendas/",
+  "upload_folder": "2026-09",
+  "first_seen_utc": "2026-11-28T22:08:29+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "c794d83c203d82c7023ff213d04526fcae85d48298de9d17adcffd6f497d05b5",
+  "bytes": 33709,
+  "pages": 0,
+  "http_last_modified": "Wed, 09 Sep 2026 19:19:15 GMT",
+  "etag": "\"16e0f46-83ad-65b11ba1a1103\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/town-building-committee-2026/2026-09-10_School-Building-Committee-September-10-2026-Agenda--c794d83c203d.pdf",
+  "versions": [
+    {
+      "sha256": "c794d83c203d82c7023ff213d04526fcae85d48298de9d17adcffd6f497d05b5",
+      "bytes": 33709,
+      "retrieved_utc": "2026-11-28T22:08:29+00:00",
+      "http_last_modified": "Wed, 09 Sep 2026 19:19:15 GMT"
+    }
+  ]
+}

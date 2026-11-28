@@ -1,6 +1,6 @@
 # Transparency scorecard
 
-_Updated Nov 28, 2026 12:47 PM ET. Unofficial and automatic._
+_Updated Nov 28, 2026 5:49 PM ET. Unofficial and automatic._
 
 How reliably and how promptly each board posts agendas and minutes, for boards whose records this archive has fully imported. Connecticut's Freedom of Information Act (CGS § 1-225) requires agendas at least 24 hours before a meeting and minutes within seven days after it.
 
@@ -27,6 +27,8 @@ Meetings from Nov 28, 2025 through yesterday.
 | Historic Properties Commission | 12 | 100% (12/12) | 83% (10/12) | 42% (5/12) | 0% (0/5) | 27 | 7 |
 | Inland Wetlands Agency | 15 | 87% (13/15) | 100% (13/13) | 67% (10/15) | 50% (5/10) | 7.5 | 19 |
 | Niantic River Watershed Committee | 12 | 100% (12/12) | 75% (9/12) | 75% (9/12) | 0% (0/9) | 63 | 3 |
+| Parks & Recreation Commission | 35 | 86% (30/35) | 100% (30/30) | 97% (33/34) | 100% (33/33) | 1 | 3 |
+| Pension Board | 6 | 100% (6/6) | 100% (6/6) | 100% (6/6) | 100% (6/6) | 6 | 1 |
 | Planning Commission | 15 | 100% (15/15) | 100% (15/15) | 93% (14/15) | 50% (7/14) | 7.5 | 0 |
 | Public Library Board of Trustees | 7 | 0% (0/7) | — | 86% (6/7) | 33% (2/6) | 16.5 | 15 |
 | Water & Sewer Commission | 21 | 100% (21/21) | 90% (19/21) | 76% (16/21) | 38% (6/16) | 8.5 | 0 |
@@ -55,6 +57,8 @@ Meetings from Nov 28, 2025 through yesterday.
 | Historic Properties Commission | 34 | 100% (34/34) | 88% (30/34) | 79% (27/34) | 0% (0/27) | 27 | 7 |
 | Inland Wetlands Agency | 44 | 91% (40/44) | 98% (39/40) | 68% (30/44) | 63% (19/30) | 7 | 19 |
 | Niantic River Watershed Committee | 35 | 100% (35/35) | 80% (28/35) | 91% (32/35) | 0% (0/32) | 62 | 3 |
+| Parks & Recreation Commission | 69 | 91% (63/69) | 100% (63/63) | 94% (64/68) | 92% (59/64) | 2 | 3 |
+| Pension Board | 17 | 94% (16/17) | 100% (16/16) | 94% (16/17) | 62% (10/16) | 6.5 | 1 |
 | Planning Commission | 36 | 100% (36/36) | 100% (36/36) | 97% (35/36) | 69% (24/35) | 7 | 0 |
 | Public Library Board of Trustees | 19 | 26% (5/19) | 100% (5/5) | 89% (17/19) | 18% (3/17) | 21 | 15 |
 | Water & Sewer Commission | 46 | 98% (45/46) | 96% (43/45) | 87% (40/46) | 45% (18/40) | 8 | 0 |
@@ -237,6 +241,16 @@ Meetings from Nov 28, 2025 through yesterday.
 - Thu Sep 3, 2026 — Niantic River Watershed: current minutes file uploaded after 63 days ([document](../records/niantic-river-watershed-committee/board/2026/agendas/2026-09-03_NRWC-September-3-2026-Agenda.md))
 - Thu Oct 1, 2026 — Niantic River Watershed: no minutes found ([document](../records/niantic-river-watershed-committee/board/2026/agendas/2026-10-01_NRWC-October-1-2026-Agenda.md))
 - Thu Nov 5, 2026 — Niantic River Watershed: agenda not online 24 h ahead; no minutes found ([document](../records/niantic-river-watershed-committee/board/2026/agendas/2026-11-05_NRWC-November-5-2026-Agenda.md))
+
+</details>
+
+<details><summary>Parks & Recreation Commission (5)</summary>
+
+- Mon Aug 10, 2026: no agenda found ([document](../records/parks-recreation-commission/subcommittee/2026/minutes/2026-08-10_Dog-Park-Subcommittee-August-10-2026-Special-Meeting-Minutes.md))
+- Wed Oct 21, 2026: no agenda found ([document](../records/parks-recreation-commission/subcommittee/2026/minutes/2026-10-21_Multi-Sport-Field-Sub-Committee-October-21-2026-No-Quorum.md))
+- Tue Oct 27, 2026 — Playground Replacement Sub-Committee: no agenda found; no minutes found
+- Tue Nov 17, 2026: no agenda found ([document](../records/parks-recreation-commission/subcommittee/2026/minutes/2026-11-17_Playground-Subcommittee-November-17-2026-Minutes.md))
+- Tue Nov 24, 2026 — Playground Replacement Sub-Committee: no agenda found
 
 </details>
 

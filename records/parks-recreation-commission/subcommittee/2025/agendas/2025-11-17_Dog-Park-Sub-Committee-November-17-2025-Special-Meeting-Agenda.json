@@ -1,0 +1,29 @@
+{
+  "board": "parks-recreation-commission",
+  "kind": "agendas",
+  "year": "2025",
+  "subcommittee": true,
+  "link_text": "Dog Park Sub-Committee November 17 2025 Special Meeting Agenda (pdf)",
+  "filename": "Dog-Park-Sub-Committee-November-17-2025-Special-Meeting-Agenda.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2025/11/Dog-Park-Sub-Committee-November-17-2025-Special-Meeting-Agenda.pdf",
+  "listing_page": "https://eltownhall.com/government/boards-commissions/parks-recreation-commission/parks-recreation-commission-subcommittee-2025-agendas/",
+  "upload_folder": "2025-11",
+  "first_seen_utc": "2026-11-28T21:01:22+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "51706f158adf75700d2783de6d5bb0aeb7577e06b66d29c27c773cd8ac813b09",
+  "bytes": 25786,
+  "pages": 0,
+  "http_last_modified": "Tue, 04 Nov 2025 13:46:21 GMT",
+  "etag": "\"17609a0-64ba-642c50e98f808\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/parks-recreation-commission-2025/2025-11-17_Dog-Park-Sub-Committee-November-17-2025-Special-Meeting-Agenda--51706f158adf.pdf",
+  "versions": [
+    {
+      "sha256": "51706f158adf75700d2783de6d5bb0aeb7577e06b66d29c27c773cd8ac813b09",
+      "bytes": 25786,
+      "retrieved_utc": "2026-11-28T21:01:22+00:00",
+      "http_last_modified": "Tue, 04 Nov 2025 13:46:21 GMT"
+    }
+  ]
+}

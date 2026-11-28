@@ -1,0 +1,29 @@
+{
+  "board": "parks-recreation-commission",
+  "kind": "agendas",
+  "year": "2021",
+  "subcommittee": false,
+  "link_text": "Parks & Rec June 10 2021 Agenda (pdf)",
+  "filename": "Parks-Rec-June-10-2021-Agenda-1.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2021/06/Parks-Rec-June-10-2021-Agenda-1.pdf",
+  "listing_page": "https://eltownhall.com/government/boards-commissions/parks-recreation-commission/parks-recreation-commission-2021-agendas/",
+  "upload_folder": "2021-06",
+  "first_seen_utc": "2026-11-28T19:35:05+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "5c9372a7614a2b87d2e19147a1ef36a68db2eac830cc8963bff3067a86678ae8",
+  "bytes": 37027,
+  "pages": 0,
+  "http_last_modified": "Thu, 03 Jun 2021 19:31:54 GMT",
+  "etag": "\"1680020-90a3-5c3e1a0a85e80\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/parks-recreation-commission-2021/2021-06-10_Parks-Rec-June-10-2021-Agenda-1--5c9372a7614a.pdf",
+  "versions": [
+    {
+      "sha256": "5c9372a7614a2b87d2e19147a1ef36a68db2eac830cc8963bff3067a86678ae8",
+      "bytes": 37027,
+      "retrieved_utc": "2026-11-28T19:35:05+00:00",
+      "http_last_modified": "Thu, 03 Jun 2021 19:31:54 GMT"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "board": "parks-recreation-commission",
+  "kind": "minutes",
+  "year": "2026",
+  "subcommittee": true,
+  "link_text": "Parks & Rec Playground Replacement Subcommittee June 9 2026 Minutes (pdf)",
+  "filename": "Parks-Rec-Playground-Replacement-Subcommittee-June-9-2026-Minutes.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2026/06/Parks-Rec-Playground-Replacement-Subcommittee-June-9-2026-Minutes.pdf",
+  "listing_page": "https://eltownhall.com/government/boards-commissions/parks-recreation-commission/parks-recreation-commission-subcommittee-2026-minutes/",
+  "upload_folder": "2026-06",
+  "first_seen_utc": "2026-11-28T20:56:58+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "66d8302613223d62d4732dfeae00184132a0034e750c372eb0a2a619cf861611",
+  "bytes": 62202,
+  "pages": 0,
+  "http_last_modified": "Wed, 10 Jun 2026 15:55:04 GMT",
+  "etag": "\"1700854-f2fa-653e8445a86b3\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/parks-recreation-commission-2026/2026-06-09_Parks-Rec-Playground-Replacement-Subcommittee-June-9-2026-Minutes--66d830261322.pdf",
+  "versions": [
+    {
+      "sha256": "66d8302613223d62d4732dfeae00184132a0034e750c372eb0a2a619cf861611",
+      "bytes": 62202,
+      "retrieved_utc": "2026-11-28T20:56:58+00:00",
+      "http_last_modified": "Wed, 10 Jun 2026 15:55:04 GMT"
+    }
+  ]
+}

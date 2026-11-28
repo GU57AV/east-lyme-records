@@ -1,0 +1,29 @@
+{
+  "board": "parks-recreation-commission",
+  "kind": "agendas",
+  "year": "2009",
+  "subcommittee": false,
+  "link_text": "Parks & Rec Agenda 09-03-2009 (pdf)",
+  "filename": "PKRCregularMtgAgenda09-03-092.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/PKRCregularMtgAgenda09-03-092.pdf",
+  "listing_page": "https://eltownhall.com/government/boards-commissions/parks-recreation-commission/parks-recreation-agendas-2009-3/",
+  "upload_folder": null,
+  "first_seen_utc": "2026-11-28T20:38:43+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "fc84b07fbe6e6048ea093f7fc353ade7159775fcb6d26805451c67dcf66b490d",
+  "bytes": 47239,
+  "pages": 0,
+  "http_last_modified": "Thu, 24 Sep 2015 18:53:12 GMT",
+  "etag": "\"1663f04-b887-52082be2cd600\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/parks-recreation-commission-2009/2009-09-03_PKRCregularMtgAgenda09-03-092--fc84b07fbe6e.pdf",
+  "versions": [
+    {
+      "sha256": "fc84b07fbe6e6048ea093f7fc353ade7159775fcb6d26805451c67dcf66b490d",
+      "bytes": 47239,
+      "retrieved_utc": "2026-11-28T20:38:43+00:00",
+      "http_last_modified": "Thu, 24 Sep 2015 18:53:12 GMT"
+    }
+  ]
+}

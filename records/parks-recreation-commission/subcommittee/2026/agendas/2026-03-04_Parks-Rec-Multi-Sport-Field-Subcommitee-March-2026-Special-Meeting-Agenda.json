@@ -1,0 +1,29 @@
+{
+  "board": "parks-recreation-commission",
+  "kind": "agendas",
+  "year": "2026",
+  "subcommittee": true,
+  "link_text": "Multi-Sport Field Sub-Commitee March 4 2026 Special Meeting Agenda (pdf)",
+  "filename": "Parks-Rec-Multi-Sport-Field-Subcommitee-March-2026-Special-Meeting-Agenda.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2026/02/Parks-Rec-Multi-Sport-Field-Subcommitee-March-2026-Special-Meeting-Agenda.pdf",
+  "listing_page": "https://eltownhall.com/government/boards-commissions/parks-recreation-commission/parks-recreation-commission-subcommittee-2026-agendas/",
+  "upload_folder": "2026-02",
+  "first_seen_utc": "2026-11-28T20:52:14+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "aae6f3f69b8e9afbd3f416704baadb9da73021bc2d47a1ddf450b3b9040ec611",
+  "bytes": 33909,
+  "pages": 0,
+  "http_last_modified": "Thu, 26 Feb 2026 16:20:10 GMT",
+  "etag": "\"1701a9a-8475-64bbc7e9c0d0f\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/parks-recreation-commission-2026/2026-03-04_Parks-Rec-Multi-Sport-Field-Subcommitee-March-2026-Special-Meeting-Agenda--aae6f3f69b8e.pdf",
+  "versions": [
+    {
+      "sha256": "aae6f3f69b8e9afbd3f416704baadb9da73021bc2d47a1ddf450b3b9040ec611",
+      "bytes": 33909,
+      "retrieved_utc": "2026-11-28T20:52:14+00:00",
+      "http_last_modified": "Thu, 26 Feb 2026 16:20:10 GMT"
+    }
+  ]
+}

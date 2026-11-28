@@ -1,0 +1,29 @@
+{
+  "board": "parks-recreation-commission",
+  "kind": "agendas",
+  "year": "2025",
+  "subcommittee": true,
+  "link_text": "Darrow Pond Sub-committee February 26 2025 Special Meeting Agenda (pdf)",
+  "filename": "Darrow-Pond-Subcommittee-February-26-2025-Special-Meeting-Agenda-1.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2025/02/Darrow-Pond-Subcommittee-February-26-2025-Special-Meeting-Agenda-1.pdf",
+  "listing_page": "https://eltownhall.com/government/boards-commissions/parks-recreation-commission/parks-recreation-commission-subcommittee-2025-agendas/",
+  "upload_folder": "2025-02",
+  "first_seen_utc": "2026-11-28T21:02:23+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "ef94eeb5e3ca8cf9365afa2ebc2e97fe55420ebeead3e95985ca01614b4bfd97",
+  "bytes": 29467,
+  "pages": 0,
+  "http_last_modified": "Mon, 24 Feb 2025 13:35:37 GMT",
+  "etag": "\"16c0147-731b-62ee36a59fc40\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/parks-recreation-commission-2025/2025-02-26_Darrow-Pond-Subcommittee-February-26-2025-Special-Meeting-Agenda-1--ef94eeb5e3ca.pdf",
+  "versions": [
+    {
+      "sha256": "ef94eeb5e3ca8cf9365afa2ebc2e97fe55420ebeead3e95985ca01614b4bfd97",
+      "bytes": 29467,
+      "retrieved_utc": "2026-11-28T21:02:23+00:00",
+      "http_last_modified": "Mon, 24 Feb 2025 13:35:37 GMT"
+    }
+  ]
+}

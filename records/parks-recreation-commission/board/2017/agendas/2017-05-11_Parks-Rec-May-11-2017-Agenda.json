@@ -1,0 +1,29 @@
+{
+  "board": "parks-recreation-commission",
+  "kind": "agendas",
+  "year": "2017",
+  "subcommittee": false,
+  "link_text": "Parks & Rec May 11 2017 Agenda (pdf)",
+  "filename": "Parks-Rec-May-11-2017-Agenda.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2016/11/Parks-Rec-May-11-2017-Agenda.pdf",
+  "listing_page": "https://eltownhall.com/government/boards-commissions/parks-recreation-commission/parks-recreation-commission-2017-agendas/",
+  "upload_folder": "2016-11",
+  "first_seen_utc": "2026-11-28T20:07:35+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "d3950e5928a45d370cf03757f8945e525bbf460f441d53edabb7a675f8adf945",
+  "bytes": 41177,
+  "pages": 0,
+  "http_last_modified": "Fri, 05 May 2017 13:18:01 GMT",
+  "etag": "\"1662b4b-a0d9-54ec6b7ff3440\"",
+  "text_method": "tesseract (OCR)",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/parks-recreation-commission-2017/2017-05-11_Parks-Rec-May-11-2017-Agenda--d3950e5928a4.pdf",
+  "versions": [
+    {
+      "sha256": "d3950e5928a45d370cf03757f8945e525bbf460f441d53edabb7a675f8adf945",
+      "bytes": 41177,
+      "retrieved_utc": "2026-11-28T20:07:35+00:00",
+      "http_last_modified": "Fri, 05 May 2017 13:18:01 GMT"
+    }
+  ]
+}

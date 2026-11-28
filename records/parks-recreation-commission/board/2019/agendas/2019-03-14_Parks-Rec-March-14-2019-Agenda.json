@@ -1,0 +1,29 @@
+{
+  "board": "parks-recreation-commission",
+  "kind": "agendas",
+  "year": "2019",
+  "subcommittee": false,
+  "link_text": "Parks & Rec March 14 2019 Agenda (pdf)",
+  "filename": "Parks-Rec-March-14-2019-Agenda.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2019/03/Parks-Rec-March-14-2019-Agenda.pdf",
+  "listing_page": "https://eltownhall.com/government/boards-commissions/parks-recreation-commission/parks-recreation-commission-2019-agendas/",
+  "upload_folder": "2019-03",
+  "first_seen_utc": "2026-11-28T19:51:00+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "e868ec3846f59ac3fc972caf0356c047a53183e08ab96ac2f9df0fc8b835b319",
+  "bytes": 45902,
+  "pages": 0,
+  "http_last_modified": "Mon, 11 Mar 2019 13:13:26 GMT",
+  "etag": "\"16c1944-b34e-583d1567d2980\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/parks-recreation-commission-2019/2019-03-14_Parks-Rec-March-14-2019-Agenda--e868ec3846f5.pdf",
+  "versions": [
+    {
+      "sha256": "e868ec3846f59ac3fc972caf0356c047a53183e08ab96ac2f9df0fc8b835b319",
+      "bytes": 45902,
+      "retrieved_utc": "2026-11-28T19:51:00+00:00",
+      "http_last_modified": "Mon, 11 Mar 2019 13:13:26 GMT"
+    }
+  ]
+}

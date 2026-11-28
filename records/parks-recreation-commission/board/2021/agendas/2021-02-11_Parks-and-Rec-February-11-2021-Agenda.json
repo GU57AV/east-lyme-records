@@ -1,0 +1,29 @@
+{
+  "board": "parks-recreation-commission",
+  "kind": "agendas",
+  "year": "2021",
+  "subcommittee": false,
+  "link_text": "Parks & Rec February 11 2021 Agenda (pdf)",
+  "filename": "Parks-and-Rec-February-11-2021-Agenda.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2021/02/Parks-and-Rec-February-11-2021-Agenda.pdf",
+  "listing_page": "https://eltownhall.com/government/boards-commissions/parks-recreation-commission/parks-recreation-commission-2021-agendas/",
+  "upload_folder": "2021-02",
+  "first_seen_utc": "2026-11-28T19:36:26+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "a20976834704ae76ef0b69ea8906e936c6325e5800b3e3f8782d1eee0930eca8",
+  "bytes": 86563,
+  "pages": 0,
+  "http_last_modified": "Fri, 05 Feb 2021 15:20:40 GMT",
+  "etag": "\"1680166-15223-5ba985ce72200\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/parks-recreation-commission-2021/2021-02-11_Parks-and-Rec-February-11-2021-Agenda--a20976834704.pdf",
+  "versions": [
+    {
+      "sha256": "a20976834704ae76ef0b69ea8906e936c6325e5800b3e3f8782d1eee0930eca8",
+      "bytes": 86563,
+      "retrieved_utc": "2026-11-28T19:36:26+00:00",
+      "http_last_modified": "Fri, 05 Feb 2021 15:20:40 GMT"
+    }
+  ]
+}

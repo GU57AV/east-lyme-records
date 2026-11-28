@@ -1,0 +1,29 @@
+{
+  "board": "parks-recreation-commission",
+  "kind": "agendas",
+  "year": "2021",
+  "subcommittee": false,
+  "link_text": "Parks & Rec October 14 2021 Agenda (pdf)",
+  "filename": "Parks-Rec-October-14-2021-Agenda.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2021/10/Parks-Rec-October-14-2021-Agenda.pdf",
+  "listing_page": "https://eltownhall.com/government/boards-commissions/parks-recreation-commission/parks-recreation-commission-2021-agendas/",
+  "upload_folder": "2021-10",
+  "first_seen_utc": "2026-11-28T19:34:04+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "1186df1eac4e0ea74a914b38bead7ff63aec19eb1d27a4686727aba14c6b02d7",
+  "bytes": 40296,
+  "pages": 0,
+  "http_last_modified": "Fri, 01 Oct 2021 12:53:12 GMT",
+  "etag": "\"1680372-9d68-5cd4a0bc09e00\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/parks-recreation-commission-2021/2021-10-14_Parks-Rec-October-14-2021-Agenda--1186df1eac4e.pdf",
+  "versions": [
+    {
+      "sha256": "1186df1eac4e0ea74a914b38bead7ff63aec19eb1d27a4686727aba14c6b02d7",
+      "bytes": 40296,
+      "retrieved_utc": "2026-11-28T19:34:04+00:00",
+      "http_last_modified": "Fri, 01 Oct 2021 12:53:12 GMT"
+    }
+  ]
+}

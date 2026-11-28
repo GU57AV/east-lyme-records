@@ -1,0 +1,29 @@
+{
+  "board": "town-building-committee",
+  "kind": "agendas",
+  "year": "2021",
+  "subcommittee": false,
+  "link_text": "Town Building Committee October 21 2021 Agenda (pdf)",
+  "filename": "Town-Building-Committee-October-21-2021-Agenda.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2021/10/Town-Building-Committee-October-21-2021-Agenda.pdf",
+  "listing_page": "https://eltownhall.com/government/boards-commissions/town-building-committee/town-building-committee-2021-agendas/",
+  "upload_folder": "2021-10",
+  "first_seen_utc": "2026-11-28T22:28:47+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "6e52b49cd6e77b06563ab041e03690fe1ac123e6e4044ad05ecb56e56c7c14b1",
+  "bytes": 62152,
+  "pages": 0,
+  "http_last_modified": "Tue, 12 Oct 2021 16:30:07 GMT",
+  "etag": "\"16803cb-f2c8-5ce2a5bc2e1c0\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/town-building-committee-2021/2021-10-21_Town-Building-Committee-October-21-2021-Agenda--6e52b49cd6e7.pdf",
+  "versions": [
+    {
+      "sha256": "6e52b49cd6e77b06563ab041e03690fe1ac123e6e4044ad05ecb56e56c7c14b1",
+      "bytes": 62152,
+      "retrieved_utc": "2026-11-28T22:28:47+00:00",
+      "http_last_modified": "Tue, 12 Oct 2021 16:30:07 GMT"
+    }
+  ]
+}

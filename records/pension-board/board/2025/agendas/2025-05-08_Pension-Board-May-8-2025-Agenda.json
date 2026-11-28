@@ -1,0 +1,29 @@
+{
+  "board": "pension-board",
+  "kind": "agendas",
+  "year": "2025",
+  "subcommittee": false,
+  "link_text": "Pension Board May 8 2025 Agenda (pdf)",
+  "filename": "Pension-Board-May-8-2025-Agenda.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2025/05/Pension-Board-May-8-2025-Agenda.pdf",
+  "listing_page": "https://eltownhall.com/government/boards-commissions/pension-board/pension-board-2025-agendas/",
+  "upload_folder": "2025-05",
+  "first_seen_utc": "2026-11-28T21:33:00+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "51072cfd5b4ca1bf97b77ac67214522e72a99d2bb8c51a68259cd18fae81210d",
+  "bytes": 28757,
+  "pages": 0,
+  "http_last_modified": "Wed, 07 May 2025 18:33:21 GMT",
+  "etag": "\"16a15be-7055-6348ff7b3fe40\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/pension-board-2025/2025-05-08_Pension-Board-May-8-2025-Agenda--51072cfd5b4c.pdf",
+  "versions": [
+    {
+      "sha256": "51072cfd5b4ca1bf97b77ac67214522e72a99d2bb8c51a68259cd18fae81210d",
+      "bytes": 28757,
+      "retrieved_utc": "2026-11-28T21:33:00+00:00",
+      "http_last_modified": "Wed, 07 May 2025 18:33:21 GMT"
+    }
+  ]
+}

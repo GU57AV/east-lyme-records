@@ -1,0 +1,29 @@
+{
+  "board": "parks-recreation-commission",
+  "kind": "minutes",
+  "year": "2017",
+  "subcommittee": false,
+  "link_text": "Parks & Rec April 13 2017 Minutes (pdf)",
+  "filename": "Parks-Rec-April-13-2017-Minutes.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2016/11/Parks-Rec-April-13-2017-Minutes.pdf",
+  "listing_page": "https://eltownhall.com/government/boards-commissions/parks-recreation-commission/parks-recreation-commission-2017-minutes/",
+  "upload_folder": "2016-11",
+  "first_seen_utc": "2026-11-28T20:13:00+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "f9b77db7c8c9acfa4cc96fceaf34b7d3d6f35af98e5478c97a7cb3ad36bc6ed0",
+  "bytes": 166874,
+  "pages": 0,
+  "http_last_modified": "Thu, 27 Apr 2017 19:27:55 GMT",
+  "etag": "\"1662c8f-28bda-54e2af421c4c0\"",
+  "text_method": "tesseract (OCR)",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/parks-recreation-commission-2017/2017-04-13_Parks-Rec-April-13-2017-Minutes--f9b77db7c8c9.pdf",
+  "versions": [
+    {
+      "sha256": "f9b77db7c8c9acfa4cc96fceaf34b7d3d6f35af98e5478c97a7cb3ad36bc6ed0",
+      "bytes": 166874,
+      "retrieved_utc": "2026-11-28T20:13:00+00:00",
+      "http_last_modified": "Thu, 27 Apr 2017 19:27:55 GMT"
+    }
+  ]
+}

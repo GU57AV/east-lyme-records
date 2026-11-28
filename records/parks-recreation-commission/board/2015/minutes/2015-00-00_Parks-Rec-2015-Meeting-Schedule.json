@@ -1,0 +1,29 @@
+{
+  "board": "parks-recreation-commission",
+  "kind": "minutes",
+  "year": "2015",
+  "subcommittee": false,
+  "link_text": "Parks & Rec 2015 Meeting Schedule (pdf)",
+  "filename": "Parks-Rec-2015-Meeting-Schedule.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/Parks-Rec-2015-Meeting-Schedule.pdf",
+  "listing_page": "https://eltownhall.com/government/boards-commissions/parks-recreation-commission/parks-recreation-minutes-2015/",
+  "upload_folder": null,
+  "first_seen_utc": "2026-11-28T20:27:12+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "c8ae29f9dd8b7842ac7829be90593defd0eb00abadf1f4349df489f72d38a02c",
+  "bytes": 51638,
+  "pages": 0,
+  "http_last_modified": "Thu, 24 Sep 2015 18:51:33 GMT",
+  "etag": "\"1663fb2-c9b6-52082b8463740\"",
+  "text_method": "ocrmypdf (OCR)",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/parks-recreation-commission-2015/2015-00-00_Parks-Rec-2015-Meeting-Schedule--c8ae29f9dd8b.pdf",
+  "versions": [
+    {
+      "sha256": "c8ae29f9dd8b7842ac7829be90593defd0eb00abadf1f4349df489f72d38a02c",
+      "bytes": 51638,
+      "retrieved_utc": "2026-11-28T20:27:12+00:00",
+      "http_last_modified": "Thu, 24 Sep 2015 18:51:33 GMT"
+    }
+  ]
+}

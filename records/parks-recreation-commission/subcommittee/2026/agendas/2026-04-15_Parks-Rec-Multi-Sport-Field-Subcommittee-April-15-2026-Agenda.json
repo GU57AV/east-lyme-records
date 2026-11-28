@@ -1,0 +1,29 @@
+{
+  "board": "parks-recreation-commission",
+  "kind": "agendas",
+  "year": "2026",
+  "subcommittee": true,
+  "link_text": "Parks & Rec Multi-Sport Field Subcommittee April 15 2026 Agenda (pdf)",
+  "filename": "Parks-Rec-Multi-Sport-Field-Subcommittee-April-15-2026-Agenda.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2026/04/Parks-Rec-Multi-Sport-Field-Subcommittee-April-15-2026-Agenda.pdf",
+  "listing_page": "https://eltownhall.com/government/boards-commissions/parks-recreation-commission/parks-recreation-commission-subcommittee-2026-agendas/",
+  "upload_folder": "2026-04",
+  "first_seen_utc": "2026-11-28T20:50:53+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "3e5740145bb4f0e4703e73ea15c1e6940208136a295732e8c736eefded516156",
+  "bytes": 39814,
+  "pages": 0,
+  "http_last_modified": "Wed, 08 Apr 2026 15:57:23 GMT",
+  "etag": "\"17018b2-9b86-64ef4f49cdfcd\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/parks-recreation-commission-2026/2026-04-15_Parks-Rec-Multi-Sport-Field-Subcommittee-April-15-2026-Agenda--3e5740145bb4.pdf",
+  "versions": [
+    {
+      "sha256": "3e5740145bb4f0e4703e73ea15c1e6940208136a295732e8c736eefded516156",
+      "bytes": 39814,
+      "retrieved_utc": "2026-11-28T20:50:53+00:00",
+      "http_last_modified": "Wed, 08 Apr 2026 15:57:23 GMT"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "board": "parks-recreation-commission",
+  "kind": "minutes",
+  "year": "2023",
+  "subcommittee": false,
+  "link_text": "Parks & Rec November 16 2023 Minutes (pdf)",
+  "filename": "Parks-Rec-November-16-2023-Minutes.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2023/11/Parks-Rec-November-16-2023-Minutes.pdf",
+  "listing_page": "https://eltownhall.com/government/boards-commissions/parks-recreation-commission/parks-recreation-commission-2023-minutes/",
+  "upload_folder": "2023-11",
+  "first_seen_utc": "2026-11-28T19:19:51+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "cbf8e0b6c7a3190ddf44d8902632f2f6e004970546cab15b1023771da473fe5e",
+  "bytes": 142710,
+  "pages": 0,
+  "http_last_modified": "Wed, 22 Nov 2023 16:11:23 GMT",
+  "etag": "\"16e013a-22d76-60abff86a20c0\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/parks-recreation-commission-2023/2023-11-16_Parks-Rec-November-16-2023-Minutes--cbf8e0b6c7a3.pdf",
+  "versions": [
+    {
+      "sha256": "cbf8e0b6c7a3190ddf44d8902632f2f6e004970546cab15b1023771da473fe5e",
+      "bytes": 142710,
+      "retrieved_utc": "2026-11-28T19:19:51+00:00",
+      "http_last_modified": "Wed, 22 Nov 2023 16:11:23 GMT"
+    }
+  ]
+}

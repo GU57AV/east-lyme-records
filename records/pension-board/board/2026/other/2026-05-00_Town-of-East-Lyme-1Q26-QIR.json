@@ -1,0 +1,29 @@
+{
+  "board": "pension-board",
+  "kind": "other",
+  "year": "2026",
+  "subcommittee": false,
+  "link_text": "Town of East Lyme 1Q26 QIR (pdf)",
+  "filename": "Town-of-East-Lyme-1Q26-QIR.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2026/05/Town-of-East-Lyme-1Q26-QIR.pdf",
+  "listing_page": "https://eltownhall.com/government/boards-commissions/pension-board/pension-board-2026-materials/",
+  "upload_folder": "2026-05",
+  "first_seen_utc": "2026-11-28T21:30:17+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "ad872c1dc2acea18bb6e70876cc767e4e010c326861bf80236a2fbfdca67070c",
+  "bytes": 2069476,
+  "pages": 0,
+  "http_last_modified": "Tue, 26 May 2026 22:03:34 GMT",
+  "etag": "\"170031f-1f93e4-652bfaa94c88d\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/pension-board-2026/2026-05-00_Town-of-East-Lyme-1Q26-QIR--ad872c1dc2ac.pdf",
+  "versions": [
+    {
+      "sha256": "ad872c1dc2acea18bb6e70876cc767e4e010c326861bf80236a2fbfdca67070c",
+      "bytes": 2069476,
+      "retrieved_utc": "2026-11-28T21:30:17+00:00",
+      "http_last_modified": "Tue, 26 May 2026 22:03:34 GMT"
+    }
+  ]
+}

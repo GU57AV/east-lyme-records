@@ -1,0 +1,29 @@
+{
+  "board": "parks-recreation-commission",
+  "kind": "agendas",
+  "year": "2016",
+  "subcommittee": false,
+  "link_text": "Parks & Rec April 14 2016 Agenda (pdf)",
+  "filename": "Parks-Rec-April-14-2016-Agenda.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2015/12/Parks-Rec-April-14-2016-Agenda.pdf",
+  "listing_page": "https://eltownhall.com/government/boards-commissions/parks-recreation-commission/parks-recreation-commission-2016-agendas/",
+  "upload_folder": "2015-12",
+  "first_seen_utc": "2026-11-28T20:17:23+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "d0cdca709ab47d93cc36726895a4d1d5a595d885100c5a905da1dd951ca870c5",
+  "bytes": 34871,
+  "pages": 0,
+  "http_last_modified": "Thu, 07 Apr 2016 15:02:02 GMT",
+  "etag": "\"16e03f2-8837-52fe65c5aee80\"",
+  "text_method": "ocrmypdf (OCR)",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/parks-recreation-commission-2016/2016-04-14_Parks-Rec-April-14-2016-Agenda--d0cdca709ab4.pdf",
+  "versions": [
+    {
+      "sha256": "d0cdca709ab47d93cc36726895a4d1d5a595d885100c5a905da1dd951ca870c5",
+      "bytes": 34871,
+      "retrieved_utc": "2026-11-28T20:17:23+00:00",
+      "http_last_modified": "Thu, 07 Apr 2016 15:02:02 GMT"
+    }
+  ]
+}

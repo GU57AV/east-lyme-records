@@ -1,0 +1,29 @@
+{
+  "board": "pension-board",
+  "kind": "agendas",
+  "year": "2024",
+  "subcommittee": false,
+  "link_text": "Pension Board November 14 2024 Cancellation (pdf)",
+  "filename": "Pension-Board-November-14-2024-Cancellation.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2024/11/Pension-Board-November-14-2024-Cancellation.pdf",
+  "listing_page": "https://eltownhall.com/government/boards-commissions/pension-board/pension-board-2024-agendas/",
+  "upload_folder": "2024-11",
+  "first_seen_utc": "2026-11-28T21:41:51+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "166b639a04f8fdc0b43cc56100d9f09073f021423cbe0e69e83a7dae3017e195",
+  "bytes": 18450,
+  "pages": 0,
+  "http_last_modified": "Thu, 14 Nov 2024 18:23:33 GMT",
+  "etag": "\"168088e-4812-626e38c449340\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/pension-board-2024/2024-11-14_Pension-Board-November-14-2024-Cancellation--166b639a04f8.pdf",
+  "versions": [
+    {
+      "sha256": "166b639a04f8fdc0b43cc56100d9f09073f021423cbe0e69e83a7dae3017e195",
+      "bytes": 18450,
+      "retrieved_utc": "2026-11-28T21:41:51+00:00",
+      "http_last_modified": "Thu, 14 Nov 2024 18:23:33 GMT"
+    }
+  ]
+}

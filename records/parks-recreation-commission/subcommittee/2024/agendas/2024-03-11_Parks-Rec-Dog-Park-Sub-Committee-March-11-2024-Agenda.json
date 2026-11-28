@@ -1,0 +1,29 @@
+{
+  "board": "parks-recreation-commission",
+  "kind": "agendas",
+  "year": "2024",
+  "subcommittee": true,
+  "link_text": "Parks & Rec Dog Park Subcommittee March 11 2024 Agenda (pdf)",
+  "filename": "Parks-Rec-Dog-Park-Sub-Committee-March-11-2024-Agenda.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2024/03/Parks-Rec-Dog-Park-Sub-Committee-March-11-2024-Agenda.pdf",
+  "listing_page": "https://eltownhall.com/government/boards-commissions/parks-recreation-commission/parks-recreation-commission-subcommittee-2024-agendas/",
+  "upload_folder": "2024-03",
+  "first_seen_utc": "2026-11-28T21:07:07+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "05c3d4d6c2c5d42c6c02d8b206eb5fc017b61f1238741503a4abc07b57b1c44e",
+  "bytes": 72117,
+  "pages": 0,
+  "http_last_modified": "Mon, 04 Mar 2024 13:42:04 GMT",
+  "etag": "\"168058a-119b5-612d5e4124300\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/parks-recreation-commission-2024/2024-03-11_Parks-Rec-Dog-Park-Sub-Committee-March-11-2024-Agenda--05c3d4d6c2c5.pdf",
+  "versions": [
+    {
+      "sha256": "05c3d4d6c2c5d42c6c02d8b206eb5fc017b61f1238741503a4abc07b57b1c44e",
+      "bytes": 72117,
+      "retrieved_utc": "2026-11-28T21:07:07+00:00",
+      "http_last_modified": "Mon, 04 Mar 2024 13:42:04 GMT"
+    }
+  ]
+}

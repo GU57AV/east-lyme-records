@@ -1,0 +1,29 @@
+{
+  "board": "parks-recreation-commission",
+  "kind": "minutes",
+  "year": "2015",
+  "subcommittee": false,
+  "link_text": "Parks & Rec March 12 2015 Agenda (pdf)",
+  "filename": "Parks-Rec-Agenda-03-12-2015.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/Parks-Rec-Agenda-03-12-2015.pdf",
+  "listing_page": "https://eltownhall.com/government/boards-commissions/parks-recreation-commission/parks-recreation-minutes-2015/",
+  "upload_folder": null,
+  "first_seen_utc": "2026-11-28T20:26:11+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "c2a21af69afe4b050c3d482e8608544a0ab0c6afe29aec06b06c457f2429e5f0",
+  "bytes": 41145,
+  "pages": 0,
+  "http_last_modified": "Thu, 24 Sep 2015 18:51:33 GMT",
+  "etag": "\"1661dd1-a0b9-52082b8463740\"",
+  "text_method": "ocrmypdf (OCR)",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/parks-recreation-commission-2015/2015-03-12_Parks-Rec-Agenda-03-12-2015--c2a21af69afe.pdf",
+  "versions": [
+    {
+      "sha256": "c2a21af69afe4b050c3d482e8608544a0ab0c6afe29aec06b06c457f2429e5f0",
+      "bytes": 41145,
+      "retrieved_utc": "2026-11-28T20:26:11+00:00",
+      "http_last_modified": "Thu, 24 Sep 2015 18:51:33 GMT"
+    }
+  ]
+}

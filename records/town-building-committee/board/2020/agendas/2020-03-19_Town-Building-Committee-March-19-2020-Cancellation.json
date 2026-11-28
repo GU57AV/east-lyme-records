@@ -1,0 +1,29 @@
+{
+  "board": "town-building-committee",
+  "kind": "agendas",
+  "year": "2020",
+  "subcommittee": false,
+  "link_text": "Town Building Committee March 19 2020 Cancellation (pdf)",
+  "filename": "Town-Building-Committee-March-19-2020-Cancellation.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2020/03/Town-Building-Committee-March-19-2020-Cancellation.pdf",
+  "listing_page": "https://eltownhall.com/government/boards-commissions/town-building-committee/town-building-committee-2020-agendas/",
+  "upload_folder": "2020-03",
+  "first_seen_utc": "2026-11-28T22:42:00+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "5ab57558b4e2048023a931d35ef8c1e1fa2ac3cb7b553b44ca5443fa8b63e9aa",
+  "bytes": 32708,
+  "pages": 0,
+  "http_last_modified": "Tue, 17 Mar 2020 13:01:15 GMT",
+  "etag": "\"166162c-7fc4-5a10c87e27cc0\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/town-building-committee-2020/2020-03-19_Town-Building-Committee-March-19-2020-Cancellation--5ab57558b4e2.pdf",
+  "versions": [
+    {
+      "sha256": "5ab57558b4e2048023a931d35ef8c1e1fa2ac3cb7b553b44ca5443fa8b63e9aa",
+      "bytes": 32708,
+      "retrieved_utc": "2026-11-28T22:42:00+00:00",
+      "http_last_modified": "Tue, 17 Mar 2020 13:01:15 GMT"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "board": "pension-board",
+  "kind": "agendas",
+  "year": "2022",
+  "subcommittee": false,
+  "link_text": "Pension Board May 19 2022 Agenda (Hybrid) (pdf)",
+  "filename": "Pension-Board-May-19-2022-Agenda-Hybrid.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2022/05/Pension-Board-May-19-2022-Agenda-Hybrid.pdf",
+  "listing_page": "https://eltownhall.com/government/boards-commissions/pension-board/pension-board-2022-agendas/",
+  "upload_folder": "2022-05",
+  "first_seen_utc": "2026-11-28T21:56:06+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "559ec72c7184420d249a0574c877c6406d941f3f413c3b36266c70d4db962ae1",
+  "bytes": 82273,
+  "pages": 0,
+  "http_last_modified": "Thu, 12 May 2022 19:00:50 GMT",
+  "etag": "\"16a0b3a-14161-5ded52d1f9c80\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/pension-board-2022/2022-05-19_Pension-Board-May-19-2022-Agenda-Hybrid--559ec72c7184.pdf",
+  "versions": [
+    {
+      "sha256": "559ec72c7184420d249a0574c877c6406d941f3f413c3b36266c70d4db962ae1",
+      "bytes": 82273,
+      "retrieved_utc": "2026-11-28T21:56:06+00:00",
+      "http_last_modified": "Thu, 12 May 2022 19:00:50 GMT"
+    }
+  ]
+}

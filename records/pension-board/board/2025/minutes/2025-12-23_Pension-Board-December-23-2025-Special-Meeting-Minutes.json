@@ -1,0 +1,29 @@
+{
+  "board": "pension-board",
+  "kind": "minutes",
+  "year": "2025",
+  "subcommittee": false,
+  "link_text": "Pension Board December 23 2025 Special Meeting Minutes (pdf)",
+  "filename": "Pension-Board-December-23-2025-Special-Meeting-Minutes.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2025/12/Pension-Board-December-23-2025-Special-Meeting-Minutes.pdf",
+  "listing_page": "https://eltownhall.com/government/boards-commissions/pension-board/pension-board-2025-minutes/",
+  "upload_folder": "2025-12",
+  "first_seen_utc": "2026-11-28T21:34:21+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "fce86c25b8a8c076a5f4a65be47779de1bc254f79d775f6709ab45b3b829aecf",
+  "bytes": 1165113,
+  "pages": 0,
+  "http_last_modified": "Tue, 30 Dec 2025 21:07:35 GMT",
+  "etag": "\"1a20092-11c739-64731bfb9e256\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/pension-board-2025/2025-12-23_Pension-Board-December-23-2025-Special-Meeting-Minutes--fce86c25b8a8.pdf",
+  "versions": [
+    {
+      "sha256": "fce86c25b8a8c076a5f4a65be47779de1bc254f79d775f6709ab45b3b829aecf",
+      "bytes": 1165113,
+      "retrieved_utc": "2026-11-28T21:34:21+00:00",
+      "http_last_modified": "Tue, 30 Dec 2025 21:07:35 GMT"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "board": "town-building-committee",
+  "kind": "minutes",
+  "year": "2020",
+  "subcommittee": false,
+  "link_text": "Town Building Committee October 29 2020 Special Meeting Minutes (pdf)",
+  "filename": "Town-Building-Committee-October-29-2020-Special-Meeting-Minutes.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2020/10/Town-Building-Committee-October-29-2020-Special-Meeting-Minutes.pdf",
+  "listing_page": "https://eltownhall.com/government/boards-commissions/town-building-committee/town-building-committee-2020-minutes/",
+  "upload_folder": "2020-10",
+  "first_seen_utc": "2026-11-28T22:44:02+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "e3d308ad2da264e4ac53b11f12daedb2d8c4bc467a8cdedcc0997653855ef8f8",
+  "bytes": 116161,
+  "pages": 0,
+  "http_last_modified": "Fri, 30 Oct 2020 19:30:58 GMT",
+  "etag": "\"16619be-1c5c1-5b2e86f98e080\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/town-building-committee-2020/2020-10-29_Town-Building-Committee-October-29-2020-Special-Meeting-Minutes--e3d308ad2da2.pdf",
+  "versions": [
+    {
+      "sha256": "e3d308ad2da264e4ac53b11f12daedb2d8c4bc467a8cdedcc0997653855ef8f8",
+      "bytes": 116161,
+      "retrieved_utc": "2026-11-28T22:44:02+00:00",
+      "http_last_modified": "Fri, 30 Oct 2020 19:30:58 GMT"
+    }
+  ]
+}

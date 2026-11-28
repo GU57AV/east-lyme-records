@@ -1,0 +1,29 @@
+{
+  "board": "parks-recreation-commission",
+  "kind": "agendas",
+  "year": "2017",
+  "subcommittee": false,
+  "link_text": "Parks & Rec December 14 2017 Agenda (pdf)",
+  "filename": "Parks-Rec-December-14-2017-Agenda.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2017/12/Parks-Rec-December-14-2017-Agenda.pdf",
+  "listing_page": "https://eltownhall.com/government/boards-commissions/parks-recreation-commission/parks-recreation-commission-2017-agendas/",
+  "upload_folder": "2017-12",
+  "first_seen_utc": "2026-11-28T20:04:32+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "dd36aead8fb79c49607e44b3b419bddd787d2949f9d34cd966f3ec85fb9c88b8",
+  "bytes": 38983,
+  "pages": 0,
+  "http_last_modified": "Tue, 05 Dec 2017 18:29:20 GMT",
+  "etag": "\"16a0083-9847-55f9c03646000\"",
+  "text_method": "ocrmypdf (OCR)",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/parks-recreation-commission-2017/2017-12-14_Parks-Rec-December-14-2017-Agenda--dd36aead8fb7.pdf",
+  "versions": [
+    {
+      "sha256": "dd36aead8fb79c49607e44b3b419bddd787d2949f9d34cd966f3ec85fb9c88b8",
+      "bytes": 38983,
+      "retrieved_utc": "2026-11-28T20:04:32+00:00",
+      "http_last_modified": "Tue, 05 Dec 2017 18:29:20 GMT"
+    }
+  ]
+}

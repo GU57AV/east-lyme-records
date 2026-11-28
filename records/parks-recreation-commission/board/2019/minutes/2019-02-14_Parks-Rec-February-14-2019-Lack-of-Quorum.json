@@ -1,0 +1,29 @@
+{
+  "board": "parks-recreation-commission",
+  "kind": "minutes",
+  "year": "2019",
+  "subcommittee": false,
+  "link_text": "Parks & Rec February 14 2019 (Lack of Quorum) (pdf)",
+  "filename": "Parks-Rec-February-14-2019-Lack-of-Quorum.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2019/02/Parks-Rec-February-14-2019-Lack-of-Quorum.pdf",
+  "listing_page": "https://eltownhall.com/government/boards-commissions/parks-recreation-commission/parks-recreation-commission-2019-minutes/",
+  "upload_folder": "2019-02",
+  "first_seen_utc": "2026-11-28T19:55:04+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "3e6f09fdf6c62eadf768d7099e6da1cd91771e227b48a6c60970aecc58ba9c48",
+  "bytes": 25701,
+  "pages": 0,
+  "http_last_modified": "Fri, 15 Feb 2019 19:21:18 GMT",
+  "etag": "\"16c1dd3-6465-581f3ade42780\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/parks-recreation-commission-2019/2019-02-14_Parks-Rec-February-14-2019-Lack-of-Quorum--3e6f09fdf6c6.pdf",
+  "versions": [
+    {
+      "sha256": "3e6f09fdf6c62eadf768d7099e6da1cd91771e227b48a6c60970aecc58ba9c48",
+      "bytes": 25701,
+      "retrieved_utc": "2026-11-28T19:55:04+00:00",
+      "http_last_modified": "Fri, 15 Feb 2019 19:21:18 GMT"
+    }
+  ]
+}

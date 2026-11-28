@@ -1,0 +1,29 @@
+{
+  "board": "parks-recreation-commission",
+  "kind": "agendas",
+  "year": "2023",
+  "subcommittee": false,
+  "link_text": "Parks & Rec May 11 2023 Agenda (pdf)",
+  "filename": "Parks-Rec-May-11-2023-Agenda.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2023/05/Parks-Rec-May-11-2023-Agenda.pdf",
+  "listing_page": "https://eltownhall.com/government/boards-commissions/parks-recreation-commission/parks-recreation-commission-2023-agendas/",
+  "upload_folder": "2023-05",
+  "first_seen_utc": "2026-11-28T19:16:48+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "35eb5c98b15a5b62f60b26498d6c9fa12433453853a3cbbc42b6466c0589f410",
+  "bytes": 38322,
+  "pages": 0,
+  "http_last_modified": "Fri, 05 May 2023 12:33:55 GMT",
+  "etag": "\"16c23b9-95b2-5faf1809712c0\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/parks-recreation-commission-2023/2023-05-11_Parks-Rec-May-11-2023-Agenda--35eb5c98b15a.pdf",
+  "versions": [
+    {
+      "sha256": "35eb5c98b15a5b62f60b26498d6c9fa12433453853a3cbbc42b6466c0589f410",
+      "bytes": 38322,
+      "retrieved_utc": "2026-11-28T19:16:48+00:00",
+      "http_last_modified": "Fri, 05 May 2023 12:33:55 GMT"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "board": "parks-recreation-commission",
+  "kind": "agendas",
+  "year": "2023",
+  "subcommittee": false,
+  "link_text": "Parks & Rec September 14 2023 Agenda (pdf)",
+  "filename": "Parks-Rec-September-14-2023-Agenda.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2023/09/Parks-Rec-September-14-2023-Agenda.pdf",
+  "listing_page": "https://eltownhall.com/government/boards-commissions/parks-recreation-commission/parks-recreation-commission-2023-agendas/",
+  "upload_folder": "2023-09",
+  "first_seen_utc": "2026-11-28T19:15:27+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "4b57123e223d07fb71341c5551f0f718d17b2da8687305d1067b28b7051dd69e",
+  "bytes": 36993,
+  "pages": 0,
+  "http_last_modified": "Mon, 11 Sep 2023 14:11:07 GMT",
+  "etag": "\"16e016e-9081-60515e5bbb4c0\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/parks-recreation-commission-2023/2023-09-14_Parks-Rec-September-14-2023-Agenda--4b57123e223d.pdf",
+  "versions": [
+    {
+      "sha256": "4b57123e223d07fb71341c5551f0f718d17b2da8687305d1067b28b7051dd69e",
+      "bytes": 36993,
+      "retrieved_utc": "2026-11-28T19:15:27+00:00",
+      "http_last_modified": "Mon, 11 Sep 2023 14:11:07 GMT"
+    }
+  ]
+}

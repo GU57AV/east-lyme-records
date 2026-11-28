@@ -1,0 +1,29 @@
+{
+  "board": "town-building-committee",
+  "kind": "agendas",
+  "year": "2022",
+  "subcommittee": false,
+  "link_text": "Town Building Committee January 20 2022 Agenda (pdf)",
+  "filename": "Town-Building-Committee-January-20-2022-Agenda.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2022/01/Town-Building-Committee-January-20-2022-Agenda.pdf",
+  "listing_page": "https://eltownhall.com/government/boards-commissions/town-building-committee/town-building-committee-2022-agendas/",
+  "upload_folder": "2022-01",
+  "first_seen_utc": "2026-11-28T22:25:03+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "cfe48948c2ea1341728c5818551ab0d3093803cfb15afffd28efc2d70907389c",
+  "bytes": 32179,
+  "pages": 0,
+  "http_last_modified": "Tue, 18 Jan 2022 20:40:13 GMT",
+  "etag": "\"16a0e0c-7db3-5d5e146a30540\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/town-building-committee-2022/2022-01-20_Town-Building-Committee-January-20-2022-Agenda--cfe48948c2ea.pdf",
+  "versions": [
+    {
+      "sha256": "cfe48948c2ea1341728c5818551ab0d3093803cfb15afffd28efc2d70907389c",
+      "bytes": 32179,
+      "retrieved_utc": "2026-11-28T22:25:03+00:00",
+      "http_last_modified": "Tue, 18 Jan 2022 20:40:13 GMT"
+    }
+  ]
+}

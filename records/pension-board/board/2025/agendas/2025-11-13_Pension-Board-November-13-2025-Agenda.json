@@ -1,0 +1,29 @@
+{
+  "board": "pension-board",
+  "kind": "agendas",
+  "year": "2025",
+  "subcommittee": false,
+  "link_text": "Pension Board November 13 2025 Agenda (pdf)",
+  "filename": "Pension-Board-November-13-2025-Agenda.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2025/11/Pension-Board-November-13-2025-Agenda.pdf",
+  "listing_page": "https://eltownhall.com/government/boards-commissions/pension-board/pension-board-2025-agendas/",
+  "upload_folder": "2025-11",
+  "first_seen_utc": "2026-11-28T21:32:20+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "78cb2351f5aea3641f43f18c4b6b142e0f7e53367399e38e5c36314df84f7b3f",
+  "bytes": 36121,
+  "pages": 0,
+  "http_last_modified": "Wed, 12 Nov 2025 13:39:47 GMT",
+  "etag": "\"17601c1-8d19-64365e5e080bb\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/pension-board-2025/2025-11-13_Pension-Board-November-13-2025-Agenda--78cb2351f5ae.pdf",
+  "versions": [
+    {
+      "sha256": "78cb2351f5aea3641f43f18c4b6b142e0f7e53367399e38e5c36314df84f7b3f",
+      "bytes": 36121,
+      "retrieved_utc": "2026-11-28T21:32:20+00:00",
+      "http_last_modified": "Wed, 12 Nov 2025 13:39:47 GMT"
+    }
+  ]
+}

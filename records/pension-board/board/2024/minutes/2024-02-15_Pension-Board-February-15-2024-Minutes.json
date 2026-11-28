@@ -1,0 +1,29 @@
+{
+  "board": "pension-board",
+  "kind": "minutes",
+  "year": "2024",
+  "subcommittee": false,
+  "link_text": "Pension Board February 15 2024 Minutes (pdf)",
+  "filename": "Pension-Board-February-15-2024-Minutes.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2024/02/Pension-Board-February-15-2024-Minutes.pdf",
+  "listing_page": "https://eltownhall.com/government/boards-commissions/pension-board/pension-board-2024-minutes/",
+  "upload_folder": "2024-02",
+  "first_seen_utc": "2026-11-28T21:45:55+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "558645235e82c3050e02ea866ecd9a5a946f372e64ae860312ae238e830227f1",
+  "bytes": 118025,
+  "pages": 0,
+  "http_last_modified": "Wed, 28 Feb 2024 21:44:31 GMT",
+  "etag": "\"16807e9-1cd09-612780c3d8dc0\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/pension-board-2024/2024-02-15_Pension-Board-February-15-2024-Minutes--558645235e82.pdf",
+  "versions": [
+    {
+      "sha256": "558645235e82c3050e02ea866ecd9a5a946f372e64ae860312ae238e830227f1",
+      "bytes": 118025,
+      "retrieved_utc": "2026-11-28T21:45:55+00:00",
+      "http_last_modified": "Wed, 28 Feb 2024 21:44:31 GMT"
+    }
+  ]
+}

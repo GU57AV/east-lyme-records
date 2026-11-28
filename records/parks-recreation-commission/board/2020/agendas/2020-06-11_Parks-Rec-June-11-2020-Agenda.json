@@ -1,0 +1,29 @@
+{
+  "board": "parks-recreation-commission",
+  "kind": "agendas",
+  "year": "2020",
+  "subcommittee": false,
+  "link_text": "Parks & Rec June 11 2020 Agenda (pdf)",
+  "filename": "Parks-Rec-June-11-2020-Agenda.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2020/06/Parks-Rec-June-11-2020-Agenda.pdf",
+  "listing_page": "https://eltownhall.com/government/boards-commissions/parks-recreation-commission/parks-recreation-commission-2020-agendas/",
+  "upload_folder": "2020-06",
+  "first_seen_utc": "2026-11-28T19:43:13+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "4f635530a841022c1dd3dbd70a70d51b53ab956d32e837756b9a59819c60b773",
+  "bytes": 39770,
+  "pages": 0,
+  "http_last_modified": "Mon, 08 Jun 2020 19:57:39 GMT",
+  "etag": "\"166175b-9b5a-5a79805e032c0\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/parks-recreation-commission-2020/2020-06-11_Parks-Rec-June-11-2020-Agenda--4f635530a841.pdf",
+  "versions": [
+    {
+      "sha256": "4f635530a841022c1dd3dbd70a70d51b53ab956d32e837756b9a59819c60b773",
+      "bytes": 39770,
+      "retrieved_utc": "2026-11-28T19:43:13+00:00",
+      "http_last_modified": "Mon, 08 Jun 2020 19:57:39 GMT"
+    }
+  ]
+}

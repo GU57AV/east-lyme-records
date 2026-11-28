@@ -1,0 +1,29 @@
+{
+  "board": "pension-board",
+  "kind": "other",
+  "year": "2024",
+  "subcommittee": false,
+  "link_text": "Pension First Quarter 2024 - Quarterly Investment Review (pdf)",
+  "filename": "Pension-First-Quarter-2024-Quarterly-Investment-Review.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2024/05/Pension-First-Quarter-2024-Quarterly-Investment-Review.pdf",
+  "listing_page": "https://eltownhall.com/government/boards-commissions/pension-board/pension-board-2024-materials/",
+  "upload_folder": "2024-05",
+  "first_seen_utc": "2026-11-28T21:48:59+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "e19765922a77ec37cc1711b26d4320851ae829da3d019b037701b6f770b1ad9a",
+  "bytes": 3315338,
+  "pages": 0,
+  "http_last_modified": "Wed, 29 May 2024 19:13:28 GMT",
+  "etag": "\"1680690-32968a-6199c8b9a4600\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/pension-board-2024/2024-05-00_Pension-First-Quarter-2024-Quarterly-Investment-Review--e19765922a77.pdf",
+  "versions": [
+    {
+      "sha256": "e19765922a77ec37cc1711b26d4320851ae829da3d019b037701b6f770b1ad9a",
+      "bytes": 3315338,
+      "retrieved_utc": "2026-11-28T21:48:59+00:00",
+      "http_last_modified": "Wed, 29 May 2024 19:13:28 GMT"
+    }
+  ]
+}

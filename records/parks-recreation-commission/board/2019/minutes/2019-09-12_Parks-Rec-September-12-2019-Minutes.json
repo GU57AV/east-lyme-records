@@ -1,0 +1,29 @@
+{
+  "board": "parks-recreation-commission",
+  "kind": "minutes",
+  "year": "2019",
+  "subcommittee": false,
+  "link_text": "Parks & Rec September 12 2019 Minutes (pdf)",
+  "filename": "Parks-Rec-September-12-2019-Minutes.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2019/09/Parks-Rec-September-12-2019-Minutes.pdf",
+  "listing_page": "https://eltownhall.com/government/boards-commissions/parks-recreation-commission/parks-recreation-commission-2019-minutes/",
+  "upload_folder": "2019-09",
+  "first_seen_utc": "2026-11-28T19:53:01+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "34679f017314610c43672d124fdfe5e6ac0a05e3cef30cd38e83e27a003ae6f7",
+  "bytes": 185642,
+  "pages": 0,
+  "http_last_modified": "Tue, 24 Sep 2019 14:08:08 GMT",
+  "etag": "\"16c1f63-2d52a-5934d10d96200\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/parks-recreation-commission-2019/2019-09-12_Parks-Rec-September-12-2019-Minutes--34679f017314.pdf",
+  "versions": [
+    {
+      "sha256": "34679f017314610c43672d124fdfe5e6ac0a05e3cef30cd38e83e27a003ae6f7",
+      "bytes": 185642,
+      "retrieved_utc": "2026-11-28T19:53:01+00:00",
+      "http_last_modified": "Tue, 24 Sep 2019 14:08:08 GMT"
+    }
+  ]
+}

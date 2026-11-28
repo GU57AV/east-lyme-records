@@ -1,0 +1,29 @@
+{
+  "board": "town-building-committee",
+  "kind": "minutes",
+  "year": "2020",
+  "subcommittee": false,
+  "link_text": "Town Building Committee February 20 2020 Minutes (pdf)",
+  "filename": "Town-Building-Committee-February-20-2020-Minutes.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2020/02/Town-Building-Committee-February-20-2020-Minutes.pdf",
+  "listing_page": "https://eltownhall.com/government/boards-commissions/town-building-committee/town-building-committee-2020-minutes/",
+  "upload_folder": "2020-02",
+  "first_seen_utc": "2026-11-28T22:47:05+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "3b8282abf87e79aa005684d50002bcace37598c6ce57738942b19040cf31e2d0",
+  "bytes": 213431,
+  "pages": 0,
+  "http_last_modified": "Tue, 25 Feb 2020 16:57:35 GMT",
+  "etag": "\"16617f7-341b7-59f6962693dc0\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/town-building-committee-2020/2020-02-20_Town-Building-Committee-February-20-2020-Minutes--3b8282abf87e.pdf",
+  "versions": [
+    {
+      "sha256": "3b8282abf87e79aa005684d50002bcace37598c6ce57738942b19040cf31e2d0",
+      "bytes": 213431,
+      "retrieved_utc": "2026-11-28T22:47:05+00:00",
+      "http_last_modified": "Tue, 25 Feb 2020 16:57:35 GMT"
+    }
+  ]
+}

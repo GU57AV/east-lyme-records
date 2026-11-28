@@ -1,0 +1,29 @@
+{
+  "board": "parks-recreation-commission",
+  "kind": "minutes",
+  "year": "2018",
+  "subcommittee": false,
+  "link_text": "Parks & Rec January 2 2018 Special Meeting Minutes (pdf)",
+  "filename": "Parks-Rec-January-2-2018-Special-Meeting-Minutes.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2018/01/Parks-Rec-January-2-2018-Special-Meeting-Minutes.pdf",
+  "listing_page": "https://eltownhall.com/government/boards-commissions/parks-recreation-commission/parks-recreation-commission-2018-minutes/",
+  "upload_folder": "2018-01",
+  "first_seen_utc": "2026-11-28T20:03:52+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "e37bf9a9ff6e5bab948d177b8ed3468cc9d6ae29e9324a1e731fea565e1c2f9e",
+  "bytes": 105531,
+  "pages": 0,
+  "http_last_modified": "Mon, 08 Jan 2018 20:13:13 GMT",
+  "etag": "\"16c0e0e-19c3b-562496d832840\"",
+  "text_method": "ocrmypdf (OCR)",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/parks-recreation-commission-2018/2018-01-02_Parks-Rec-January-2-2018-Special-Meeting-Minutes--e37bf9a9ff6e.pdf",
+  "versions": [
+    {
+      "sha256": "e37bf9a9ff6e5bab948d177b8ed3468cc9d6ae29e9324a1e731fea565e1c2f9e",
+      "bytes": 105531,
+      "retrieved_utc": "2026-11-28T20:03:52+00:00",
+      "http_last_modified": "Mon, 08 Jan 2018 20:13:13 GMT"
+    }
+  ]
+}

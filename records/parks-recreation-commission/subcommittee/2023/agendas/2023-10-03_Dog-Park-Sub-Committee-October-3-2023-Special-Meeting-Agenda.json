@@ -1,0 +1,29 @@
+{
+  "board": "parks-recreation-commission",
+  "kind": "agendas",
+  "year": "2023",
+  "subcommittee": true,
+  "link_text": "Dog Park Sub-Committee October 3 2023 Special Meeting Agenda (pdf)",
+  "filename": "Dog-Park-Sub-Committee-October-3-2023-Special-Meeting-Agenda.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2023/09/Dog-Park-Sub-Committee-October-3-2023-Special-Meeting-Agenda.pdf",
+  "listing_page": "https://eltownhall.com/government/boards-commissions/parks-recreation-commission/parks-recreation-commission-subcommittee-2023-agendas/",
+  "upload_folder": "2023-09",
+  "first_seen_utc": "2026-11-28T21:11:51+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "4838bfeb1330ed47fc652249828883513c0a36c697e2955c72d73a5c6b83c63c",
+  "bytes": 28371,
+  "pages": 0,
+  "http_last_modified": "Thu, 28 Sep 2023 14:29:41 GMT",
+  "etag": "\"16e015c-6ed3-6066c236f5f40\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/parks-recreation-commission-2023/2023-10-03_Dog-Park-Sub-Committee-October-3-2023-Special-Meeting-Agenda--4838bfeb1330.pdf",
+  "versions": [
+    {
+      "sha256": "4838bfeb1330ed47fc652249828883513c0a36c697e2955c72d73a5c6b83c63c",
+      "bytes": 28371,
+      "retrieved_utc": "2026-11-28T21:11:51+00:00",
+      "http_last_modified": "Thu, 28 Sep 2023 14:29:41 GMT"
+    }
+  ]
+}

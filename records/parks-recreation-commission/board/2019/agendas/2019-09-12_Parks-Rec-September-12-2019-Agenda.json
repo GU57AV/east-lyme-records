@@ -1,0 +1,29 @@
+{
+  "board": "parks-recreation-commission",
+  "kind": "agendas",
+  "year": "2019",
+  "subcommittee": false,
+  "link_text": "Parks & Rec September 12 2019 Agenda (pdf)",
+  "filename": "Parks-Rec-September-12-2019-Agenda.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2019/09/Parks-Rec-September-12-2019-Agenda.pdf",
+  "listing_page": "https://eltownhall.com/government/boards-commissions/parks-recreation-commission/parks-recreation-commission-2019-agendas/",
+  "upload_folder": "2019-09",
+  "first_seen_utc": "2026-11-28T19:48:58+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "23da1110b1c309765f3374b3ec09642b9df05683eb56ef757cdcaafd1f35949c",
+  "bytes": 41739,
+  "pages": 0,
+  "http_last_modified": "Thu, 05 Sep 2019 12:07:30 GMT",
+  "etag": "\"16c1f6a-a30b-591cd2a722480\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/parks-recreation-commission-2019/2019-09-12_Parks-Rec-September-12-2019-Agenda--23da1110b1c3.pdf",
+  "versions": [
+    {
+      "sha256": "23da1110b1c309765f3374b3ec09642b9df05683eb56ef757cdcaafd1f35949c",
+      "bytes": 41739,
+      "retrieved_utc": "2026-11-28T19:48:58+00:00",
+      "http_last_modified": "Thu, 05 Sep 2019 12:07:30 GMT"
+    }
+  ]
+}

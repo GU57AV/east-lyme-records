@@ -1,0 +1,29 @@
+{
+  "board": "parks-recreation-commission",
+  "kind": "minutes",
+  "year": "2026",
+  "subcommittee": true,
+  "link_text": "Darrow Pond Sub-Committee February 3 2026 Minutes (pdf)",
+  "filename": "Darrow-Pond-Sub-Committee-February-3-2026-Minutes-1.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2026/02/Darrow-Pond-Sub-Committee-February-3-2026-Minutes-1.pdf",
+  "listing_page": "https://eltownhall.com/government/boards-commissions/parks-recreation-commission/parks-recreation-commission-subcommittee-2026-minutes/",
+  "upload_folder": "2026-02",
+  "first_seen_utc": "2026-11-28T21:00:42+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "50a2fbd92f0c67a33efcc204cf85e0373635dea515c053116532f28d0f5dcdf7",
+  "bytes": 53786,
+  "pages": 0,
+  "http_last_modified": "Tue, 03 Feb 2026 16:13:40 GMT",
+  "etag": "\"1701378-d21a-649edb90c52ac\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/parks-recreation-commission-2026/2026-02-03_Darrow-Pond-Sub-Committee-February-3-2026-Minutes-1--50a2fbd92f0c.pdf",
+  "versions": [
+    {
+      "sha256": "50a2fbd92f0c67a33efcc204cf85e0373635dea515c053116532f28d0f5dcdf7",
+      "bytes": 53786,
+      "retrieved_utc": "2026-11-28T21:00:42+00:00",
+      "http_last_modified": "Tue, 03 Feb 2026 16:13:40 GMT"
+    }
+  ]
+}

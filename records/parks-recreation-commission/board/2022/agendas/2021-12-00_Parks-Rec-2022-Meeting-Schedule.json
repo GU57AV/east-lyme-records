@@ -1,0 +1,29 @@
+{
+  "board": "parks-recreation-commission",
+  "kind": "agendas",
+  "year": "2022",
+  "subcommittee": false,
+  "link_text": "Parks & Rec 2022 Meeting Schedule (pdf)",
+  "filename": "Parks-Rec-2022-Meeting-Schedule.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2021/12/Parks-Rec-2022-Meeting-Schedule.pdf",
+  "listing_page": "https://eltownhall.com/government/boards-commissions/parks-recreation-commission/parks-recreation-commission-2022-agendas/",
+  "upload_folder": "2021-12",
+  "first_seen_utc": "2026-11-28T19:29:40+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "4e0e9bfe4d1687e88fe2f83eb58741da3c1a0b87872c8851634d60c45fe016c3",
+  "bytes": 60776,
+  "pages": 0,
+  "http_last_modified": "Wed, 15 Dec 2021 20:45:33 GMT",
+  "etag": "\"166354d-ed68-5d335631b1540\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/parks-recreation-commission-2022/2021-12-00_Parks-Rec-2022-Meeting-Schedule--4e0e9bfe4d16.pdf",
+  "versions": [
+    {
+      "sha256": "4e0e9bfe4d1687e88fe2f83eb58741da3c1a0b87872c8851634d60c45fe016c3",
+      "bytes": 60776,
+      "retrieved_utc": "2026-11-28T19:29:40+00:00",
+      "http_last_modified": "Wed, 15 Dec 2021 20:45:33 GMT"
+    }
+  ]
+}

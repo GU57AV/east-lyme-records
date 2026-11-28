@@ -1,0 +1,29 @@
+{
+  "board": "pension-board",
+  "kind": "other",
+  "year": "2024",
+  "subcommittee": false,
+  "link_text": "Pension Monthly Performance Update - March 2024 (pdf)",
+  "filename": "Pension-Monthly-Performance-Update-March-2024.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2024/05/Pension-Monthly-Performance-Update-March-2024.pdf",
+  "listing_page": "https://eltownhall.com/government/boards-commissions/pension-board/pension-board-2024-materials/",
+  "upload_folder": "2024-05",
+  "first_seen_utc": "2026-11-28T21:50:01+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "1e0b9e5f943236d0188e05f99c4a93772bae9c57136361606c298ad9e25a73cf",
+  "bytes": 1492730,
+  "pages": 0,
+  "http_last_modified": "Wed, 29 May 2024 19:12:49 GMT",
+  "etag": "\"1680663-16c6fa-6199c89472e40\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/pension-board-2024/2024-05-00_Pension-Monthly-Performance-Update-March-2024--1e0b9e5f9432.pdf",
+  "versions": [
+    {
+      "sha256": "1e0b9e5f943236d0188e05f99c4a93772bae9c57136361606c298ad9e25a73cf",
+      "bytes": 1492730,
+      "retrieved_utc": "2026-11-28T21:50:01+00:00",
+      "http_last_modified": "Wed, 29 May 2024 19:12:49 GMT"
+    }
+  ]
+}

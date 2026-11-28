@@ -1,0 +1,29 @@
+{
+  "board": "parks-recreation-commission",
+  "kind": "agendas",
+  "year": "2022",
+  "subcommittee": false,
+  "link_text": "Parks & Rec November 10 2022 Agenda (pdf)",
+  "filename": "Parks-Rec-November-10-2022-Agenda.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2022/11/Parks-Rec-November-10-2022-Agenda.pdf",
+  "listing_page": "https://eltownhall.com/government/boards-commissions/parks-recreation-commission/parks-recreation-commission-2022-agendas/",
+  "upload_folder": "2022-11",
+  "first_seen_utc": "2026-11-28T19:25:57+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "62fd1c4071170e730b169491d16ee61ce5268abee5d30352aac85d30690b1fd1",
+  "bytes": 41886,
+  "pages": 0,
+  "http_last_modified": "Thu, 03 Nov 2022 19:59:44 GMT",
+  "etag": "\"16a1132-a39e-5ec9665fecc00\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/parks-recreation-commission-2022/2022-11-10_Parks-Rec-November-10-2022-Agenda--62fd1c407117.pdf",
+  "versions": [
+    {
+      "sha256": "62fd1c4071170e730b169491d16ee61ce5268abee5d30352aac85d30690b1fd1",
+      "bytes": 41886,
+      "retrieved_utc": "2026-11-28T19:25:57+00:00",
+      "http_last_modified": "Thu, 03 Nov 2022 19:59:44 GMT"
+    }
+  ]
+}

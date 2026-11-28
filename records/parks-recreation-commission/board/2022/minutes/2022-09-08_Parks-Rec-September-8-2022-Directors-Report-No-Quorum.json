@@ -1,0 +1,29 @@
+{
+  "board": "parks-recreation-commission",
+  "kind": "minutes",
+  "year": "2022",
+  "subcommittee": false,
+  "link_text": "Parks & Rec September 8 2022 Director's Report (No Quorum) (pdf)",
+  "filename": "Parks-Rec-September-8-2022-Directors-Report-No-Quorum.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2022/09/Parks-Rec-September-8-2022-Directors-Report-No-Quorum.pdf",
+  "listing_page": "https://eltownhall.com/government/boards-commissions/parks-recreation-commission/parks-recreation-commission-2022-minutes/",
+  "upload_folder": "2022-09",
+  "first_seen_utc": "2026-11-28T19:31:01+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "fc9619c985c2eb2b139918a3162176eb3ec009f2602f788efce037e0f441e474",
+  "bytes": 78672,
+  "pages": 0,
+  "http_last_modified": "Fri, 09 Sep 2022 17:53:57 GMT",
+  "etag": "\"16a117d-13350-5e8423ae31740\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/parks-recreation-commission-2022/2022-09-08_Parks-Rec-September-8-2022-Directors-Report-No-Quorum--fc9619c985c2.pdf",
+  "versions": [
+    {
+      "sha256": "fc9619c985c2eb2b139918a3162176eb3ec009f2602f788efce037e0f441e474",
+      "bytes": 78672,
+      "retrieved_utc": "2026-11-28T19:31:01+00:00",
+      "http_last_modified": "Fri, 09 Sep 2022 17:53:57 GMT"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "board": "parks-recreation-commission",
+  "kind": "agendas",
+  "year": "2026",
+  "subcommittee": true,
+  "link_text": "Darrow Pond Sub-Committee June 4 2026 Special Meeting Agenda (pdf)",
+  "filename": "Darrow-Pond-Sub-Committee-June-4-2026-Special-Meeting.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2026/05/Darrow-Pond-Sub-Committee-June-4-2026-Special-Meeting.pdf",
+  "listing_page": "https://eltownhall.com/government/boards-commissions/parks-recreation-commission/parks-recreation-commission-subcommittee-2026-agendas/",
+  "upload_folder": "2026-05",
+  "first_seen_utc": "2026-11-28T20:48:11+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "f62dde2abb66c60944e38d25a2c54969cda078c6662203b2f9c373e313ae55a1",
+  "bytes": 27609,
+  "pages": 0,
+  "http_last_modified": "Thu, 21 May 2026 12:10:22 GMT",
+  "etag": "\"17009d1-6bd9-65252cbe831c3\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/parks-recreation-commission-2026/2026-06-04_Darrow-Pond-Sub-Committee-June-4-2026-Special-Meeting--f62dde2abb66.pdf",
+  "versions": [
+    {
+      "sha256": "f62dde2abb66c60944e38d25a2c54969cda078c6662203b2f9c373e313ae55a1",
+      "bytes": 27609,
+      "retrieved_utc": "2026-11-28T20:48:11+00:00",
+      "http_last_modified": "Thu, 21 May 2026 12:10:22 GMT"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "board": "parks-recreation-commission",
+  "kind": "minutes",
+  "year": "2021",
+  "subcommittee": false,
+  "link_text": "Parks & Rec May 13 2021 Minutes (pdf)",
+  "filename": "Parks-Rec-May-11-2021-Minutes.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2021/05/Parks-Rec-May-11-2021-Minutes.pdf",
+  "listing_page": "https://eltownhall.com/government/boards-commissions/parks-recreation-commission/parks-recreation-commission-2021-minutes/",
+  "upload_folder": "2021-05",
+  "first_seen_utc": "2026-11-28T19:39:29+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "a6ae21231fa431cc3356691abd424f00979fc85158533d9cf4688cc0542644f6",
+  "bytes": 241117,
+  "pages": 0,
+  "http_last_modified": "Fri, 21 May 2021 17:34:07 GMT",
+  "etag": "\"1663682-3addd-5c2da777ea1c0\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/parks-recreation-commission-2021/2021-05-11_Parks-Rec-May-11-2021-Minutes--a6ae21231fa4.pdf",
+  "versions": [
+    {
+      "sha256": "a6ae21231fa431cc3356691abd424f00979fc85158533d9cf4688cc0542644f6",
+      "bytes": 241117,
+      "retrieved_utc": "2026-11-28T19:39:29+00:00",
+      "http_last_modified": "Fri, 21 May 2021 17:34:07 GMT"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "board": "pension-board",
+  "kind": "agendas",
+  "year": "2024",
+  "subcommittee": false,
+  "link_text": "Pension Board August 15 2024 Agenda (pdf)",
+  "filename": "Pension-Board-August-15-2024-Agenda.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2024/08/Pension-Board-August-15-2024-Agenda.pdf",
+  "listing_page": "https://eltownhall.com/government/boards-commissions/pension-board/pension-board-2024-agendas/",
+  "upload_folder": "2024-08",
+  "first_seen_utc": "2026-11-28T21:43:12+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "48b4f6d74c8a6ffae9317388e4a71b5c3f45fbe23eb02fc127d2b8525a887a66",
+  "bytes": 29522,
+  "pages": 0,
+  "http_last_modified": "Mon, 12 Aug 2024 17:03:25 GMT",
+  "etag": "\"1680aa6-7352-61f7f789b1140\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/pension-board-2024/2024-08-15_Pension-Board-August-15-2024-Agenda--48b4f6d74c8a.pdf",
+  "versions": [
+    {
+      "sha256": "48b4f6d74c8a6ffae9317388e4a71b5c3f45fbe23eb02fc127d2b8525a887a66",
+      "bytes": 29522,
+      "retrieved_utc": "2026-11-28T21:43:12+00:00",
+      "http_last_modified": "Mon, 12 Aug 2024 17:03:25 GMT"
+    }
+  ]
+}

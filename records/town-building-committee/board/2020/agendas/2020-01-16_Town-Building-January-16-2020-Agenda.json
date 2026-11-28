@@ -1,0 +1,29 @@
+{
+  "board": "town-building-committee",
+  "kind": "agendas",
+  "year": "2020",
+  "subcommittee": false,
+  "link_text": "Town Building Committee January 16 2020 Agenda (pdf)",
+  "filename": "Town-Building-January-16-2020-Agenda.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2020/01/Town-Building-January-16-2020-Agenda.pdf",
+  "listing_page": "https://eltownhall.com/government/boards-commissions/town-building-committee/town-building-committee-2020-agendas/",
+  "upload_folder": "2020-01",
+  "first_seen_utc": "2026-11-28T22:42:40+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "a56169641d5c75b0b9ed0c542c42f737bc8bceeb75a17955d4a9693c564bdd6d",
+  "bytes": 38721,
+  "pages": 0,
+  "http_last_modified": "Fri, 10 Jan 2020 16:08:06 GMT",
+  "etag": "\"16616f9-9741-59bcb54bea580\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/town-building-committee-2020/2020-01-16_Town-Building-January-16-2020-Agenda--a56169641d5c.pdf",
+  "versions": [
+    {
+      "sha256": "a56169641d5c75b0b9ed0c542c42f737bc8bceeb75a17955d4a9693c564bdd6d",
+      "bytes": 38721,
+      "retrieved_utc": "2026-11-28T22:42:40+00:00",
+      "http_last_modified": "Fri, 10 Jan 2020 16:08:06 GMT"
+    }
+  ]
+}

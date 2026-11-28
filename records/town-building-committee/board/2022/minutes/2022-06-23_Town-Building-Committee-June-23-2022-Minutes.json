@@ -1,0 +1,29 @@
+{
+  "board": "town-building-committee",
+  "kind": "minutes",
+  "year": "2022",
+  "subcommittee": false,
+  "link_text": "Town Building Committee June 23 2022 Minutes (pdf)",
+  "filename": "Town-Building-Committee-June-23-2022-Minutes.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2022/06/Town-Building-Committee-June-23-2022-Minutes.pdf",
+  "listing_page": "https://eltownhall.com/government/boards-commissions/town-building-committee/town-building-committee-2022-minutes/",
+  "upload_folder": "2022-06",
+  "first_seen_utc": "2026-11-28T22:26:24+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "dfa09f958bd962bed88170e477e403b211dd009074ac3176e82335f5745bdd9d",
+  "bytes": 94769,
+  "pages": 0,
+  "http_last_modified": "Fri, 24 Jun 2022 14:44:55 GMT",
+  "etag": "\"16a0ee2-17231-5e2329d1207c0\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/town-building-committee-2022/2022-06-23_Town-Building-Committee-June-23-2022-Minutes--dfa09f958bd9.pdf",
+  "versions": [
+    {
+      "sha256": "dfa09f958bd962bed88170e477e403b211dd009074ac3176e82335f5745bdd9d",
+      "bytes": 94769,
+      "retrieved_utc": "2026-11-28T22:26:24+00:00",
+      "http_last_modified": "Fri, 24 Jun 2022 14:44:55 GMT"
+    }
+  ]
+}

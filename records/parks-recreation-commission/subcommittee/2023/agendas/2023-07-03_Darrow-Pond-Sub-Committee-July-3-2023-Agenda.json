@@ -1,0 +1,29 @@
+{
+  "board": "parks-recreation-commission",
+  "kind": "agendas",
+  "year": "2023",
+  "subcommittee": true,
+  "link_text": "Darrow Pond Sub-Committee July 3 2023 Agenda (pdf)",
+  "filename": "Darrow-Pond-Sub-Committee-July-3-2023-Agenda.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2023/06/Darrow-Pond-Sub-Committee-July-3-2023-Agenda.pdf",
+  "listing_page": "https://eltownhall.com/government/boards-commissions/parks-recreation-commission/parks-recreation-commission-subcommittee-2023-agendas/",
+  "upload_folder": "2023-06",
+  "first_seen_utc": "2026-11-28T21:12:11+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "6a4acfdb6063655b46f862e10095ce1bf6a5ab927e8e10ff053d364838a63322",
+  "bytes": 27748,
+  "pages": 0,
+  "http_last_modified": "Wed, 21 Jun 2023 15:35:42 GMT",
+  "etag": "\"16e001b-6c64-5fea5853d4f80\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/parks-recreation-commission-2023/2023-07-03_Darrow-Pond-Sub-Committee-July-3-2023-Agenda--6a4acfdb6063.pdf",
+  "versions": [
+    {
+      "sha256": "6a4acfdb6063655b46f862e10095ce1bf6a5ab927e8e10ff053d364838a63322",
+      "bytes": 27748,
+      "retrieved_utc": "2026-11-28T21:12:11+00:00",
+      "http_last_modified": "Wed, 21 Jun 2023 15:35:42 GMT"
+    }
+  ]
+}

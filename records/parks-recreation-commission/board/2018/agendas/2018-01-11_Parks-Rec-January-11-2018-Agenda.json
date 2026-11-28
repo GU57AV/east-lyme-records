@@ -1,0 +1,29 @@
+{
+  "board": "parks-recreation-commission",
+  "kind": "agendas",
+  "year": "2018",
+  "subcommittee": false,
+  "link_text": "Parks & Rec January 11 2018 Agenda (pdf)",
+  "filename": "Parks-Rec-January-11-2018-Agenda.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2018/01/Parks-Rec-January-11-2018-Agenda.pdf",
+  "listing_page": "https://eltownhall.com/government/boards-commissions/parks-recreation-commission/parks-recreation-commission-2018-agendas/",
+  "upload_folder": "2018-01",
+  "first_seen_utc": "2026-11-28T19:58:47+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "956da3c4fe2b303d49c2c013386c13df9e27b85fcf4656444200c39778ad93c8",
+  "bytes": 37368,
+  "pages": 0,
+  "http_last_modified": "Fri, 05 Jan 2018 16:26:57 GMT",
+  "etag": "\"16c0de8-91f8-56209eacbb640\"",
+  "text_method": "ocrmypdf (OCR)",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/parks-recreation-commission-2018/2018-01-11_Parks-Rec-January-11-2018-Agenda--956da3c4fe2b.pdf",
+  "versions": [
+    {
+      "sha256": "956da3c4fe2b303d49c2c013386c13df9e27b85fcf4656444200c39778ad93c8",
+      "bytes": 37368,
+      "retrieved_utc": "2026-11-28T19:58:47+00:00",
+      "http_last_modified": "Fri, 05 Jan 2018 16:26:57 GMT"
+    }
+  ]
+}

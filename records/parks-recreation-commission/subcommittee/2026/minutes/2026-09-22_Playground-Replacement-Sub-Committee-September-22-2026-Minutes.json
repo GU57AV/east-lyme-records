@@ -1,0 +1,29 @@
+{
+  "board": "parks-recreation-commission",
+  "kind": "minutes",
+  "year": "2026",
+  "subcommittee": true,
+  "link_text": "Playground Replacement Sub-Committee September 22 2026 Minutes (pdf)",
+  "filename": "Playground-Replacement-Sub-Committee-September-22-2026-Minutes.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2026/09/Playground-Replacement-Sub-Committee-September-22-2026-Minutes.pdf",
+  "listing_page": "https://eltownhall.com/government/boards-commissions/parks-recreation-commission/parks-recreation-commission-subcommittee-2026-minutes/",
+  "upload_folder": "2026-09",
+  "first_seen_utc": "2026-11-28T20:54:56+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "fc73d745c5dd307468061501651c77821ecf6a91b34ad5a021172b009e56ce38",
+  "bytes": 49630,
+  "pages": 0,
+  "http_last_modified": "Wed, 23 Sep 2026 12:34:57 GMT",
+  "etag": "\"16e0f92-c1de-65c25b60883bf\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/parks-recreation-commission-2026/2026-09-22_Playground-Replacement-Sub-Committee-September-22-2026-Minutes--fc73d745c5dd.pdf",
+  "versions": [
+    {
+      "sha256": "fc73d745c5dd307468061501651c77821ecf6a91b34ad5a021172b009e56ce38",
+      "bytes": 49630,
+      "retrieved_utc": "2026-11-28T20:54:56+00:00",
+      "http_last_modified": "Wed, 23 Sep 2026 12:34:57 GMT"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "board": "parks-recreation-commission",
+  "kind": "agendas",
+  "year": "2017",
+  "subcommittee": false,
+  "link_text": "Penn Ave and Main Street Vision Sub-Committee June 22 2017 Agenda (pdf)",
+  "filename": "Penn-Ave-and-Main-Street-Vision-Sub-Committee-June-22-2017-Agenda.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2016/11/Penn-Ave-and-Main-Street-Vision-Sub-Committee-June-22-2017-Agenda.pdf",
+  "listing_page": "https://eltownhall.com/government/boards-commissions/parks-recreation-commission/parks-recreation-commission-2017-agendas/",
+  "upload_folder": "2016-11",
+  "first_seen_utc": "2026-11-28T20:07:14+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "79d2010214857d019d2a92e4ccaf3adb2e894b5cd5a2fb3cfa3fe7c377051834",
+  "bytes": 44902,
+  "pages": 0,
+  "http_last_modified": "Tue, 13 Jun 2017 16:49:39 GMT",
+  "etag": "\"1662f48-af66-551da38aaeec0\"",
+  "text_method": "ocrmypdf (OCR)",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/parks-recreation-commission-2017/2017-06-22_Penn-Ave-and-Main-Street-Vision-Sub-Committee-June-22-2017-Agenda--79d201021485.pdf",
+  "versions": [
+    {
+      "sha256": "79d2010214857d019d2a92e4ccaf3adb2e894b5cd5a2fb3cfa3fe7c377051834",
+      "bytes": 44902,
+      "retrieved_utc": "2026-11-28T20:07:14+00:00",
+      "http_last_modified": "Tue, 13 Jun 2017 16:49:39 GMT"
+    }
+  ]
+}

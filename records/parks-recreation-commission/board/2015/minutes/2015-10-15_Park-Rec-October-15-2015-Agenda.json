@@ -1,0 +1,29 @@
+{
+  "board": "parks-recreation-commission",
+  "kind": "minutes",
+  "year": "2015",
+  "subcommittee": false,
+  "link_text": "Parks & Rec October 15 2015 Agenda (pdf)",
+  "filename": "Park-Rec-October-15-2015-Agenda.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2015/10/Park-Rec-October-15-2015-Agenda.pdf",
+  "listing_page": "https://eltownhall.com/government/boards-commissions/parks-recreation-commission/parks-recreation-minutes-2015/",
+  "upload_folder": "2015-10",
+  "first_seen_utc": "2026-11-28T20:24:10+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "be27cd801901279ffb7818b225c06db8ebc35cda16f1f1fb8a5d5c0f5188722c",
+  "bytes": 35016,
+  "pages": 0,
+  "http_last_modified": "Fri, 09 Oct 2015 11:55:31 GMT",
+  "etag": "\"16e0843-88c8-521aaa80af2c0\"",
+  "text_method": "ocrmypdf (OCR)",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/parks-recreation-commission-2015/2015-10-15_Park-Rec-October-15-2015-Agenda--be27cd801901.pdf",
+  "versions": [
+    {
+      "sha256": "be27cd801901279ffb7818b225c06db8ebc35cda16f1f1fb8a5d5c0f5188722c",
+      "bytes": 35016,
+      "retrieved_utc": "2026-11-28T20:24:10+00:00",
+      "http_last_modified": "Fri, 09 Oct 2015 11:55:31 GMT"
+    }
+  ]
+}

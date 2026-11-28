@@ -1,0 +1,29 @@
+{
+  "board": "town-building-committee",
+  "kind": "agendas",
+  "year": "2020",
+  "subcommittee": false,
+  "link_text": "Town Building Committee June 18 2020 Agenda (pdf)",
+  "filename": "Town-Building-Committee-June-18-2020-Agenda.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2020/06/Town-Building-Committee-June-18-2020-Agenda.pdf",
+  "listing_page": "https://eltownhall.com/government/boards-commissions/town-building-committee/town-building-committee-2020-agendas/",
+  "upload_folder": "2020-06",
+  "first_seen_utc": "2026-11-28T22:40:59+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "86febf93782bae438ee5dccf8fdaf9d3bc5938dfea03b538ce293d152f591377",
+  "bytes": 33770,
+  "pages": 0,
+  "http_last_modified": "Mon, 15 Jun 2020 13:26:39 GMT",
+  "etag": "\"1661741-83ea-5a81f6070a1c0\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/town-building-committee-2020/2020-06-18_Town-Building-Committee-June-18-2020-Agenda--86febf93782b.pdf",
+  "versions": [
+    {
+      "sha256": "86febf93782bae438ee5dccf8fdaf9d3bc5938dfea03b538ce293d152f591377",
+      "bytes": 33770,
+      "retrieved_utc": "2026-11-28T22:40:59+00:00",
+      "http_last_modified": "Mon, 15 Jun 2020 13:26:39 GMT"
+    }
+  ]
+}

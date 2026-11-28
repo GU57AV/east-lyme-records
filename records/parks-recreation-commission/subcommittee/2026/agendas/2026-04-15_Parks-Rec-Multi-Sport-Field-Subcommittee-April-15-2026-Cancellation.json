@@ -1,0 +1,29 @@
+{
+  "board": "parks-recreation-commission",
+  "kind": "agendas",
+  "year": "2026",
+  "subcommittee": true,
+  "link_text": "Parks & Rec Multi-Sport Field Subcommittee April 15 2026 Cancellation (pdf)",
+  "filename": "Parks-Rec-Multi-Sport-Field-Subcommittee-April-15-2026-Cancellation.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2026/04/Parks-Rec-Multi-Sport-Field-Subcommittee-April-15-2026-Cancellation.pdf",
+  "listing_page": "https://eltownhall.com/government/boards-commissions/parks-recreation-commission/parks-recreation-commission-subcommittee-2026-agendas/",
+  "upload_folder": "2026-04",
+  "first_seen_utc": "2026-11-28T20:50:33+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "0fee59347f4b2c52522b7d34289f8af7b3b0cf04f98ef8015d58f3f776337356",
+  "bytes": 38847,
+  "pages": 0,
+  "http_last_modified": "Wed, 15 Apr 2026 13:12:54 GMT",
+  "etag": "\"1701413-97bf-64f7f7942d9f9\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/parks-recreation-commission-2026/2026-04-15_Parks-Rec-Multi-Sport-Field-Subcommittee-April-15-2026-Cancellation--0fee59347f4b.pdf",
+  "versions": [
+    {
+      "sha256": "0fee59347f4b2c52522b7d34289f8af7b3b0cf04f98ef8015d58f3f776337356",
+      "bytes": 38847,
+      "retrieved_utc": "2026-11-28T20:50:33+00:00",
+      "http_last_modified": "Wed, 15 Apr 2026 13:12:54 GMT"
+    }
+  ]
+}

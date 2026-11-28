@@ -1,0 +1,29 @@
+{
+  "board": "parks-recreation-commission",
+  "kind": "minutes",
+  "year": "2015",
+  "subcommittee": false,
+  "link_text": "Parks & Rec June 11 2015 Minutes (pdf)",
+  "filename": "Park-Rec-June-11-2015-Minutes.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/Park-Rec-June-11-2015-Minutes.pdf",
+  "listing_page": "https://eltownhall.com/government/boards-commissions/parks-recreation-commission/parks-recreation-minutes-2015-2/",
+  "upload_folder": null,
+  "first_seen_utc": "2026-11-28T20:29:14+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "8a650a2c4cb08259f6dce9d9dbc17c1aa78b53f713f22f40d0c48cc4b2e861e3",
+  "bytes": 151804,
+  "pages": 0,
+  "http_last_modified": "Thu, 24 Sep 2015 18:51:25 GMT",
+  "etag": "\"1663bec-250fc-52082b7cc2540\"",
+  "text_method": "ocrmypdf (OCR)",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/parks-recreation-commission-2015/2015-06-11_Park-Rec-June-11-2015-Minutes--8a650a2c4cb0.pdf",
+  "versions": [
+    {
+      "sha256": "8a650a2c4cb08259f6dce9d9dbc17c1aa78b53f713f22f40d0c48cc4b2e861e3",
+      "bytes": 151804,
+      "retrieved_utc": "2026-11-28T20:29:14+00:00",
+      "http_last_modified": "Thu, 24 Sep 2015 18:51:25 GMT"
+    }
+  ]
+}

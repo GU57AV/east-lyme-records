@@ -1,0 +1,29 @@
+{
+  "board": "parks-recreation-commission",
+  "kind": "minutes",
+  "year": "2024",
+  "subcommittee": true,
+  "link_text": "Dog Park Sub-Committee July 15 2024 Special Meeting Minutes (pdf)",
+  "filename": "Dog-Park-Sub-Committee-July-15-2024-Special-Meeting-Minutes.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2024/08/Dog-Park-Sub-Committee-July-15-2024-Special-Meeting-Minutes.pdf",
+  "listing_page": "https://eltownhall.com/government/boards-commissions/parks-recreation-commission/parks-recreation-commission-subcommittee-2024-minutes/",
+  "upload_folder": "2024-08",
+  "first_seen_utc": "2026-11-28T21:08:48+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "7a36ca108a1161addeeab78f5ab824a0e1df05e27d1329d1990ee84a8678b4cb",
+  "bytes": 56764,
+  "pages": 0,
+  "http_last_modified": "Fri, 16 Aug 2024 15:31:14 GMT",
+  "etag": "\"1680a8f-ddbc-61fcea64c3480\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/parks-recreation-commission-2024/2024-07-15_Dog-Park-Sub-Committee-July-15-2024-Special-Meeting-Minutes--7a36ca108a11.pdf",
+  "versions": [
+    {
+      "sha256": "7a36ca108a1161addeeab78f5ab824a0e1df05e27d1329d1990ee84a8678b4cb",
+      "bytes": 56764,
+      "retrieved_utc": "2026-11-28T21:08:48+00:00",
+      "http_last_modified": "Fri, 16 Aug 2024 15:31:14 GMT"
+    }
+  ]
+}

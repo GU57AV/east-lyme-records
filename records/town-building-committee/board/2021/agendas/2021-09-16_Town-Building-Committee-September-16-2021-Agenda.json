@@ -1,0 +1,29 @@
+{
+  "board": "town-building-committee",
+  "kind": "agendas",
+  "year": "2021",
+  "subcommittee": false,
+  "link_text": "Town Building Committee September 16 2021 Agenda (pdf)",
+  "filename": "Town-Building-Committee-September-16-2021-Agenda.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2021/09/Town-Building-Committee-September-16-2021-Agenda.pdf",
+  "listing_page": "https://eltownhall.com/government/boards-commissions/town-building-committee/town-building-committee-2021-agendas/",
+  "upload_folder": "2021-09",
+  "first_seen_utc": "2026-11-28T22:29:07+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "e1e28c09f3f8ceb676b210cb6d04f8bc995d0a5cb5a25e26b6bb261c763dc7cd",
+  "bytes": 50196,
+  "pages": 0,
+  "http_last_modified": "Thu, 09 Sep 2021 17:52:00 GMT",
+  "etag": "\"1680323-c414-5cb93a7d5f000\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/town-building-committee-2021/2021-09-16_Town-Building-Committee-September-16-2021-Agenda--e1e28c09f3f8.pdf",
+  "versions": [
+    {
+      "sha256": "e1e28c09f3f8ceb676b210cb6d04f8bc995d0a5cb5a25e26b6bb261c763dc7cd",
+      "bytes": 50196,
+      "retrieved_utc": "2026-11-28T22:29:07+00:00",
+      "http_last_modified": "Thu, 09 Sep 2021 17:52:00 GMT"
+    }
+  ]
+}

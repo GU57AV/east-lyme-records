@@ -1,0 +1,29 @@
+{
+  "board": "pension-board",
+  "kind": "agendas",
+  "year": "2026",
+  "subcommittee": false,
+  "link_text": "Pension Board February 12 2026 Agenda (pdf)",
+  "filename": "Pension-Board-February-12-2026-Agenda.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2026/02/Pension-Board-February-12-2026-Agenda.pdf",
+  "listing_page": "https://eltownhall.com/government/boards-commissions/pension-board/pension-board-2026-agendas/",
+  "upload_folder": "2026-02",
+  "first_seen_utc": "2026-11-28T21:26:12+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "94056318613caba21cf1f42f5c774c1ef65113b0237eb3e44aa65444c99eedf2",
+  "bytes": 36419,
+  "pages": 0,
+  "http_last_modified": "Fri, 06 Feb 2026 16:26:01 GMT",
+  "etag": "\"1701399-8e43-64a2a3eba25c9\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/pension-board-2026/2026-02-12_Pension-Board-February-12-2026-Agenda--94056318613c.pdf",
+  "versions": [
+    {
+      "sha256": "94056318613caba21cf1f42f5c774c1ef65113b0237eb3e44aa65444c99eedf2",
+      "bytes": 36419,
+      "retrieved_utc": "2026-11-28T21:26:12+00:00",
+      "http_last_modified": "Fri, 06 Feb 2026 16:26:01 GMT"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "board": "parks-recreation-commission",
+  "kind": "minutes",
+  "year": "2018",
+  "subcommittee": false,
+  "link_text": "Penn. Ave and Main St. Vision Sub-Committee January 2 2018 Minutes (pdf)",
+  "filename": "Penn.-Ave-and-Main-St.-Vision-Sub-Committee-January-2-2018-Minutes.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2018/01/Penn.-Ave-and-Main-St.-Vision-Sub-Committee-January-2-2018-Minutes.pdf",
+  "listing_page": "https://eltownhall.com/government/boards-commissions/parks-recreation-commission/parks-recreation-commission-2018-minutes/",
+  "upload_folder": "2018-01",
+  "first_seen_utc": "2026-11-28T20:04:12+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "42c41a80e18827c44c96ada1814457c25704bb53af88e354c9cef6744160cd16",
+  "bytes": 55699,
+  "pages": 0,
+  "http_last_modified": "Wed, 03 Jan 2018 18:57:27 GMT",
+  "etag": "\"16c0e75-d993-561e3c957d3c0\"",
+  "text_method": "ocrmypdf (OCR)",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/parks-recreation-commission-2018/2018-01-02_Penn.-Ave-and-Main-St.-Vision-Sub-Committee-January-2-2018-Minutes--42c41a80e188.pdf",
+  "versions": [
+    {
+      "sha256": "42c41a80e18827c44c96ada1814457c25704bb53af88e354c9cef6744160cd16",
+      "bytes": 55699,
+      "retrieved_utc": "2026-11-28T20:04:12+00:00",
+      "http_last_modified": "Wed, 03 Jan 2018 18:57:27 GMT"
+    }
+  ]
+}

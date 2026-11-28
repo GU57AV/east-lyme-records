@@ -1,0 +1,29 @@
+{
+  "board": "parks-recreation-commission",
+  "kind": "minutes",
+  "year": "2023",
+  "subcommittee": true,
+  "link_text": "Darrow Pond Sub-Committee May 1 2023 Special Meeting Minutes (pdf)",
+  "filename": "Darrow-Pond-Sub-Committee-May-1-2023-Special-Meeting-Minutes.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2023/05/Darrow-Pond-Sub-Committee-May-1-2023-Special-Meeting-Minutes.pdf",
+  "listing_page": "https://eltownhall.com/government/boards-commissions/parks-recreation-commission/parks-recreation-commission-subcommittee-2023-minutes/",
+  "upload_folder": "2023-05",
+  "first_seen_utc": "2026-11-28T21:15:54+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "e09934a1b7b7970cdb7e8a4f2048dfd79cc3a362b6a02f560f85e603e8a8ceac",
+  "bytes": 51213,
+  "pages": 0,
+  "http_last_modified": "Mon, 01 May 2023 17:48:55 GMT",
+  "etag": "\"16c238d-c80d-5faa56fc0afc0\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/parks-recreation-commission-2023/2023-05-01_Darrow-Pond-Sub-Committee-May-1-2023-Special-Meeting-Minutes--e09934a1b7b7.pdf",
+  "versions": [
+    {
+      "sha256": "e09934a1b7b7970cdb7e8a4f2048dfd79cc3a362b6a02f560f85e603e8a8ceac",
+      "bytes": 51213,
+      "retrieved_utc": "2026-11-28T21:15:54+00:00",
+      "http_last_modified": "Mon, 01 May 2023 17:48:55 GMT"
+    }
+  ]
+}

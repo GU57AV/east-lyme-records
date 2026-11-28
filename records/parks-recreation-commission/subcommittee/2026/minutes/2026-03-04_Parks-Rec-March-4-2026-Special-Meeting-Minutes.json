@@ -1,0 +1,29 @@
+{
+  "board": "parks-recreation-commission",
+  "kind": "minutes",
+  "year": "2026",
+  "subcommittee": true,
+  "link_text": "Multi-Sport Field Subcommittee March 4 2026 Special Meeting Minutes (pdf)",
+  "filename": "Parks-Rec-March-4-2026-Special-Meeting-Minutes.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2026/03/Parks-Rec-March-4-2026-Special-Meeting-Minutes.pdf",
+  "listing_page": "https://eltownhall.com/government/boards-commissions/parks-recreation-commission/parks-recreation-commission-subcommittee-2026-minutes/",
+  "upload_folder": "2026-03",
+  "first_seen_utc": "2026-11-28T21:00:21+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "aeb24f85d0bc319c6ab5ad00ac9aecc687f528f92b86eded9be14353ef89045d",
+  "bytes": 100890,
+  "pages": 0,
+  "http_last_modified": "Thu, 05 Mar 2026 18:15:13 GMT",
+  "etag": "\"1701ad3-18a1a-64c4aeaf27023\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/parks-recreation-commission-2026/2026-03-04_Parks-Rec-March-4-2026-Special-Meeting-Minutes--aeb24f85d0bc.pdf",
+  "versions": [
+    {
+      "sha256": "aeb24f85d0bc319c6ab5ad00ac9aecc687f528f92b86eded9be14353ef89045d",
+      "bytes": 100890,
+      "retrieved_utc": "2026-11-28T21:00:21+00:00",
+      "http_last_modified": "Thu, 05 Mar 2026 18:15:13 GMT"
+    }
+  ]
+}

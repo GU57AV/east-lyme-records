@@ -1,0 +1,29 @@
+{
+  "board": "parks-recreation-commission",
+  "kind": "minutes",
+  "year": "2026",
+  "subcommittee": true,
+  "link_text": "Playground Replacement Subcommittee May 5 2026 Special Meeting Minutes (pdf)",
+  "filename": "Parks-Rec-Playground-Replacement-Subcommittee-May-5-2026-Special-Meeting-Minutes.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2026/05/Parks-Rec-Playground-Replacement-Subcommittee-May-5-2026-Special-Meeting-Minutes.pdf",
+  "listing_page": "https://eltownhall.com/government/boards-commissions/parks-recreation-commission/parks-recreation-commission-subcommittee-2026-minutes/",
+  "upload_folder": "2026-05",
+  "first_seen_utc": "2026-11-28T20:58:19+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "cf4c873f72d64206e16eb97c32e4c783ce271542f846624248688e2eb4eea6f2",
+  "bytes": 47027,
+  "pages": 0,
+  "http_last_modified": "Wed, 06 May 2026 13:32:22 GMT",
+  "etag": "\"170094c-b7b3-65126318f31e3\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/parks-recreation-commission-2026/2026-05-05_Parks-Rec-Playground-Replacement-Subcommittee-May-5-2026-Special-Meeting-Minutes--cf4c873f72d6.pdf",
+  "versions": [
+    {
+      "sha256": "cf4c873f72d64206e16eb97c32e4c783ce271542f846624248688e2eb4eea6f2",
+      "bytes": 47027,
+      "retrieved_utc": "2026-11-28T20:58:19+00:00",
+      "http_last_modified": "Wed, 06 May 2026 13:32:22 GMT"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "board": "parks-recreation-commission",
+  "kind": "agendas",
+  "year": "2022",
+  "subcommittee": false,
+  "link_text": "Parks & Rec June 9 2022 Agenda (pdf)",
+  "filename": "Parks-Rec-June-9-2022-Agenda.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2022/06/Parks-Rec-June-9-2022-Agenda.pdf",
+  "listing_page": "https://eltownhall.com/government/boards-commissions/parks-recreation-commission/parks-recreation-commission-2022-agendas/",
+  "upload_folder": "2022-06",
+  "first_seen_utc": "2026-11-28T19:27:38+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "fc4c773eb719ec041ba62eacdfa232e714728940c6e0c4094223508126979ebe",
+  "bytes": 36392,
+  "pages": 0,
+  "http_last_modified": "Mon, 06 Jun 2022 14:53:58 GMT",
+  "etag": "\"16a0f30-8e28-5e0c8a44acd80\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/parks-recreation-commission-2022/2022-06-09_Parks-Rec-June-9-2022-Agenda--fc4c773eb719.pdf",
+  "versions": [
+    {
+      "sha256": "fc4c773eb719ec041ba62eacdfa232e714728940c6e0c4094223508126979ebe",
+      "bytes": 36392,
+      "retrieved_utc": "2026-11-28T19:27:38+00:00",
+      "http_last_modified": "Mon, 06 Jun 2022 14:53:58 GMT"
+    }
+  ]
+}

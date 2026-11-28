@@ -1,0 +1,29 @@
+{
+  "board": "town-building-committee",
+  "kind": "minutes",
+  "year": "2026",
+  "subcommittee": false,
+  "link_text": "School Building Committee August 20 2026 Minutes (pdf)",
+  "filename": "School-Building-Committee-August-20-2026-Minutes.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2026/08/School-Building-Committee-August-20-2026-Minutes.pdf",
+  "listing_page": "https://eltownhall.com/government/boards-commissions/town-building-committee/town-building-committee-2026-minutes/",
+  "upload_folder": "2026-08",
+  "first_seen_utc": "2026-11-28T22:10:11+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "644e4be3073f01640e2e141b986c566fc3e2593c1d3ed3b33094bf829e160131",
+  "bytes": 84188,
+  "pages": 0,
+  "http_last_modified": "Mon, 24 Aug 2026 16:03:07 GMT",
+  "etag": "\"16e0ede-148dc-659cd1f402fee\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/town-building-committee-2026/2026-08-20_School-Building-Committee-August-20-2026-Minutes--644e4be3073f.pdf",
+  "versions": [
+    {
+      "sha256": "644e4be3073f01640e2e141b986c566fc3e2593c1d3ed3b33094bf829e160131",
+      "bytes": 84188,
+      "retrieved_utc": "2026-11-28T22:10:11+00:00",
+      "http_last_modified": "Mon, 24 Aug 2026 16:03:07 GMT"
+    }
+  ]
+}

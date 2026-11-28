@@ -1,0 +1,29 @@
+{
+  "board": "parks-recreation-commission",
+  "kind": "agendas",
+  "year": "2026",
+  "subcommittee": true,
+  "link_text": "Playground Replacement Sub-Committee May 26 2026 Agenda (pdf)",
+  "filename": "Playground-Replacement-Sub-Committee-May-26-2026-Agenda.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2026/05/Playground-Replacement-Sub-Committee-May-26-2026-Agenda.pdf",
+  "listing_page": "https://eltownhall.com/government/boards-commissions/parks-recreation-commission/parks-recreation-commission-subcommittee-2026-agendas/",
+  "upload_folder": "2026-05",
+  "first_seen_utc": "2026-11-28T20:49:12+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "aa4d3762ed2e3df07aec08f2c80821b97e92199349cde8d5492dbfad46c6b8af",
+  "bytes": 29593,
+  "pages": 0,
+  "http_last_modified": "Thu, 21 May 2026 15:34:37 GMT",
+  "etag": "\"17009d3-7399-65255a65c1eaf\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/parks-recreation-commission-2026/2026-05-26_Playground-Replacement-Sub-Committee-May-26-2026-Agenda--aa4d3762ed2e.pdf",
+  "versions": [
+    {
+      "sha256": "aa4d3762ed2e3df07aec08f2c80821b97e92199349cde8d5492dbfad46c6b8af",
+      "bytes": 29593,
+      "retrieved_utc": "2026-11-28T20:49:12+00:00",
+      "http_last_modified": "Thu, 21 May 2026 15:34:37 GMT"
+    }
+  ]
+}

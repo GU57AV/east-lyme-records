@@ -1,0 +1,29 @@
+{
+  "board": "pension-board",
+  "kind": "minutes",
+  "year": "2026",
+  "subcommittee": false,
+  "link_text": "Pension Board November 12 2026 Minutes (pdf)",
+  "filename": "Pension-Board-November-12-2026-Minutes.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2026/11/Pension-Board-November-12-2026-Minutes.pdf",
+  "listing_page": "https://eltownhall.com/government/boards-commissions/pension-board/pension-board-2026-minutes/",
+  "upload_folder": "2026-11",
+  "first_seen_utc": "2026-11-28T21:26:53+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "ce0c94ab7fb0c5266bbe531b8a2e27a2d46941bc72b4c06aaeecb5144beb930b",
+  "bytes": 74973,
+  "pages": 0,
+  "http_last_modified": "Mon, 16 Nov 2026 17:19:10 GMT",
+  "etag": "\"17c0071-124dd-66067f9e17caf\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/pension-board-2026/2026-11-12_Pension-Board-November-12-2026-Minutes--ce0c94ab7fb0.pdf",
+  "versions": [
+    {
+      "sha256": "ce0c94ab7fb0c5266bbe531b8a2e27a2d46941bc72b4c06aaeecb5144beb930b",
+      "bytes": 74973,
+      "retrieved_utc": "2026-11-28T21:26:53+00:00",
+      "http_last_modified": "Mon, 16 Nov 2026 17:19:10 GMT"
+    }
+  ]
+}

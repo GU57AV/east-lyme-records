@@ -1,0 +1,29 @@
+{
+  "board": "pension-board",
+  "kind": "agendas",
+  "year": "2022",
+  "subcommittee": false,
+  "link_text": "Pension Board June 2 2022 Amended Agenda (pdf)",
+  "filename": "Pension-Board-June-2-2022-Amended-Agenda.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2022/06/Pension-Board-June-2-2022-Amended-Agenda.pdf",
+  "listing_page": "https://eltownhall.com/government/boards-commissions/pension-board/pension-board-2022-agendas/",
+  "upload_folder": "2022-06",
+  "first_seen_utc": "2026-11-28T21:55:26+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "f0d0cc8b0c5329ba76d73b36618930a263c51d7eed82658bcdff514b26e52bf1",
+  "bytes": 53290,
+  "pages": 0,
+  "http_last_modified": "Wed, 01 Jun 2022 16:23:13 GMT",
+  "etag": "\"16a0f32-d02a-5e0654e44be40\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/pension-board-2022/2022-06-02_Pension-Board-June-2-2022-Amended-Agenda--f0d0cc8b0c53.pdf",
+  "versions": [
+    {
+      "sha256": "f0d0cc8b0c5329ba76d73b36618930a263c51d7eed82658bcdff514b26e52bf1",
+      "bytes": 53290,
+      "retrieved_utc": "2026-11-28T21:55:26+00:00",
+      "http_last_modified": "Wed, 01 Jun 2022 16:23:13 GMT"
+    }
+  ]
+}

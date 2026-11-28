@@ -1,0 +1,29 @@
+{
+  "board": "parks-recreation-commission",
+  "kind": "minutes",
+  "year": "2009",
+  "subcommittee": false,
+  "link_text": "Parks & Rec Minutes 12-03-2009 (pdf)",
+  "filename": "PNRregMtgMins12-03-09.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/PNRregMtgMins12-03-09.pdf",
+  "listing_page": "https://eltownhall.com/government/boards-commissions/parks-recreation-commission/parks-recreation-minutes-2009/",
+  "upload_folder": null,
+  "first_seen_utc": "2026-11-28T20:39:24+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "dd41dd0285abbf110c7e1c7c7e9bb44731d6aa5fc7db3a73d310cb26ecc65608",
+  "bytes": 77177,
+  "pages": 0,
+  "http_last_modified": "Fri, 05 Sep 2014 19:41:26 GMT",
+  "etag": "\"166380d-12d79-50256a79bc580\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/parks-recreation-commission-2009/2009-12-03_PNRregMtgMins12-03-09--dd41dd0285ab.pdf",
+  "versions": [
+    {
+      "sha256": "dd41dd0285abbf110c7e1c7c7e9bb44731d6aa5fc7db3a73d310cb26ecc65608",
+      "bytes": 77177,
+      "retrieved_utc": "2026-11-28T20:39:24+00:00",
+      "http_last_modified": "Fri, 05 Sep 2014 19:41:26 GMT"
+    }
+  ]
+}

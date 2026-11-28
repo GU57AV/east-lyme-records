@@ -1,0 +1,29 @@
+{
+  "board": "parks-recreation-commission",
+  "kind": "minutes",
+  "year": "2022",
+  "subcommittee": false,
+  "link_text": "Parks & Rec December 8 2022 Minutes (pdf)",
+  "filename": "Parks-Recreation-December-8-2022-Minutes.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2022/12/Parks-Recreation-December-8-2022-Minutes.pdf",
+  "listing_page": "https://eltownhall.com/government/boards-commissions/parks-recreation-commission/parks-recreation-commission-2022-minutes/",
+  "upload_folder": "2022-12",
+  "first_seen_utc": "2026-11-28T19:30:00+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "0abec7b425f45801ac43c1da4653f194582a8665dbf9dd3207d98ca2dcc2d759",
+  "bytes": 213704,
+  "pages": 0,
+  "http_last_modified": "Wed, 28 Dec 2022 17:58:00 GMT",
+  "etag": "\"16a08f2-342c8-5f0e71bea3a00\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/parks-recreation-commission-2022/2022-12-08_Parks-Recreation-December-8-2022-Minutes--0abec7b425f4.pdf",
+  "versions": [
+    {
+      "sha256": "0abec7b425f45801ac43c1da4653f194582a8665dbf9dd3207d98ca2dcc2d759",
+      "bytes": 213704,
+      "retrieved_utc": "2026-11-28T19:30:00+00:00",
+      "http_last_modified": "Wed, 28 Dec 2022 17:58:00 GMT"
+    }
+  ]
+}

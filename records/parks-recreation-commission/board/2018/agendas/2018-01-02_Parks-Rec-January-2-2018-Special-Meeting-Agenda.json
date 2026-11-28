@@ -1,0 +1,29 @@
+{
+  "board": "parks-recreation-commission",
+  "kind": "agendas",
+  "year": "2018",
+  "subcommittee": false,
+  "link_text": "Parks & Rec January 2 2018 Special Meeting Agenda (pdf)",
+  "filename": "Parks-Rec-January-2-2018-Special-Meeting-Agenda.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2017/12/Parks-Rec-January-2-2018-Special-Meeting-Agenda.pdf",
+  "listing_page": "https://eltownhall.com/government/boards-commissions/parks-recreation-commission/parks-recreation-commission-2018-agendas/",
+  "upload_folder": "2017-12",
+  "first_seen_utc": "2026-11-28T19:59:27+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "df512e4c43c4fee7e31e62cb559a193b5da63a4a97ded018442bc3c172311257",
+  "bytes": 46000,
+  "pages": 0,
+  "http_last_modified": "Wed, 27 Dec 2017 16:21:41 GMT",
+  "etag": "\"16a00f9-b3b0-56154cb638f40\"",
+  "text_method": "ocrmypdf (OCR)",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/parks-recreation-commission-2018/2018-01-02_Parks-Rec-January-2-2018-Special-Meeting-Agenda--df512e4c43c4.pdf",
+  "versions": [
+    {
+      "sha256": "df512e4c43c4fee7e31e62cb559a193b5da63a4a97ded018442bc3c172311257",
+      "bytes": 46000,
+      "retrieved_utc": "2026-11-28T19:59:27+00:00",
+      "http_last_modified": "Wed, 27 Dec 2017 16:21:41 GMT"
+    }
+  ]
+}

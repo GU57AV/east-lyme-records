@@ -1,0 +1,29 @@
+{
+  "board": "parks-recreation-commission",
+  "kind": "agendas",
+  "year": "2026",
+  "subcommittee": true,
+  "link_text": "Parks & Rec Dog Park Sub-Committee June 1 2026 Agenda (pdf)",
+  "filename": "Parks-Rec-Dog-Park-Sub-Committee-June-1-2026-Agenda.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2026/05/Parks-Rec-Dog-Park-Sub-Committee-June-1-2026-Agenda.pdf",
+  "listing_page": "https://eltownhall.com/government/boards-commissions/parks-recreation-commission/parks-recreation-commission-subcommittee-2026-agendas/",
+  "upload_folder": "2026-05",
+  "first_seen_utc": "2026-11-28T20:48:31+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "91a95f5d8601852835272bfaade355988e14421ef79e9468f12e48562c39c200",
+  "bytes": 28355,
+  "pages": 0,
+  "http_last_modified": "Tue, 19 May 2026 13:15:52 GMT",
+  "etag": "\"17002b5-6ec3-6522b7a828590\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/parks-recreation-commission-2026/2026-06-01_Parks-Rec-Dog-Park-Sub-Committee-June-1-2026-Agenda--91a95f5d8601.pdf",
+  "versions": [
+    {
+      "sha256": "91a95f5d8601852835272bfaade355988e14421ef79e9468f12e48562c39c200",
+      "bytes": 28355,
+      "retrieved_utc": "2026-11-28T20:48:31+00:00",
+      "http_last_modified": "Tue, 19 May 2026 13:15:52 GMT"
+    }
+  ]
+}

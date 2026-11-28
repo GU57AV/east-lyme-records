@@ -1,0 +1,29 @@
+{
+  "board": "pension-board",
+  "kind": "other",
+  "year": "2024",
+  "subcommittee": false,
+  "link_text": "Town of East Lyme October 2024 Flash Report (pdf)",
+  "filename": "Town-of-East-Lyme-October-2024-Flash-Report.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2024/12/Town-of-East-Lyme-October-2024-Flash-Report.pdf",
+  "listing_page": "https://eltownhall.com/government/boards-commissions/pension-board/pension-board-2024-materials/",
+  "upload_folder": "2024-12",
+  "first_seen_utc": "2026-11-28T21:46:36+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "9f39cbc9dae81826fdc4eabe57b07f117b3b71727351790f1b24b05b03d8f0c9",
+  "bytes": 1237613,
+  "pages": 0,
+  "http_last_modified": "Thu, 19 Dec 2024 21:20:17 GMT",
+  "etag": "\"168053a-12e26d-629a618c2e640\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/pension-board-2024/2024-12-00_Town-of-East-Lyme-October-2024-Flash-Report--9f39cbc9dae8.pdf",
+  "versions": [
+    {
+      "sha256": "9f39cbc9dae81826fdc4eabe57b07f117b3b71727351790f1b24b05b03d8f0c9",
+      "bytes": 1237613,
+      "retrieved_utc": "2026-11-28T21:46:36+00:00",
+      "http_last_modified": "Thu, 19 Dec 2024 21:20:17 GMT"
+    }
+  ]
+}

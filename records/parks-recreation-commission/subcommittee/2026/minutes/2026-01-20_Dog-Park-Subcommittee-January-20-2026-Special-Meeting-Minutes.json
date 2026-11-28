@@ -1,0 +1,29 @@
+{
+  "board": "parks-recreation-commission",
+  "kind": "minutes",
+  "year": "2026",
+  "subcommittee": true,
+  "link_text": "Dog Park Subcommittee January 20 2026 Special Meeting Minutes (pdf)",
+  "filename": "Dog-Park-Subcommittee-January-20-2026-Special-Meeting-Minutes.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2026/01/Dog-Park-Subcommittee-January-20-2026-Special-Meeting-Minutes.pdf",
+  "listing_page": "https://eltownhall.com/government/boards-commissions/parks-recreation-commission/parks-recreation-commission-subcommittee-2026-minutes/",
+  "upload_folder": "2026-01",
+  "first_seen_utc": "2026-11-28T21:01:02+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "6ecdb32d969379a7e773ec0f5e58bc0c6b550da26e7997a5d87b659e8c79b1d3",
+  "bytes": 46860,
+  "pages": 0,
+  "http_last_modified": "Wed, 21 Jan 2026 13:43:47 GMT",
+  "etag": "\"17002cb-b70c-648e61d0943f1\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/parks-recreation-commission-2026/2026-01-20_Dog-Park-Subcommittee-January-20-2026-Special-Meeting-Minutes--6ecdb32d9693.pdf",
+  "versions": [
+    {
+      "sha256": "6ecdb32d969379a7e773ec0f5e58bc0c6b550da26e7997a5d87b659e8c79b1d3",
+      "bytes": 46860,
+      "retrieved_utc": "2026-11-28T21:01:02+00:00",
+      "http_last_modified": "Wed, 21 Jan 2026 13:43:47 GMT"
+    }
+  ]
+}

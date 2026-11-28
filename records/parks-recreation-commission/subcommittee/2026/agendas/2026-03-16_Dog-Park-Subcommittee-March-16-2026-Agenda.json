@@ -1,0 +1,29 @@
+{
+  "board": "parks-recreation-commission",
+  "kind": "agendas",
+  "year": "2026",
+  "subcommittee": true,
+  "link_text": "Dog Park Subcommittee March 16 2026 Special Meeting Agenda (pdf)",
+  "filename": "Dog-Park-Subcommittee-March-16-2026-Agenda.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2026/03/Dog-Park-Subcommittee-March-16-2026-Agenda.pdf",
+  "listing_page": "https://eltownhall.com/government/boards-commissions/parks-recreation-commission/parks-recreation-commission-subcommittee-2026-agendas/",
+  "upload_folder": "2026-03",
+  "first_seen_utc": "2026-11-28T20:51:54+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "2528cb3273d5e74f9b34bd51b6f4b35a35b845dc81e690c58f9039d202cf13d6",
+  "bytes": 27584,
+  "pages": 0,
+  "http_last_modified": "Fri, 06 Mar 2026 13:37:45 GMT",
+  "etag": "\"1701ada-6bc0-64c5b2885b9b3\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/parks-recreation-commission-2026/2026-03-16_Dog-Park-Subcommittee-March-16-2026-Agenda--2528cb3273d5.pdf",
+  "versions": [
+    {
+      "sha256": "2528cb3273d5e74f9b34bd51b6f4b35a35b845dc81e690c58f9039d202cf13d6",
+      "bytes": 27584,
+      "retrieved_utc": "2026-11-28T20:51:54+00:00",
+      "http_last_modified": "Fri, 06 Mar 2026 13:37:45 GMT"
+    }
+  ]
+}

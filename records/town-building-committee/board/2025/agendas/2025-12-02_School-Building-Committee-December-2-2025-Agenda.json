@@ -1,0 +1,29 @@
+{
+  "board": "town-building-committee",
+  "kind": "agendas",
+  "year": "2025",
+  "subcommittee": false,
+  "link_text": "School Building Committee December 2 2025 Agenda (pdf)",
+  "filename": "School-Building-Committee-December-2-2025-Agenda.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2025/12/School-Building-Committee-December-2-2025-Agenda.pdf",
+  "listing_page": "https://eltownhall.com/government/boards-commissions/town-building-committee/town-building-committee-2025-agendas/",
+  "upload_folder": "2025-12",
+  "first_seen_utc": "2026-11-28T22:11:52+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "0f44f247adbc16c65b15fae51046d94c8459d6ccd808a3ce7176dbe11b4608dc",
+  "bytes": 28129,
+  "pages": 0,
+  "http_last_modified": "Thu, 04 Dec 2025 14:37:43 GMT",
+  "etag": "\"1a2000e-6de1-645214595ba4f\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/town-building-committee-2025/2025-12-02_School-Building-Committee-December-2-2025-Agenda--0f44f247adbc.pdf",
+  "versions": [
+    {
+      "sha256": "0f44f247adbc16c65b15fae51046d94c8459d6ccd808a3ce7176dbe11b4608dc",
+      "bytes": 28129,
+      "retrieved_utc": "2026-11-28T22:11:52+00:00",
+      "http_last_modified": "Thu, 04 Dec 2025 14:37:43 GMT"
+    }
+  ]
+}

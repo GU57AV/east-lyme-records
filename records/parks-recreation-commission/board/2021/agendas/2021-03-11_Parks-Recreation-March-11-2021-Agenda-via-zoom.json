@@ -1,0 +1,29 @@
+{
+  "board": "parks-recreation-commission",
+  "kind": "agendas",
+  "year": "2021",
+  "subcommittee": false,
+  "link_text": "Parks & Rec March 11 2021 Agenda (via zoom) (pdf)",
+  "filename": "Parks-Recreation-March-11-2021-Agenda-via-zoom.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2021/03/Parks-Recreation-March-11-2021-Agenda-via-zoom.pdf",
+  "listing_page": "https://eltownhall.com/government/boards-commissions/parks-recreation-commission/parks-recreation-commission-2021-agendas/",
+  "upload_folder": "2021-03",
+  "first_seen_utc": "2026-11-28T19:36:06+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "176cc40ffb8490e47900b8976a6ee569a84775b25ff8d2f27b19cd3c083911a6",
+  "bytes": 86483,
+  "pages": 0,
+  "http_last_modified": "Thu, 04 Mar 2021 14:55:25 GMT",
+  "etag": "\"16635c8-151d3-5bcb728513140\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/parks-recreation-commission-2021/2021-03-11_Parks-Recreation-March-11-2021-Agenda-via-zoom--176cc40ffb84.pdf",
+  "versions": [
+    {
+      "sha256": "176cc40ffb8490e47900b8976a6ee569a84775b25ff8d2f27b19cd3c083911a6",
+      "bytes": 86483,
+      "retrieved_utc": "2026-11-28T19:36:06+00:00",
+      "http_last_modified": "Thu, 04 Mar 2021 14:55:25 GMT"
+    }
+  ]
+}

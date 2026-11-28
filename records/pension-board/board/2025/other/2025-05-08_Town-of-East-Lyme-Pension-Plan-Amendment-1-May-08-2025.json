@@ -1,0 +1,29 @@
+{
+  "board": "pension-board",
+  "kind": "other",
+  "year": "2025",
+  "subcommittee": false,
+  "link_text": "Town of East Lyme Pension Plan - Amendment 1 - May 8, 2025 (pdf)",
+  "filename": "Town-of-East-Lyme-Pension-Plan-Amendment-1-May-08-2025.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2025/05/Town-of-East-Lyme-Pension-Plan-Amendment-1-May-08-2025.pdf",
+  "listing_page": "https://eltownhall.com/government/boards-commissions/pension-board/",
+  "upload_folder": "2025-05",
+  "first_seen_utc": "2026-11-28T21:23:50+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "d91d34b18011dd0a2d17a0428de4e077cc14499c8a4c19b955e04d010f72c0cd",
+  "bytes": 95071,
+  "pages": 0,
+  "http_last_modified": "Mon, 12 May 2025 15:12:51 GMT",
+  "etag": "\"16a15bc-1735f-634f1bfdda2c0\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/pension-board-2025/2025-05-08_Town-of-East-Lyme-Pension-Plan-Amendment-1-May-08-2025--d91d34b18011.pdf",
+  "versions": [
+    {
+      "sha256": "d91d34b18011dd0a2d17a0428de4e077cc14499c8a4c19b955e04d010f72c0cd",
+      "bytes": 95071,
+      "retrieved_utc": "2026-11-28T21:23:50+00:00",
+      "http_last_modified": "Mon, 12 May 2025 15:12:51 GMT"
+    }
+  ]
+}

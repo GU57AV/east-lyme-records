@@ -1,0 +1,29 @@
+{
+  "board": "parks-recreation-commission",
+  "kind": "minutes",
+  "year": "2024",
+  "subcommittee": true,
+  "link_text": "Dog Park Sub-Committee September 16 2024 Minutes (No Quorum) (pdf)",
+  "filename": "Dog-Park-Sub-Committee-September-16-2024-Minutes-No-Quorum.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2024/09/Dog-Park-Sub-Committee-September-16-2024-Minutes-No-Quorum.pdf",
+  "listing_page": "https://eltownhall.com/government/boards-commissions/parks-recreation-commission/parks-recreation-commission-subcommittee-2024-minutes/",
+  "upload_folder": "2024-09",
+  "first_seen_utc": "2026-11-28T21:08:08+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "5be75934cf044133074fe30c3edf8f82b437d8921398ec0b13a0d077895a7481",
+  "bytes": 47159,
+  "pages": 0,
+  "http_last_modified": "Tue, 17 Sep 2024 13:13:27 GMT",
+  "etag": "\"1680955-b837-622507477cbc0\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/parks-recreation-commission-2024/2024-09-16_Dog-Park-Sub-Committee-September-16-2024-Minutes-No-Quorum--5be75934cf04.pdf",
+  "versions": [
+    {
+      "sha256": "5be75934cf044133074fe30c3edf8f82b437d8921398ec0b13a0d077895a7481",
+      "bytes": 47159,
+      "retrieved_utc": "2026-11-28T21:08:08+00:00",
+      "http_last_modified": "Tue, 17 Sep 2024 13:13:27 GMT"
+    }
+  ]
+}

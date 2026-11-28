@@ -1,0 +1,29 @@
+{
+  "board": "parks-recreation-commission",
+  "kind": "minutes",
+  "year": "2023",
+  "subcommittee": false,
+  "link_text": "Parks & Rec August Director's Report (pdf)",
+  "filename": "Parks-Rec-August-Directors-Report.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2023/09/Parks-Rec-August-Directors-Report.pdf",
+  "listing_page": "https://eltownhall.com/government/boards-commissions/parks-recreation-commission/parks-recreation-commission-2023-minutes/",
+  "upload_folder": "2023-09",
+  "first_seen_utc": "2026-11-28T19:21:12+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "04d02dc119ad3120645761cd7669340443fc578b95bc01bbbe737ae4448a4b56",
+  "bytes": 199482,
+  "pages": 0,
+  "http_last_modified": "Tue, 12 Sep 2023 13:16:07 GMT",
+  "etag": "\"16e015e-30b3a-605293ee113c0\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/parks-recreation-commission-2023/2023-09-00_Parks-Rec-August-Directors-Report--04d02dc119ad.pdf",
+  "versions": [
+    {
+      "sha256": "04d02dc119ad3120645761cd7669340443fc578b95bc01bbbe737ae4448a4b56",
+      "bytes": 199482,
+      "retrieved_utc": "2026-11-28T19:21:12+00:00",
+      "http_last_modified": "Tue, 12 Sep 2023 13:16:07 GMT"
+    }
+  ]
+}

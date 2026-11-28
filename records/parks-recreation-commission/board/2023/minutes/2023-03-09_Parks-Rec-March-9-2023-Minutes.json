@@ -1,0 +1,29 @@
+{
+  "board": "parks-recreation-commission",
+  "kind": "minutes",
+  "year": "2023",
+  "subcommittee": false,
+  "link_text": "Parks & Rec March 9 2023 Minutes (pdf)",
+  "filename": "Parks-Rec-March-9-2023-Minutes.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2023/03/Parks-Rec-March-9-2023-Minutes.pdf",
+  "listing_page": "https://eltownhall.com/government/boards-commissions/parks-recreation-commission/parks-recreation-commission-2023-minutes/",
+  "upload_folder": "2023-03",
+  "first_seen_utc": "2026-11-28T19:23:35+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "9d523761853fed97b762c3656f2dbcbb944c7b613a115384167df20987e3a3df",
+  "bytes": 180927,
+  "pages": 0,
+  "http_last_modified": "Wed, 29 Mar 2023 18:47:26 GMT",
+  "etag": "\"16c22e2-2c2bf-5f80e6842eb80\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/parks-recreation-commission-2023/2023-03-09_Parks-Rec-March-9-2023-Minutes--9d523761853f.pdf",
+  "versions": [
+    {
+      "sha256": "9d523761853fed97b762c3656f2dbcbb944c7b613a115384167df20987e3a3df",
+      "bytes": 180927,
+      "retrieved_utc": "2026-11-28T19:23:35+00:00",
+      "http_last_modified": "Wed, 29 Mar 2023 18:47:26 GMT"
+    }
+  ]
+}

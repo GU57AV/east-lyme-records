@@ -1,0 +1,29 @@
+{
+  "board": "parks-recreation-commission",
+  "kind": "minutes",
+  "year": "2020",
+  "subcommittee": false,
+  "link_text": "Parks & Rec March 12 2020 Minutes (pdf)",
+  "filename": "Parks-Rec-March-12-2020-Minutes.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2020/03/Parks-Rec-March-12-2020-Minutes.pdf",
+  "listing_page": "https://eltownhall.com/government/boards-commissions/parks-recreation-commission/parks-recreation-commission-2020-minutes/",
+  "upload_folder": "2020-03",
+  "first_seen_utc": "2026-11-28T19:46:36+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "c00298373970a29bba585245604d0be39704c7e297dbd421cf963703dce8b1d9",
+  "bytes": 334336,
+  "pages": 0,
+  "http_last_modified": "Wed, 18 Mar 2020 17:49:28 GMT",
+  "etag": "\"1661609-51a00-5a124ac781a00\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/parks-recreation-commission-2020/2020-03-12_Parks-Rec-March-12-2020-Minutes--c00298373970.pdf",
+  "versions": [
+    {
+      "sha256": "c00298373970a29bba585245604d0be39704c7e297dbd421cf963703dce8b1d9",
+      "bytes": 334336,
+      "retrieved_utc": "2026-11-28T19:46:36+00:00",
+      "http_last_modified": "Wed, 18 Mar 2020 17:49:28 GMT"
+    }
+  ]
+}

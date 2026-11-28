@@ -1,0 +1,29 @@
+{
+  "board": "pension-board",
+  "kind": "minutes",
+  "year": "2022",
+  "subcommittee": false,
+  "link_text": "Pension Board August 18 2022 Minutes (pdf)",
+  "filename": "Pension-Board-August-18-2022-Minutes.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2022/08/Pension-Board-August-18-2022-Minutes.pdf",
+  "listing_page": "https://eltownhall.com/government/boards-commissions/pension-board/pension-board-2022-minutes/",
+  "upload_folder": "2022-08",
+  "first_seen_utc": "2026-11-28T21:57:07+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "ead20c1867578721cec8287e65b9d12c57937d671af070aaee1c109f1edb22f6",
+  "bytes": 75163,
+  "pages": 0,
+  "http_last_modified": "Fri, 19 Aug 2022 18:30:38 GMT",
+  "etag": "\"16a1351-1259b-5e69c4b68cf80\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/pension-board-2022/2022-08-18_Pension-Board-August-18-2022-Minutes--ead20c186757.pdf",
+  "versions": [
+    {
+      "sha256": "ead20c1867578721cec8287e65b9d12c57937d671af070aaee1c109f1edb22f6",
+      "bytes": 75163,
+      "retrieved_utc": "2026-11-28T21:57:07+00:00",
+      "http_last_modified": "Fri, 19 Aug 2022 18:30:38 GMT"
+    }
+  ]
+}

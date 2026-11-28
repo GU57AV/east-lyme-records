@@ -1,0 +1,29 @@
+{
+  "board": "town-building-committee",
+  "kind": "agendas",
+  "year": "2022",
+  "subcommittee": false,
+  "link_text": "Town Building Committee July 21 2022 Cancellation (pdf)",
+  "filename": "Town-Building-Committee-July-21-2022-Cancellation.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2022/07/Town-Building-Committee-July-21-2022-Cancellation.pdf",
+  "listing_page": "https://eltownhall.com/government/boards-commissions/town-building-committee/town-building-committee-2022-agendas/",
+  "upload_folder": "2022-07",
+  "first_seen_utc": "2026-11-28T22:22:00+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "d75d53dc40a363789c6bb4d75d3afa30ad64d90f0b102df0ee1169373539b546",
+  "bytes": 40897,
+  "pages": 0,
+  "http_last_modified": "Wed, 20 Jul 2022 16:10:36 GMT",
+  "etag": "\"16a1441-9fc1-5e43ed75f3700\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/town-building-committee-2022/2022-07-21_Town-Building-Committee-July-21-2022-Cancellation--d75d53dc40a3.pdf",
+  "versions": [
+    {
+      "sha256": "d75d53dc40a363789c6bb4d75d3afa30ad64d90f0b102df0ee1169373539b546",
+      "bytes": 40897,
+      "retrieved_utc": "2026-11-28T22:22:00+00:00",
+      "http_last_modified": "Wed, 20 Jul 2022 16:10:36 GMT"
+    }
+  ]
+}

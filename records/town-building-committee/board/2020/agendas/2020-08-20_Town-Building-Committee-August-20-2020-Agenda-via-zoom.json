@@ -1,0 +1,29 @@
+{
+  "board": "town-building-committee",
+  "kind": "agendas",
+  "year": "2020",
+  "subcommittee": false,
+  "link_text": "Town Building Committee August 20 2020 Agenda (via zoom) (pdf)",
+  "filename": "Town-Building-Committee-August-20-2020-Agenda-via-zoom.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2020/08/Town-Building-Committee-August-20-2020-Agenda-via-zoom.pdf",
+  "listing_page": "https://eltownhall.com/government/boards-commissions/town-building-committee/town-building-committee-2020-agendas/",
+  "upload_folder": "2020-08",
+  "first_seen_utc": "2026-11-28T22:40:19+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "04c7debb1fb2d5677f695263a2d4eb0c79d9296d1d973a3929e631d3fb64ac49",
+  "bytes": 31229,
+  "pages": 0,
+  "http_last_modified": "Wed, 19 Aug 2020 12:22:04 GMT",
+  "etag": "\"1661aa7-79fd-5ad3a0d283300\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/town-building-committee-2020/2020-08-20_Town-Building-Committee-August-20-2020-Agenda-via-zoom--04c7debb1fb2.pdf",
+  "versions": [
+    {
+      "sha256": "04c7debb1fb2d5677f695263a2d4eb0c79d9296d1d973a3929e631d3fb64ac49",
+      "bytes": 31229,
+      "retrieved_utc": "2026-11-28T22:40:19+00:00",
+      "http_last_modified": "Wed, 19 Aug 2020 12:22:04 GMT"
+    }
+  ]
+}

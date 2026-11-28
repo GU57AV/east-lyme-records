@@ -1,0 +1,29 @@
+{
+  "board": "parks-recreation-commission",
+  "kind": "minutes",
+  "year": "2026",
+  "subcommittee": true,
+  "link_text": "Multi-Sport Field Sub-Committee May 20 2026 Minutes (pdf)",
+  "filename": "Multi-Sport-Field-Sub-Committee-May-20-2026-Minutes.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2026/05/Multi-Sport-Field-Sub-Committee-May-20-2026-Minutes.pdf",
+  "listing_page": "https://eltownhall.com/government/boards-commissions/parks-recreation-commission/parks-recreation-commission-subcommittee-2026-minutes/",
+  "upload_folder": "2026-05",
+  "first_seen_utc": "2026-11-28T20:57:59+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "9f9cee9bc3e9c77a5bad9b471d62540e5a8a7f9695fccc38d3ff65dbd3ee37c0",
+  "bytes": 129997,
+  "pages": 0,
+  "http_last_modified": "Wed, 27 May 2026 17:05:11 GMT",
+  "etag": "\"1700326-1fbcd-652cf9d506254\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/parks-recreation-commission-2026/2026-05-20_Multi-Sport-Field-Sub-Committee-May-20-2026-Minutes--9f9cee9bc3e9.pdf",
+  "versions": [
+    {
+      "sha256": "9f9cee9bc3e9c77a5bad9b471d62540e5a8a7f9695fccc38d3ff65dbd3ee37c0",
+      "bytes": 129997,
+      "retrieved_utc": "2026-11-28T20:57:59+00:00",
+      "http_last_modified": "Wed, 27 May 2026 17:05:11 GMT"
+    }
+  ]
+}

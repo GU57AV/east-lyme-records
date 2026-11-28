@@ -1,0 +1,29 @@
+{
+  "board": "parks-recreation-commission",
+  "kind": "agendas",
+  "year": "2023",
+  "subcommittee": false,
+  "link_text": "Parks & Rec April 13 2023 Cancellation (pdf)",
+  "filename": "Parks-Rec-April-13-2023-Agenda.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2023/03/Parks-Rec-April-13-2023-Agenda.pdf",
+  "listing_page": "https://eltownhall.com/government/boards-commissions/parks-recreation-commission/parks-recreation-commission-2023-agendas/",
+  "upload_folder": "2023-03",
+  "first_seen_utc": "2026-11-28T19:17:29+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "db177a3cf50201a9ea599a099864a6fad5c85bb16f200be03475ef50dc737967",
+  "bytes": 34177,
+  "pages": 0,
+  "http_last_modified": "Fri, 10 Mar 2023 18:43:27 GMT",
+  "etag": "\"16c22cc-8581-5f6902307f1c0\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/parks-recreation-commission-2023/2023-04-13_Parks-Rec-April-13-2023-Agenda--db177a3cf502.pdf",
+  "versions": [
+    {
+      "sha256": "db177a3cf50201a9ea599a099864a6fad5c85bb16f200be03475ef50dc737967",
+      "bytes": 34177,
+      "retrieved_utc": "2026-11-28T19:17:29+00:00",
+      "http_last_modified": "Fri, 10 Mar 2023 18:43:27 GMT"
+    }
+  ]
+}

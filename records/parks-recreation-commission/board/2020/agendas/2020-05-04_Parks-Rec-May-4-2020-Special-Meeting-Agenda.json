@@ -1,0 +1,29 @@
+{
+  "board": "parks-recreation-commission",
+  "kind": "agendas",
+  "year": "2020",
+  "subcommittee": false,
+  "link_text": "Parks & Rec May 4 2020 Special Meeting Agenda (Via Zoom) (pdf)",
+  "filename": "Parks-Rec-May-4-2020-Special-Meeting-Agenda.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2020/04/Parks-Rec-May-4-2020-Special-Meeting-Agenda.pdf",
+  "listing_page": "https://eltownhall.com/government/boards-commissions/parks-recreation-commission/parks-recreation-commission-2020-agendas/",
+  "upload_folder": "2020-04",
+  "first_seen_utc": "2026-11-28T19:43:33+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "7b1b5d741cd8f8806b5a081f669e5599df44a8647fb391a8f94d6034551fc89c",
+  "bytes": 43384,
+  "pages": 0,
+  "http_last_modified": "Wed, 29 Apr 2020 15:44:51 GMT",
+  "etag": "\"16619e2-a978-5a46fd423e2c0\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/parks-recreation-commission-2020/2020-05-04_Parks-Rec-May-4-2020-Special-Meeting-Agenda--7b1b5d741cd8.pdf",
+  "versions": [
+    {
+      "sha256": "7b1b5d741cd8f8806b5a081f669e5599df44a8647fb391a8f94d6034551fc89c",
+      "bytes": 43384,
+      "retrieved_utc": "2026-11-28T19:43:33+00:00",
+      "http_last_modified": "Wed, 29 Apr 2020 15:44:51 GMT"
+    }
+  ]
+}

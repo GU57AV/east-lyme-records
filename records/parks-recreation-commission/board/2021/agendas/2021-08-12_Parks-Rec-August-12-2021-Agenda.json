@@ -1,0 +1,29 @@
+{
+  "board": "parks-recreation-commission",
+  "kind": "agendas",
+  "year": "2021",
+  "subcommittee": false,
+  "link_text": "Parks & Rec August 12 2021 Agenda (pdf)",
+  "filename": "Parks-Rec-August-12-2021-Agenda.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2021/08/Parks-Rec-August-12-2021-Agenda.pdf",
+  "listing_page": "https://eltownhall.com/government/boards-commissions/parks-recreation-commission/parks-recreation-commission-2021-agendas/",
+  "upload_folder": "2021-08",
+  "first_seen_utc": "2026-11-28T19:34:45+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "4e50fd2e545c3da31ea51ef2b3642a746aa9ce2329a54601c54b5b31a43292cb",
+  "bytes": 38177,
+  "pages": 0,
+  "http_last_modified": "Tue, 03 Aug 2021 12:15:39 GMT",
+  "etag": "\"16804ad-9521-5c8a6a4d370c0\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/parks-recreation-commission-2021/2021-08-12_Parks-Rec-August-12-2021-Agenda--4e50fd2e545c.pdf",
+  "versions": [
+    {
+      "sha256": "4e50fd2e545c3da31ea51ef2b3642a746aa9ce2329a54601c54b5b31a43292cb",
+      "bytes": 38177,
+      "retrieved_utc": "2026-11-28T19:34:45+00:00",
+      "http_last_modified": "Tue, 03 Aug 2021 12:15:39 GMT"
+    }
+  ]
+}

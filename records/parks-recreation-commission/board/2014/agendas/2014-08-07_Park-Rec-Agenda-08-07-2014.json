@@ -1,0 +1,29 @@
+{
+  "board": "parks-recreation-commission",
+  "kind": "agendas",
+  "year": "2014",
+  "subcommittee": false,
+  "link_text": "Park & Rec Agenda 08-07-2014 (pdf)",
+  "filename": "Park-Rec-Agenda-08-07-2014.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/Park-Rec-Agenda-08-07-2014.pdf",
+  "listing_page": "https://eltownhall.com/government/boards-commissions/parks-recreation-commission/parks-a-recreation-agendas-2014/",
+  "upload_folder": null,
+  "first_seen_utc": "2026-11-28T20:32:37+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "3df474dc774fcc76400c63304607c780f08e81fa44f814b09a76fa83eb78e277",
+  "bytes": 51579,
+  "pages": 0,
+  "http_last_modified": "Thu, 24 Sep 2015 18:51:23 GMT",
+  "etag": "\"1661df3-c97b-52082b7ada0c0\"",
+  "text_method": "ocrmypdf (OCR)",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/parks-recreation-commission-2014/2014-08-07_Park-Rec-Agenda-08-07-2014--3df474dc774f.pdf",
+  "versions": [
+    {
+      "sha256": "3df474dc774fcc76400c63304607c780f08e81fa44f814b09a76fa83eb78e277",
+      "bytes": 51579,
+      "retrieved_utc": "2026-11-28T20:32:37+00:00",
+      "http_last_modified": "Thu, 24 Sep 2015 18:51:23 GMT"
+    }
+  ]
+}

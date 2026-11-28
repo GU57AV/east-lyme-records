@@ -1,0 +1,29 @@
+{
+  "board": "parks-recreation-commission",
+  "kind": "agendas",
+  "year": "2017",
+  "subcommittee": false,
+  "link_text": "Parks & Rec January 12 2017 Cancellation (pdf)",
+  "filename": "Parks-Rec-January-12-2017-Cancellation.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2016/11/Parks-Rec-January-12-2017-Cancellation.pdf",
+  "listing_page": "https://eltownhall.com/government/boards-commissions/parks-recreation-commission/parks-recreation-commission-2017-agendas/",
+  "upload_folder": "2016-11",
+  "first_seen_utc": "2026-11-28T20:08:56+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "e6f16679704f1ec596dbe77547594123868237fc1d7cc768ef8944f5f35fb8f2",
+  "bytes": 31850,
+  "pages": 0,
+  "http_last_modified": "Mon, 09 Jan 2017 18:09:59 GMT",
+  "etag": "\"1662bbe-7c6a-545ad468f2bc0\"",
+  "text_method": "ocrmypdf (OCR)",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/parks-recreation-commission-2017/2017-01-12_Parks-Rec-January-12-2017-Cancellation--e6f16679704f.pdf",
+  "versions": [
+    {
+      "sha256": "e6f16679704f1ec596dbe77547594123868237fc1d7cc768ef8944f5f35fb8f2",
+      "bytes": 31850,
+      "retrieved_utc": "2026-11-28T20:08:56+00:00",
+      "http_last_modified": "Mon, 09 Jan 2017 18:09:59 GMT"
+    }
+  ]
+}
