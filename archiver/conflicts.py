@@ -68,17 +68,32 @@ def soql(s: str) -> str:
     return s.replace("'", "''").upper()
 
 
-def lookup(person: str) -> list[dict]:
+def registry_rows(people: dict) -> dict:
+    """All principal and agent rows for the roster's last names, fetched in batches: {LASTNAME: [hit]}."""
+    lasts = sorted({p.split()[-1].upper() for p in people})
+    out = {}
+    for ds, role in ((PRINCIPALS, "principal"), (AGENTS, "agent")):
+        for i in range(0, len(lasts), 40):
+            batch = ", ".join(f"'{soql(x)}'" for x in lasts[i:i + 40])
+            offset = 0
+            while True:
+                rows = get(ds, {"$where": f"upper(lastname) in ({batch})", "$limit": 5000, "$offset": offset})
+                for row in rows:
+                    out.setdefault(str(row.get("lastname", "")).upper(), []).append(
+                        {"role": role, "row": row,
+                         "business": row.get("business_key") if ds == AGENTS else row.get("business_id")})
+                if len(rows) < 5000:
+                    break
+                offset += 5000
+        print(f"  {role} rows fetched", flush=True)
+    return out
+
+
+def lookup(person: str, rows: dict) -> list[dict]:
     first, last = person.split()[0], person.split()[-1]
     firsts = {first.lower(), *NICK.get(first.lower(), [])}
-    hits = []
-    for f in firsts:
-        where = f"upper(lastname)='{soql(last)}' AND upper(firstname) like '{soql(f)}%'"
-        for ds, role in ((PRINCIPALS, "principal"), (AGENTS, "agent")):
-            for row in get(ds, {"$where": where, "$limit": 200}):
-                hits.append({"role": role, "row": row,
-                             "business": row.get("business_key") if ds == AGENTS else row.get("business_id")})
-    return hits
+    return [h for h in rows.get(last.upper(), [])
+            if any(str(h["row"].get("firstname", "")).lower().startswith(f) for f in firsts)]
 
 
 def business(bid: str, cache: dict) -> dict | None:
@@ -145,12 +160,13 @@ def run():
     docs = docs_by_board()
     recusals = recusal_index()
     cache, matches, affiliated, checked = {}, [], 0, 0
+    rows = registry_rows(people)
     for person, boards in sorted(people.items()):
         checked += 1
         if checked % 25 == 0:
             print(f"  {checked}/{len(people)} names checked, {len(matches)} matches so far", flush=True)
         local = {}
-        for h in lookup(person):
+        for h in lookup(person, rows):
             row, bid = h["row"], h["business"]
             if not bid:
                 continue
@@ -199,15 +215,15 @@ def write(matches: list[dict], checked: int, affiliated: int, shared=(), stated=
     (ROOT / "reports").mkdir(exist_ok=True)
     (ROOT / "reports" / "conflicts.json").write_text(json.dumps(
         {"updated_utc": now.isoformat(timespec="seconds"), "unverified": True, "matches": matches,
-         "shared_surnames": list(shared), "stated_family_ties": list(stated)}, indent=1) + "\n")
+         "shared_surnames": [{k: v for k, v in x.items() if k not in ("party", "excerpt")} for x in shared], "stated_family_ties": list(stated)}, indent=1) + "\n")
     lines = [
         "# Potential conflicts of interest: starting points",
         "",
-        "> **Caution: unreviewed and unverified.** This list is generated automatically. It is a starting point",
-        "> for looking into a *potential* conflict of interest, not a finding that one exists. The data has not been",
-        "> reviewed or verified for accuracy. A name match may be a different person with the same name; a business",
-        "> name in a document may refer to a different business, a past role, or an item in which the member had no",
-        "> interest. Check the registry entry and the document before drawing any conclusion.",
+        "> **Caution: not confirmed.** This information has not been reviewed, verified or confirmed. It is purely a",
+        "> lead for potential investigation before anything can be confirmed, not a finding that any conflict exists.",
+        "> It is generated automatically: a name match may be a different person with the same name, a business name",
+        "> may refer to a different business or a past role, and a shared last name usually means nothing at all.",
+        "> Check the registry entry and the document before drawing any conclusion.",
         "",
         f"_Updated {now.strftime('%b %d, %Y')}. {checked} names from minutes attendance lines checked; "
         f"{affiliated} have a Connecticut Business Registry record tied to East Lyme or Niantic; "
@@ -237,15 +253,17 @@ def write(matches: list[dict], checked: int, affiliated: int, shared=(), stated=
         for m in matches:
             lines.append(f"- **{m['date']}, {m['board_name']}, {m['business']}:** …{m['excerpt']}…")
     lines += ["", "## Same last name as a current member", "",
-              "Applicants, owners and petitioners named in a board's agendas and minutes since 2024 whose last name",
-              "matches a member who attended that board in its latest 12 months of minutes. Very common surnames are",
-              "skipped. **Most of these are likely coincidences.** A shared name says nothing about a relationship;",
-              "it is only a prompt to check.", ""]
+              "Meetings since 2024 where an applicant, owner or petitioner named in the board's agenda or minutes",
+              "shares a last name with a member who attended that board in its latest 12 months of minutes. The other",
+              "party is not named here (see the linked document). Very common surnames are skipped. **Most of these are",
+              "likely coincidences.** A shared name says nothing about a relationship; it is only a prompt to check.", ""]
     if shared:
-        lines += ["| Date | Board | Party named | Member with that last name | Document |", "|---|---|---|---|---|"]
+        lines += ["| Date | Board | Member | Lead | Document |", "|---|---|---|---|---|"]
         for x in sorted(shared, key=lambda x: x["date"], reverse=True):
-            note = " (same full name)" if x["same_full_name"] else ""
-            lines.append(f"| {x['date']} | {x['board_name']} | {x['party']}{note} | {', '.join(x['members'])} | "
+            lead = ("A party on this agenda has the same full name as the member (possibly the member)"
+                    if x["same_full_name"] else
+                    "A party on this agenda shares the member's last name. Possible family relationship; not confirmed")
+            lines.append(f"| {x['date']} | {x['board_name']} | {', '.join(x['members'])} | {lead} | "
                          f"[text]({REPO_BLOB}{x['document']}) |")
     else:
         lines.append("None found.")
