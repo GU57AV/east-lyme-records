@@ -46,6 +46,12 @@ def text(el) -> str:
     return " ".join(el.get_text(" ").split()) if el else ""
 
 
+def full(td) -> str:
+    """A cell's text; long values are cut to 'Deputy First Sele...' with the whole value in a tooltip."""
+    tip = td.find(attrs={"data-bs-toggle": "tooltip", "title": True})
+    return tip["title"].strip() if tip else text(td)
+
+
 def onboard_boards(html: str) -> dict[str, str]:
     soup = BeautifulSoup(html, "html.parser")
     out = {}
@@ -63,13 +69,14 @@ def onboard_board(html: str) -> dict:
     if table:
         heads = [text(th).lower() for th in table.find("thead").find_all("th")]
         for tr in table.find("tbody").find_all("tr"):
-            cells = [text(td) for td in tr.find_all(["th", "td"])]
+            cells = [full(td) for td in tr.find_all(["th", "td"])]
             if len(cells) < len(heads):
                 continue
             row = dict(zip(heads, cells))
             link = tr.find("a", href=re.compile(r"/board-members/\d+"))
-            name = row.get("member name", "")
-            if not name or re.fullmatch(r"(?i)vacant|vacancy|-", name):
+            name = text(link) if link else row.get("member name", "")
+            name = re.sub(r"\s*This seat is inherited by:.*$", "", name).strip()
+            if not name or re.fullmatch(r"(?i)\(?\s*(?:vacant|vacancy)\s*\)?|-", name):
                 seats.append({"member": None, "title": row.get("title"), "seat": row.get("seat name"),
                               "status": "Vacant"})
                 continue
@@ -154,6 +161,11 @@ def town_contacts(html: str) -> tuple[str | None, list[dict]]:
             before = text(p).split(text(a))[0].strip(" ,:-")
             bits = [b.strip() for b in before.split(",")]
             name, role = bits[0][-60:], ", ".join(bits[1:])[-80:]
+        m2 = re.match(r"(?i)(jr|sr|ii|iii|iv)\.?(?:,\s*|\s+|$)(.*)", role or "")
+        if m2:
+            name, role = f"{name}, {m2.group(1)}", m2.group(2)
+        if len(name.split()) < 2:
+            name = ""
         k = (email, name)
         if k in seen:
             continue
@@ -237,16 +249,18 @@ def write(data: dict):
         "# Boards, members and contacts",
         "",
         f"_Updated {upd}. Members, seats and terms come from the Town's membership site,"
-        f" [boards.eltownhall.com]({ONB}); staff email addresses come from each board's page on"
-        " [eltownhall.com](https://eltownhall.com). The Town does not publish members' own email addresses;"
-        " each board's **contact form** link reaches its listed contact. Machine-readable:"
+        f" [boards.eltownhall.com]({ONB}); email addresses come from each board's page on"
+        " [eltownhall.com](https://eltownhall.com):"
+        " some board pages list members' Town email addresses, shown where they do; otherwise each board's"
+        " **contact form** link reaches its listed contact. Where a page shows one address but its link opens"
+        " another, both are noted. Machine-readable:"
         " [membership.json](membership.json)._",
         "",
     ]
     bodies = {k: v for k, v in data["boards"].items() if BODY.search(v["name"])}
     officials = {k: v for k, v in data["boards"].items() if k not in bodies}
 
-    def contact_lines(bid, b):
+    def contact_lines(bid, b, listed=frozenset()):
         c = b.get("contact", {})
         out = []
         who = ", ".join(x for x in (c.get("contact"), c.get("phone")) if x)
@@ -258,6 +272,8 @@ def write(data: dict):
             out.append(f"- Email: {e}")
         for t in staff_by_onb.get(bid, []):
             for s in t["staff"]:
+                if s["email"] in listed:
+                    continue
                 label = ", ".join(x for x in (s.get("name"), s.get("role")) if x) or "Staff"
                 note = f" (the page shows {s['link_differs']}, but the link opens {s['email']})" if s.get("link_differs") else ""
                 out.append(f"- {label}: [{s['email']}](mailto:{s['email']}){note}")
@@ -275,18 +291,33 @@ def write(data: dict):
         lines += [f"## {b['name']}", ""]
         filled = [s for s in b["seats"] if s.get("member")]
         vacant = [s for s in b["seats"] if not s.get("member")]
+        emails = {key(x["name"]): x for t in staff_by_onb.get(bid, []) for x in t["staff"] if x.get("name")}
+        by_last = {}
+        for x in (x for t in staff_by_onb.get(bid, []) for x in t["staff"] if x.get("name")):
+            by_last.setdefault(key(x["name"]).split()[-1].lower(), []).append(x)
+        listed = set()
         if filled:
-            lines += ["| Member | Title | Party | Seat | Term |", "|---|---|---|---|---|"]
+            lines += ["| Member | Title | Party | Seat | Term | Email (Town page) |", "|---|---|---|---|---|---|"]
             for s in filled:
                 term = " to ".join(x for x in (s.get("term_start"), s.get("term_end")) if x)
+                e = emails.get(key(s["member"]))
+                if not e:  # "Tony" for "Anthony", "Candace" for "Candice": same board, same last name
+                    same = by_last.get(key(s["member"]).split()[-1].lower(), [])
+                    e = same[0] if len(same) == 1 else None
+                cell = ""
+                if e:
+                    listed.add(e["email"])
+                    cell = f"[{e['email']}](mailto:{e['email']})"
+                    if e.get("link_differs"):
+                        cell += f" (page shows {e['link_differs']})"
                 lines.append(f"| {s['member']} | {s.get('title') or ''} | {s.get('party') or ''} | "
-                             f"{s.get('seat') or ''} | {term} |")
+                             f"{s.get('seat') or ''} | {term} | {cell} |")
             lines.append("")
         else:
             lines += ["_No active members listed._", ""]
         if vacant:
             lines += [f"_{len(vacant)} vacant seat{'s' if len(vacant) != 1 else ''}._", ""]
-        lines += contact_lines(bid, b) + [""]
+        lines += contact_lines(bid, b, listed) + [""]
 
     lines += ["## Appointed officials", "", "| Office | Holder | Term | Contact |", "|---|---|---|---|"]
     for bid, b in sorted(officials.items(), key=lambda x: x[1]["name"]):
