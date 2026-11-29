@@ -110,6 +110,28 @@ def core_name(name: str) -> str:
     return n
 
 
+BOARD_WORDS = None
+
+
+def board_cores() -> set[str]:
+    global BOARD_WORDS
+    if BOARD_WORDS is None:
+        cfg = json.loads((ROOT / "config.json").read_text())
+        BOARD_WORDS = {" ".join(re.sub(r"(?i)^east lyme\s+", "", b["name"]).lower().split()) for b in cfg["boards"]}
+    return BOARD_WORDS
+
+
+def skip_core(core: str, person: str) -> bool:
+    """A business named after the member matches every document they sign; one named like a Town body
+    (e.g. a nonprofit called the Niantic River Watershed Committee) matches every mention of that body."""
+    words = {w.lower() for w in core.split()}
+    own = {w.lower() for w in person.split()}
+    if words and words <= own | {"&", "sons", "son"}:
+        return True
+    c = " ".join(core.lower().split())
+    return any(c == b or c.endswith(b) or b.endswith(c) for b in board_cores())
+
+
 def name_pattern(core: str) -> re.Pattern | None:
     words = core.split()
     if not words or core.lower() in GENERIC:
@@ -181,7 +203,8 @@ def run():
         if local:
             affiliated += 1
         for bid, info in local.items():
-            pat = name_pattern(core_name(info["business"] or ""))
+            core = core_name(info["business"] or "")
+            pat = None if skip_core(core, person) else name_pattern(core)
             if not pat:
                 continue
             for board, span in boards.items():
