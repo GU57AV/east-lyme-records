@@ -4,7 +4,7 @@ For each person named in the attendance lines of a board's minutes (see roster.p
 name up in the Connecticut Business Registry on data.ct.gov (principals and agents), keeps businesses
 whose registry record ties that person or the business to East Lyme or Niantic, and searches that
 board's agendas, minutes and notices for the business's name while the person served. Each hit is
-listed with the document, an excerpt, and whether the minutes record a recusal that day.
+listed with the document, a short note on what the surrounding text suggests, and whether the minutes record a recusal that day.
 
 Nothing here is reviewed or verified. A name match can be a different person; a business name in an
 agenda can be a different business, a former role, or an item the member had no stake in. The report
@@ -241,39 +241,55 @@ ACTION = re.compile(r"\b(?:applica(?:nt|tion)|petition(?:er)?|permit|variance|sp
                     r"|invoice|payment|paid|purchase|quote|lease|license|fund(?:s|ing|ed)?|appropriat\w*)\b", re.I)
 
 
-def explain(m: dict) -> str:
-    """A plain-language note on why this was flagged and what the surrounding text suggests."""
-    roles = " and ".join(ROLE_WORDS.get(r, r) for r in m["registry_roles"])
-    last = m["member"].split()[-1]
+LABELS = {
+    "venue": "Meeting place or address; likely not a conflict",
+    "report": "Member's own report; an open disclosure",
+    "action": "Near a vote, application, contract or payment; check",
+    "unclear": "Context unclear; read the document",
+}
+
+
+def context(m: dict) -> str:
+    """venue | report | action | unclear, from the words around the business name."""
     ex = m["excerpt"]
-    biz = m["business"].rstrip(".") if m["business"] else ""
-    why = (f"Flagged because the state business registry lists {m['member']} as {roles} of {biz}, "
-           f"and that name appears in this {m['board_name'].replace('East Lyme ', '')} document.")
+    last = m["member"].split()[-1]
     pat = name_pattern(core_name(m["business"] or ""))
     hit = pat.search(ex) if pat else None
     before = ex[max(0, hit.start() - 100):hit.start()] if hit else ""
-    if hit and re.search(r"(?:location|meeting|held|meet)\b[^.]{0,80}(?:\bat|\()\s*$", before, re.I):
-        ctx = ("The business is named as the meeting place or an address, not as a matter before the board, so this "
-               "is likely not a conflict.")
-    elif re.search(rf"\b(?:Mr|Mrs|Ms|Dr)\.?\s+{re.escape(last)}\b.{{0,40}}\b(?:report|update|present|shar|note|explain)",
-                   ex, re.I | re.S):
-        ctx = ("The member appears to mention the business in their own report, which is an open disclosure. It "
-               "matters only if the board acts on something that benefits the business and the member takes part.")
-    elif ACTION.search(ex):
-        ctx = ("The business appears near an application, vote, contract, payment or funding. Check whether the board "
-               "acted on it and whether the member took part or stepped aside.")
-    else:
-        ctx = "The surrounding text doesn't show why the business is mentioned; read the document."
-    rec = (" A recusal by the member is recorded for that meeting." if m["recusal_recorded"] else "")
-    return f"{why} {ctx}{rec}"
+    if hit and re.search(r"(?:location|meeting|held|meet)\b[^.]{0,80}(?:\bat|\(|:)\s*$", before, re.I):
+        return "venue"
+    if re.search(rf"\b(?:Mr|Mrs|Ms|Dr)\.?\s+{re.escape(last)}\b.{{0,40}}\b(?:report|update|present|shar|note|explain)",
+                 ex, re.I | re.S):
+        return "report"
+    if ACTION.search(ex):
+        return "action"
+    return "unclear"
 
+
+def explain(m: dict) -> str:
+    """A plain-language note on why this was flagged and what the surrounding text suggests."""
+    roles = " and ".join(ROLE_WORDS.get(r, r) for r in m["registry_roles"])
+    biz = m["business"].rstrip(".") if m["business"] else ""
+    why = (f"Flagged because the state business registry lists {m['member']} as {roles} of {biz}, "
+           f"and that name appears in this {m['board_name'].replace('East Lyme ', '')} document.")
+    ctx = {
+        "venue": "The business is named as the meeting place or an address, not as a matter before the board, so "
+                 "this is likely not a conflict.",
+        "report": "The member appears to mention the business in their own report, which is an open disclosure. It "
+                  "matters only if the board acts on something that benefits the business and the member takes part.",
+        "action": "The business appears near an application, vote, contract, payment or funding. Check whether the "
+                  "board acted on it and whether the member took part or stepped aside.",
+        "unclear": "The surrounding text doesn't show why the business is mentioned; read the document.",
+    }[context(m)]
+    rec = " A recusal by the member is recorded for that meeting." if m["recusal_recorded"] else ""
+    return f"{why} {ctx}{rec}"
 
 def write(matches: list[dict], checked: int, affiliated: int, shared=(), stated=()):
     now = dt.datetime.now(dt.timezone.utc)
     matches.sort(key=lambda m: (m["date"], m["board"], m["member"]), reverse=True)
     (ROOT / "reports").mkdir(exist_ok=True)
     (ROOT / "reports" / "conflicts.json").write_text(json.dumps(
-        {"updated_utc": now.isoformat(timespec="seconds"), "unverified": True, "matches": [{**m, "why": explain(m)} for m in matches],
+        {"updated_utc": now.isoformat(timespec="seconds"), "unverified": True, "matches": [{**m, "context": context(m), "why": explain(m)} for m in matches],
          "shared_surnames": [{k: v for k, v in x.items() if k not in ("party", "excerpt")} for x in shared], "stated_family_ties": list(stated)}, indent=1) + "\n")
     lines = [
         "# Potential conflicts of interest: starting points",
@@ -301,18 +317,14 @@ def write(matches: list[dict], checked: int, affiliated: int, shared=(), stated=
     if not matches:
         lines.append("No document mentions found.")
     else:
-        lines += ["| Date | Board | Member | Registry business (role) | Recusal recorded that day | Document |",
-                  "|---|---|---|---|---|---|"]
+        lines += ["| Date | Board | Member | Registry business (role) | What the text suggests | Recusal recorded that day | Document |",
+                  "|---|---|---|---|---|---|---|"]
         for m in matches:
             acct = f" #{m['registry_account']}" if m.get("registry_account") else ""
             status = f", {m['business_status']}" if m.get("business_status") else ""
             lines.append(f"| {m['date']} | {m['board_name']} | {m['member']} | {m['business']}{acct} "
-                         f"({'/'.join(m['registry_roles'])}{status}) | {'Yes' if m['recusal_recorded'] else 'No'} | "
+                         f"({'/'.join(m['registry_roles'])}{status}) | {LABELS[context(m)]} | {'Yes' if m['recusal_recorded'] else 'No'} | "
                          f"[text]({REPO_BLOB}{m['document']}) |")
-        lines += ["", "## Why each was flagged", ""]
-        for m in matches:
-            lines += [f"- **{m['date']}, {m['board_name']}, {m['member']}, {m['business'].rstrip('.')}.** {explain(m)}",
-                      f"  > …{m['excerpt']}…"]
     lines += ["", "## Same last name as a current member", "",
               "Meetings since 2024 where an applicant, owner or petitioner named in the board's agenda or minutes",
               "shares a last name with a member who attended that board in its latest 12 months of minutes. The other",
