@@ -1,6 +1,6 @@
 # Transparency scorecard
 
-_Updated Nov 28, 2026 5:49 PM ET. Unofficial and automatic._
+_Updated Nov 28, 2026 10:50 PM ET. Unofficial and automatic._
 
 How reliably and how promptly each board posts agendas and minutes, for boards whose records this archive has fully imported. Connecticut's Freedom of Information Act (CGS § 1-225) requires agendas at least 24 hours before a meeting and minutes within seven days after it.
 
@@ -31,7 +31,10 @@ Meetings from Nov 28, 2025 through yesterday.
 | Pension Board | 6 | 100% (6/6) | 100% (6/6) | 100% (6/6) | 100% (6/6) | 6 | 1 |
 | Planning Commission | 15 | 100% (15/15) | 100% (15/15) | 93% (14/15) | 50% (7/14) | 7.5 | 0 |
 | Public Library Board of Trustees | 7 | 0% (0/7) | — | 86% (6/7) | 33% (2/6) | 16.5 | 15 |
+| Town Building Committee | 8 | 88% (7/8) | 86% (6/7) | 62% (5/8) | 100% (5/5) | 6 | 3 |
 | Water & Sewer Commission | 21 | 100% (21/21) | 90% (19/21) | 76% (16/21) | 38% (6/16) | 8.5 | 0 |
+| Waterford-Shellfish Commission | 10 | 100% (10/10) | 100% (10/10) | 100% (10/10) | 100% (10/10) | 4 | 1 |
+| Youth, Family and Human Services Commission | 7 | 100% (7/7) | 100% (7/7) | 100% (7/7) | 100% (7/7) | 4 | 0 |
 | Zoning Board of Appeals | 2 | 100% (2/2) | 100% (2/2) | 50% (1/2) | 0% (0/1) | 9 | 2 |
 | Zoning Commission | 22 | 95% (21/22) | 100% (21/21) | 95% (21/22) | 52% (11/21) | 7 | 2 |
 
@@ -61,7 +64,10 @@ Meetings from Nov 28, 2025 through yesterday.
 | Pension Board | 17 | 94% (16/17) | 100% (16/16) | 94% (16/17) | 62% (10/16) | 6.5 | 1 |
 | Planning Commission | 36 | 100% (36/36) | 100% (36/36) | 97% (35/36) | 69% (24/35) | 7 | 0 |
 | Public Library Board of Trustees | 19 | 26% (5/19) | 100% (5/5) | 89% (17/19) | 18% (3/17) | 21 | 15 |
+| Town Building Committee | 10 | 90% (9/10) | 89% (8/9) | 60% (6/10) | 100% (6/6) | 5 | 3 |
 | Water & Sewer Commission | 46 | 98% (45/46) | 96% (43/45) | 87% (40/46) | 45% (18/40) | 8 | 0 |
+| Waterford-Shellfish Commission | 33 | 97% (32/33) | 100% (32/32) | 97% (32/33) | 100% (32/32) | 4 | 1 |
+| Youth, Family and Human Services Commission | 26 | 100% (26/26) | 96% (25/26) | 100% (26/26) | 100% (26/26) | 4 | 0 |
 | Zoning Board of Appeals | 10 | 90% (9/10) | 100% (9/9) | 90% (9/10) | 89% (8/9) | 2 | 2 |
 | Zoning Commission | 65 | 92% (60/65) | 100% (60/60) | 98% (64/65) | 81% (52/64) | 4 | 2 |
 
@@ -276,6 +282,16 @@ Meetings from Nov 28, 2025 through yesterday.
 - Mon Jul 13, 2026 — East Lyme Library BOT: no agenda found; current minutes file uploaded after 63 days ([document](../records/east-lyme-public-library-meetings-page/board/2026/minutes/2026-07-13_East-Lyme-Library-BOT-July-13-2026-Minutes.md))
 - Mon Sep 14, 2026 — East Lyme Library BOT: no agenda found ([document](../records/east-lyme-public-library-meetings-page/board/2026/minutes/2026-09-14_East-Lyme-Library-BOT-September-14-2026-Minutes.md))
 - Mon Nov 9, 2026 — East Lyme Library BOT: no agenda found; no minutes found
+
+</details>
+
+<details><summary>Town Building Committee (5)</summary>
+
+- Tue Dec 2, 2025: agenda not online 24 h ahead ([document](../records/town-building-committee/board/2025/agendas/2025-12-02_School-Building-Committee-December-2-2025-Agenda.md))
+- Thu Jan 8, 2026: no agenda found ([document](../records/town-building-committee/board/2026/minutes/2026-01-08_School-Building-Committee-January-8-2026-Meeting-Minutes.md))
+- Wed Apr 29, 2026 — School Building Committee (Via Zoom): no minutes found ([document](../records/town-building-committee/board/2026/agendas/2026-04-29_School-Building-Committee-Meeting-April-29-2026-Agenda.md))
+- Thu Sep 10, 2026 — School Building Committee (Via Zoom): no minutes found ([document](../records/town-building-committee/board/2026/agendas/2026-09-10_School-Building-Committee-September-10-2026-Agenda.md))
+- Wed Oct 14, 2026: no minutes found ([document](../records/town-building-committee/board/2026/agendas/2026-10-14_School-Building-Committee-October-14-2026-Agenda.md))
 
 </details>
 

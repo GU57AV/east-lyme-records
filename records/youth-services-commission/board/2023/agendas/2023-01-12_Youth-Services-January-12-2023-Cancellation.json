@@ -1,0 +1,29 @@
+{
+  "board": "youth-services-commission",
+  "kind": "agendas",
+  "year": "2023",
+  "subcommittee": false,
+  "link_text": "Youth Services January 12 2023 Cancellation (pdf)",
+  "filename": "Youth-Services-January-12-2023-Cancellation.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2023/01/Youth-Services-January-12-2023-Cancellation.pdf",
+  "listing_page": "https://eltownhall.com/government/boards-commissions/youth-services-commission/youth-services-commission-2023-agendas/",
+  "upload_folder": "2023-01",
+  "first_seen_utc": "2026-11-29T03:49:21+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "ebfb3e1390eda59b15b5d3774e3157b0716d2439524b0df160a0bfe7eff266be",
+  "bytes": 30849,
+  "pages": 0,
+  "http_last_modified": "Wed, 11 Jan 2023 14:52:00 GMT",
+  "etag": "\"16c24bf-7881-5f1fe24816400\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/youth-services-commission-2023/2023-01-12_Youth-Services-January-12-2023-Cancellation--ebfb3e1390ed.pdf",
+  "versions": [
+    {
+      "sha256": "ebfb3e1390eda59b15b5d3774e3157b0716d2439524b0df160a0bfe7eff266be",
+      "bytes": 30849,
+      "retrieved_utc": "2026-11-29T03:49:21+00:00",
+      "http_last_modified": "Wed, 11 Jan 2023 14:52:00 GMT"
+    }
+  ]
+}

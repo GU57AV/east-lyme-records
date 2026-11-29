@@ -1,0 +1,29 @@
+{
+  "board": "yfhs-commission",
+  "kind": "agendas",
+  "year": "2024",
+  "subcommittee": false,
+  "link_text": "YFHSC April 18 2024 Special Meeting Agenda (pdf)",
+  "filename": "Youth-Family-and-Human-Services-April-18-2024-Special-Meeting-Agenda.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2024/04/Youth-Family-and-Human-Services-April-18-2024-Special-Meeting-Agenda.pdf",
+  "listing_page": "https://eltownhall.com/government/boards-commissions/yfhs-commission/youth-family-and-human-services-commission-2024-agendas/",
+  "upload_folder": "2024-04",
+  "first_seen_utc": "2026-11-29T03:34:34+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "7494a4dca876e96d9e3dc7b13a388082567b6e977d8f4456f6ea849bcf6c9140",
+  "bytes": 38240,
+  "pages": 0,
+  "http_last_modified": "Fri, 12 Apr 2024 14:35:00 GMT",
+  "etag": "\"1680a01-9560-615e72d2fcd00\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/yfhs-commission-2024/2024-04-18_Youth-Family-and-Human-Services-April-18-2024-Special-Meeting-Agenda--7494a4dca876.pdf",
+  "versions": [
+    {
+      "sha256": "7494a4dca876e96d9e3dc7b13a388082567b6e977d8f4456f6ea849bcf6c9140",
+      "bytes": 38240,
+      "retrieved_utc": "2026-11-29T03:34:34+00:00",
+      "http_last_modified": "Fri, 12 Apr 2024 14:35:00 GMT"
+    }
+  ]
+}

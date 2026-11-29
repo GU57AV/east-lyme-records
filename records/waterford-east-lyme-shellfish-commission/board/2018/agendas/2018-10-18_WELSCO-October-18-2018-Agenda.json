@@ -1,0 +1,29 @@
+{
+  "board": "waterford-east-lyme-shellfish-commission",
+  "kind": "agendas",
+  "year": "2018",
+  "subcommittee": false,
+  "link_text": "WELSCO October 18 2018 Agenda (pdf)",
+  "filename": "WELSCO-October-18-2018-Agenda.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2018/10/WELSCO-October-18-2018-Agenda.pdf",
+  "listing_page": "https://eltownhall.com/government/boards-commissions/waterford-east-lyme-shellfish-commission/waterford-east-lyme-shellfish-commission-2018-agendas/",
+  "upload_folder": "2018-10",
+  "first_seen_utc": "2026-11-29T02:23:00+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "f81d0f7af93c3afa560e277c39156bc2e1da20d46a2ffcd38d5e5269b603fe7a",
+  "bytes": 45981,
+  "pages": 0,
+  "http_last_modified": "Mon, 15 Oct 2018 18:43:50 GMT",
+  "etag": "\"16c141f-b39d-57848d16b4580\"",
+  "text_method": "ocrmypdf (OCR)",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/waterford-east-lyme-shellfish-commission-2018/2018-10-18_WELSCO-October-18-2018-Agenda--f81d0f7af93c.pdf",
+  "versions": [
+    {
+      "sha256": "f81d0f7af93c3afa560e277c39156bc2e1da20d46a2ffcd38d5e5269b603fe7a",
+      "bytes": 45981,
+      "retrieved_utc": "2026-11-29T02:23:00+00:00",
+      "http_last_modified": "Mon, 15 Oct 2018 18:43:50 GMT"
+    }
+  ]
+}

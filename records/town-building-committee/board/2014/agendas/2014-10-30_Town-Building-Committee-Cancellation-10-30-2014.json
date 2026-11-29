@@ -1,0 +1,29 @@
+{
+  "board": "town-building-committee",
+  "kind": "agendas",
+  "year": "2014",
+  "subcommittee": false,
+  "link_text": "Town Building October 30 2014 Cancellation (pdf)",
+  "filename": "Town-Building-Committee-Cancellation-10-30-2014.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/Town-Building-Committee-Cancellation-10-30-2014.pdf",
+  "listing_page": "https://eltownhall.com/government/boards-commissions/town-building-committee/town-building-committee-agendas-2014/",
+  "upload_folder": null,
+  "first_seen_utc": "2026-11-29T00:53:17+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "261c5efc3b4f1b3987ca79c7eecda816ab49c029f86e88a59871282f78696436",
+  "bytes": 25572,
+  "pages": 0,
+  "http_last_modified": "Thu, 24 Sep 2015 18:57:09 GMT",
+  "etag": "\"1663bf0-63e4-52082cc4d2b40\"",
+  "text_method": "ocrmypdf (OCR)",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/town-building-committee-2014/2014-10-30_Town-Building-Committee-Cancellation-10-30-2014--261c5efc3b4f.pdf",
+  "versions": [
+    {
+      "sha256": "261c5efc3b4f1b3987ca79c7eecda816ab49c029f86e88a59871282f78696436",
+      "bytes": 25572,
+      "retrieved_utc": "2026-11-29T00:53:17+00:00",
+      "http_last_modified": "Thu, 24 Sep 2015 18:57:09 GMT"
+    }
+  ]
+}

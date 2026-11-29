@@ -1,0 +1,29 @@
+{
+  "board": "yfhs-commission",
+  "kind": "agendas",
+  "year": "2026",
+  "subcommittee": false,
+  "link_text": "YFHSC May 14 2026 Agenda (pdf)",
+  "filename": "YFHSC-May-14-2026-Agenda.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2026/05/YFHSC-May-14-2026-Agenda.pdf",
+  "listing_page": "https://eltownhall.com/government/boards-commissions/yfhs-commission/yfhs-commission-2026-agendas/",
+  "upload_folder": "2026-05",
+  "first_seen_utc": "2026-11-29T03:18:57+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "277d223ad88bcd057f987fcbab61b349c33f36b233f6a9c46eab90b39fc28003",
+  "bytes": 35956,
+  "pages": 0,
+  "http_last_modified": "Thu, 07 May 2026 20:36:46 GMT",
+  "etag": "\"17009e7-8c74-651403d349c54\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/yfhs-commission-2026/2026-05-14_YFHSC-May-14-2026-Agenda--277d223ad88b.pdf",
+  "versions": [
+    {
+      "sha256": "277d223ad88bcd057f987fcbab61b349c33f36b233f6a9c46eab90b39fc28003",
+      "bytes": 35956,
+      "retrieved_utc": "2026-11-29T03:18:57+00:00",
+      "http_last_modified": "Thu, 07 May 2026 20:36:46 GMT"
+    }
+  ]
+}

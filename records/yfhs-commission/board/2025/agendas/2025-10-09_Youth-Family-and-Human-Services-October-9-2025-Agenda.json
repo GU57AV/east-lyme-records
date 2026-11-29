@@ -1,0 +1,29 @@
+{
+  "board": "yfhs-commission",
+  "kind": "agendas",
+  "year": "2025",
+  "subcommittee": false,
+  "link_text": "YFHSC October 9 2025 Agenda (pdf)",
+  "filename": "Youth-Family-and-Human-Services-October-9-2025-Agenda.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2025/10/Youth-Family-and-Human-Services-October-9-2025-Agenda.pdf",
+  "listing_page": "https://eltownhall.com/government/boards-commissions/yfhs-commission/yfhs-commission-2025-agendas/",
+  "upload_folder": "2025-10",
+  "first_seen_utc": "2026-11-29T03:23:41+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "e4d01b80f55934bb81681c5f023e92ea4996193edabad71d367abe4d91f96008",
+  "bytes": 30032,
+  "pages": 0,
+  "http_last_modified": "Thu, 02 Oct 2025 19:29:07 GMT",
+  "etag": "\"172003b-7550-64031ffae48ed\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/yfhs-commission-2025/2025-10-09_Youth-Family-and-Human-Services-October-9-2025-Agenda--e4d01b80f559.pdf",
+  "versions": [
+    {
+      "sha256": "e4d01b80f55934bb81681c5f023e92ea4996193edabad71d367abe4d91f96008",
+      "bytes": 30032,
+      "retrieved_utc": "2026-11-29T03:23:41+00:00",
+      "http_last_modified": "Thu, 02 Oct 2025 19:29:07 GMT"
+    }
+  ]
+}

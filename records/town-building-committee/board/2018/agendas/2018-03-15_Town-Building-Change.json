@@ -1,0 +1,29 @@
+{
+  "board": "town-building-committee",
+  "kind": "agendas",
+  "year": "2018",
+  "subcommittee": false,
+  "link_text": "Town Building Committee March 15 2018 Cancellation (pdf)",
+  "filename": "Town-Building-Change.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2018/03/Town-Building-Change.pdf",
+  "listing_page": "https://eltownhall.com/government/boards-commissions/town-building-committee/town-building-committee-2018-agendas/",
+  "upload_folder": "2018-03",
+  "first_seen_utc": "2026-11-29T00:37:37+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "c6b55e63ccb1160bc5455c524619752fcf3110f96c32bf3a1f49af60bf20fa74",
+  "bytes": 23682,
+  "pages": 0,
+  "http_last_modified": "Mon, 12 Mar 2018 13:36:25 GMT",
+  "etag": "\"16c08bc-5c82-567373a728840\"",
+  "text_method": "ocrmypdf (OCR)",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/town-building-committee-2018/2018-03-15_Town-Building-Change--c6b55e63ccb1.pdf",
+  "versions": [
+    {
+      "sha256": "c6b55e63ccb1160bc5455c524619752fcf3110f96c32bf3a1f49af60bf20fa74",
+      "bytes": 23682,
+      "retrieved_utc": "2026-11-29T00:37:37+00:00",
+      "http_last_modified": "Mon, 12 Mar 2018 13:36:25 GMT"
+    }
+  ]
+}

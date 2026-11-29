@@ -1,0 +1,29 @@
+{
+  "board": "yfhs-commission",
+  "kind": "agendas",
+  "year": "2026",
+  "subcommittee": false,
+  "link_text": "YFHSC May 14 2026 Cancellation (pdf)",
+  "filename": "Youth-Family-and-Human-Services-May-14-2026-Cancellation.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2026/05/Youth-Family-and-Human-Services-May-14-2026-Cancellation.pdf",
+  "listing_page": "https://eltownhall.com/government/boards-commissions/yfhs-commission/yfhs-commission-2026-agendas/",
+  "upload_folder": "2026-05",
+  "first_seen_utc": "2026-11-29T03:18:37+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "3bbf1880967f3589756b4ab2504eee7d03655040d77ddd33d9a0ddbc78bcc8a3",
+  "bytes": 30797,
+  "pages": 0,
+  "http_last_modified": "Thu, 14 May 2026 20:42:01 GMT",
+  "etag": "\"1700a66-784d-651cd20d80fa3\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/yfhs-commission-2026/2026-05-14_Youth-Family-and-Human-Services-May-14-2026-Cancellation--3bbf1880967f.pdf",
+  "versions": [
+    {
+      "sha256": "3bbf1880967f3589756b4ab2504eee7d03655040d77ddd33d9a0ddbc78bcc8a3",
+      "bytes": 30797,
+      "retrieved_utc": "2026-11-29T03:18:37+00:00",
+      "http_last_modified": "Thu, 14 May 2026 20:42:01 GMT"
+    }
+  ]
+}

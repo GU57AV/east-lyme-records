@@ -1,0 +1,29 @@
+{
+  "board": "waterford-east-lyme-shellfish-commission",
+  "kind": "agendas",
+  "year": "2025",
+  "subcommittee": false,
+  "link_text": "WELSCO July 17 2025 Agenda (pdf)",
+  "filename": "WELSCO-July-17-2025-Agenda.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2025/07/WELSCO-July-17-2025-Agenda.pdf",
+  "listing_page": "https://eltownhall.com/government/boards-commissions/waterford-east-lyme-shellfish-commission/waterford-east-lyme-shellfish-commission-2025-agendas/",
+  "upload_folder": "2025-07",
+  "first_seen_utc": "2026-11-29T01:15:39+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "f3b80231c0d7638b0e39eb350b7ba4451b8e35a61d42d00a91e6c48927e1d21c",
+  "bytes": 38038,
+  "pages": 0,
+  "http_last_modified": "Thu, 10 Jul 2025 13:19:13 GMT",
+  "etag": "\"16c034a-9496-639930a1e5640\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/waterford-east-lyme-shellfish-commission-2025/2025-07-17_WELSCO-July-17-2025-Agenda--f3b80231c0d7.pdf",
+  "versions": [
+    {
+      "sha256": "f3b80231c0d7638b0e39eb350b7ba4451b8e35a61d42d00a91e6c48927e1d21c",
+      "bytes": 38038,
+      "retrieved_utc": "2026-11-29T01:15:39+00:00",
+      "http_last_modified": "Thu, 10 Jul 2025 13:19:13 GMT"
+    }
+  ]
+}

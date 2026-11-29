@@ -1,6 +1,6 @@
 # Recusals
 
-_Updated Nov 28, 2026 5:49 PM ET. Unofficial and automatic._
+_Updated Nov 28, 2026 10:50 PM ET. Unofficial and automatic._
 
 Each time the minutes record a named member stepping aside from a matter: recusing, leaving the room during a vote, or abstaining for a stated conflict-type reason. Recusal is what East Lyme's Ethics Code (Town Code § 35.18) and state law (for example CGS § 8-11 for zoning boards) call for when a member has an interest in a matter, so these entries show the rules being followed, not wrongdoing.
 
@@ -18,6 +18,7 @@ Each time the minutes record a named member stepping aside from a matter: recusi
 | Planning Commission | 11 |
 | Conservation of Natural Resources Commission | 2 |
 | Harbor Management/Shellfish Commission | 2 |
+| Waterford-Shellfish Commission | 1 |
 | Board of Finance | 1 |
 
 ## All recorded recusals (newest first)
@@ -65,6 +66,7 @@ Each time the minutes record a named member stepping aside from a matter: recusi
 | 2020-08-13 | Zoning Commission | Mr. Peck | recused | — | Application of Kostas Anastasiou, for Niantic Diner, for a renewal of a Special Permit for Outdoor Dining at 26 W Main S | [minutes](../records/zoning-commission/board/2020/minutes/2020-08-13_Zoning-Commission-August-13-2020-Public-Hearing-Special-Meeting-Minutes.md) |
 | 2020-08-13 | Zoning Commission | Mr. Peck | recused | — | moved to approve items 1-9 and 11-'13 | [minutes](../records/zoning-commission/board/2020/minutes/2020-08-13_Zoning-Commission-August-13-2020-Public-Hearing-Special-Meeting-Minutes.md) |
 | 2020-06-08 | Inland Wetlands Agency | Attorney Zamarka | recused | — | — | [minutes](../records/inland-wetlands-agency/board/2020/minutes/2020-06-08_IWA-June-8-2020-Minutes.md) |
+| 2020-05-21 | Waterford-Shellfish Commission | Mr. Kanter | recused | as he is related to Michelle Penn | — | [minutes](../records/waterford-east-lyme-shellfish-commission/board/2020/minutes/2020-05-21_Welsco-May-21-2020-Special-Meeting-Minutes.md) |
 | 2020-01-07 | Planning Commission | R. Gordon | recused | as he lives in the zone and has a conflict of interest | — | [minutes](../records/planning-commission/board/2020/minutes/2020-01-07_Planning-Commission-January-7-2020-Minutes.md) |
 | 2020-01-02 | Zoning Commission | Ms. Markovitz, Ms. Thurlow | recused | — | Application of John Paul Mereen, LS, CFM, Agent for Bruce and Ellen Bellucci, Owner | [minutes](../records/zoning-commission/board/2020/minutes/2020-01-02_Zoning-January-2-2020-Minutes.md) |
 | 2019-09-05 | Zoning Commission | Ms. Kalajainen, Mr. McPherson | recused | — | Application of Eric J | [minutes](../records/zoning-commission/board/2019/minutes/2019-09-05_Zoning-September-5-2019-Meeting-Minutes.md) |

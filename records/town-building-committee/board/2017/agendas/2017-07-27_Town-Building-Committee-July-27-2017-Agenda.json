@@ -1,0 +1,29 @@
+{
+  "board": "town-building-committee",
+  "kind": "agendas",
+  "year": "2017",
+  "subcommittee": false,
+  "link_text": "Town Building Committee July 27 2017 Agenda (pdf)",
+  "filename": "Town-Building-Committee-July-27-2017-Agenda.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2017/05/Town-Building-Committee-July-27-2017-Agenda.pdf",
+  "listing_page": "https://eltownhall.com/government/boards-commissions/town-building-committee/town-building-committee-2017-agendas/",
+  "upload_folder": "2017-05",
+  "first_seen_utc": "2026-11-29T00:47:29+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "3d0437a08253d71b01410b1387bf32baa107212dee5246862e00d67a7041426c",
+  "bytes": 26395,
+  "pages": 0,
+  "http_last_modified": "Wed, 19 Jul 2017 13:24:31 GMT",
+  "etag": "\"16a01ed-671b-554ab8d5741c0\"",
+  "text_method": "ocrmypdf (OCR)",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/town-building-committee-2017/2017-07-27_Town-Building-Committee-July-27-2017-Agenda--3d0437a08253.pdf",
+  "versions": [
+    {
+      "sha256": "3d0437a08253d71b01410b1387bf32baa107212dee5246862e00d67a7041426c",
+      "bytes": 26395,
+      "retrieved_utc": "2026-11-29T00:47:29+00:00",
+      "http_last_modified": "Wed, 19 Jul 2017 13:24:31 GMT"
+    }
+  ]
+}

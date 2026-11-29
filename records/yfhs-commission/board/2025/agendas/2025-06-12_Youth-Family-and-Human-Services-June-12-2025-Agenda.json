@@ -1,0 +1,29 @@
+{
+  "board": "yfhs-commission",
+  "kind": "agendas",
+  "year": "2025",
+  "subcommittee": false,
+  "link_text": "YFHSC June 12 2025 Agenda (pdf)",
+  "filename": "Youth-Family-and-Human-Services-June-12-2025-Agenda.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2025/06/Youth-Family-and-Human-Services-June-12-2025-Agenda.pdf",
+  "listing_page": "https://eltownhall.com/government/boards-commissions/yfhs-commission/yfhs-commission-2025-agendas/",
+  "upload_folder": "2025-06",
+  "first_seen_utc": "2026-11-29T03:25:23+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "27708d234c9c48c475fcc7c345bb6e641249078e84552c8b5f7856ccd7f52e56",
+  "bytes": 36690,
+  "pages": 0,
+  "http_last_modified": "Thu, 05 Jun 2025 19:46:44 GMT",
+  "etag": "\"16c007e-8f52-636d85f8a5100\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/yfhs-commission-2025/2025-06-12_Youth-Family-and-Human-Services-June-12-2025-Agenda--27708d234c9c.pdf",
+  "versions": [
+    {
+      "sha256": "27708d234c9c48c475fcc7c345bb6e641249078e84552c8b5f7856ccd7f52e56",
+      "bytes": 36690,
+      "retrieved_utc": "2026-11-29T03:25:23+00:00",
+      "http_last_modified": "Thu, 05 Jun 2025 19:46:44 GMT"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "board": "yfhs-commission",
+  "kind": "agendas",
+  "year": "2025",
+  "subcommittee": false,
+  "link_text": "YFHSC December 11 2025 Agenda (pdf)",
+  "filename": "YFHS-Commission-December-11-2025-Agenda.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2025/12/YFHS-Commission-December-11-2025-Agenda.pdf",
+  "listing_page": "https://eltownhall.com/government/boards-commissions/yfhs-commission/yfhs-commission-2025-agendas/",
+  "upload_folder": "2025-12",
+  "first_seen_utc": "2026-11-29T03:23:01+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "12fb1e8e9ba422e84b77b2a1b16e4c4a1ae90d56edc170d8b02048974f7161cb",
+  "bytes": 35184,
+  "pages": 0,
+  "http_last_modified": "Fri, 05 Dec 2025 15:42:08 GMT",
+  "etag": "\"1a20017-8970-6453649cbae02\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/yfhs-commission-2025/2025-12-11_YFHS-Commission-December-11-2025-Agenda--12fb1e8e9ba4.pdf",
+  "versions": [
+    {
+      "sha256": "12fb1e8e9ba422e84b77b2a1b16e4c4a1ae90d56edc170d8b02048974f7161cb",
+      "bytes": 35184,
+      "retrieved_utc": "2026-11-29T03:23:01+00:00",
+      "http_last_modified": "Fri, 05 Dec 2025 15:42:08 GMT"
+    }
+  ]
+}

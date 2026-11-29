@@ -1,0 +1,29 @@
+{
+  "board": "waterford-east-lyme-shellfish-commission",
+  "kind": "agendas",
+  "year": "2024",
+  "subcommittee": false,
+  "link_text": "WELSCO January 18 2024 Agenda (pdf)",
+  "filename": "WELSCO-January-18-2024-Agenda.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2024/01/WELSCO-January-18-2024-Agenda.pdf",
+  "listing_page": "https://eltownhall.com/government/boards-commissions/waterford-east-lyme-shellfish-commission/waterford-east-lyme-shellfish-commission-2024-agendas/",
+  "upload_folder": "2024-01",
+  "first_seen_utc": "2026-11-29T01:27:12+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "38fe43fdc260868c4dcafc3e1fed006ed2491fae907b8873712fa4ef4769e89f",
+  "bytes": 41114,
+  "pages": 0,
+  "http_last_modified": "Fri, 12 Jan 2024 13:26:55 GMT",
+  "etag": "\"168071b-a09a-60ebf9e2485c0\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/waterford-east-lyme-shellfish-commission-2024/2024-01-18_WELSCO-January-18-2024-Agenda--38fe43fdc260.pdf",
+  "versions": [
+    {
+      "sha256": "38fe43fdc260868c4dcafc3e1fed006ed2491fae907b8873712fa4ef4769e89f",
+      "bytes": 41114,
+      "retrieved_utc": "2026-11-29T01:27:12+00:00",
+      "http_last_modified": "Fri, 12 Jan 2024 13:26:55 GMT"
+    }
+  ]
+}

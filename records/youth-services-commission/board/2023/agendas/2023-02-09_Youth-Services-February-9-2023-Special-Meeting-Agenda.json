@@ -1,0 +1,29 @@
+{
+  "board": "youth-services-commission",
+  "kind": "agendas",
+  "year": "2023",
+  "subcommittee": false,
+  "link_text": "Youth Services February 9 2023 Special Meeting Agenda (pdf)",
+  "filename": "Youth-Services-February-9-2023-Special-Meeting-Agenda.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2023/02/Youth-Services-February-9-2023-Special-Meeting-Agenda.pdf",
+  "listing_page": "https://eltownhall.com/government/boards-commissions/youth-services-commission/youth-services-commission-2023-agendas/",
+  "upload_folder": "2023-02",
+  "first_seen_utc": "2026-11-29T03:49:01+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "486e873a3c1c103f45b6c27d485747a363b5eb93b87964cfc2f2b4f3b8e89f9d",
+  "bytes": 31362,
+  "pages": 0,
+  "http_last_modified": "Thu, 02 Feb 2023 14:55:03 GMT",
+  "etag": "\"16e00d2-7a82-5f3b8bfebffc0\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/youth-services-commission-2023/2023-02-09_Youth-Services-February-9-2023-Special-Meeting-Agenda--486e873a3c1c.pdf",
+  "versions": [
+    {
+      "sha256": "486e873a3c1c103f45b6c27d485747a363b5eb93b87964cfc2f2b4f3b8e89f9d",
+      "bytes": 31362,
+      "retrieved_utc": "2026-11-29T03:49:01+00:00",
+      "http_last_modified": "Thu, 02 Feb 2023 14:55:03 GMT"
+    }
+  ]
+}

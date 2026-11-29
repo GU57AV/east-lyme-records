@@ -1,0 +1,29 @@
+{
+  "board": "waterford-east-lyme-shellfish-commission",
+  "kind": "agendas",
+  "year": "2018",
+  "subcommittee": false,
+  "link_text": "WELSCO March 8 2018 Special Meeting Agenda (pdf)",
+  "filename": "WELSCO-March-8-2018-Special-Meeting-Agenda.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2018/03/WELSCO-March-8-2018-Special-Meeting-Agenda.pdf",
+  "listing_page": "https://eltownhall.com/government/boards-commissions/waterford-east-lyme-shellfish-commission/waterford-east-lyme-shellfish-commission-2018-agendas/",
+  "upload_folder": "2018-03",
+  "first_seen_utc": "2026-11-29T02:27:25+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "c5f4208c4f9c55fc502e5ff5125915cb9d8ec638e82c5c8a189554d707fda967",
+  "bytes": 31946,
+  "pages": 0,
+  "http_last_modified": "Tue, 06 Mar 2018 14:14:08 GMT",
+  "etag": "\"16c08a5-7cca-566bf0e48ec00\"",
+  "text_method": "ocrmypdf (OCR)",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/waterford-east-lyme-shellfish-commission-2018/2018-03-08_WELSCO-March-8-2018-Special-Meeting-Agenda--c5f4208c4f9c.pdf",
+  "versions": [
+    {
+      "sha256": "c5f4208c4f9c55fc502e5ff5125915cb9d8ec638e82c5c8a189554d707fda967",
+      "bytes": 31946,
+      "retrieved_utc": "2026-11-29T02:27:25+00:00",
+      "http_last_modified": "Tue, 06 Mar 2018 14:14:08 GMT"
+    }
+  ]
+}

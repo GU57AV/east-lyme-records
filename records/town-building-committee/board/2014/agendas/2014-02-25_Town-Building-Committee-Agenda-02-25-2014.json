@@ -1,0 +1,29 @@
+{
+  "board": "town-building-committee",
+  "kind": "agendas",
+  "year": "2014",
+  "subcommittee": false,
+  "link_text": "Town Building February 25 2014 Agenda (pdf)",
+  "filename": "Town-Building-Committee-Agenda-02-25-2014.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2014/03/Town-Building-Committee-Agenda-02-25-2014.pdf",
+  "listing_page": "https://eltownhall.com/government/boards-commissions/town-building-committee/town-building-committee-agendas-2014/",
+  "upload_folder": "2014-03",
+  "first_seen_utc": "2026-11-29T00:54:18+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "1d8b3b0e117f6519731aa742d0f648c9cc4604486873a5e0e12ab67e6b6e42f3",
+  "bytes": 21232,
+  "pages": 0,
+  "http_last_modified": "Thu, 24 Sep 2015 18:09:38 GMT",
+  "etag": "\"166308e-52f0-52082225e5c80\"",
+  "text_method": "ocrmypdf (OCR)",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/town-building-committee-2014/2014-02-25_Town-Building-Committee-Agenda-02-25-2014--1d8b3b0e117f.pdf",
+  "versions": [
+    {
+      "sha256": "1d8b3b0e117f6519731aa742d0f648c9cc4604486873a5e0e12ab67e6b6e42f3",
+      "bytes": 21232,
+      "retrieved_utc": "2026-11-29T00:54:18+00:00",
+      "http_last_modified": "Thu, 24 Sep 2015 18:09:38 GMT"
+    }
+  ]
+}

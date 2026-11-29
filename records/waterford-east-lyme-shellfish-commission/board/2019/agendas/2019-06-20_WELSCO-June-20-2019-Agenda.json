@@ -1,0 +1,29 @@
+{
+  "board": "waterford-east-lyme-shellfish-commission",
+  "kind": "agendas",
+  "year": "2019",
+  "subcommittee": false,
+  "link_text": "WELSCO June 20 2019 Agenda (pdf)",
+  "filename": "WELSCO-June-20-2019-Agenda.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2019/06/WELSCO-June-20-2019-Agenda.pdf",
+  "listing_page": "https://eltownhall.com/government/boards-commissions/waterford-east-lyme-shellfish-commission/waterford-east-lyme-shellfish-commission-2019-agendas/",
+  "upload_folder": "2019-06",
+  "first_seen_utc": "2026-11-29T02:12:27+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "653004c23e16108f6b3dc3d332757f2ce711c74e42c53251321c4a566e6c5985",
+  "bytes": 37615,
+  "pages": 0,
+  "http_last_modified": "Mon, 17 Jun 2019 14:05:30 GMT",
+  "etag": "\"16c1c75-92ef-58b857d245e80\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/waterford-east-lyme-shellfish-commission-2019/2019-06-20_WELSCO-June-20-2019-Agenda--653004c23e16.pdf",
+  "versions": [
+    {
+      "sha256": "653004c23e16108f6b3dc3d332757f2ce711c74e42c53251321c4a566e6c5985",
+      "bytes": 37615,
+      "retrieved_utc": "2026-11-29T02:12:27+00:00",
+      "http_last_modified": "Mon, 17 Jun 2019 14:05:30 GMT"
+    }
+  ]
+}

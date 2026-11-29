@@ -1,6 +1,6 @@
 # Topic index
 
-_Updated Nov 28, 2026 5:49 PM ET. Every archived document that mentions each watched topic, newest meeting first. Edit `topics` in config.json to change the list._
+_Updated Nov 28, 2026 10:50 PM ET. Every archived document that mentions each watched topic, newest meeting first. Edit `topics` in config.json to change the list._
 
 ## speed camera (20)
 
@@ -144,7 +144,7 @@ _Updated Nov 28, 2026 5:49 PM ET. Every archived document that mentions each wat
 - 2021-04-08 — Board of Police Commissioners: [Police Commission April 8 2021 Minutes (pdf)](../records/police-commission/board/2021/minutes/2021-04-08_Police-Commission-April-8-2021-Minutes.md) — “…once she has allthe signatures; she has also been made aware of an available grant for a license plate reader and she is looking into that and will report back. The finance director is in rece…”
 - 2020-11-03 — Board of Police Commissioners: [Police Commission November 3 2020 Special Meeting Minutes (pdf)](../records/police-commission/board/2020/minutes/2020-11-03_Police-Commission-November-3-2020-Special-Meeting-Minutes.md) — “…to the Axon network of people, devices, and apps. FLEET 2 FEATURES AND BENEFITS LICENSE PLATE READABILTTY: Up to 4X digital…”
 
-## surveillance (31)
+## surveillance (32)
 
 - 2026-11-18 — Board of Selectmen: [BOS November 18 2026 Public Hearing Minutes (pdf)](../records/board-of-selectmen/board/2026/minutes/2026-11-18_BOS-November-18-2026-Public-Hearing-Minutes.md) — “…rs, Sept 16 - Ordinance 974.02(f): a plate with its time and location is "Not surveillance" Nov 4 perso…”
 - 2026-09-15 — Harbor Management/Shellfish Commission: [Harbor Management Shellfish Commission September 15 2026 Minutes (pdf)](../records/harbor-mgt-shellfish-commission/board/2026/minutes/2026-09-15_Harbor-Management-September-15-2026-Minutes.md) — “…cameras already installed at three locations and concerns have arisen regarding surveillance creep and privacy. 4-3. Harbormaster , the Harbor patr…”
@@ -177,8 +177,9 @@ _Updated Nov 28, 2026 5:49 PM ET. Every archived document that mentions each wat
 - 2007-09-20 — Zoning Commission: [Zoning Commission September 20 2007 Public Hearing I & II Minutes (pdf)](../records/zoning-commission/board/2007/minutes/2007-09-20_Zoning-Commission-September-20-2007-Public-Hearing-I-II-Minutes.md) — “…2 Ms. Marocola sald that the doors arp lockable and that they also have surveillance cemeras throughout the faoility. Mr. Nickerson explalned the publlc portlon of the publi…”
 - 2004-09-29 — Zoning Commission: [Zoning September 29 2004 Public Hearing I Minutes (pdf)](../records/zoning-commission/board/2004/minutes/2004-09-29_Zoning-September-29-2004-Public-Hearing-I-Minutes.md) — “…ng the road. This stretgh of roadway is listed on ConnDOT's Suggested List of Surveillance Study Sites (SLOSSS). This publication lists roadways that have a higher than…”
 - undated — Harbor Management/Shellfish Commission: [East Lyme Shellfish Management Plan](../records/harbor-mgt-shellfish-commission/board/2018/other/2018-06-00_East-Lyme-Shellfish-Management-Plan.md) — “…ively the area may be classified as prohibited. Restricted areas will require much closer surveillance than prohibited areas. State shellfish control authorities should establish a restricted…”
+- undated — Waterford-Shellfish Commission: [2023 Comprehensive Sanitary Shoreline Survey Report](../records/waterford-east-lyme-shellfish-commission/board/2025/other/2025-08-00_2023-045-152-Sanitary-Survey-FINAL.md) — “…sump pump/roof leader Surveillance Outdoor shower,…”
 
-## executive session (1288)
+## executive session (1289)
 
 - 2026-12-02 — Board of Selectmen: [BOS December 2 2026 Agenda (pdf)](../records/board-of-selectmen/board/2026/agendas/2026-12-02_BOS-December-2-2026-Agenda.md) — “…b) Discussion and Possible Action - Cannabis Funds - Pollinator Pathway 4. Executive Session - For the Purpose of Discussing Potential Litigation 5 a) Ex-Officio Reports…”
 - 2026-11-23 — Board of Police Commissioners: [Board of Police Commissioners November 23 2026 Special Meeting Agenda (pdf)](../records/police-commission/board/2026/agendas/2026-11-23_Police-Commission-November-23-2026-Special-Meeting-Agenda.md) — “…AGENDA L Call to order and Pledge ofAllegiance 2. Executive Session: For the purpose of conducting new hire applicant interview 3. Discussion and possible…”

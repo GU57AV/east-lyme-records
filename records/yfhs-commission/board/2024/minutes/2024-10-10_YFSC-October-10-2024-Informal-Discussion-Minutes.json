@@ -1,0 +1,29 @@
+{
+  "board": "yfhs-commission",
+  "kind": "minutes",
+  "year": "2024",
+  "subcommittee": false,
+  "link_text": "YFSC October 10 2024 Informal Discussion Minutes (pdf)",
+  "filename": "YFSC-October-10-2024-Informal-Discussion-Minutes.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2024/10/YFSC-October-10-2024-Informal-Discussion-Minutes.pdf",
+  "listing_page": "https://eltownhall.com/government/boards-commissions/yfhs-commission/youth-family-and-human-services-commission-2024-minutes/",
+  "upload_folder": "2024-10",
+  "first_seen_utc": "2026-11-29T03:36:56+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "10c4a89f564c49910628a68d95a4ccc78e92f15369748ba474d949be4c31427e",
+  "bytes": 93965,
+  "pages": 0,
+  "http_last_modified": "Tue, 15 Oct 2024 16:57:58 GMT",
+  "etag": "\"16809ba-16f0d-62486daf57180\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/yfhs-commission-2024/2024-10-10_YFSC-October-10-2024-Informal-Discussion-Minutes--10c4a89f564c.pdf",
+  "versions": [
+    {
+      "sha256": "10c4a89f564c49910628a68d95a4ccc78e92f15369748ba474d949be4c31427e",
+      "bytes": 93965,
+      "retrieved_utc": "2026-11-29T03:36:56+00:00",
+      "http_last_modified": "Tue, 15 Oct 2024 16:57:58 GMT"
+    }
+  ]
+}

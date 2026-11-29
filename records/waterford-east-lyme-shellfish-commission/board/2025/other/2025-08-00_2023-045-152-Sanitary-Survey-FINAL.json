@@ -1,0 +1,29 @@
+{
+  "board": "waterford-east-lyme-shellfish-commission",
+  "kind": "other",
+  "year": "2025",
+  "subcommittee": false,
+  "link_text": "2023 Comprehensive Sanitary Shoreline Survey Report",
+  "filename": "2023-045-152-Sanitary-Survey-FINAL.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2025/08/2023-045-152-Sanitary-Survey-FINAL.pdf",
+  "listing_page": "https://eltownhall.com/government/boards-commissions/waterford-east-lyme-shellfish-commission/",
+  "upload_folder": "2025-08",
+  "first_seen_utc": "2026-11-29T01:05:48+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "892298e4597e1628c7b96e9902ed092f5be77316b5fb6244aecd7065b4ed4da0",
+  "bytes": 12274433,
+  "pages": 0,
+  "http_last_modified": "Wed, 27 Aug 2025 13:20:29 GMT",
+  "etag": "\"16c253f-bb4b01-63d58a7119ab3\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/waterford-east-lyme-shellfish-commission-2025/2025-08-00_2023-045-152-Sanitary-Survey-FINAL--892298e4597e.pdf",
+  "versions": [
+    {
+      "sha256": "892298e4597e1628c7b96e9902ed092f5be77316b5fb6244aecd7065b4ed4da0",
+      "bytes": 12274433,
+      "retrieved_utc": "2026-11-29T01:05:48+00:00",
+      "http_last_modified": "Wed, 27 Aug 2025 13:20:29 GMT"
+    }
+  ]
+}

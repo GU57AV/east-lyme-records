@@ -1,0 +1,29 @@
+{
+  "board": "waterford-east-lyme-shellfish-commission",
+  "kind": "agendas",
+  "year": "2018",
+  "subcommittee": false,
+  "link_text": "WELSCO May 17 2018 Public Hearing Notice (pdf)",
+  "filename": "WELSCO-May-17-2018-Public-Hearing-Notice.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2018/04/WELSCO-May-17-2018-Public-Hearing-Notice.pdf",
+  "listing_page": "https://eltownhall.com/government/boards-commissions/waterford-east-lyme-shellfish-commission/waterford-east-lyme-shellfish-commission-2018-agendas/",
+  "upload_folder": "2018-04",
+  "first_seen_utc": "2026-11-29T02:26:24+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "374e54ce98bf60726cbd7e9835d62ed2b1ea60eb24ffc58fc9cc1517f5fa5a54",
+  "bytes": 43234,
+  "pages": 0,
+  "http_last_modified": "Tue, 24 Apr 2018 18:06:56 GMT",
+  "etag": "\"16c15df-a8e2-56a9c05111000\"",
+  "text_method": "ocrmypdf (OCR)",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/waterford-east-lyme-shellfish-commission-2018/2018-05-17_WELSCO-May-17-2018-Public-Hearing-Notice--374e54ce98bf.pdf",
+  "versions": [
+    {
+      "sha256": "374e54ce98bf60726cbd7e9835d62ed2b1ea60eb24ffc58fc9cc1517f5fa5a54",
+      "bytes": 43234,
+      "retrieved_utc": "2026-11-29T02:26:24+00:00",
+      "http_last_modified": "Tue, 24 Apr 2018 18:06:56 GMT"
+    }
+  ]
+}

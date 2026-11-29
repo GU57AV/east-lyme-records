@@ -1,0 +1,29 @@
+{
+  "board": "waterford-east-lyme-shellfish-commission",
+  "kind": "agendas",
+  "year": "2015",
+  "subcommittee": false,
+  "link_text": "WELSCO 01-15-2015 Agenda (pdf)",
+  "filename": "WELSCO-01-15-2015-Agenda.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/WELSCO-01-15-2015-Agenda.pdf",
+  "listing_page": "https://eltownhall.com/government/boards-commissions/waterford-east-lyme-shellfish-commission/waterford-east-lyme-shellfish-commission-agendas-2015/",
+  "upload_folder": null,
+  "first_seen_utc": "2026-11-29T03:00:13+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "bfb7afe4bdd91f33d600afdbcd301bbd70874341d0c0f5140596f535ea11e87e",
+  "bytes": 35871,
+  "pages": 0,
+  "http_last_modified": "Thu, 24 Sep 2015 18:57:50 GMT",
+  "etag": "\"1663df8-8c1f-52082cebec780\"",
+  "text_method": "ocrmypdf (OCR)",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/waterford-east-lyme-shellfish-commission-2015/2015-01-15_WELSCO-01-15-2015-Agenda--bfb7afe4bdd9.pdf",
+  "versions": [
+    {
+      "sha256": "bfb7afe4bdd91f33d600afdbcd301bbd70874341d0c0f5140596f535ea11e87e",
+      "bytes": 35871,
+      "retrieved_utc": "2026-11-29T03:00:13+00:00",
+      "http_last_modified": "Thu, 24 Sep 2015 18:57:50 GMT"
+    }
+  ]
+}

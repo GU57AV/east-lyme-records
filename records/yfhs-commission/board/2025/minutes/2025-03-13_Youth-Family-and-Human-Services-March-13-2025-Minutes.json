@@ -1,0 +1,29 @@
+{
+  "board": "yfhs-commission",
+  "kind": "minutes",
+  "year": "2025",
+  "subcommittee": false,
+  "link_text": "YFHSC March 13 2025 Minutes (pdf)",
+  "filename": "Youth-Family-and-Human-Services-March-13-2025-Minutes.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2025/03/Youth-Family-and-Human-Services-March-13-2025-Minutes.pdf",
+  "listing_page": "https://eltownhall.com/government/boards-commissions/yfhs-commission/yfhs-commission-2025-minutes/",
+  "upload_folder": "2025-03",
+  "first_seen_utc": "2026-11-29T03:30:29+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "f04ab34ef3b31f4520d50c10ba0da7a88cb076ddd369dfeae880f8272deabe62",
+  "bytes": 145333,
+  "pages": 0,
+  "http_last_modified": "Fri, 14 Mar 2025 15:14:35 GMT",
+  "etag": "\"16a14c7-237b5-6304ee56d6cc0\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/yfhs-commission-2025/2025-03-13_Youth-Family-and-Human-Services-March-13-2025-Minutes--f04ab34ef3b3.pdf",
+  "versions": [
+    {
+      "sha256": "f04ab34ef3b31f4520d50c10ba0da7a88cb076ddd369dfeae880f8272deabe62",
+      "bytes": 145333,
+      "retrieved_utc": "2026-11-29T03:30:29+00:00",
+      "http_last_modified": "Fri, 14 Mar 2025 15:14:35 GMT"
+    }
+  ]
+}

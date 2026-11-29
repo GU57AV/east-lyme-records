@@ -30,7 +30,7 @@
 | [East Lyme Niantic River Watershed Committee](niantic-river-watershed-committee/INDEX.md) | 418 | complete |
 | [East Lyme Parks & Recreation Commission](parks-recreation-commission/INDEX.md) | 449 | complete |
 | [East Lyme Pension Board](pension-board/INDEX.md) | 103 | complete |
-| [East Lyme Town Building Committee](town-building-committee/INDEX.md) | 125 | import in progress |
-| East Lyme Waterford-East Lyme Shellfish Commission | 0 | import in progress |
-| East Lyme Youth, Family and Human Services Commission | 0 | import in progress |
-| East Lyme Youth Services Commission (repealed 2023) | 0 | import in progress |
+| [East Lyme Town Building Committee](town-building-committee/INDEX.md) | 216 | complete |
+| [East Lyme Waterford-East Lyme Shellfish Commission](waterford-east-lyme-shellfish-commission/INDEX.md) | 366 | complete |
+| [East Lyme Youth, Family and Human Services Commission](yfhs-commission/INDEX.md) | 70 | complete |
+| [East Lyme Youth Services Commission (repealed 2023)](youth-services-commission/INDEX.md) | 11 | import in progress |

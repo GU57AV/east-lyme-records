@@ -1,0 +1,29 @@
+{
+  "board": "town-building-committee",
+  "kind": "minutes",
+  "year": "2018",
+  "subcommittee": false,
+  "link_text": "Town Building Committee April 24 2018 Special Meeting Minutes (pdf)",
+  "filename": "Town-Building-Committee-April-24-2018-Special-Meeting-Minutes.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2018/04/Town-Building-Committee-April-24-2018-Special-Meeting-Minutes.pdf",
+  "listing_page": "https://eltownhall.com/government/boards-commissions/town-building-committee/town-building-committee-2018-minutes/",
+  "upload_folder": "2018-04",
+  "first_seen_utc": "2026-11-29T00:42:23+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "eb516d72af0bf6ae285a0c0dd99b177989e5f76c1fe620cce3f0f8375e55f04b",
+  "bytes": 398305,
+  "pages": 0,
+  "http_last_modified": "Mon, 30 Apr 2018 12:46:24 GMT",
+  "etag": "\"16c1583-613e1-56b103dcc4800\"",
+  "text_method": "ocrmypdf (OCR)",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/town-building-committee-2018/2018-04-24_Town-Building-Committee-April-24-2018-Special-Meeting-Minutes--eb516d72af0b.pdf",
+  "versions": [
+    {
+      "sha256": "eb516d72af0bf6ae285a0c0dd99b177989e5f76c1fe620cce3f0f8375e55f04b",
+      "bytes": 398305,
+      "retrieved_utc": "2026-11-29T00:42:23+00:00",
+      "http_last_modified": "Mon, 30 Apr 2018 12:46:24 GMT"
+    }
+  ]
+}

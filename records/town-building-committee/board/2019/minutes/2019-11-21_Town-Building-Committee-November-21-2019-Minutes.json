@@ -1,0 +1,29 @@
+{
+  "board": "town-building-committee",
+  "kind": "minutes",
+  "year": "2019",
+  "subcommittee": false,
+  "link_text": "Town Building Committee November 21 2019 Minutes (pdf)",
+  "filename": "Town-Building-Committee-November-21-2019-Minutes.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2019/11/Town-Building-Committee-November-21-2019-Minutes.pdf",
+  "listing_page": "https://eltownhall.com/government/boards-commissions/town-building-committee/town-building-committee-2019-minutes/",
+  "upload_folder": "2019-11",
+  "first_seen_utc": "2026-11-29T00:28:45+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "38912e52141750c0b31f5919bfc9d61b66f27ec6b4c8bacf1043ba0d4eff1969",
+  "bytes": 382221,
+  "pages": 0,
+  "http_last_modified": "Mon, 25 Nov 2019 15:32:54 GMT",
+  "etag": "\"16c1eec-5d50d-5982d7a28d580\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/town-building-committee-2019/2019-11-21_Town-Building-Committee-November-21-2019-Minutes--38912e521417.pdf",
+  "versions": [
+    {
+      "sha256": "38912e52141750c0b31f5919bfc9d61b66f27ec6b4c8bacf1043ba0d4eff1969",
+      "bytes": 382221,
+      "retrieved_utc": "2026-11-29T00:28:45+00:00",
+      "http_last_modified": "Mon, 25 Nov 2019 15:32:54 GMT"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "board": "yfhs-commission",
+  "kind": "minutes",
+  "year": "2025",
+  "subcommittee": false,
+  "link_text": "YFHSC June 12 2025 Meeting Minutes (pdf)",
+  "filename": "YFHSC-June-12-2025-Meeting-Minutes.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2025/06/YFHSC-June-12-2025-Meeting-Minutes.pdf",
+  "listing_page": "https://eltownhall.com/government/boards-commissions/yfhs-commission/yfhs-commission-2025-minutes/",
+  "upload_folder": "2025-06",
+  "first_seen_utc": "2026-11-29T03:29:48+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "2d6871018ffa3398a9d5b02d310920db02576ebc5ef9124d2e1a6e114d9cfd60",
+  "bytes": 81854,
+  "pages": 0,
+  "http_last_modified": "Fri, 13 Jun 2025 15:37:19 GMT",
+  "etag": "\"16c00bf-13fbe-63775d24989c0\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/yfhs-commission-2025/2025-06-12_YFHSC-June-12-2025-Meeting-Minutes--2d6871018ffa.pdf",
+  "versions": [
+    {
+      "sha256": "2d6871018ffa3398a9d5b02d310920db02576ebc5ef9124d2e1a6e114d9cfd60",
+      "bytes": 81854,
+      "retrieved_utc": "2026-11-29T03:29:48+00:00",
+      "http_last_modified": "Fri, 13 Jun 2025 15:37:19 GMT"
+    }
+  ]
+}

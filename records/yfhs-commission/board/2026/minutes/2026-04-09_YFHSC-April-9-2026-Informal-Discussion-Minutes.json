@@ -1,0 +1,29 @@
+{
+  "board": "yfhs-commission",
+  "kind": "minutes",
+  "year": "2026",
+  "subcommittee": false,
+  "link_text": "YFHSC April 9 2026 Informal Discussion Minutes (pdf)",
+  "filename": "YFHSC-April-9-2026-Informal-Discussion-Minutes.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2026/04/YFHSC-April-9-2026-Informal-Discussion-Minutes.pdf",
+  "listing_page": "https://eltownhall.com/government/boards-commissions/yfhs-commission/yfhs-commission-2026-minutes/",
+  "upload_folder": "2026-04",
+  "first_seen_utc": "2026-11-29T03:21:59+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "326a5d860375a341aeef2830d3844fda9b7f6a741150ea95cf331f23ab111e90",
+  "bytes": 81779,
+  "pages": 0,
+  "http_last_modified": "Mon, 13 Apr 2026 14:56:48 GMT",
+  "etag": "\"17018d4-13f73-64f58b12f7572\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/yfhs-commission-2026/2026-04-09_YFHSC-April-9-2026-Informal-Discussion-Minutes--326a5d860375.pdf",
+  "versions": [
+    {
+      "sha256": "326a5d860375a341aeef2830d3844fda9b7f6a741150ea95cf331f23ab111e90",
+      "bytes": 81779,
+      "retrieved_utc": "2026-11-29T03:21:59+00:00",
+      "http_last_modified": "Mon, 13 Apr 2026 14:56:48 GMT"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "board": "yfhs-commission",
+  "kind": "agendas",
+  "year": "2027",
+  "subcommittee": false,
+  "link_text": "YFHSC 2027 Schedule of Meetings (pdf)",
+  "filename": "YFHSC-2027-Schedule-of-Meetings-1.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2026/11/YFHSC-2027-Schedule-of-Meetings-1.pdf",
+  "listing_page": "https://eltownhall.com/government/boards-commissions/yfhs-commission/yfhs-commission-2027-agendas/",
+  "upload_folder": "2026-11",
+  "first_seen_utc": "2026-11-29T03:16:17+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "7e30f6252b38af7fc05d228fc031800dfeabc5556c535e84f75d087b98031152",
+  "bytes": 25362,
+  "pages": 0,
+  "http_last_modified": "Mon, 16 Nov 2026 14:49:06 GMT",
+  "etag": "\"17c0070-6312-66065e12de0c8\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/yfhs-commission-2027/2026-11-00_YFHSC-2027-Schedule-of-Meetings-1--7e30f6252b38.pdf",
+  "versions": [
+    {
+      "sha256": "7e30f6252b38af7fc05d228fc031800dfeabc5556c535e84f75d087b98031152",
+      "bytes": 25362,
+      "retrieved_utc": "2026-11-29T03:16:17+00:00",
+      "http_last_modified": "Mon, 16 Nov 2026 14:49:06 GMT"
+    }
+  ]
+}

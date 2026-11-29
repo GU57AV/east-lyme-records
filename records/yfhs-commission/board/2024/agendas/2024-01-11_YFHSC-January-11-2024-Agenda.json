@@ -1,0 +1,29 @@
+{
+  "board": "yfhs-commission",
+  "kind": "agendas",
+  "year": "2024",
+  "subcommittee": false,
+  "link_text": "YFHSC January 11 2024 Agenda (pdf)",
+  "filename": "YFHSC-January-11-2024-Agenda.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2024/01/YFHSC-January-11-2024-Agenda.pdf",
+  "listing_page": "https://eltownhall.com/government/boards-commissions/yfhs-commission/youth-family-and-human-services-commission-2024-agendas/",
+  "upload_folder": "2024-01",
+  "first_seen_utc": "2026-11-29T03:35:55+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "89de7bb565a794b5210cfca12623514fa84a2a12219506a3262601f9c6f3df67",
+  "bytes": 34665,
+  "pages": 0,
+  "http_last_modified": "Thu, 04 Jan 2024 18:12:13 GMT",
+  "etag": "\"16806d9-8769-60e22abb97940\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/yfhs-commission-2024/2024-01-11_YFHSC-January-11-2024-Agenda--89de7bb565a7.pdf",
+  "versions": [
+    {
+      "sha256": "89de7bb565a794b5210cfca12623514fa84a2a12219506a3262601f9c6f3df67",
+      "bytes": 34665,
+      "retrieved_utc": "2026-11-29T03:35:55+00:00",
+      "http_last_modified": "Thu, 04 Jan 2024 18:12:13 GMT"
+    }
+  ]
+}

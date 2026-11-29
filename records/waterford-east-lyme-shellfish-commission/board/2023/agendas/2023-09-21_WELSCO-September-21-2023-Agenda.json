@@ -1,0 +1,29 @@
+{
+  "board": "waterford-east-lyme-shellfish-commission",
+  "kind": "agendas",
+  "year": "2023",
+  "subcommittee": false,
+  "link_text": "WELSCO September 21 2023 Agenda (pdf)",
+  "filename": "WELSCO-September-21-2023-Agenda.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2023/09/WELSCO-September-21-2023-Agenda.pdf",
+  "listing_page": "https://eltownhall.com/government/boards-commissions/waterford-east-lyme-shellfish-commission/waterford-east-lyme-shellfish-commission-2023-agendas/",
+  "upload_folder": "2023-09",
+  "first_seen_utc": "2026-11-29T01:33:20+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "b9874e311ed3d57462ff676a7829dbb8f4a844ec7cc415a35597bbf7bb2f28ce",
+  "bytes": 40226,
+  "pages": 0,
+  "http_last_modified": "Thu, 14 Sep 2023 13:15:28 GMT",
+  "etag": "\"16e01ba-9d22-60551783cbc00\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/waterford-east-lyme-shellfish-commission-2023/2023-09-21_WELSCO-September-21-2023-Agenda--b9874e311ed3.pdf",
+  "versions": [
+    {
+      "sha256": "b9874e311ed3d57462ff676a7829dbb8f4a844ec7cc415a35597bbf7bb2f28ce",
+      "bytes": 40226,
+      "retrieved_utc": "2026-11-29T01:33:20+00:00",
+      "http_last_modified": "Thu, 14 Sep 2023 13:15:28 GMT"
+    }
+  ]
+}

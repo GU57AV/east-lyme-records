@@ -1,0 +1,29 @@
+{
+  "board": "waterford-east-lyme-shellfish-commission",
+  "kind": "agendas",
+  "year": "2020",
+  "subcommittee": false,
+  "link_text": "WELSCO March 19 2020 Cancellation (pdf)",
+  "filename": "WELSCO-March-19-2020-Cancellation.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2020/03/WELSCO-March-19-2020-Cancellation.pdf",
+  "listing_page": "https://eltownhall.com/government/boards-commissions/waterford-east-lyme-shellfish-commission/waterford-east-lyme-shellfish-commission-2020-agendas/",
+  "upload_folder": "2020-03",
+  "first_seen_utc": "2026-11-29T02:03:57+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "f4aaf885170e0e84f620bd7e377b6e58a150c457e1f33585a233b812f94ffc69",
+  "bytes": 37331,
+  "pages": 0,
+  "http_last_modified": "Mon, 16 Mar 2020 20:07:20 GMT",
+  "etag": "\"16615f4-91d3-5a0fe5dd60e00\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/waterford-east-lyme-shellfish-commission-2020/2020-03-19_WELSCO-March-19-2020-Cancellation--f4aaf885170e.pdf",
+  "versions": [
+    {
+      "sha256": "f4aaf885170e0e84f620bd7e377b6e58a150c457e1f33585a233b812f94ffc69",
+      "bytes": 37331,
+      "retrieved_utc": "2026-11-29T02:03:57+00:00",
+      "http_last_modified": "Mon, 16 Mar 2020 20:07:20 GMT"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "board": "yfhs-commission",
+  "kind": "agendas",
+  "year": "2026",
+  "subcommittee": false,
+  "link_text": "YFHSC 2026 Meeting Schedule (pdf)",
+  "filename": "Youth-Family-and-Human-Services-2026-Meeting-Schedule.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2025/11/Youth-Family-and-Human-Services-2026-Meeting-Schedule.pdf",
+  "listing_page": "https://eltownhall.com/government/boards-commissions/yfhs-commission/yfhs-commission-2026-agendas/",
+  "upload_folder": "2025-11",
+  "first_seen_utc": "2026-11-29T03:20:39+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "e3e90b25ad88a02a89281f80db22765158f3376ab9c48546f1ac665f16586bbe",
+  "bytes": 29619,
+  "pages": 0,
+  "http_last_modified": "Mon, 24 Nov 2025 17:58:32 GMT",
+  "etag": "\"1760038-73b3-6445ae9578749\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/yfhs-commission-2026/2025-11-00_Youth-Family-and-Human-Services-2026-Meeting-Schedule--e3e90b25ad88.pdf",
+  "versions": [
+    {
+      "sha256": "e3e90b25ad88a02a89281f80db22765158f3376ab9c48546f1ac665f16586bbe",
+      "bytes": 29619,
+      "retrieved_utc": "2026-11-29T03:20:39+00:00",
+      "http_last_modified": "Mon, 24 Nov 2025 17:58:32 GMT"
+    }
+  ]
+}

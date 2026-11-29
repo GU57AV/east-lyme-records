@@ -1,0 +1,29 @@
+{
+  "board": "town-building-committee",
+  "kind": "agendas",
+  "year": "2018",
+  "subcommittee": false,
+  "link_text": "Town Building Committee 2018 Meeting Schedule (pdf)",
+  "filename": "Town-Building-Committee-2018-Meeting-Schedule.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2017/12/Town-Building-Committee-2018-Meeting-Schedule.pdf",
+  "listing_page": "https://eltownhall.com/government/boards-commissions/town-building-committee/town-building-committee-2018-agendas/",
+  "upload_folder": "2017-12",
+  "first_seen_utc": "2026-11-29T00:38:38+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "fe038f9fd6591338bbe6c42cdd583f9b7cd16ed4a3b9e64e05b81797469a4dc6",
+  "bytes": 39813,
+  "pages": 0,
+  "http_last_modified": "Mon, 11 Dec 2017 18:42:35 GMT",
+  "etag": "\"16a0174-9b85-56014e5d35cc0\"",
+  "text_method": "ocrmypdf (OCR)",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/town-building-committee-2018/2017-12-00_Town-Building-Committee-2018-Meeting-Schedule--fe038f9fd659.pdf",
+  "versions": [
+    {
+      "sha256": "fe038f9fd6591338bbe6c42cdd583f9b7cd16ed4a3b9e64e05b81797469a4dc6",
+      "bytes": 39813,
+      "retrieved_utc": "2026-11-29T00:38:38+00:00",
+      "http_last_modified": "Mon, 11 Dec 2017 18:42:35 GMT"
+    }
+  ]
+}

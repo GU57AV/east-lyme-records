@@ -1,0 +1,29 @@
+{
+  "board": "waterford-east-lyme-shellfish-commission",
+  "kind": "agendas",
+  "year": "2022",
+  "subcommittee": false,
+  "link_text": "WELSCO November 17 2022 Agenda (pdf)",
+  "filename": "Welsco-November-17-2022-Agenda.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2022/11/Welsco-November-17-2022-Agenda.pdf",
+  "listing_page": "https://eltownhall.com/government/boards-commissions/waterford-east-lyme-shellfish-commission/waterford-east-lyme-shellfish-commission-2022-agendas/",
+  "upload_folder": "2022-11",
+  "first_seen_utc": "2026-11-29T01:42:10+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "39edb12a13e40682d04052c2ad431f6bda69893921ca91128d1c56fa2571e11d",
+  "bytes": 40625,
+  "pages": 0,
+  "http_last_modified": "Thu, 10 Nov 2022 14:52:05 GMT",
+  "etag": "\"16a10b2-9eb1-5ed1eeaa46f40\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/waterford-east-lyme-shellfish-commission-2022/2022-11-17_Welsco-November-17-2022-Agenda--39edb12a13e4.pdf",
+  "versions": [
+    {
+      "sha256": "39edb12a13e40682d04052c2ad431f6bda69893921ca91128d1c56fa2571e11d",
+      "bytes": 40625,
+      "retrieved_utc": "2026-11-29T01:42:10+00:00",
+      "http_last_modified": "Thu, 10 Nov 2022 14:52:05 GMT"
+    }
+  ]
+}

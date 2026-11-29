@@ -1,0 +1,29 @@
+{
+  "board": "town-building-committee",
+  "kind": "minutes",
+  "year": "2018",
+  "subcommittee": false,
+  "link_text": "Town Building Committee Corrected August 16 2018 Minutes (pdf)",
+  "filename": "Town-Building-Committee-Corrected-August-16-2018-Minutes.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2018/09/Town-Building-Committee-Corrected-August-16-2018-Minutes.pdf",
+  "listing_page": "https://eltownhall.com/government/boards-commissions/town-building-committee/town-building-committee-2018-minutes/",
+  "upload_folder": "2018-09",
+  "first_seen_utc": "2026-11-29T00:40:20+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "47619f9fca5983ca260dd651b9104c20d808d6bbacb7c3a60ef8a3e42f93507c",
+  "bytes": 218200,
+  "pages": 0,
+  "http_last_modified": "Mon, 24 Sep 2018 15:58:53 GMT",
+  "etag": "\"16c131b-35458-576a010d82940\"",
+  "text_method": "ocrmypdf (OCR)",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/town-building-committee-2018/2018-08-16_Town-Building-Committee-Corrected-August-16-2018-Minutes--47619f9fca59.pdf",
+  "versions": [
+    {
+      "sha256": "47619f9fca5983ca260dd651b9104c20d808d6bbacb7c3a60ef8a3e42f93507c",
+      "bytes": 218200,
+      "retrieved_utc": "2026-11-29T00:40:20+00:00",
+      "http_last_modified": "Mon, 24 Sep 2018 15:58:53 GMT"
+    }
+  ]
+}

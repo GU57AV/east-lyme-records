@@ -1,0 +1,29 @@
+{
+  "board": "town-building-committee",
+  "kind": "agendas",
+  "year": "2019",
+  "subcommittee": false,
+  "link_text": "Town Building Committee July 1 2019 Special Meeting Agenda (pdf)",
+  "filename": "Town-Building-Committee-July-1-2019-Special-Meeting-Agenda.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2019/06/Town-Building-Committee-July-1-2019-Special-Meeting-Agenda.pdf",
+  "listing_page": "https://eltownhall.com/government/boards-commissions/town-building-committee/town-building-committee-2019-agendas/",
+  "upload_folder": "2019-06",
+  "first_seen_utc": "2026-11-29T00:25:01+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "288c14c416427d00f4cc47c6b056b2c91a4f5294fc06d268035f33aac62211ce",
+  "bytes": 26895,
+  "pages": 0,
+  "http_last_modified": "Thu, 27 Jun 2019 13:37:54 GMT",
+  "etag": "\"16c1c8c-690f-58c4e44d99080\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/town-building-committee-2019/2019-07-01_Town-Building-Committee-July-1-2019-Special-Meeting-Agenda--288c14c41642.pdf",
+  "versions": [
+    {
+      "sha256": "288c14c416427d00f4cc47c6b056b2c91a4f5294fc06d268035f33aac62211ce",
+      "bytes": 26895,
+      "retrieved_utc": "2026-11-29T00:25:01+00:00",
+      "http_last_modified": "Thu, 27 Jun 2019 13:37:54 GMT"
+    }
+  ]
+}

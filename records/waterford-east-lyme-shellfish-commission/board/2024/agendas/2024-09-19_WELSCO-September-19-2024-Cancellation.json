@@ -1,0 +1,29 @@
+{
+  "board": "waterford-east-lyme-shellfish-commission",
+  "kind": "agendas",
+  "year": "2024",
+  "subcommittee": false,
+  "link_text": "WELSCO September 19 2024 Cancellation (pdf)",
+  "filename": "WELSCO-September-19-2024-Cancellation.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2024/09/WELSCO-September-19-2024-Cancellation.pdf",
+  "listing_page": "https://eltownhall.com/government/boards-commissions/waterford-east-lyme-shellfish-commission/waterford-east-lyme-shellfish-commission-2024-agendas/",
+  "upload_folder": "2024-09",
+  "first_seen_utc": "2026-11-29T01:24:09+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "241975c1663150784d142d4f27b9dba8dbb52b1f5f86daaf69d63d777cb3d19f",
+  "bytes": 38014,
+  "pages": 0,
+  "http_last_modified": "Wed, 18 Sep 2024 17:33:53 GMT",
+  "etag": "\"1680950-947e-6226835b10240\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/waterford-east-lyme-shellfish-commission-2024/2024-09-19_WELSCO-September-19-2024-Cancellation--241975c16631.pdf",
+  "versions": [
+    {
+      "sha256": "241975c1663150784d142d4f27b9dba8dbb52b1f5f86daaf69d63d777cb3d19f",
+      "bytes": 38014,
+      "retrieved_utc": "2026-11-29T01:24:09+00:00",
+      "http_last_modified": "Wed, 18 Sep 2024 17:33:53 GMT"
+    }
+  ]
+}

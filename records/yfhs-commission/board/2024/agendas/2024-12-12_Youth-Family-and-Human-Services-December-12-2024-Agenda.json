@@ -1,0 +1,29 @@
+{
+  "board": "yfhs-commission",
+  "kind": "agendas",
+  "year": "2024",
+  "subcommittee": false,
+  "link_text": "YFHSC December 12 2024 Agenda (pdf)",
+  "filename": "Youth-Family-and-Human-Services-December-12-2024-Agenda.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2024/12/Youth-Family-and-Human-Services-December-12-2024-Agenda.pdf",
+  "listing_page": "https://eltownhall.com/government/boards-commissions/yfhs-commission/youth-family-and-human-services-commission-2024-agendas/",
+  "upload_folder": "2024-12",
+  "first_seen_utc": "2026-11-29T03:31:51+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "65106ab7ae8b5f10664ca9bd9aa610d32fece154d990aaf33444a8b26298207d",
+  "bytes": 35831,
+  "pages": 0,
+  "http_last_modified": "Thu, 05 Dec 2024 20:14:35 GMT",
+  "etag": "\"1680524-8bf7-6288b8c0580c0\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/yfhs-commission-2024/2024-12-12_Youth-Family-and-Human-Services-December-12-2024-Agenda--65106ab7ae8b.pdf",
+  "versions": [
+    {
+      "sha256": "65106ab7ae8b5f10664ca9bd9aa610d32fece154d990aaf33444a8b26298207d",
+      "bytes": 35831,
+      "retrieved_utc": "2026-11-29T03:31:51+00:00",
+      "http_last_modified": "Thu, 05 Dec 2024 20:14:35 GMT"
+    }
+  ]
+}

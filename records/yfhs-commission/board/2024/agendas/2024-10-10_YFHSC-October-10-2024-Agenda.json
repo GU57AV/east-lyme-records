@@ -1,0 +1,29 @@
+{
+  "board": "yfhs-commission",
+  "kind": "agendas",
+  "year": "2024",
+  "subcommittee": false,
+  "link_text": "YFHSC October 10 2024 Agenda (pdf)",
+  "filename": "YFHSC-October-10-2024-Agenda.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2024/10/YFHSC-October-10-2024-Agenda.pdf",
+  "listing_page": "https://eltownhall.com/government/boards-commissions/yfhs-commission/youth-family-and-human-services-commission-2024-agendas/",
+  "upload_folder": "2024-10",
+  "first_seen_utc": "2026-11-29T03:32:31+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "4cb4ae3f475fd0cbe71f65176a522cfad3ef8a10267c6605f91f529cf8d080df",
+  "bytes": 36592,
+  "pages": 0,
+  "http_last_modified": "Fri, 04 Oct 2024 14:46:16 GMT",
+  "etag": "\"168096a-8ef0-623a7bbb55e00\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/yfhs-commission-2024/2024-10-10_YFHSC-October-10-2024-Agenda--4cb4ae3f475f.pdf",
+  "versions": [
+    {
+      "sha256": "4cb4ae3f475fd0cbe71f65176a522cfad3ef8a10267c6605f91f529cf8d080df",
+      "bytes": 36592,
+      "retrieved_utc": "2026-11-29T03:32:31+00:00",
+      "http_last_modified": "Fri, 04 Oct 2024 14:46:16 GMT"
+    }
+  ]
+}

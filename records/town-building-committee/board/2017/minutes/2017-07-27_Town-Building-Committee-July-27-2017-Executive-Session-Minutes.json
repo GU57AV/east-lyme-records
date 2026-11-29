@@ -1,0 +1,29 @@
+{
+  "board": "town-building-committee",
+  "kind": "minutes",
+  "year": "2017",
+  "subcommittee": false,
+  "link_text": "Town Building Committee July 27 2017 Executive Session Minutes (pdf)",
+  "filename": "Town-Building-Committee-July-27-2017-Executive-Session-Minutes.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2017/05/Town-Building-Committee-July-27-2017-Executive-Session-Minutes.pdf",
+  "listing_page": "https://eltownhall.com/government/boards-commissions/town-building-committee/town-building-committee-2017-minutes/",
+  "upload_folder": "2017-05",
+  "first_seen_utc": "2026-11-29T00:51:35+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "8a8a36c954d14b38e1011184c8f247cc2916dad8f757d2e3ee419b5f9793c666",
+  "bytes": 33965,
+  "pages": 0,
+  "http_last_modified": "Wed, 02 Aug 2017 14:28:48 GMT",
+  "etag": "\"16a022a-84ad-555c61503a800\"",
+  "text_method": "ocrmypdf (OCR)",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/town-building-committee-2017/2017-07-27_Town-Building-Committee-July-27-2017-Executive-Session-Minutes--8a8a36c954d1.pdf",
+  "versions": [
+    {
+      "sha256": "8a8a36c954d14b38e1011184c8f247cc2916dad8f757d2e3ee419b5f9793c666",
+      "bytes": 33965,
+      "retrieved_utc": "2026-11-29T00:51:35+00:00",
+      "http_last_modified": "Wed, 02 Aug 2017 14:28:48 GMT"
+    }
+  ]
+}

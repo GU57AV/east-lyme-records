@@ -1,0 +1,29 @@
+{
+  "board": "town-building-committee",
+  "kind": "agendas",
+  "year": "2017",
+  "subcommittee": false,
+  "link_text": "Town Building Committee November 28 2017 Special Meeting Agenda (pdf)",
+  "filename": "Town-Building-Committee-November-28-2017-Special-Meeting-Agenda.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2017/05/Town-Building-Committee-November-28-2017-Special-Meeting-Agenda.pdf",
+  "listing_page": "https://eltownhall.com/government/boards-commissions/town-building-committee/town-building-committee-2017-agendas/",
+  "upload_folder": "2017-05",
+  "first_seen_utc": "2026-11-29T00:44:46+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "089a6e46a346041f54388cbf40ddb58401d28ffa64c683a324736fcc6b34314e",
+  "bytes": 24400,
+  "pages": 0,
+  "http_last_modified": "Mon, 20 Nov 2017 15:31:23 GMT",
+  "etag": "\"16a023d-5f50-55e6bc75fa8c0\"",
+  "text_method": "ocrmypdf (OCR)",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/town-building-committee-2017/2017-11-28_Town-Building-Committee-November-28-2017-Special-Meeting-Agenda--089a6e46a346.pdf",
+  "versions": [
+    {
+      "sha256": "089a6e46a346041f54388cbf40ddb58401d28ffa64c683a324736fcc6b34314e",
+      "bytes": 24400,
+      "retrieved_utc": "2026-11-29T00:44:46+00:00",
+      "http_last_modified": "Mon, 20 Nov 2017 15:31:23 GMT"
+    }
+  ]
+}

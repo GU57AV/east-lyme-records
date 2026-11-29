@@ -1,0 +1,29 @@
+{
+  "board": "yfhs-commission",
+  "kind": "minutes",
+  "year": "2024",
+  "subcommittee": false,
+  "link_text": "YFHSC June 20 2024 Minutes (pdf)",
+  "filename": "Youth-Family-and-Human-Services-June-20-2024-Minutes.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2024/06/Youth-Family-and-Human-Services-June-20-2024-Minutes.pdf",
+  "listing_page": "https://eltownhall.com/government/boards-commissions/yfhs-commission/youth-family-and-human-services-commission-2024-minutes/",
+  "upload_folder": "2024-06",
+  "first_seen_utc": "2026-11-29T03:37:57+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "96dafee3cdb3c4e197f3cc57a496a62a81ff323b0d8637871d52952f1d3ccdf9",
+  "bytes": 122428,
+  "pages": 0,
+  "http_last_modified": "Mon, 24 Jun 2024 15:38:24 GMT",
+  "etag": "\"168079d-1de3c-61ba492569c00\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/yfhs-commission-2024/2024-06-20_Youth-Family-and-Human-Services-June-20-2024-Minutes--96dafee3cdb3.pdf",
+  "versions": [
+    {
+      "sha256": "96dafee3cdb3c4e197f3cc57a496a62a81ff323b0d8637871d52952f1d3ccdf9",
+      "bytes": 122428,
+      "retrieved_utc": "2026-11-29T03:37:57+00:00",
+      "http_last_modified": "Mon, 24 Jun 2024 15:38:24 GMT"
+    }
+  ]
+}

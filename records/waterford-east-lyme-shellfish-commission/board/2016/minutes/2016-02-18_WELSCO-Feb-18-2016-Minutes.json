@@ -1,0 +1,29 @@
+{
+  "board": "waterford-east-lyme-shellfish-commission",
+  "kind": "minutes",
+  "year": "2016",
+  "subcommittee": false,
+  "link_text": "WELSCO February 18 2016 Minutes (pdf)",
+  "filename": "WELSCO-Feb-18-2016-Minutes.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2015/12/WELSCO-Feb-18-2016-Minutes.pdf",
+  "listing_page": "https://eltownhall.com/government/boards-commissions/waterford-east-lyme-shellfish-commission/waterford-east-lyme-shellfish-commission-2016-minutes/",
+  "upload_folder": "2015-12",
+  "first_seen_utc": "2026-11-29T02:55:28+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "cbca0ea090dc86b2db3400618d80dac9e171beeccbe2c70a2231b71636405f12",
+  "bytes": 74718,
+  "pages": 0,
+  "http_last_modified": "Tue, 23 Feb 2016 18:37:38 GMT",
+  "etag": "\"16e0399-123de-52c743e622080\"",
+  "text_method": "ocrmypdf (OCR)",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/waterford-east-lyme-shellfish-commission-2016/2016-02-18_WELSCO-Feb-18-2016-Minutes--cbca0ea090dc.pdf",
+  "versions": [
+    {
+      "sha256": "cbca0ea090dc86b2db3400618d80dac9e171beeccbe2c70a2231b71636405f12",
+      "bytes": 74718,
+      "retrieved_utc": "2026-11-29T02:55:28+00:00",
+      "http_last_modified": "Tue, 23 Feb 2016 18:37:38 GMT"
+    }
+  ]
+}

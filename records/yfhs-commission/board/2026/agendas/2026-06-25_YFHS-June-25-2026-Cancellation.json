@@ -1,0 +1,29 @@
+{
+  "board": "yfhs-commission",
+  "kind": "agendas",
+  "year": "2026",
+  "subcommittee": false,
+  "link_text": "YFHS June 25 2026 Cancellation (pdf)",
+  "filename": "YFHS-June-25-2026-Cancellation.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2026/06/YFHS-June-25-2026-Cancellation.pdf",
+  "listing_page": "https://eltownhall.com/government/boards-commissions/yfhs-commission/yfhs-commission-2026-agendas/",
+  "upload_folder": "2026-06",
+  "first_seen_utc": "2026-11-29T03:17:37+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "83d8d8c7fee8eb3c7d8c58d74eb6466e14f40a6b783f3ac3c5eb5129292bb49e",
+  "bytes": 28879,
+  "pages": 0,
+  "http_last_modified": "Thu, 25 Jun 2026 20:37:10 GMT",
+  "etag": "\"17008a2-70cf-65519f4dca29c\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/yfhs-commission-2026/2026-06-25_YFHS-June-25-2026-Cancellation--83d8d8c7fee8.pdf",
+  "versions": [
+    {
+      "sha256": "83d8d8c7fee8eb3c7d8c58d74eb6466e14f40a6b783f3ac3c5eb5129292bb49e",
+      "bytes": 28879,
+      "retrieved_utc": "2026-11-29T03:17:37+00:00",
+      "http_last_modified": "Thu, 25 Jun 2026 20:37:10 GMT"
+    }
+  ]
+}

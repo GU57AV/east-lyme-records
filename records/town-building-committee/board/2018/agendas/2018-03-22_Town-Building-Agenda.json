@@ -1,0 +1,29 @@
+{
+  "board": "town-building-committee",
+  "kind": "agendas",
+  "year": "2018",
+  "subcommittee": false,
+  "link_text": "Town Building Committee March 22 2018 Agenda (pdf)",
+  "filename": "Town-Building-Agenda.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2018/03/Town-Building-Agenda.pdf",
+  "listing_page": "https://eltownhall.com/government/boards-commissions/town-building-committee/town-building-committee-2018-agendas/",
+  "upload_folder": "2018-03",
+  "first_seen_utc": "2026-11-29T00:37:16+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "0af28428e44488916f6e6fbc8fdf1b24245d3d0fc7f10bcd2b8f42b4fc01c29c",
+  "bytes": 29519,
+  "pages": 0,
+  "http_last_modified": "Mon, 12 Mar 2018 13:38:34 GMT",
+  "etag": "\"16c08b2-734f-567374222ea80\"",
+  "text_method": "ocrmypdf (OCR)",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/town-building-committee-2018/2018-03-22_Town-Building-Agenda--0af28428e444.pdf",
+  "versions": [
+    {
+      "sha256": "0af28428e44488916f6e6fbc8fdf1b24245d3d0fc7f10bcd2b8f42b4fc01c29c",
+      "bytes": 29519,
+      "retrieved_utc": "2026-11-29T00:37:16+00:00",
+      "http_last_modified": "Mon, 12 Mar 2018 13:38:34 GMT"
+    }
+  ]
+}

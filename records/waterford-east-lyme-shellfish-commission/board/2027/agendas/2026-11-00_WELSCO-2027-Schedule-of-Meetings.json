@@ -1,0 +1,29 @@
+{
+  "board": "waterford-east-lyme-shellfish-commission",
+  "kind": "agendas",
+  "year": "2027",
+  "subcommittee": false,
+  "link_text": "WELSCO 2027 Schedule of Meetings (pdf)",
+  "filename": "WELSCO-2027-Schedule-of-Meetings.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2026/11/WELSCO-2027-Schedule-of-Meetings.pdf",
+  "listing_page": "https://eltownhall.com/government/boards-commissions/waterford-east-lyme-shellfish-commission/waterford-east-lyme-shellfish-commission-2027-agendas/",
+  "upload_folder": "2026-11",
+  "first_seen_utc": "2026-11-29T01:06:08+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "214594ac3749117ba4069fe9fa6a00ce5d050aa0267109e4017b826fb0d68386",
+  "bytes": 29627,
+  "pages": 0,
+  "http_last_modified": "Mon, 16 Nov 2026 14:45:51 GMT",
+  "etag": "\"17c006d-73bb-66065d5967e8b\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/waterford-east-lyme-shellfish-commission-2027/2026-11-00_WELSCO-2027-Schedule-of-Meetings--214594ac3749.pdf",
+  "versions": [
+    {
+      "sha256": "214594ac3749117ba4069fe9fa6a00ce5d050aa0267109e4017b826fb0d68386",
+      "bytes": 29627,
+      "retrieved_utc": "2026-11-29T01:06:08+00:00",
+      "http_last_modified": "Mon, 16 Nov 2026 14:45:51 GMT"
+    }
+  ]
+}

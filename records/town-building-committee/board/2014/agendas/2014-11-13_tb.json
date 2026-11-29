@@ -1,0 +1,29 @@
+{
+  "board": "town-building-committee",
+  "kind": "agendas",
+  "year": "2014",
+  "subcommittee": false,
+  "link_text": "Town Building November 13 2014 Agenda (pdf)",
+  "filename": "tb.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/tb.pdf",
+  "listing_page": "https://eltownhall.com/government/boards-commissions/town-building-committee/town-building-committee-agendas-2014/",
+  "upload_folder": null,
+  "first_seen_utc": "2026-11-29T00:52:56+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "ea6e53c6bbfcab178d41f060a28eb1e3451b1f7ca0c93b9f5ca82acbe55ecc81",
+  "bytes": 28371,
+  "pages": 0,
+  "http_last_modified": "Mon, 10 Nov 2014 18:01:50 GMT",
+  "etag": "\"1661499-6ed3-50784f4efff80\"",
+  "text_method": "ocrmypdf (OCR)",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/town-building-committee-2014/2014-11-13_tb--ea6e53c6bbfc.pdf",
+  "versions": [
+    {
+      "sha256": "ea6e53c6bbfcab178d41f060a28eb1e3451b1f7ca0c93b9f5ca82acbe55ecc81",
+      "bytes": 28371,
+      "retrieved_utc": "2026-11-29T00:52:56+00:00",
+      "http_last_modified": "Mon, 10 Nov 2014 18:01:50 GMT"
+    }
+  ]
+}

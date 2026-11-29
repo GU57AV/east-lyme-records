@@ -1,0 +1,29 @@
+{
+  "board": "town-building-committee",
+  "kind": "agendas",
+  "year": "2018",
+  "subcommittee": false,
+  "link_text": "Town Building Committee April 5 2018 Special Meeting Agenda (pdf)",
+  "filename": "Town-Building-Committee-April-5-2018-Special-Meeting-Agenda.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2018/03/Town-Building-Committee-April-5-2018-Special-Meeting-Agenda.pdf",
+  "listing_page": "https://eltownhall.com/government/boards-commissions/town-building-committee/town-building-committee-2018-agendas/",
+  "upload_folder": "2018-03",
+  "first_seen_utc": "2026-11-29T00:36:56+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "7a54230b658880d1bbe579a2bcfea744e13fda4eca801c576ba74c6d598c5f73",
+  "bytes": 27616,
+  "pages": 0,
+  "http_last_modified": "Mon, 26 Mar 2018 17:58:33 GMT",
+  "etag": "\"16c0919-6be0-5685485b00440\"",
+  "text_method": "ocrmypdf (OCR)",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/town-building-committee-2018/2018-04-05_Town-Building-Committee-April-5-2018-Special-Meeting-Agenda--7a54230b6588.pdf",
+  "versions": [
+    {
+      "sha256": "7a54230b658880d1bbe579a2bcfea744e13fda4eca801c576ba74c6d598c5f73",
+      "bytes": 27616,
+      "retrieved_utc": "2026-11-29T00:36:56+00:00",
+      "http_last_modified": "Mon, 26 Mar 2018 17:58:33 GMT"
+    }
+  ]
+}

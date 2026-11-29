@@ -1,0 +1,29 @@
+{
+  "board": "waterford-east-lyme-shellfish-commission",
+  "kind": "agendas",
+  "year": "2018",
+  "subcommittee": false,
+  "link_text": "WELSCO July 19 2018 Cancellation (pdf)",
+  "filename": "WELSCO-July-19-2018-Cancellation.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2018/07/WELSCO-July-19-2018-Cancellation.pdf",
+  "listing_page": "https://eltownhall.com/government/boards-commissions/waterford-east-lyme-shellfish-commission/waterford-east-lyme-shellfish-commission-2018-agendas/",
+  "upload_folder": "2018-07",
+  "first_seen_utc": "2026-11-29T02:24:42+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "1a51de642a14dd02a453f154d79be17987ed8f9b0d2cc847690d832ad62bd8ea",
+  "bytes": 31686,
+  "pages": 0,
+  "http_last_modified": "Mon, 02 Jul 2018 14:49:18 GMT",
+  "etag": "\"16c1844-7bc6-570054d533780\"",
+  "text_method": "ocrmypdf (OCR)",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/waterford-east-lyme-shellfish-commission-2018/2018-07-19_WELSCO-July-19-2018-Cancellation--1a51de642a14.pdf",
+  "versions": [
+    {
+      "sha256": "1a51de642a14dd02a453f154d79be17987ed8f9b0d2cc847690d832ad62bd8ea",
+      "bytes": 31686,
+      "retrieved_utc": "2026-11-29T02:24:42+00:00",
+      "http_last_modified": "Mon, 02 Jul 2018 14:49:18 GMT"
+    }
+  ]
+}

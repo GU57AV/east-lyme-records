@@ -1,0 +1,29 @@
+{
+  "board": "town-building-committee",
+  "kind": "minutes",
+  "year": "2019",
+  "subcommittee": false,
+  "link_text": "Town Building Committee January 17 2019 Minutes (pdf)",
+  "filename": "Town-Building-Committee-January-17-2019-Minutes.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2019/01/Town-Building-Committee-January-17-2019-Minutes.pdf",
+  "listing_page": "https://eltownhall.com/government/boards-commissions/town-building-committee/town-building-committee-2019-minutes/",
+  "upload_folder": "2019-01",
+  "first_seen_utc": "2026-11-29T00:32:52+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "d812b6b1530a7a296b01dd74c71e8ebc70bf0a213ba720a985e7aeba959dcce6",
+  "bytes": 258338,
+  "pages": 0,
+  "http_last_modified": "Tue, 22 Jan 2019 19:28:01 GMT",
+  "etag": "\"16c1b80-3f122-58010f9b87240\"",
+  "text_method": "ocrmypdf (OCR)",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/town-building-committee-2019/2019-01-17_Town-Building-Committee-January-17-2019-Minutes--d812b6b1530a.pdf",
+  "versions": [
+    {
+      "sha256": "d812b6b1530a7a296b01dd74c71e8ebc70bf0a213ba720a985e7aeba959dcce6",
+      "bytes": 258338,
+      "retrieved_utc": "2026-11-29T00:32:52+00:00",
+      "http_last_modified": "Tue, 22 Jan 2019 19:28:01 GMT"
+    }
+  ]
+}
