@@ -165,7 +165,7 @@ The archive can prove its records weren't changed or backdated later, even by wh
    combined code into the **Bitcoin blockchain**: a public record that thousands of computers keep
    copies of and nobody can edit.
 3. Each manifest gets a small proof file (ending in `.ots`) showing how its fingerprint connects to
-   that Bitcoin entry. The table [below](#proofs-so-far) lists each proof and links to its Bitcoin
+   that Bitcoin entry. The [full proofs page](manifests/PROOFS.md) lists each proof and links to its Bitcoin
    block and the block's time.
 
 What this proves: that exact list of documents existed **no later than** that block's time. It does
@@ -451,10 +451,11 @@ document, compute its hash (`certutil -hashfile file.pdf SHA256` on Windows,
 
 Proofs start as "pending" and are completed automatically on a later run, usually within a few hours.
 
-#### Proofs so far
+#### Latest proofs
 
-Each row shows when that list of documents was anchored. Click the block number to see the block,
-and its time, on a public Bitcoin block explorer.
+The three most recent manifests and when each was anchored. Click the block number to see the block,
+and its time, on a public Bitcoin block explorer. Every proof is listed on the
+[full proofs page](manifests/PROOFS.md).
 
 <!-- proofs:start -->
 | Manifest | Documents | Bitcoin block | Block time | Proof |
@@ -462,35 +463,8 @@ and its time, on a public Bitcoin block explorer.
 | [2026-11-29T060914Z](manifests/2026-11-29T060914Z.txt) | 13522 | [978,031](https://mempool.space/block/978031) | 2026-11-29 06:21 UTC | [.ots](manifests/2026-11-29T060914Z.txt.ots) |
 | [2026-11-29T035044Z](manifests/2026-11-29T035044Z.txt) | 13415 | [978,021](https://mempool.space/block/978021) | 2026-11-29 04:08 UTC | [.ots](manifests/2026-11-29T035044Z.txt.ots) |
 | [2026-11-28T224908Z](manifests/2026-11-28T224908Z.txt) | 12877 | [977,995](https://mempool.space/block/977995) | 2026-11-28 23:03 UTC | [.ots](manifests/2026-11-28T224908Z.txt.ots) |
-| [2026-11-28T174708Z](manifests/2026-11-28T174708Z.txt) | 12284 | [977,967](https://mempool.space/block/977967) | 2026-11-28 18:13 UTC | [.ots](manifests/2026-11-28T174708Z.txt.ots) |
-| [2026-11-28T123910Z](manifests/2026-11-28T123910Z.txt) | 11711 | [977,945](https://mempool.space/block/977945) | 2026-11-28 13:12 UTC | [.ots](manifests/2026-11-28T123910Z.txt.ots) |
-| [2026-11-28T073649Z](manifests/2026-11-28T073649Z.txt) | 11099 | [977,915](https://mempool.space/block/977915) | 2026-11-28 08:47 UTC | [.ots](manifests/2026-11-28T073649Z.txt.ots) |
-| [2026-11-28T023513Z](manifests/2026-11-28T023513Z.txt) | 10484 | [977,889](https://mempool.space/block/977889) | 2026-11-28 03:39 UTC | [.ots](manifests/2026-11-28T023513Z.txt.ots) |
-| [2026-11-27T213340Z](manifests/2026-11-27T213340Z.txt) | 9841 | [977,858](https://mempool.space/block/977858) | 2026-11-27 21:57 UTC | [.ots](manifests/2026-11-27T213340Z.txt.ots) |
-| [2026-11-27T163149Z](manifests/2026-11-27T163149Z.txt) | 9660 | [977,825](https://mempool.space/block/977825) | 2026-11-27 17:13 UTC | [.ots](manifests/2026-11-27T163149Z.txt.ots) |
-| [2026-11-27T113008Z](manifests/2026-11-27T113008Z.txt) | 9446 | [977,801](https://mempool.space/block/977801) | 2026-11-27 11:47 UTC | [.ots](manifests/2026-11-27T113008Z.txt.ots) |
-| [2026-11-27T062837Z](manifests/2026-11-27T062837Z.txt) | 9181 | [977,772](https://mempool.space/block/977772) | 2026-11-27 07:07 UTC | [.ots](manifests/2026-11-27T062837Z.txt.ots) |
-| [2026-11-27T012646Z](manifests/2026-11-27T012646Z.txt) | 8922 | [977,743](https://mempool.space/block/977743) | 2026-11-27 02:37 UTC | [.ots](manifests/2026-11-27T012646Z.txt.ots) |
-| [2026-11-26T202502Z](manifests/2026-11-26T202502Z.txt) | 8596 | [977,709](https://mempool.space/block/977709) | 2026-11-26 20:43 UTC | [.ots](manifests/2026-11-26T202502Z.txt.ots) |
-| [2026-11-26T152315Z](manifests/2026-11-26T152315Z.txt) | 8330 | [977,703](https://mempool.space/block/977703) | 2026-11-26 19:41 UTC | [.ots](manifests/2026-11-26T152315Z.txt.ots) |
-| [2026-11-26T102132Z](manifests/2026-11-26T102132Z.txt) | 8119 | [977,669](https://mempool.space/block/977669) | 2026-11-26 10:42 UTC | [.ots](manifests/2026-11-26T102132Z.txt.ots) |
-| [2026-11-26T051931Z](manifests/2026-11-26T051931Z.txt) | 7676 | [977,634](https://mempool.space/block/977634) | 2026-11-26 05:38 UTC | [.ots](manifests/2026-11-26T051931Z.txt.ots) |
-| [2026-11-26T000809Z](manifests/2026-11-26T000809Z.txt) | 7190 | [977,634](https://mempool.space/block/977634) | 2026-11-26 05:38 UTC | [.ots](manifests/2026-11-26T000809Z.txt.ots) |
-| [2026-11-26T000247Z](manifests/2026-11-26T000247Z.txt) | 7190 | [977,597](https://mempool.space/block/977597) | 2026-11-26 00:09 UTC | [.ots](manifests/2026-11-26T000247Z.txt.ots) |
-| [2026-11-25T184504Z](manifests/2026-11-25T184504Z.txt) | 6704 | [977,556](https://mempool.space/block/977556) | 2026-11-25 19:12 UTC | [.ots](manifests/2026-11-25T184504Z.txt.ots) |
-| [2026-11-25T132904Z](manifests/2026-11-25T132904Z.txt) | 6662 | [977,531](https://mempool.space/block/977531) | 2026-11-25 15:44 UTC | [.ots](manifests/2026-11-25T132904Z.txt.ots) |
-| [2026-11-25T081323Z](manifests/2026-11-25T081323Z.txt) | 6245 | [977,490](https://mempool.space/block/977490) | 2026-11-25 09:03 UTC | [.ots](manifests/2026-11-25T081323Z.txt.ots) |
-| [2026-11-25T031130Z](manifests/2026-11-25T031130Z.txt) | 5708 | [977,462](https://mempool.space/block/977462) | 2026-11-25 03:56 UTC | [.ots](manifests/2026-11-25T031130Z.txt.ots) |
-| [2026-11-24T221444Z](manifests/2026-11-24T221444Z.txt) | 5200 | [977,462](https://mempool.space/block/977462) | 2026-11-25 03:56 UTC | [.ots](manifests/2026-11-24T221444Z.txt.ots) |
-| [2026-11-24T220949Z](manifests/2026-11-24T220949Z.txt) | 5200 | [977,425](https://mempool.space/block/977425) | 2026-11-24 22:41 UTC | [.ots](manifests/2026-11-24T220949Z.txt.ots) |
-| [2026-11-24T171302Z](manifests/2026-11-24T171302Z.txt) | 4585 | [977,425](https://mempool.space/block/977425) | 2026-11-24 22:41 UTC | [.ots](manifests/2026-11-24T171302Z.txt.ots) |
-| [2026-11-24T170830Z](manifests/2026-11-24T170830Z.txt) | 4585 | [977,393](https://mempool.space/block/977393) | 2026-11-24 17:21 UTC | [.ots](manifests/2026-11-24T170830Z.txt.ots) |
-| [2026-11-24T120710Z](manifests/2026-11-24T120710Z.txt) | 3943 | [977,363](https://mempool.space/block/977363) | 2026-11-24 12:29 UTC | [.ots](manifests/2026-11-24T120710Z.txt.ots) |
-| [2026-11-24T070602Z](manifests/2026-11-24T070602Z.txt) | 3180 | [977,342](https://mempool.space/block/977342) | 2026-11-24 07:40 UTC | [.ots](manifests/2026-11-24T070602Z.txt.ots) |
-| [2026-11-24T020501Z](manifests/2026-11-24T020501Z.txt) | 2405 | [977,311](https://mempool.space/block/977311) | 2026-11-24 02:25 UTC | [.ots](manifests/2026-11-24T020501Z.txt.ots) |
-| [2026-11-23T092110Z](manifests/2026-11-23T092110Z.txt) | 1728 | [977,180](https://mempool.space/block/977180) | 2026-11-23 09:53 UTC | [.ots](manifests/2026-11-23T092110Z.txt.ots) |
-| [2026-11-23T074334Z](manifests/2026-11-23T074334Z.txt) | 1450 | [977,170](https://mempool.space/block/977170) | 2026-11-23 07:52 UTC | [.ots](manifests/2026-11-23T074334Z.txt.ots) |
-| [2026-11-23T024535Z](manifests/2026-11-23T024535Z.txt) | 726 | [977,170](https://mempool.space/block/977170) | 2026-11-23 07:52 UTC | [.ots](manifests/2026-11-23T024535Z.txt.ots) |
+
+[All proofs](manifests/PROOFS.md)
 <!-- proofs:end -->
 
 ### Load on the Town website
