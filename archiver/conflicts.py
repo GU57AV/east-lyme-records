@@ -26,6 +26,7 @@ import requests
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import family  # noqa: E402
 import roster  # noqa: E402
+import opencorporates  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 API = "https://data.ct.gov/resource/{}.json"
@@ -186,6 +187,7 @@ def run():
     recusals = recusal_index()
     cache, matches, affiliated, checked = {}, [], 0, 0
     rows = registry_rows(people)
+    oc = opencorporates.affiliations(people)
     for person, boards in sorted(people.items()):
         checked += 1
         if checked % 25 == 0:
@@ -203,6 +205,14 @@ def run():
                 continue  # ties to East Lyme/Niantic only; the address itself is never written out
             local.setdefault(bid, {"business": b.get("name"), "status": b.get("status"),
                                    "account": b.get("accountnumber"), "roles": set()})["roles"].add(h["role"])
+        for h in oc.get(person, []):
+            if h.get("end_date") or not h.get("business"):
+                continue
+            k = "oc:" + (h.get("company_url") or h["business"])
+            local.setdefault(k, {"business": h["business"], "status": None, "account": None,
+                                 "source": "OpenCorporates", "source_url": h.get("company_url"),
+                                 "jurisdiction": h.get("jurisdiction"), "roles": set()})["roles"].add(
+                (h.get("position") or "officer").lower())
         if local:
             affiliated += 1
         for bid, info in local.items():
@@ -225,6 +235,8 @@ def run():
                         "member_seen": f"{span['first']} to {span['last']}", "business": info["business"],
                         "business_status": info["status"], "registry_account": info["account"],
                         "registry_roles": sorted(info["roles"]), "date": date,
+                        "source": info.get("source", "CT Business Registry"), "source_url": info.get("source_url"),
+                        "jurisdiction": info.get("jurisdiction"),
                         "document": str(md.relative_to(ROOT)), "excerpt": ex,
                         "recusal_recorded": recused(recusals, board, date, person),
                     })
@@ -270,7 +282,9 @@ def explain(m: dict) -> str:
     """A plain-language note on why this was flagged and what the surrounding text suggests."""
     roles = " and ".join(ROLE_WORDS.get(r, r) for r in m["registry_roles"])
     biz = m["business"].rstrip(".") if m["business"] else ""
-    why = (f"Flagged because the state business registry lists {m['member']} as {roles} of {biz}, "
+    src = ("OpenCorporates (" + (m.get("jurisdiction") or "another jurisdiction") + ")"
+           if m.get("source") == "OpenCorporates" else "the state business registry")
+    why = (f"Flagged because {src} lists {m['member']} as {roles} of {biz}, "
            f"and that name appears in this {m['board_name'].replace('East Lyme ', '')} document.")
     ctx = {
         "venue": "The business is named as the meeting place or an address, not as a matter before the board, so "
@@ -313,6 +327,10 @@ def write(matches: list[dict], checked: int, affiliated: int, shared=(), stated=
         "Registry home addresses are used only for that filter and are not shown. For what the rules require, see the",
         "Town's Code of Ethics (§ 35.18) and the [recusal list](recusals.md).",
         "",
+        "Officer records from other states come from [OpenCorporates](https://opencorporates.com) when an API token is",
+        "configured (Connecticut is left to the state registry), under the Open Database Licence; only records with an",
+        "East Lyme or Niantic address are kept, and members are checked a few dozen a week.",
+        "",
     ]
     if not matches:
         lines.append("No document mentions found.")
@@ -321,6 +339,8 @@ def write(matches: list[dict], checked: int, affiliated: int, shared=(), stated=
                   "|---|---|---|---|---|---|---|"]
         for m in matches:
             acct = f" #{m['registry_account']}" if m.get("registry_account") else ""
+            if m.get("source") == "OpenCorporates":
+                acct = f" ([OpenCorporates]({m['source_url']}))" if m.get("source_url") else " (OpenCorporates)"
             status = f", {m['business_status']}" if m.get("business_status") else ""
             lines.append(f"| {m['date']} | {m['board_name']} | {m['member']} | {m['business']}{acct} "
                          f"({'/'.join(m['registry_roles'])}{status}) | {LABELS[context(m)]} | {'Yes' if m['recusal_recorded'] else 'No'} | "
