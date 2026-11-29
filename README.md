@@ -252,8 +252,9 @@ Two automatic reports are built from what the archive records:
   verified;** it is a starting point for investigation, not a finding.
 - **[FOIA requests](foia/INDEX.md).** Freedom of Information requests to the Town and the agencies' responses,
   posted for anyone to read, with how many business days each agency took to respond. Every uploaded file is
-  fingerprinted and included in the blockchain-timestamped manifests. See the [FOIA folder's README](foia/README.md)
-  for how to add one.
+  fingerprinted and included in the blockchain-timestamped manifests. Made a request of your own? Share it with the
+  [FOIA submission form](https://github.com/GU57AV/east-lyme-records/issues/new?template=foia-submission.yml); see the
+  [FOIA folder's README](foia/README.md) for details.
 
 When a run finds new deadline flags, or a newly posted document mentions a watched topic, it opens an
 **issue** (see the **Issues** tab) describing what it found. If you watch this repository on GitHub (see
