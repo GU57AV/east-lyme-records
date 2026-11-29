@@ -1,8 +1,12 @@
 # East Lyme Records (unofficial archive)
 
 **This is not an official Town of East Lyme website.** It is a resident-run archive of public
-meeting records published on [eltownhall.com](https://eltownhall.com). The Town's own website
-remains the official source.
+meeting records published on [eltownhall.com](https://eltownhall.com), plus the Board of Education's
+records from the school district's [meeting portal](#board-of-education-portal). The official sources
+remain the Town's and the district's own websites.
+
+It covers all 32 of the Town's boards and commissions. The first full import finished on
+November 29, 2026; since then the archive keeps itself current on its own.
 
 **Just want the records?** No GitHub needed. These downloads are rebuilt every day:
 
@@ -56,7 +60,7 @@ check the Town's original, then look here to see whether and when it changed.
 Open the [Charter and Code contents page](https://github.com/GU57AV/east-lyme-records/blob/main/charter_code/README.md) and click a chapter. Every section
 is a heading you can link to: hover over it and click the small link icon to copy a link straight to,
 say, Charter § 3.4. The page shows which edition it is; newer ordinances not yet in that edition are
-tracked through the publisher's new-ordinance list described above.
+tracked through the publisher's new-ordinance list (see [How often it checks](#how-often-it-checks)).
 
 ### Finding a document
 
@@ -228,8 +232,7 @@ Two automatic reports are built from what the archive records:
   the Town calendar with whether agendas and minutes are up, documents newly posted, documents the Town changed
   or removed, the archive's alerts, and next week's meetings. The current week updates as it goes; each
   finished week is announced in the [digest feed](https://raw.githubusercontent.com/GU57AV/east-lyme-records/main/feeds/digest.xml).
-- **[Transparency scorecard](https://github.com/GU57AV/east-lyme-records/blob/main/reports/scorecard.md).** For each board whose history is fully
-  imported: how often an agenda was posted, how often it was up 24 hours ahead, how often minutes were posted,
+- **[Transparency scorecard](https://github.com/GU57AV/east-lyme-records/blob/main/reports/scorecard.md).** For each board: how often an agenda was posted, how often it was up 24 hours ahead, how often minutes were posted,
   how often within seven days, and the typical number of days to minutes, for the last 12 months and since
   2024, with the specific meetings behind each miss. Older posting times come from the Town server's file
   dates, which show when the file now online was uploaded, so draft minutes later replaced by a new file can
@@ -253,11 +256,13 @@ When a run finds new deadline flags, or a newly posted document mentions a watch
 - **About every three hours:** each board's agenda page for the current year, so a new agenda's posting
   time is known to within a few hours.
 - **Once a day:** each board's current listing pages, for anything new or removed.
+- **Every run:** the Board of Education portal's meetings from the last 60 days and the next 30. Older
+  portal meetings are re-read a few dozen at a time on daily runs.
 - **Every day, a rotating batch:** 150 previously saved documents are downloaded again and compared
   with their fingerprints, to catch files the Town replaced without renaming. Recent years come first.
 
 To be considerate of the Town's server, the archive waits 20 seconds between requests. That's why the
-first import of a large board takes a while.
+first import of everything took about a week.
 
 ### Downloading everything
 
