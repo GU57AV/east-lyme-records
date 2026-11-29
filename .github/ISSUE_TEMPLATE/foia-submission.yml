@@ -1,0 +1,75 @@
+name: Submit a FOIA request and response
+description: Share a Freedom of Information request you made to an East Lyme agency, and what came back, for posting in the archive's FOIA folder.
+title: "FOIA submission: [agency] – [subject]"
+labels: ["foia-submission"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Before you attach anything: this issue is public the moment you submit it,** and attached files can be
+        opened by anyone with the link, even before they are reviewed. Black out personal information first:
+        home addresses, phone numbers, personal email addresses, anything about minors, and your own contact
+        details. Leave in place anything the agency itself redacted.
+
+        Each submission is reviewed before it is added to the [FOIA folder](../tree/main/foia). Files are posted as
+        received, apart from redactions, and their fingerprints are timestamped on the Bitcoin blockchain.
+  - type: input
+    id: agency
+    attributes:
+      label: Agency
+      description: Who the request went to, e.g. "Town of East Lyme (Town Clerk)" or "East Lyme Police Department".
+    validations:
+      required: true
+  - type: input
+    id: subject
+    attributes:
+      label: Subject
+      description: A short description of the records requested.
+    validations:
+      required: true
+  - type: input
+    id: sent
+    attributes:
+      label: Date the request was sent
+      placeholder: YYYY-MM-DD
+    validations:
+      required: true
+  - type: input
+    id: dates
+    attributes:
+      label: Dates of the agency's responses
+      description: Acknowledgment, first response, and final response, if any (YYYY-MM-DD).
+  - type: dropdown
+    id: status
+    attributes:
+      label: Status
+      options:
+        - complete
+        - partial
+        - pending
+        - denied
+        - appealed to the FOI Commission
+    validations:
+      required: true
+  - type: textarea
+    id: files
+    attributes:
+      label: Request and response files
+      description: Drag and drop the request as sent and every response file here (PDFs up to 25 MB each). For larger files, describe them and a reviewer will follow up.
+    validations:
+      required: true
+  - type: input
+    id: credit
+    attributes:
+      label: How should you be credited?
+      description: A name to show, or "anonymous". Contact details are never published.
+      placeholder: anonymous
+  - type: checkboxes
+    id: confirm
+    attributes:
+      label: Confirmation
+      options:
+        - label: These files are what the agency produced, unaltered apart from redactions I made to remove personal information.
+          required: true
+        - label: I have removed personal information that should not be published, including my own contact details.
+          required: true

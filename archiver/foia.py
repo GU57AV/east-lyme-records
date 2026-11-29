@@ -62,7 +62,8 @@ def write_index() -> None:
         else:
             days_txt = "" if days is None else str(days)
         n = sum(1 for p in folder.iterdir() if p.is_file() and p.name != "request.json")
-        lines.append(f"| {r.get('sent') or 'not recorded'} | {r.get('agency', '')} | {r.get('subject', '')} | "
+        lines.append(f"| {r.get('sent') or 'not recorded'} | {r.get('agency', '')} | {r.get('subject', '')}"
+                     f"{' (contributed by ' + r['submitted_by'] + ')' if r.get('submitted_by') else ''} | "
                      f"{r.get('status', '')}{' (FOIC ' + r['foic_case'] + ')' if r.get('foic_case') else ''} | "
                      f"{days_txt} | [{n} file{'s' if n != 1 else ''}]({folder.name}) |")
     if not rows:
