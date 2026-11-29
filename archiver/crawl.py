@@ -698,6 +698,12 @@ def write_manifest() -> None:
         m = load_json(side, None)
         if isinstance(m, dict) and m.get("sha256") and m.get("source_url"):
             rows.append(f"{m['sha256']}  {m['source_url']}  {side.relative_to(ROOT).with_suffix('')}")
+    try:
+        import foia
+        foia.write_index()
+        rows += foia.files_for_manifest()
+    except Exception as e:  # noqa: BLE001
+        print(f"FOIA folder skipped: {e}")
     if not rows:
         return
     rows.sort(key=lambda r: r.split("  ", 2)[2])

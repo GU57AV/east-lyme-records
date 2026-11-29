@@ -1,0 +1,28 @@
+# Freedom of Information requests and responses
+
+Requests made under Connecticut's Freedom of Information Act (CGS § 1-200 et seq.), with the agency's
+responses, kept here so anyone can read what was asked, what came back, and how long it took. The
+[index](INDEX.md) is rebuilt automatically on every archive run.
+
+## Adding a request
+
+1. Copy the [`_template`](_template) folder and rename it `YYYY-MM-DD_agency_short-subject`, using the date
+   the request was sent, for example `2026-12-01_first-selectman_speed-camera-contract`.
+2. Fill in `request.json` (dates as `YYYY-MM-DD`; leave a date `null` until it happens). `status` is one of
+   `pending`, `partial`, `complete`, `denied`, `withdrawn`, or `appealed`.
+3. Add the files: the request as sent (`request.pdf` or `request.md`), then each response and its
+   attachments, named so they sort in order, for example `2026-12-08_response.pdf`,
+   `2026-12-08_attachment-1_contract.pdf`.
+4. Commit. The next archive run adds the request to the index and adds every file's fingerprint to the
+   next blockchain-timestamped manifest, so it can be shown later that the files haven't changed.
+
+**Before uploading,** black out personal information that isn't yours to publish: home addresses, phone
+numbers, personal email addresses, and anything the agency redacted or that is exempt under § 1-210(b).
+Your own name as the requester is up to you.
+
+## Deadlines to watch
+
+An agency must respond promptly. If it neither provides the records nor denies the request in writing
+within four business days, the request can be treated as denied (CGS § 1-206(a)), and an appeal to the
+[Freedom of Information Commission](https://portal.ct.gov/foi) must be filed within 30 days of the denial
+(§ 1-206(b)). The index counts business days from sending to the first response.
