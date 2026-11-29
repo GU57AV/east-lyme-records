@@ -58,9 +58,9 @@ _Updated 2026-11-29. Members, seats and terms come from the Town's membership si
 | Vivek Purohit | Member | Democrat | Seat 1 | 2025-12-01 to 2029-12-03 |  |
 | Alisa Bradley | Member | Republican | Seat 2 | 2025-12-01 to 2029-12-03 |  |
 | William Derry | Member | Democrat | Seat 3 | 2025-12-01 to 2029-12-03 |  |
-| Leigh McNamara Gianakos | Member | Unaffiliated (On... | Seat 4 | 2025-12-01 to 2029-12-03 |  |
+| Leigh McNamara Gianakos | Member | Unaffiliated (On Elected Board - Republican for Minority Representation Purposes) | Seat 4 | 2025-12-01 to 2029-12-03 |  |
 | Stephen Luber | Member | Democrat | Seat 5 | 2025-12-01 to 2029-12-03 |  |
-| Jaime Barr Shelburn | Member | Unaffiliated (On... | Seat 6 | 2023-12-04 to 2027-12-06 |  |
+| Jaime Barr Shelburn | Member | Unaffiliated (On Elected Board - Republican for Minority Representation Purposes) | Seat 6 | 2023-12-04 to 2027-12-06 |  |
 | Catherine Steel | Member | Democrat | Seat 7 | 2023-12-04 to 2027-12-06 |  |
 | Jill L.S. Carini | Member | Democrat | Seat 8 | 2023-12-04 to 2027-12-06 |  |
 | Eric A. Bauman | Chairman | Republican | Seat 9 | 2023-12-04 to 2027-12-06 |  |
@@ -73,7 +73,7 @@ _Updated 2026-11-29. Members, seats and terms come from the Town's membership si
 
 | Member | Title | Party | Seat | Term | Email (Town page) |
 |---|---|---|---|---|---|
-| Lauren McNamara | Member | Unaffiliated (On... | Seat 1 | 2023-12-04 to 2027-12-06 | [lmccnamara@eltownboardmember.org](mailto:lmccnamara@eltownboardmember.org) |
+| Lauren McNamara | Member | Unaffiliated (On Elected Board - Republican for Minority Representation Purposes) | Seat 1 | 2023-12-04 to 2027-12-06 | [lmccnamara@eltownboardmember.org](mailto:lmccnamara@eltownboardmember.org) |
 | Richard Steel | Member | Democrat | Seat 2 | 2023-12-04 to 2027-12-06 | [rsteel@eltownboardmember.org](mailto:rsteel@eltownboardmember.org) |
 | Steven Scott McCallister | Chairman | Democrat | Seat 3 | 2023-12-04 to 2027-12-06 | [smccallister@eltownboardmember.org](mailto:smccallister@eltownboardmember.org) |
 | Barry Sheckley | Member | Democrat | Seat 4 | 2025-12-01 to 2029-12-03 | [bsheckley@eltownboardmember.org](mailto:bsheckley@eltownboardmember.org) |
@@ -107,11 +107,11 @@ _Updated 2026-11-29. Members, seats and terms come from the Town's membership si
 | Member | Title | Party | Seat | Term | Email (Town page) |
 |---|---|---|---|---|---|
 | Daniel Cunningham | First Selectman | Democrat | Seat 1 | 2025-12-01 to 2029-12-03 | [dcunningham@eltownhall.com](mailto:dcunningham@eltownhall.com) |
-| Ann Cicchiello | Deputy First Sele... | Democrat | Seat 2 | 2025-12-01 to 2029-12-03 | [acicchiello@eltownboardmember.org](mailto:acicchiello@eltownboardmember.org) |
+| Ann Cicchiello | Deputy First Selectman | Democrat | Seat 2 | 2025-12-01 to 2029-12-03 | [acicchiello@eltownboardmember.org](mailto:acicchiello@eltownboardmember.org) |
 | Candice Carlson | Selectman | Republican | Seat 3 | 2025-12-01 to 2029-12-03 | [ccarlson@eltownboardmember.org](mailto:ccarlson@eltownboardmember.org) |
 | Anthony Attanasio | Selectman | Democrat | Seat 4 | 2025-12-01 to 2027-12-06 | [tattanasio@eltownboardmember.org](mailto:tattanasio@eltownboardmember.org) |
 | Jason Deeble | Selectman | Democrat | Seat 5 | 2025-12-01 to 2027-12-06 | [jdeeble@eltownboardmember.org](mailto:jdeeble@eltownboardmember.org) |
-| Rose Ann S. Hardy | Selectman | Unaffiliated (On... | Seat 6 | 2025-12-01 to 2027-12-06 | [rhardy@eltownboardmember.org](mailto:rhardy@eltownboardmember.org) |
+| Rose Ann S. Hardy | Selectman | Unaffiliated (On Elected Board - Republican for Minority Representation Purposes) | Seat 6 | 2025-12-01 to 2027-12-06 | [rhardy@eltownboardmember.org](mailto:rhardy@eltownboardmember.org) |
 
 - Contact: Dan Cunningham, First Selectman, 860-739-6931
 - Email the board's contact: [contact form](https://boards.eltownhall.com/board/contact/4427/1)
@@ -139,7 +139,7 @@ _Updated 2026-11-29. Members, seats and terms come from the Town's membership si
 |---|---|---|---|---|---|
 | Michael Meinz | Member | Unaffiliated | Seat 1 | 2024-01-08 to 2028-01-02 |  |
 | DANIEL CLEARY | Member |  | Seat 2 | 2022-01-03 to 2026-01-04 |  |
-| Catherine Steel | Board of Educatio... | Democrat | Board of Education Rep. | 2025-07-01 to 2027-06-30 |  |
+| Catherine Steel | Board of Education Rep. | Democrat | Board of Education Rep. | 2025-07-01 to 2027-06-30 |  |
 
 - Town page: [https://eltownhall.com/government/boards-commissions/cable-tv-advisory-council/](https://eltownhall.com/government/boards-commissions/cable-tv-advisory-council/)
 - Membership page: [https://boards.eltownhall.com/board/4843](https://boards.eltownhall.com/board/4843)
@@ -173,7 +173,7 @@ _Updated 2026-11-29. Members, seats and terms come from the Town's membership si
 
 - Contact: Kristen Caramanica, 860-739-5859
 - Email the board's contact: [contact form](https://boards.eltownhall.com/board/contact/4444/1)
-- t, Director, Senior Center: [cwilson@eltownhall.com](mailto:cwilson@eltownhall.com) (the page shows kcaramanica@eltownhall.com, but the link opens cwilson@eltownhall.com)
+- Director, Senior Center: [cwilson@eltownhall.com](mailto:cwilson@eltownhall.com) (the page shows kcaramanica@eltownhall.com, but the link opens cwilson@eltownhall.com)
 - Town page: [https://eltownhall.com/government/boards-commissions/commission-on-aging/](https://eltownhall.com/government/boards-commissions/commission-on-aging/)
 - Membership page: [https://boards.eltownhall.com/board/4444](https://boards.eltownhall.com/board/4444)
 
@@ -184,7 +184,7 @@ _Updated 2026-11-29. Members, seats and terms come from the Town's membership si
 | Susan Gonzalez | Member | Democrat | Seat 1 | 2024-01-08 to 2028-01-03 |  |
 | Stephen Dinsmore | Chairman | Republican | Seat 2 | 2024-01-08 to 2028-01-03 |  |
 | Donald F. Landers, Jr. | Member | Democrat | Seat 3 | 2024-01-08 to 2028-01-03 |  |
-| Ron Johnson | Member | Republican (Democ... | Seat 4 | 2024-01-08 to 2028-01-03 |  |
+| Ron Johnson | Member | Republican (Democrat for Minority Representation Purposes) | Seat 4 | 2024-01-08 to 2028-01-03 |  |
 | J. Hull Manwaring | Member | Republican | Seat 5 | 2026-01-05 to 2030-01-07 |  |
 | Craig Mason | Member | Unaffiliated | Seat 6 | 2026-01-05 to 2030-01-07 |  |
 | Paul Grady | Member | Democrat | Seat 7 | 2026-01-05 to 2030-01-07 |  |
@@ -196,7 +196,7 @@ _Updated 2026-11-29. Members, seats and terms come from the Town's membership si
 
 | Member | Title | Party | Seat | Term | Email (Town page) |
 |---|---|---|---|---|---|
-| Yael (Ellie) Greenberg | East Lyme Represe... | Unaffiliated | Member | 2023-12-04 to 2026-12-07 |  |
+| Yael (Ellie) Greenberg | East Lyme Representative | Unaffiliated | Member | 2023-12-04 to 2026-12-07 |  |
 
 - Membership page: [https://boards.eltownhall.com/board/5512](https://boards.eltownhall.com/board/5512)
 
@@ -348,15 +348,15 @@ _1 vacant seat._
 
 | Member | Title | Party | Seat | Term | Email (Town page) |
 |---|---|---|---|---|---|
-| Dean Fiscus This seat is inherited from Town Building Committee. | Member | Republican | Seat 1 | 2022-01-03 to 2026-01-05 |  |
-| Alisa Bradley This seat is inherited from Board of Education. | Member | Republican | Seat 2 | 2025-12-01 to 2029-12-03 |  |
+| Dean Fiscus | Member | Republican | Seat 1 | 2022-01-03 to 2026-01-05 |  |
+| Alisa Bradley | Member | Republican | Seat 2 | 2025-12-01 to 2029-12-03 |  |
 | (Vacant) This seat is inherited from Town Building Committee. |  |  | Seat 2 | 2026-01-05 to 2030-01-07 |  |
-| William Derry This seat is inherited from Board of Education. | Member | Democrat | Seat 3 | 2025-12-01 to 2029-12-03 |  |
+| William Derry | Member | Democrat | Seat 3 | 2025-12-01 to 2029-12-03 |  |
 | (Vacant) This seat is inherited from Town Building Committee. |  |  | Seat 3 | 2026-01-05 to 2030-01-07 |  |
-| Jerry Fortier This seat is inherited from Town Building Committee. | Member | Democrat | Seat 4 | 2026-01-05 to 2030-01-07 |  |
-| Thomas Como This seat is inherited from Town Building Committee. | Chairman | Republican | Seat 5 | 2024-01-08 to 2028-01-03 |  |
+| Jerry Fortier | Member | Democrat | Seat 4 | 2026-01-05 to 2030-01-07 |  |
+| Thomas Como | Chairman | Republican | Seat 5 | 2024-01-08 to 2028-01-03 |  |
 | (Vacant) This seat is inherited from Town Building Committee. |  |  | Seat 6 | 2024-01-08 to 2028-01-03 |  |
-| Eugene E. Carini This seat is inherited from Town Building Committee. | Member | Democrat | Seat 7 | 2024-01-08 to 2028-01-03 |  |
+| Eugene E. Carini | Member | Democrat | Seat 7 | 2024-01-08 to 2028-01-03 |  |
 
 - Membership page: [https://boards.eltownhall.com/board/6576](https://boards.eltownhall.com/board/6576)
 
@@ -365,7 +365,7 @@ _1 vacant seat._
 | Member | Title | Party | Seat | Term | Email (Town page) |
 |---|---|---|---|---|---|
 | Anne Santoro | Member | Republican | Member | 2023-08-02 | [asantoro@eltownboardmember.org](mailto:asantoro@eltownboardmember.org) |
-| Anne Thurlow | Member | Unaffiliated (On... | Member | 2023-08-02 |  |
+| Anne Thurlow | Member | Unaffiliated (On Elected Board - Republican for Minority Representation Purposes) | Member | 2023-08-02 |  |
 | Paul Formica | Member | Republican | Member | 2023-08-02 |  |
 | Gary Farrugia | Member | Unaffiliated | Member | 2023-08-02 |  |
 | John Cellino | Member | Unaffiliated | Member | 2023-08-02 |  |
@@ -451,7 +451,7 @@ _4 vacant seats._
 
 | Member | Title | Party | Seat | Term | Email (Town page) |
 |---|---|---|---|---|---|
-| Jaime Barr Shelburn | Member | Unaffiliated (On... | Seat 1 | 2024-01-08 to 2030-01-07 |  |
+| Jaime Barr Shelburn | Member | Unaffiliated (On Elected Board - Republican for Minority Representation Purposes) | Seat 1 | 2024-01-08 to 2030-01-07 |  |
 | Viola Brush | Member |  | Seat 2 | 2024-01-08 to 2028-01-03 |  |
 | Jennifer Brush | Member | Democrat | Seat 3 | 2024-01-08 to 2028-01-03 |  |
 | Nadia Banever | Member | Independent | Seat 4 | 2024-01-08 to 2030-01-07 |  |
@@ -489,8 +489,8 @@ _2 vacant seats._
 |---|---|---|---|---|---|
 | Denise Markovitz | Member | Democrat | Seat 1 | 2023-12-04 to 2027-12-06 |  |
 | Debbie Jett-Harris | Member | Democrat | Seat 2 | 2023-12-04 to 2027-12-06 |  |
-| Nancy Kalal | Member | Unaffiliated (On... | Seat 3 | 2023-12-04 to 2027-12-06 |  |
-| Anne Thurlow | Chairman | Unaffiliated (On... | Seat 4 | 2025-12-01 to 2029-12-03 |  |
+| Nancy Kalal | Member | Unaffiliated (On Elected Board - Democrat for Minority Representation Purposes) | Seat 3 | 2023-12-04 to 2027-12-06 |  |
+| Anne Thurlow | Chairman | Unaffiliated (On Elected Board - Republican for Minority Representation Purposes) | Seat 4 | 2025-12-01 to 2029-12-03 |  |
 | Norman B. Peck, III | Member | Republican | Seat 5 | 2025-12-01 to 2029-12-03 |  |
 | Cathy Yuhas | Member | Democrat | Seat 6 | 2025-12-01 to 2029-12-03 |  |
 | Kerry Edwards | Alternate Member | Democrat | Alternate Member | 2025-12-01 to 2029-12-03 |  |

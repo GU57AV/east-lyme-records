@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-11-29T16:07:54+00:00",
+ "updated_utc": "2026-11-29T17:27:06+00:00",
  "source": "https://boards.eltownhall.com",
  "boards": {
   "5509": {
@@ -7,15 +7,10 @@
    "url": "https://boards.eltownhall.com/board/5509",
    "seats": [
     {
-     "member": "(Vacant)",
-     "member_id": null,
+     "member": null,
      "title": "",
-     "party": "",
-     "seat": "Department Head",
-     "status": "Vacant",
-     "start": null,
-     "term_start": "2026-11-29",
-     "term_end": null
+     "seat": "Department Head (N/A)",
+     "status": "Vacant"
     }
    ],
    "contact": {
@@ -61,15 +56,10 @@
    "url": "https://boards.eltownhall.com/board/4839",
    "seats": [
     {
-     "member": "(Vacant)",
-     "member_id": null,
+     "member": null,
      "title": "",
-     "party": "",
      "seat": "Seat 1",
-     "status": "Vacant",
-     "start": null,
-     "term_start": "2026-11-29",
-     "term_end": null
+     "status": "Vacant"
     }
    ],
    "contact": {
@@ -161,7 +151,7 @@
      "term_end": "2029-12-03"
     },
     {
-     "member": "Alisa Bradley This seat is inherited by: School Building Committee",
+     "member": "Alisa Bradley",
      "member_id": "42321",
      "title": "Member",
      "party": "Republican",
@@ -172,7 +162,7 @@
      "term_end": "2029-12-03"
     },
     {
-     "member": "William Derry This seat is inherited by: School Building Committee",
+     "member": "William Derry",
      "member_id": "42418",
      "title": "Member",
      "party": "Democrat",
@@ -186,7 +176,7 @@
      "member": "Leigh McNamara Gianakos",
      "member_id": "42348",
      "title": "Member",
-     "party": "Unaffiliated (On...",
+     "party": "Unaffiliated (On Elected Board - Republican for Minority Representation Purposes)",
      "seat": "Seat 4",
      "status": "Active",
      "start": "2025-12-01",
@@ -208,7 +198,7 @@
      "member": "Jaime Barr Shelburn",
      "member_id": "42479",
      "title": "Member",
-     "party": "Unaffiliated (On...",
+     "party": "Unaffiliated (On Elected Board - Republican for Minority Representation Purposes)",
      "seat": "Seat 6",
      "status": "Active",
      "start": "2023-12-04",
@@ -272,7 +262,7 @@
      "member": "Lauren McNamara",
      "member_id": "42519",
      "title": "Member",
-     "party": "Unaffiliated (On...",
+     "party": "Unaffiliated (On Elected Board - Republican for Minority Representation Purposes)",
      "seat": "Seat 1",
      "status": "Active",
      "start": "2023-12-04",
@@ -449,7 +439,7 @@
     {
      "member": "Ann Cicchiello",
      "member_id": "42329",
-     "title": "Deputy First Sele...",
+     "title": "Deputy First Selectman",
      "party": "Democrat",
      "seat": "Seat 2",
      "status": "Active",
@@ -494,7 +484,7 @@
      "member": "Rose Ann S. Hardy",
      "member_id": "42354",
      "title": "Selectman",
-     "party": "Unaffiliated (On...",
+     "party": "Unaffiliated (On Elected Board - Republican for Minority Representation Purposes)",
      "seat": "Seat 6",
      "status": "Active",
      "start": "2025-12-01",
@@ -611,15 +601,10 @@
      "term_end": "2024-01-08"
     },
     {
-     "member": "(Vacant)",
-     "member_id": null,
+     "member": null,
      "title": "",
-     "party": "",
-     "seat": "Seat 2",
-     "status": "Vacant",
-     "start": null,
-     "term_start": "2024-01-08",
-     "term_end": "2028-01-03"
+     "seat": "Seat 2 (N/A)",
+     "status": "Vacant"
     },
     {
      "member": "John Cutillo, III",
@@ -644,15 +629,10 @@
      "term_end": "2022-01-03"
     },
     {
-     "member": "(Vacant)",
-     "member_id": null,
+     "member": null,
      "title": "",
-     "party": "",
-     "seat": "Seat 5",
-     "status": "Vacant",
-     "start": null,
-     "term_start": "2026-01-05",
-     "term_end": "2030-01-07"
+     "seat": "Seat 5 (N/A)",
+     "status": "Vacant"
     }
    ],
    "contact": {
@@ -691,7 +671,7 @@
     {
      "member": "Catherine Steel",
      "member_id": "42389",
-     "title": "Board of Educatio...",
+     "title": "Board of Education Rep.",
      "party": "Democrat",
      "seat": "Board of Education Rep.",
      "status": "Active",
@@ -722,15 +702,10 @@
      "term_end": null
     },
     {
-     "member": "(Vacant)",
-     "member_id": null,
+     "member": null,
      "title": "",
-     "party": "",
-     "seat": "Acting Acting Building Official 1/10/2024-2/2024",
-     "status": "Vacant",
-     "start": null,
-     "term_start": "2026-11-29",
-     "term_end": null
+     "seat": "Acting Building Official 1/10/2024-2/2024",
+     "status": "Vacant"
     }
    ],
    "contact": {
@@ -1043,7 +1018,7 @@
      "member": "Ron Johnson",
      "member_id": "42445",
      "title": "Member",
-     "party": "Republican (Democ...",
+     "party": "Republican (Democrat for Minority Representation Purposes)",
      "seat": "Seat 4",
      "status": "Active",
      "start": "2024-06-11",
@@ -1117,7 +1092,7 @@
     {
      "member": "Yael (Ellie) Greenberg",
      "member_id": "61089",
-     "title": "East Lyme Represe...",
+     "title": "East Lyme Representative",
      "party": "Unaffiliated",
      "seat": "Member",
      "status": "Active",
@@ -1212,15 +1187,10 @@
      "term_end": "2030-01-07"
     },
     {
-     "member": "(Vacant)",
-     "member_id": null,
+     "member": null,
      "title": "",
-     "party": "",
-     "seat": "Member",
-     "status": "Vacant",
-     "start": null,
-     "term_start": "2024-01-08",
-     "term_end": "2028-01-03"
+     "seat": "Member (N/A)",
+     "status": "Vacant"
     },
     {
      "member": "Daniel Horgan",
@@ -1256,15 +1226,10 @@
      "term_end": "2028-01-03"
     },
     {
-     "member": "(Vacant)",
-     "member_id": null,
+     "member": null,
      "title": "",
-     "party": "",
-     "seat": "Landlord - Alternate",
-     "status": "Vacant",
-     "start": null,
-     "term_start": "2024-01-08",
-     "term_end": "2028-01-03"
+     "seat": "Landlord - Alternate (N/A)",
+     "status": "Vacant"
     },
     {
      "member": "Michael A. Bekech",
@@ -1433,15 +1398,10 @@
    "url": "https://boards.eltownhall.com/board/4451",
    "seats": [
     {
-     "member": "(Vacant)",
-     "member_id": null,
+     "member": null,
      "title": "",
-     "party": "",
-     "seat": "Seat 1",
-     "status": "Vacant",
-     "start": null,
-     "term_start": "2026-01-05",
-     "term_end": "2030-01-07"
+     "seat": "Seat 1 (N/A)",
+     "status": "Vacant"
     },
     {
      "member": "Sandra Bullock",
@@ -1499,26 +1459,16 @@
      "term_end": "2028-01-03"
     },
     {
-     "member": "(Vacant)",
-     "member_id": null,
+     "member": null,
      "title": "",
-     "party": "",
-     "seat": "Alternate Member",
-     "status": "Vacant",
-     "start": null,
-     "term_start": "2024-01-08",
-     "term_end": "2028-01-03"
+     "seat": "Alternate Member (N/A)",
+     "status": "Vacant"
     },
     {
-     "member": "(Vacant)",
-     "member_id": null,
+     "member": null,
      "title": "",
-     "party": "",
-     "seat": "Alternate Member",
-     "status": "Vacant",
-     "start": null,
-     "term_start": "2026-01-05",
-     "term_end": "2030-01-07"
+     "seat": "Alternate Member (N/A)",
+     "status": "Vacant"
     }
    ],
    "contact": {
@@ -1552,15 +1502,10 @@
    "url": "https://boards.eltownhall.com/board/4453",
    "seats": [
     {
-     "member": "(Vacant)",
-     "member_id": null,
+     "member": null,
      "title": "",
-     "party": "",
-     "seat": "Seat 1",
-     "status": "Vacant",
-     "start": null,
-     "term_start": "2024-01-08",
-     "term_end": "2028-01-03"
+     "seat": "Seat 1 (N/A)",
+     "status": "Vacant"
     },
     {
      "member": "Doreen Rhein",
@@ -1752,70 +1697,40 @@
    "url": "https://boards.eltownhall.com/board/5572",
    "seats": [
     {
-     "member": "(Vacant)",
-     "member_id": null,
+     "member": null,
      "title": "",
-     "party": "",
-     "seat": "Member",
-     "status": "Vacant",
-     "start": null,
-     "term_start": "2024-01-08",
-     "term_end": "2028-01-03"
+     "seat": "Member (N/A)",
+     "status": "Vacant"
     },
     {
-     "member": "(Vacant)",
-     "member_id": null,
+     "member": null,
      "title": "",
-     "party": "",
-     "seat": "Member",
-     "status": "Vacant",
-     "start": null,
-     "term_start": "2026-01-05",
-     "term_end": "2030-01-07"
+     "seat": "Member (N/A)",
+     "status": "Vacant"
     },
     {
-     "member": "(Vacant)",
-     "member_id": null,
+     "member": null,
      "title": "",
-     "party": "",
-     "seat": "Member",
-     "status": "Vacant",
-     "start": null,
-     "term_start": "2026-01-05",
-     "term_end": "2030-01-07"
+     "seat": "Member (N/A)",
+     "status": "Vacant"
     },
     {
-     "member": "(Vacant)",
-     "member_id": null,
+     "member": null,
      "title": "",
-     "party": "",
      "seat": "Waterford Member",
-     "status": "Vacant",
-     "start": null,
-     "term_start": "2026-02-07",
-     "term_end": "2027-02-07"
+     "status": "Vacant"
     },
     {
-     "member": "(Vacant)",
-     "member_id": null,
+     "member": null,
      "title": "",
-     "party": "",
      "seat": "Waterford Member",
-     "status": "Vacant",
-     "start": null,
-     "term_start": "2026-02-07",
-     "term_end": "2027-02-07"
+     "status": "Vacant"
     },
     {
-     "member": "(Vacant)",
-     "member_id": null,
+     "member": null,
      "title": "",
-     "party": "",
      "seat": "Waterford Member",
-     "status": "Vacant",
-     "start": null,
-     "term_start": "2026-02-07",
-     "term_end": "2027-02-07"
+     "status": "Vacant"
     }
    ],
    "contact": {
@@ -1904,15 +1819,10 @@
    "url": "https://boards.eltownhall.com/board/5570",
    "seats": [
     {
-     "member": "(Vacant)",
-     "member_id": null,
+     "member": null,
      "title": "",
-     "party": "",
-     "seat": "N/A",
-     "status": "Vacant",
-     "start": null,
-     "term_start": "2024-01-08",
-     "term_end": "2028-01-02"
+     "seat": "N/A (N/A)",
+     "status": "Vacant"
     }
    ],
    "contact": {
@@ -2059,15 +1969,10 @@
      "term_end": "2030-01-07"
     },
     {
-     "member": "(Vacant)",
-     "member_id": null,
+     "member": null,
      "title": "",
-     "party": "",
-     "seat": "Seat 3",
-     "status": "Vacant",
-     "start": null,
-     "term_start": "2024-01-08",
-     "term_end": "2028-01-03"
+     "seat": "Seat 3 (N/A)",
+     "status": "Vacant"
     },
     {
      "member": "Denise Hall",
@@ -2268,15 +2173,10 @@
      "term_end": null
     },
     {
-     "member": "(Vacant)",
-     "member_id": null,
+     "member": null,
      "title": "",
-     "party": "",
-     "seat": "Deputy",
-     "status": "Vacant",
-     "start": null,
-     "term_start": "2026-11-29",
-     "term_end": null
+     "seat": "Deputy (N/A)",
+     "status": "Vacant"
     }
    ],
    "contact": {
@@ -2290,15 +2190,10 @@
    "url": "https://boards.eltownhall.com/board/5571",
    "seats": [
     {
-     "member": "(Vacant)",
-     "member_id": null,
+     "member": null,
      "title": "",
-     "party": "",
-     "seat": "N/A",
-     "status": "Vacant",
-     "start": null,
-     "term_start": "2024-01-08",
-     "term_end": "2028-01-02"
+     "seat": "N/A (N/A)",
+     "status": "Vacant"
     }
    ],
    "contact": {
@@ -2312,15 +2207,10 @@
    "url": "https://boards.eltownhall.com/board/5569",
    "seats": [
     {
-     "member": "(Vacant)",
-     "member_id": null,
+     "member": null,
      "title": "",
-     "party": "",
-     "seat": "N/A",
-     "status": "Vacant",
-     "start": null,
-     "term_start": "2024-01-08",
-     "term_end": "2028-01-02"
+     "seat": "N/A (N/A)",
+     "status": "Vacant"
     }
    ],
    "contact": {
@@ -2388,7 +2278,7 @@
    "url": "https://boards.eltownhall.com/board/6576",
    "seats": [
     {
-     "member": "Dean Fiscus This seat is inherited from Town Building Committee.",
+     "member": "Dean Fiscus",
      "member_id": "42424",
      "title": "Member",
      "party": "Republican",
@@ -2399,7 +2289,7 @@
      "term_end": "2026-01-05"
     },
     {
-     "member": "Alisa Bradley This seat is inherited from Board of Education.",
+     "member": "Alisa Bradley",
      "member_id": "42321",
      "title": "Member",
      "party": "Republican",
@@ -2421,7 +2311,7 @@
      "term_end": "2030-01-07"
     },
     {
-     "member": "William Derry This seat is inherited from Board of Education.",
+     "member": "William Derry",
      "member_id": "42418",
      "title": "Member",
      "party": "Democrat",
@@ -2443,7 +2333,7 @@
      "term_end": "2030-01-07"
     },
     {
-     "member": "Jerry Fortier This seat is inherited from Town Building Committee.",
+     "member": "Jerry Fortier",
      "member_id": "42427",
      "title": "Member",
      "party": "Democrat",
@@ -2454,7 +2344,7 @@
      "term_end": "2030-01-07"
     },
     {
-     "member": "Thomas Como This seat is inherited from Town Building Committee.",
+     "member": "Thomas Como",
      "member_id": "42331",
      "title": "Chairman",
      "party": "Republican",
@@ -2476,7 +2366,7 @@
      "term_end": "2028-01-03"
     },
     {
-     "member": "Eugene E. Carini This seat is inherited from Town Building Committee.",
+     "member": "Eugene E. Carini",
      "member_id": "42408",
      "title": "Member",
      "party": "Democrat",
@@ -2511,7 +2401,7 @@
     {
      "member": "Justin Porter",
      "member_id": "42375",
-     "title": "Alternative Repre...",
+     "title": "Alternative Representative",
      "party": "",
      "seat": "Alternate Member",
      "status": "Active",
@@ -2531,15 +2421,10 @@
    "url": "https://boards.eltownhall.com/board/5574",
    "seats": [
     {
-     "member": "(Vacant)",
-     "member_id": null,
+     "member": null,
      "title": "",
-     "party": "",
-     "seat": "Representative",
-     "status": "Vacant",
-     "start": null,
-     "term_start": "2024-01-08",
-     "term_end": "2028-01-02"
+     "seat": "Representative (N/A)",
+     "status": "Vacant"
     }
    ],
    "contact": {
@@ -2611,7 +2496,7 @@
      "member": "Anne Thurlow",
      "member_id": "42488",
      "title": "Member",
-     "party": "Unaffiliated (On...",
+     "party": "Unaffiliated (On Elected Board - Republican for Minority Representation Purposes)",
      "seat": "Member",
      "status": "Active",
      "start": "2023-08-02",
@@ -2786,7 +2671,7 @@
      "member_id": "42341",
      "title": "Department Head",
      "party": "Democrat",
-     "seat": "Department Head This position became hired as of 12/1/2025",
+     "seat": "This position became hired as of 12/1/2025",
      "status": "Active",
      "start": "2025-12-01",
      "term_start": "2025-12-01",
@@ -2804,7 +2689,7 @@
    "url": "https://boards.eltownhall.com/board/4571",
    "seats": [
     {
-     "member": "Dean Fiscus This seat is inherited by: School Building Committee",
+     "member": "Dean Fiscus",
      "member_id": "42424",
      "title": "Member",
      "party": "Republican",
@@ -2815,29 +2700,19 @@
      "term_end": "2026-01-05"
     },
     {
-     "member": "(Vacant) This seat is inherited by: School Building Committee",
-     "member_id": null,
+     "member": null,
      "title": "",
-     "party": "",
-     "seat": "Seat 2",
-     "status": "Vacant",
-     "start": null,
-     "term_start": "2026-01-05",
-     "term_end": "2030-01-07"
+     "seat": "Seat 2 (N/A)",
+     "status": "Vacant"
     },
     {
-     "member": "(Vacant) This seat is inherited by: School Building Committee",
-     "member_id": null,
+     "member": null,
      "title": "",
-     "party": "",
-     "seat": "Seat 3",
-     "status": "Vacant",
-     "start": null,
-     "term_start": "2026-01-05",
-     "term_end": "2030-01-07"
+     "seat": "Seat 3 (N/A)",
+     "status": "Vacant"
     },
     {
-     "member": "Jerry Fortier This seat is inherited by: School Building Committee",
+     "member": "Jerry Fortier",
      "member_id": "42427",
      "title": "Member",
      "party": "Democrat",
@@ -2848,7 +2723,7 @@
      "term_end": "2030-01-07"
     },
     {
-     "member": "Thomas Como This seat is inherited by: School Building Committee",
+     "member": "Thomas Como",
      "member_id": "42331",
      "title": "Member",
      "party": "Republican",
@@ -2859,18 +2734,13 @@
      "term_end": "2028-01-03"
     },
     {
-     "member": "(Vacant) This seat is inherited by: School Building Committee",
-     "member_id": null,
+     "member": null,
      "title": "",
-     "party": "",
-     "seat": "Seat 6",
-     "status": "Vacant",
-     "start": null,
-     "term_start": "2024-01-08",
-     "term_end": "2028-01-03"
+     "seat": "Seat 6 (N/A)",
+     "status": "Vacant"
     },
     {
-     "member": "Eugene E. Carini This seat is inherited by: School Building Committee",
+     "member": "Eugene E. Carini",
      "member_id": "42408",
      "title": "Member",
      "party": "Democrat",
@@ -2894,7 +2764,7 @@
      "member_id": "42347",
      "title": "Department Head",
      "party": "Republican",
-     "seat": "Department Head Position Became Hired 12/1/2025 - Had Been An Elected Position",
+     "seat": "Position Became Hired 12/1/2025 - Had Been An Elected Position",
      "status": "Active",
      "start": "2025-12-01",
      "term_start": "2025-12-01",
@@ -3120,15 +2990,10 @@
    "url": "https://boards.eltownhall.com/board/5580",
    "seats": [
     {
-     "member": "(Vacant)",
-     "member_id": null,
+     "member": null,
      "title": "",
-     "party": "",
-     "seat": "Representative",
-     "status": "Vacant",
-     "start": null,
-     "term_start": "2026-01-05",
-     "term_end": "2030-01-07"
+     "seat": "Representative (N/A)",
+     "status": "Vacant"
     }
    ],
    "contact": {
@@ -3315,26 +3180,16 @@
      "term_end": "2026-01-05"
     },
     {
-     "member": "(Vacant)",
-     "member_id": null,
+     "member": null,
      "title": "",
-     "party": "",
-     "seat": "Seat 4",
-     "status": "Vacant",
-     "start": null,
-     "term_start": "2024-01-08",
-     "term_end": "2028-01-03"
+     "seat": "Seat 4 (N/A)",
+     "status": "Vacant"
     },
     {
-     "member": "(Vacant)",
-     "member_id": null,
+     "member": null,
      "title": "",
-     "party": "",
-     "seat": "Seat 5",
-     "status": "Vacant",
-     "start": null,
-     "term_start": "2024-01-08",
-     "term_end": "2028-01-03"
+     "seat": "Seat 5 (N/A)",
+     "status": "Vacant"
     },
     {
      "member": "Kevin W. Seery",
@@ -3404,48 +3259,28 @@
      "term_end": "2030-01-07"
     },
     {
-     "member": "(Vacant)",
-     "member_id": null,
+     "member": null,
      "title": "",
-     "party": "",
-     "seat": "Waterford Member",
-     "status": "Vacant",
-     "start": null,
-     "term_start": "2026-11-29",
-     "term_end": null
+     "seat": "Waterford Member (N/A)",
+     "status": "Vacant"
     },
     {
-     "member": "(Vacant)",
-     "member_id": null,
+     "member": null,
      "title": "",
-     "party": "",
-     "seat": "Waterford Member",
-     "status": "Vacant",
-     "start": null,
-     "term_start": "2026-11-29",
-     "term_end": null
+     "seat": "Waterford Member (N/A)",
+     "status": "Vacant"
     },
     {
-     "member": "(Vacant)",
-     "member_id": null,
+     "member": null,
      "title": "",
-     "party": "",
-     "seat": "Waterford Member",
-     "status": "Vacant",
-     "start": null,
-     "term_start": "2026-11-29",
-     "term_end": null
+     "seat": "Waterford Member (N/A)",
+     "status": "Vacant"
     },
     {
-     "member": "(Vacant)",
-     "member_id": null,
+     "member": null,
      "title": "",
-     "party": "",
-     "seat": "Waterford Member",
-     "status": "Vacant",
-     "start": null,
-     "term_start": "2026-11-29",
-     "term_end": null
+     "seat": "Waterford Member (N/A)",
+     "status": "Vacant"
     }
    ],
    "contact": {
@@ -3482,7 +3317,7 @@
      "member": "Jaime Barr Shelburn",
      "member_id": "42479",
      "title": "Member",
-     "party": "Unaffiliated (On...",
+     "party": "Unaffiliated (On Elected Board - Republican for Minority Representation Purposes)",
      "seat": "Seat 1",
      "status": "Active",
      "start": "2024-01-08",
@@ -3621,26 +3456,16 @@
      "term_end": "2030-01-07"
     },
     {
-     "member": "(Vacant)",
-     "member_id": null,
+     "member": null,
      "title": "",
-     "party": "",
-     "seat": "Alternate Member",
-     "status": "Vacant",
-     "start": null,
-     "term_start": "2024-01-08",
-     "term_end": "2028-01-03"
+     "seat": "Alternate Member (N/A)",
+     "status": "Vacant"
     },
     {
-     "member": "(Vacant)",
-     "member_id": null,
+     "member": null,
      "title": "",
-     "party": "",
-     "seat": "Alternate Member",
-     "status": "Vacant",
-     "start": null,
-     "term_start": "2026-01-05",
-     "term_end": "2030-01-07"
+     "seat": "Alternate Member (N/A)",
+     "status": "Vacant"
     },
     {
      "member": "John Mitchell Smith",
@@ -3691,7 +3516,7 @@
      "member": "Nancy Kalal",
      "member_id": "42360",
      "title": "Member",
-     "party": "Unaffiliated (On...",
+     "party": "Unaffiliated (On Elected Board - Democrat for Minority Representation Purposes)",
      "seat": "Seat 3",
      "status": "Active",
      "start": "2023-12-04",
@@ -3702,7 +3527,7 @@
      "member": "Anne Thurlow",
      "member_id": "42488",
      "title": "Chairman",
-     "party": "Unaffiliated (On...",
+     "party": "Unaffiliated (On Elected Board - Republican for Minority Representation Purposes)",
      "seat": "Seat 4",
      "status": "Active",
      "start": "2025-12-01",
@@ -8990,8 +8815,8 @@
    "onboard_id": "4528",
    "staff": [
     {
-     "name": "Gary A. Goeschel",
-     "role": "II, Director of Planning/Inland Wetlands Agent",
+     "name": "Gary A. Goeschel, II",
+     "role": "Director of Planning/Inland Wetlands Agent",
      "email": "ggoeschel@eltownhall.com"
     },
     {
@@ -9084,8 +8909,8 @@
    "onboard_id": "4453",
    "staff": [
     {
-     "name": "Gary A. Goeschel",
-     "role": "II, Director of Planning/Inland Wetlands Agent",
+     "name": "Gary A. Goeschel, II",
+     "role": "Director of Planning/Inland Wetlands Agent",
      "email": "ggoeschel@eltownhall.com"
     },
     {
@@ -9160,7 +8985,7 @@
    "onboard_id": "4444",
    "staff": [
     {
-     "name": "t",
+     "name": null,
      "role": "Director, Senior Center",
      "email": "cwilson@eltownhall.com",
      "link_differs": "kcaramanica@eltownhall.com"
