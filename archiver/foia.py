@@ -53,7 +53,7 @@ def write_index() -> None:
              "| Sent | Agency | Subject | Status | Business days to first response | Files |",
              "|---|---|---|---|---|---|"]
     rows = requests()
-    for folder, r in sorted(rows, key=lambda x: x[1].get("sent") or "", reverse=True):
+    for folder, r in sorted(rows, key=lambda x: x[1].get("sent") or x[1].get("first_response") or x[0].name, reverse=True):
         first = r.get("first_response") or r.get("acknowledged")
         days = business_days(r.get("sent"), first)
         if days is None and r.get("sent") and r.get("status") == "pending":
@@ -62,7 +62,7 @@ def write_index() -> None:
         else:
             days_txt = "" if days is None else str(days)
         n = sum(1 for p in folder.iterdir() if p.is_file() and p.name != "request.json")
-        lines.append(f"| {r.get('sent') or ''} | {r.get('agency', '')} | {r.get('subject', '')} | "
+        lines.append(f"| {r.get('sent') or 'not recorded'} | {r.get('agency', '')} | {r.get('subject', '')} | "
                      f"{r.get('status', '')}{' (FOIC ' + r['foic_case'] + ')' if r.get('foic_case') else ''} | "
                      f"{days_txt} | [{n} file{'s' if n != 1 else ''}]({folder.name}) |")
     if not rows:
