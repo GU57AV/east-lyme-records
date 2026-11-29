@@ -110,6 +110,9 @@ def core_name(name: str) -> str:
     return n
 
 
+# "Cranberry Meadow Brook", "25 Chesterfield Road": a place, not the business of the same name
+PLACE = re.compile(r"\s*(?:brook|river|pond|road|rd|street|st|lane|ln|avenue|ave|drive|dr|way|preserve|trail|park"
+                   r"|beach|cove|hill|farm\s+road)\b", re.I)
 BOARD_WORDS = None
 
 
@@ -213,7 +216,7 @@ def run():
                 for date, md, text in docs.get(board, []):
                     if not (lo <= date <= hi):
                         continue
-                    m = pat.search(text)
+                    m = next((x for x in pat.finditer(text) if not PLACE.match(text, x.end())), None)
                     if not m:
                         continue
                     ex = " ".join(text[max(0, m.start() - 160):m.end() + 160].split())

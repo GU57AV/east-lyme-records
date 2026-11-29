@@ -245,6 +245,11 @@ Two automatic reports are built from what the archive records:
   followed. Names are as the minutes (and OCR) spell them. The data is also in
   [recusals.json](https://github.com/GU57AV/east-lyme-records/blob/main/reports/recusals.json).
 
+- **[Potential conflicts of interest: starting points](https://github.com/GU57AV/east-lyme-records/blob/main/reports/conflicts.md).**
+  Unconfirmed leads, rebuilt weekly: businesses tied to a board member in the state business registry whose
+  names appear in that board's documents, meetings where a party shares a current member's last name (the
+  other party isn't named), and family ties stated in the minutes. **Nothing in it has been reviewed or
+  verified;** it is a starting point for investigation, not a finding.
 - **[FOIA requests](foia/INDEX.md).** Freedom of Information requests to the Town and the agencies' responses,
   posted for anyone to read, with how many business days each agency took to respond. Every uploaded file is
   fingerprinted and included in the blockchain-timestamped manifests. See the [FOIA folder's README](foia/README.md)
