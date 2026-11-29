@@ -24,6 +24,7 @@ from pathlib import Path
 import requests
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
+import family  # noqa: E402
 import roster  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -146,6 +147,8 @@ def run():
     cache, matches, affiliated, checked = {}, [], 0, 0
     for person, boards in sorted(people.items()):
         checked += 1
+        if checked % 25 == 0:
+            print(f"  {checked}/{len(people)} names checked, {len(matches)} matches so far", flush=True)
         local = {}
         for h in lookup(person):
             row, bid = h["row"], h["business"]
@@ -183,16 +186,20 @@ def run():
                         "document": str(md.relative_to(ROOT)), "excerpt": ex,
                         "recusal_recorded": recused(recusals, board, date, person),
                     })
-    write(matches, checked, affiliated)
+    shared, stated = family.leads(people, docs)
+    for x in shared + stated:
+        x["board_name"] = names.get(x["board"], x["board"])
+    write(matches, checked, affiliated, shared, stated)
     print(f"{checked} names checked, {affiliated} with East Lyme registry ties, {len(matches)} document matches")
 
 
-def write(matches: list[dict], checked: int, affiliated: int):
+def write(matches: list[dict], checked: int, affiliated: int, shared=(), stated=()):
     now = dt.datetime.now(dt.timezone.utc)
     matches.sort(key=lambda m: (m["date"], m["board"], m["member"]), reverse=True)
     (ROOT / "reports").mkdir(exist_ok=True)
     (ROOT / "reports" / "conflicts.json").write_text(json.dumps(
-        {"updated_utc": now.isoformat(timespec="seconds"), "unverified": True, "matches": matches}, indent=1) + "\n")
+        {"updated_utc": now.isoformat(timespec="seconds"), "unverified": True, "matches": matches,
+         "shared_surnames": list(shared), "stated_family_ties": list(stated)}, indent=1) + "\n")
     lines = [
         "# Potential conflicts of interest: starting points",
         "",
@@ -229,6 +236,27 @@ def write(matches: list[dict], checked: int, affiliated: int):
         lines += ["", "## Excerpts", ""]
         for m in matches:
             lines.append(f"- **{m['date']}, {m['board_name']}, {m['business']}:** …{m['excerpt']}…")
+    lines += ["", "## Same last name as a current member", "",
+              "Applicants, owners and petitioners named in a board's agendas and minutes since 2024 whose last name",
+              "matches a member who attended that board in its latest 12 months of minutes. Very common surnames are",
+              "skipped. **Most of these are likely coincidences.** A shared name says nothing about a relationship;",
+              "it is only a prompt to check.", ""]
+    if shared:
+        lines += ["| Date | Board | Party named | Member with that last name | Document |", "|---|---|---|---|---|"]
+        for x in sorted(shared, key=lambda x: x["date"], reverse=True):
+            note = " (same full name)" if x["same_full_name"] else ""
+            lines.append(f"| {x['date']} | {x['board_name']} | {x['party']}{note} | {', '.join(x['members'])} | "
+                         f"[text]({REPO_BLOB}{x['document']}) |")
+    else:
+        lines.append("None found.")
+    lines += ["", "## Family ties stated in the minutes", "",
+              "Sentences in minutes since 2022 where a recusal, abstention or disclosure mentions a spouse, child,",
+              "sibling, parent, in-law or other relative. These are the minutes' own words.", ""]
+    if stated:
+        for x in sorted(stated, key=lambda x: x["date"], reverse=True):
+            lines.append(f"- **{x['date']}, {x['board_name']}:** \"{x['statement']}\" ([minutes]({REPO_BLOB}{x['document']}))")
+    else:
+        lines.append("None found.")
     lines += ["", "To report an error, open an issue on this repository."]
     (ROOT / "reports" / "conflicts.md").write_text("\n".join(lines) + "\n")
 
