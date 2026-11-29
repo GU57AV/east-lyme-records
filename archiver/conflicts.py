@@ -1,0 +1,237 @@
+"""Potential conflicts of interest: starting points (unverified).
+
+For each person named in the attendance lines of a board's minutes (see roster.py), this looks the
+name up in the Connecticut Business Registry on data.ct.gov (principals and agents), keeps businesses
+whose registry record ties that person or the business to East Lyme or Niantic, and searches that
+board's agendas, minutes and notices for the business's name while the person served. Each hit is
+listed with the document, an excerpt, and whether the minutes record a recusal that day.
+
+Nothing here is reviewed or verified. A name match can be a different person; a business name in an
+agenda can be a different business, a former role, or an item the member had no stake in. The report
+says so at the top. Home addresses from the registry are used only to filter to East Lyme and are never
+written out.
+"""
+
+from __future__ import annotations
+
+import datetime as dt
+import json
+import re
+import sys
+import time
+from pathlib import Path
+
+import requests
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import roster  # noqa: E402
+
+ROOT = Path(__file__).resolve().parent.parent
+API = "https://data.ct.gov/resource/{}.json"
+PRINCIPALS, AGENTS, MASTER = "ka36-64k6", "qh2m-n44y", "n7gp-d28j"
+UA = {"User-Agent": "east-lyme-records affiliations check (+https://github.com/GU57AV/east-lyme-records)"}
+LOCAL = re.compile(r"\b(?:EAST\s+LYME|NIANTIC|FLANDERS)\b|\b0633[3]\b|\b06357\b", re.I)
+REPO_BLOB = "https://github.com/GU57AV/east-lyme-records/blob/main/"
+NICK = {"dan": ["daniel"], "bill": ["william"], "will": ["william"], "jim": ["james"], "norm": ["norman"],
+        "deb": ["deborah", "debra"], "debbie": ["deborah", "debra"], "rich": ["richard"], "rick": ["richard"],
+        "tony": ["anthony"], "dave": ["david"], "mike": ["michael"], "terry": ["terence", "theresa"],
+        "kate": ["katherine", "kathryn"], "kathy": ["katherine", "kathleen"], "cathy": ["catherine"],
+        "bob": ["robert"], "rob": ["robert"], "joe": ["joseph"], "tom": ["thomas"], "chris": ["christopher"],
+        "steve": ["steven", "stephen"], "ed": ["edward"], "jeff": ["jeffrey"], "pat": ["patrick", "patricia"],
+        "sue": ["susan"], "liz": ["elizabeth"], "beth": ["elizabeth"], "ron": ["ronald"], "don": ["donald"],
+        "ken": ["kenneth"], "larry": ["lawrence"], "matt": ["matthew"], "nick": ["nicholas"], "greg": ["gregory"],
+        "jerry": ["gerald"], "andy": ["andrew"], "pete": ["peter"], "sam": ["samuel"], "ben": ["benjamin"],
+        "al": ["albert", "alan"], "fred": ["frederick"], "jack": ["john"], "peggy": ["margaret"], "ann": ["anne"]}
+SUFFIX = re.compile(r"\b(?:l\.?\s?l\.?\s?c|inc|incorporated|corp|corporation|co|company|ltd|limited|llp|lp|pc|p\.c"
+                    r"|pllc|the|of|and|&)\b\.?", re.I)
+GENERIC = {"east lyme", "niantic", "flanders", "connecticut", "holdings", "properties", "property", "realty",
+           "real estate", "construction", "management", "enterprises", "group", "associates", "services",
+           "development", "investments", "partners", "consulting", "trust", "family", "home", "homes",
+           "builders", "contracting", "landscaping", "design", "solutions"}
+
+
+def get(ds: str, params: dict) -> list[dict]:
+    for attempt in range(3):
+        try:
+            r = requests.get(API.format(ds), params=params, headers=UA, timeout=60)
+            if r.ok:
+                time.sleep(0.4)
+                return r.json()
+        except requests.RequestException:
+            pass
+        time.sleep(3 * (attempt + 1))
+    return []
+
+
+def soql(s: str) -> str:
+    return s.replace("'", "''").upper()
+
+
+def lookup(person: str) -> list[dict]:
+    first, last = person.split()[0], person.split()[-1]
+    firsts = {first.lower(), *NICK.get(first.lower(), [])}
+    hits = []
+    for f in firsts:
+        where = f"upper(lastname)='{soql(last)}' AND upper(firstname) like '{soql(f)}%'"
+        for ds, role in ((PRINCIPALS, "principal"), (AGENTS, "agent")):
+            for row in get(ds, {"$where": where, "$limit": 200}):
+                hits.append({"role": role, "row": row,
+                             "business": row.get("business_key") if ds == AGENTS else row.get("business_id")})
+    return hits
+
+
+def business(bid: str, cache: dict) -> dict | None:
+    if bid in cache:
+        return cache[bid]
+    rows = get(MASTER, {"id": bid, "$limit": 1})
+    cache[bid] = rows[0] if rows else None
+    return cache[bid]
+
+
+def core_name(name: str) -> str:
+    n = re.sub(r"[^\w&' -]", " ", name)
+    n = " ".join(SUFFIX.sub(" ", n).split())
+    return n
+
+
+def name_pattern(core: str) -> re.Pattern | None:
+    words = core.split()
+    if not words or core.lower() in GENERIC:
+        return None
+    if len(words) == 1 and (len(core) < 7 or core.lower() in GENERIC):
+        return None
+    if all(w.lower() in GENERIC for w in words):
+        return None
+    pat = r"\s+(?:&|and)?\s*".join(re.escape(w) for w in words)
+    return re.compile(rf"\b{pat}\b", re.I)
+
+
+def docs_by_board() -> dict:
+    out = {}
+    for md in (ROOT / "records").glob("*/*/*/*/*.md"):
+        rel = md.relative_to(ROOT / "records").parts
+        if rel[-1] in ("INDEX.md", "README.md") or not re.match(r"\d{4}-\d{2}-\d{2}", md.name):
+            continue
+        text = md.read_text(errors="ignore")
+        i = text.find("```text")
+        out.setdefault(rel[0], []).append((md.name[:10], md, text[i:] if i >= 0 else text))
+    return out
+
+
+def recusal_index() -> list[dict]:
+    p = ROOT / "reports" / "recusals.json"
+    try:
+        data = json.loads(p.read_text())
+        return data if isinstance(data, list) else data.get("entries", [])
+    except Exception:
+        return []
+
+
+def recused(recusals, board: str, date: str, person: str) -> bool:
+    last = person.split()[-1].lower()
+    return any(r.get("board") == board and r.get("date") == date and last in " ".join(r.get("members", [])).lower()
+               for r in recusals)
+
+
+def boards_names() -> dict:
+    cfg = json.loads((ROOT / "config.json").read_text())
+    return {b["slug"]: b["name"] for b in cfg["boards"]}
+
+
+def run():
+    people = roster.build()
+    names = boards_names()
+    docs = docs_by_board()
+    recusals = recusal_index()
+    cache, matches, affiliated, checked = {}, [], 0, 0
+    for person, boards in sorted(people.items()):
+        checked += 1
+        local = {}
+        for h in lookup(person):
+            row, bid = h["row"], h["business"]
+            if not bid:
+                continue
+            b = business(bid, cache)
+            if not b:
+                continue
+            addr = " ".join(str(v) for k, v in {**row, **b}.items() if re.search(r"city|zip|address|street", k))
+            if not LOCAL.search(addr):
+                continue  # ties to East Lyme/Niantic only; the address itself is never written out
+            local.setdefault(bid, {"business": b.get("name"), "status": b.get("status"),
+                                   "account": b.get("accountnumber"), "roles": set()})["roles"].add(h["role"])
+        if local:
+            affiliated += 1
+        for bid, info in local.items():
+            pat = name_pattern(core_name(info["business"] or ""))
+            if not pat:
+                continue
+            for board, span in boards.items():
+                lo = (dt.date.fromisoformat(span["first"]) - dt.timedelta(days=365)).isoformat()
+                hi = (dt.date.fromisoformat(span["last"]) + dt.timedelta(days=365)).isoformat()
+                for date, md, text in docs.get(board, []):
+                    if not (lo <= date <= hi):
+                        continue
+                    m = pat.search(text)
+                    if not m:
+                        continue
+                    ex = " ".join(text[max(0, m.start() - 160):m.end() + 160].split())
+                    matches.append({
+                        "board": board, "board_name": names.get(board, board), "member": person,
+                        "member_seen": f"{span['first']} to {span['last']}", "business": info["business"],
+                        "business_status": info["status"], "registry_account": info["account"],
+                        "registry_roles": sorted(info["roles"]), "date": date,
+                        "document": str(md.relative_to(ROOT)), "excerpt": ex,
+                        "recusal_recorded": recused(recusals, board, date, person),
+                    })
+    write(matches, checked, affiliated)
+    print(f"{checked} names checked, {affiliated} with East Lyme registry ties, {len(matches)} document matches")
+
+
+def write(matches: list[dict], checked: int, affiliated: int):
+    now = dt.datetime.now(dt.timezone.utc)
+    matches.sort(key=lambda m: (m["date"], m["board"], m["member"]), reverse=True)
+    (ROOT / "reports").mkdir(exist_ok=True)
+    (ROOT / "reports" / "conflicts.json").write_text(json.dumps(
+        {"updated_utc": now.isoformat(timespec="seconds"), "unverified": True, "matches": matches}, indent=1) + "\n")
+    lines = [
+        "# Potential conflicts of interest: starting points",
+        "",
+        "> **Caution: unreviewed and unverified.** This list is generated automatically. It is a starting point",
+        "> for looking into a *potential* conflict of interest, not a finding that one exists. The data has not been",
+        "> reviewed or verified for accuracy. A name match may be a different person with the same name; a business",
+        "> name in a document may refer to a different business, a past role, or an item in which the member had no",
+        "> interest. Check the registry entry and the document before drawing any conclusion.",
+        "",
+        f"_Updated {now.strftime('%b %d, %Y')}. {checked} names from minutes attendance lines checked; "
+        f"{affiliated} have a Connecticut Business Registry record tied to East Lyme or Niantic; "
+        f"{len(matches)} document mentions found._",
+        "",
+        "**How it works.** Names come from the attendance lines of each board's minutes since 2022 (people listed",
+        "at three or more meetings; staff are sometimes listed there too). Each name is looked up as a principal or",
+        "agent in the [Connecticut Business Registry](https://data.ct.gov/d/ka36-64k6), keeping only businesses whose",
+        "registry record ties the person or the business to East Lyme or Niantic. Each business name is then searched",
+        "in that board's agendas, minutes and notices from a year before to a year after the person's attendance.",
+        "Registry home addresses are used only for that filter and are not shown. For what the rules require, see the",
+        "Town's Code of Ethics (§ 35.18) and the [recusal list](recusals.md).",
+        "",
+    ]
+    if not matches:
+        lines.append("No document mentions found.")
+    else:
+        lines += ["| Date | Board | Name in minutes | Registry business (role) | Recusal recorded that day | Document |",
+                  "|---|---|---|---|---|---|"]
+        for m in matches:
+            acct = f" #{m['registry_account']}" if m.get("registry_account") else ""
+            status = f", {m['business_status']}" if m.get("business_status") else ""
+            lines.append(f"| {m['date']} | {m['board_name']} | {m['member']} | {m['business']}{acct} "
+                         f"({'/'.join(m['registry_roles'])}{status}) | {'Yes' if m['recusal_recorded'] else 'No'} | "
+                         f"[text]({REPO_BLOB}{m['document']}) |")
+        lines += ["", "## Excerpts", ""]
+        for m in matches:
+            lines.append(f"- **{m['date']}, {m['board_name']}, {m['business']}:** …{m['excerpt']}…")
+    lines += ["", "To report an error, open an issue on this repository."]
+    (ROOT / "reports" / "conflicts.md").write_text("\n".join(lines) + "\n")
+
+
+if __name__ == "__main__":
+    run()
