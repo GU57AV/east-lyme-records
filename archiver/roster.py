@@ -70,6 +70,54 @@ def build(min_seen: int = 3, since: str = "2022-01-01") -> dict:
     return roster
 
 
+
+SUFFIX = re.compile(r",?\s+(?:jr|sr|ii|iii|iv|v|esq|phd|md)\.?$", re.I)
+
+
+def key(name: str) -> str:
+    """'Norman B. Peck III' -> 'Norman Peck': the form the minutes roster and the registry lookup use."""
+    n = SUFFIX.sub("", " ".join(name.replace("\u00a0", " ").split()))
+    parts = [p for p in n.split() if not re.fullmatch(r"[A-Z]\.?", p)]
+    return f"{parts[0]} {parts[-1]}" if len(parts) >= 2 else n
+
+
+def official(since: str = "2022-01-01", fallback: bool = True) -> dict:
+    """Roster from the Town's official membership records (reports/membership.json, see membership.py):
+    each person's appointments to each archived board, as date spans. Boards with no official list
+    (e.g. committees not on the membership site) fall back to the minutes attendance roster when
+    fallback is set. Town meetings are left out: every elector may attend and vote."""
+    import datetime as _dt
+    path = ROOT / "reports" / "membership.json"
+    if not path.exists():
+        return build()
+    data = json.loads(path.read_text())
+    today = _dt.date.today().isoformat()
+    slugs = collections.defaultdict(list)
+    for slug, t in data.get("town_pages", {}).items():
+        if t.get("onboard_id") and slug != "town-meetings":
+            slugs[t["onboard_id"]].append(slug)
+    out = collections.defaultdict(dict)
+    for person in data.get("history", []):
+        name = key(person["name"])
+        for a in person["appointments"]:
+            for slug in slugs.get(a.get("board_id"), []):
+                start = a.get("start") or since
+                end = min(a.get("end") or today, today)
+                if end < since:
+                    continue
+                cur = out[name].get(slug)
+                lo = min(start, cur["first"]) if cur else start
+                hi = max(end, cur["last"]) if cur else end
+                out[name][slug] = {"first": max(lo, since), "last": hi, "count": 0,
+                                   "source": "official"}
+    if fallback:
+        mapped = {s for v in slugs.values() for s in v} | {"town-meetings"}
+        for name, boards in build(since=since).items():
+            for slug, span in boards.items():
+                if slug not in mapped:
+                    out[name].setdefault(slug, {**span, "source": "minutes"})
+    return {k: v for k, v in out.items() if v}
+
 if __name__ == "__main__":
     r = build()
     print(len(r), "people")

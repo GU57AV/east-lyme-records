@@ -249,7 +249,11 @@ Two automatic reports are built from what the archive records:
   Unconfirmed leads, rebuilt weekly: businesses tied to a board member in the state business registry whose
   names appear in that board's documents, meetings where a party shares a current member's last name (the
   other party isn't named), and family ties stated in the minutes. **Nothing in it has been reviewed or
-  verified;** it is a starting point for investigation, not a finding.
+  verified;** it is a starting point for investigation, not a finding. Only appointed members are checked,
+  using the Town's official membership records; people who attend meetings are not.
+- **[Boards, members and contacts](https://github.com/GU57AV/east-lyme-records/blob/main/reports/directory.md).**
+  Every board and appointed office, with current members, titles, party, seats and terms from the Town's
+  membership site, plus each board's listed contact, phone, contact form and staff email addresses. Rebuilt weekly.
 - **[FOIA requests](foia/INDEX.md).** Freedom of Information requests to the Town and the agencies' responses,
   posted for anyone to read, with how many business days each agency took to respond. Every uploaded file is
   fingerprinted and included in the blockchain-timestamped manifests. Made a request of your own? Share it with the

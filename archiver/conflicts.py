@@ -180,7 +180,7 @@ def boards_names() -> dict:
 
 
 def run():
-    people = roster.build()
+    people = roster.official()
     names = boards_names()
     docs = docs_by_board()
     recusals = recusal_index()
@@ -251,15 +251,16 @@ def write(matches: list[dict], checked: int, affiliated: int, shared=(), stated=
         "> may refer to a different business or a past role, and a shared last name usually means nothing at all.",
         "> Check the registry entry and the document before drawing any conclusion.",
         "",
-        f"_Updated {now.strftime('%b %d, %Y')}. {checked} names from minutes attendance lines checked; "
+        f"_Updated {now.strftime('%b %d, %Y')}. {checked} board members checked; "
         f"{affiliated} have a Connecticut Business Registry record tied to East Lyme or Niantic; "
         f"{len(matches)} document mentions found._",
         "",
-        "**How it works.** Names come from the attendance lines of each board's minutes since 2022 (people listed",
-        "at three or more meetings; staff are sometimes listed there too). Each name is looked up as a principal or",
+        "**How it works.** Names are the board's appointed members since 2022, from the Town's official membership",
+        "records ([directory](directory.md)); meeting attendees, applicants and staff are not checked as members.",
+        "Committees with no official list fall back to the attendance lines of their minutes. Each name is looked up as a principal or",
         "agent in the [Connecticut Business Registry](https://data.ct.gov/d/ka36-64k6), keeping only businesses whose",
         "registry record ties the person or the business to East Lyme or Niantic. Each business name is then searched",
-        "in that board's agendas, minutes and notices from a year before to a year after the person's attendance.",
+        "in that board's agendas, minutes and notices from a year before to a year after the person's term.",
         "Registry home addresses are used only for that filter and are not shown. For what the rules require, see the",
         "Town's Code of Ethics (§ 35.18) and the [recusal list](recusals.md).",
         "",
