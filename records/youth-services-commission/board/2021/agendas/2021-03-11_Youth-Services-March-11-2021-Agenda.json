@@ -1,0 +1,29 @@
+{
+  "board": "youth-services-commission",
+  "kind": "agendas",
+  "year": "2021",
+  "subcommittee": false,
+  "link_text": "Youth Services March 11 2021 Agenda (pdf)",
+  "filename": "Youth-Services-March-11-2021-Agenda.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2021/03/Youth-Services-March-11-2021-Agenda.pdf",
+  "listing_page": "https://eltownhall.com/government/boards-commissions/youth-services-commission/youth-services-commission-2021-agendas/",
+  "upload_folder": "2021-03",
+  "first_seen_utc": "2026-11-29T05:38:04+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "e6f2a7ccc1bcda920b22577fb8b20b72293c7229104dc72b9021cedff2884472",
+  "bytes": 149630,
+  "pages": 0,
+  "http_last_modified": "Mon, 08 Mar 2021 15:39:57 GMT",
+  "etag": "\"1663611-2487e-5bd083ef22d40\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/youth-services-commission-2021/2021-03-11_Youth-Services-March-11-2021-Agenda--e6f2a7ccc1bc.pdf",
+  "versions": [
+    {
+      "sha256": "e6f2a7ccc1bcda920b22577fb8b20b72293c7229104dc72b9021cedff2884472",
+      "bytes": 149630,
+      "retrieved_utc": "2026-11-29T05:38:04+00:00",
+      "http_last_modified": "Mon, 08 Mar 2021 15:39:57 GMT"
+    }
+  ]
+}

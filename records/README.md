@@ -33,4 +33,4 @@
 | [East Lyme Town Building Committee](town-building-committee/INDEX.md) | 216 | complete |
 | [East Lyme Waterford-East Lyme Shellfish Commission](waterford-east-lyme-shellfish-commission/INDEX.md) | 366 | complete |
 | [East Lyme Youth, Family and Human Services Commission](yfhs-commission/INDEX.md) | 70 | complete |
-| [East Lyme Youth Services Commission (repealed 2023)](youth-services-commission/INDEX.md) | 11 | import in progress |
+| [East Lyme Youth Services Commission (repealed 2023)](youth-services-commission/INDEX.md) | 118 | complete |

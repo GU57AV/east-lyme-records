@@ -1,0 +1,29 @@
+{
+  "board": "youth-services-commission",
+  "kind": "agendas",
+  "year": "2019",
+  "subcommittee": false,
+  "link_text": "Youth Services 2019 Schedule of Meetings (pdf)",
+  "filename": "Youth-Services-2019-Schedule-of-Meetings.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2018/12/Youth-Services-2019-Schedule-of-Meetings.pdf",
+  "listing_page": "https://eltownhall.com/government/boards-commissions/youth-services-commission/youth-services-commission-2019-agendas/",
+  "upload_folder": "2018-12",
+  "first_seen_utc": "2026-11-29T05:41:27+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "c4eafd2ddb1c355721ba3b44a45d8d3a8b4567f3b45cc80474e5b59ea2688ca8",
+  "bytes": 42909,
+  "pages": 0,
+  "http_last_modified": "Tue, 18 Dec 2018 20:38:33 GMT",
+  "etag": "\"16c0691-a79d-57d51e1858440\"",
+  "text_method": "ocrmypdf (OCR)",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/youth-services-commission-2019/2018-12-00_Youth-Services-2019-Schedule-of-Meetings--c4eafd2ddb1c.pdf",
+  "versions": [
+    {
+      "sha256": "c4eafd2ddb1c355721ba3b44a45d8d3a8b4567f3b45cc80474e5b59ea2688ca8",
+      "bytes": 42909,
+      "retrieved_utc": "2026-11-29T05:41:27+00:00",
+      "http_last_modified": "Tue, 18 Dec 2018 20:38:33 GMT"
+    }
+  ]
+}

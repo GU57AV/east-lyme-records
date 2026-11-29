@@ -1,0 +1,29 @@
+{
+  "board": "youth-services-commission",
+  "kind": "minutes",
+  "year": "2019",
+  "subcommittee": false,
+  "link_text": "Youth Services August 8 2019 Meeting Minutes (pdf)",
+  "filename": "Youth-Services-August-8-2019-Meeting-Minutes.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2020/03/Youth-Services-August-8-2019-Meeting-Minutes.pdf",
+  "listing_page": "https://eltownhall.com/government/boards-commissions/youth-services-commission/youth-services-commission-2019-minutes/",
+  "upload_folder": "2020-03",
+  "first_seen_utc": "2026-11-29T05:42:07+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "b538912a85703572dd0ab214ff56c52521c0ad10779b54ec22b3bbb9b7fae9ba",
+  "bytes": 49631,
+  "pages": 0,
+  "http_last_modified": "Wed, 11 Mar 2020 15:04:08 GMT",
+  "etag": "\"166165b-c1df-5a0958c4d4a00\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/youth-services-commission-2019/2019-08-08_Youth-Services-August-8-2019-Meeting-Minutes--b538912a8570.pdf",
+  "versions": [
+    {
+      "sha256": "b538912a85703572dd0ab214ff56c52521c0ad10779b54ec22b3bbb9b7fae9ba",
+      "bytes": 49631,
+      "retrieved_utc": "2026-11-29T05:42:07+00:00",
+      "http_last_modified": "Wed, 11 Mar 2020 15:04:08 GMT"
+    }
+  ]
+}

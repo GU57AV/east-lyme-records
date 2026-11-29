@@ -1,0 +1,29 @@
+{
+  "board": "youth-services-commission",
+  "kind": "agendas",
+  "year": "2018",
+  "subcommittee": false,
+  "link_text": "Youth Services June 14 2018 Agenda (pdf)",
+  "filename": "Youth-Services-June-14-2018-Agenda.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2018/06/Youth-Services-June-14-2018-Agenda.pdf",
+  "listing_page": "https://eltownhall.com/government/boards-commissions/youth-services-commission/youth-services-commission-2018-agendas/",
+  "upload_folder": "2018-06",
+  "first_seen_utc": "2026-11-29T05:44:29+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "ceb0d7c50d181f10145f70222f8bcd7e20a9f279b14b0aae20bc6db05a171b8f",
+  "bytes": 43378,
+  "pages": 0,
+  "http_last_modified": "Mon, 11 Jun 2018 15:18:06 GMT",
+  "etag": "\"16c0f12-a972-56e5f41a78780\"",
+  "text_method": "ocrmypdf (OCR)",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/youth-services-commission-2018/2018-06-14_Youth-Services-June-14-2018-Agenda--ceb0d7c50d18.pdf",
+  "versions": [
+    {
+      "sha256": "ceb0d7c50d181f10145f70222f8bcd7e20a9f279b14b0aae20bc6db05a171b8f",
+      "bytes": 43378,
+      "retrieved_utc": "2026-11-29T05:44:29+00:00",
+      "http_last_modified": "Mon, 11 Jun 2018 15:18:06 GMT"
+    }
+  ]
+}

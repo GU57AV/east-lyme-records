@@ -1,0 +1,29 @@
+{
+  "board": "youth-services-commission",
+  "kind": "agendas",
+  "year": "2016",
+  "subcommittee": false,
+  "link_text": "Youth Services Commission January 14 2016 Agenda (pdf)",
+  "filename": "Youth-Services-Commission-January-14-2016-Agenda.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2015/12/Youth-Services-Commission-January-14-2016-Agenda.pdf",
+  "listing_page": "https://eltownhall.com/government/boards-commissions/youth-services-commission/youth-services-commission-2016-agendas/",
+  "upload_folder": "2015-12",
+  "first_seen_utc": "2026-11-29T05:55:59+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "364db2076b3172722903df8ba4b43f345478c28f84643a677247cc65374e5d76",
+  "bytes": 44144,
+  "pages": 0,
+  "http_last_modified": "Mon, 11 Jan 2016 19:31:41 GMT",
+  "etag": "\"16e060d-ac70-52913fc814140\"",
+  "text_method": "ocrmypdf (OCR)",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/youth-services-commission-2016/2016-01-14_Youth-Services-Commission-January-14-2016-Agenda--364db2076b31.pdf",
+  "versions": [
+    {
+      "sha256": "364db2076b3172722903df8ba4b43f345478c28f84643a677247cc65374e5d76",
+      "bytes": 44144,
+      "retrieved_utc": "2026-11-29T05:55:59+00:00",
+      "http_last_modified": "Mon, 11 Jan 2016 19:31:41 GMT"
+    }
+  ]
+}

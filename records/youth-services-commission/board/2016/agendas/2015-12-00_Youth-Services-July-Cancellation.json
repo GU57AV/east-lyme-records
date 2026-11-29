@@ -1,0 +1,29 @@
+{
+  "board": "youth-services-commission",
+  "kind": "agendas",
+  "year": "2016",
+  "subcommittee": false,
+  "link_text": "Youth Services Commission July Cancellation (pdf)",
+  "filename": "Youth-Services-July-Cancellation.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2015/12/Youth-Services-July-Cancellation.pdf",
+  "listing_page": "https://eltownhall.com/government/boards-commissions/youth-services-commission/youth-services-commission-2016-agendas/",
+  "upload_folder": "2015-12",
+  "first_seen_utc": "2026-11-29T05:53:58+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "2afa30804831ef889ba206bf000d64b74f51dd00c9721efeaaf76cbf4fadd1e6",
+  "bytes": 26184,
+  "pages": 0,
+  "http_last_modified": "Tue, 28 Jun 2016 18:39:26 GMT",
+  "etag": "\"16e04d4-6648-5365af4d35380\"",
+  "text_method": "ocrmypdf (OCR)",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/youth-services-commission-2016/2015-12-00_Youth-Services-July-Cancellation--2afa30804831.pdf",
+  "versions": [
+    {
+      "sha256": "2afa30804831ef889ba206bf000d64b74f51dd00c9721efeaaf76cbf4fadd1e6",
+      "bytes": 26184,
+      "retrieved_utc": "2026-11-29T05:53:58+00:00",
+      "http_last_modified": "Tue, 28 Jun 2016 18:39:26 GMT"
+    }
+  ]
+}

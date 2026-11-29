@@ -1,0 +1,29 @@
+{
+  "board": "youth-services-commission",
+  "kind": "agendas",
+  "year": "2017",
+  "subcommittee": false,
+  "link_text": "Youth Services & Parks and Rec July 2017 Meeting Cancellation (pdf)",
+  "filename": "Youth-Services-Parks-and-Rec-July-2017-Meeting-Cancellation.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2016/11/Youth-Services-Parks-and-Rec-July-2017-Meeting-Cancellation.pdf",
+  "listing_page": "https://eltownhall.com/government/boards-commissions/youth-services-commission/youth-services-commission-2017-agendas/",
+  "upload_folder": "2016-11",
+  "first_seen_utc": "2026-11-29T05:48:53+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "3c052609343f4a9e0a6b1aa1204240b6ca865220729a88ed2c7889134a4f9161",
+  "bytes": 25300,
+  "pages": 0,
+  "http_last_modified": "Fri, 30 Jun 2017 14:55:40 GMT",
+  "etag": "\"1662c05-62d4-5532e9c557300\"",
+  "text_method": "ocrmypdf (OCR)",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/youth-services-commission-2017/2016-11-00_Youth-Services-Parks-and-Rec-July-2017-Meeting-Cancellation--3c052609343f.pdf",
+  "versions": [
+    {
+      "sha256": "3c052609343f4a9e0a6b1aa1204240b6ca865220729a88ed2c7889134a4f9161",
+      "bytes": 25300,
+      "retrieved_utc": "2026-11-29T05:48:53+00:00",
+      "http_last_modified": "Fri, 30 Jun 2017 14:55:40 GMT"
+    }
+  ]
+}

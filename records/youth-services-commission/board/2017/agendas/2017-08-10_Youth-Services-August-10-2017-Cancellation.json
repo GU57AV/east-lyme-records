@@ -1,0 +1,29 @@
+{
+  "board": "youth-services-commission",
+  "kind": "agendas",
+  "year": "2017",
+  "subcommittee": false,
+  "link_text": "Youth Services August 10 2017 Cancellation (pdf)",
+  "filename": "Youth-Services-August-10-2017-Cancellation.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2016/11/Youth-Services-August-10-2017-Cancellation.pdf",
+  "listing_page": "https://eltownhall.com/government/boards-commissions/youth-services-commission/youth-services-commission-2017-agendas/",
+  "upload_folder": "2016-11",
+  "first_seen_utc": "2026-11-29T05:48:13+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "43130d0ed5c5a824891a1b452b35924a48a6e5c2b3760e31908034cce28e3072",
+  "bytes": 31275,
+  "pages": 0,
+  "http_last_modified": "Thu, 10 Aug 2017 12:56:45 GMT",
+  "etag": "\"16626ba-7a2b-55665ba8c5d40\"",
+  "text_method": "ocrmypdf (OCR)",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/youth-services-commission-2017/2017-08-10_Youth-Services-August-10-2017-Cancellation--43130d0ed5c5.pdf",
+  "versions": [
+    {
+      "sha256": "43130d0ed5c5a824891a1b452b35924a48a6e5c2b3760e31908034cce28e3072",
+      "bytes": 31275,
+      "retrieved_utc": "2026-11-29T05:48:13+00:00",
+      "http_last_modified": "Thu, 10 Aug 2017 12:56:45 GMT"
+    }
+  ]
+}

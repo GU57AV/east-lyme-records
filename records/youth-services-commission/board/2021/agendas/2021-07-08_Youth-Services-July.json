@@ -1,0 +1,29 @@
+{
+  "board": "youth-services-commission",
+  "kind": "agendas",
+  "year": "2021",
+  "subcommittee": false,
+  "link_text": "Youth Services July 8 2021 Cancellation (pdf)",
+  "filename": "Youth-Services-July.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2021/09/Youth-Services-July.pdf",
+  "listing_page": "https://eltownhall.com/government/boards-commissions/youth-services-commission/youth-services-commission-2021-agendas/",
+  "upload_folder": "2021-09",
+  "first_seen_utc": "2026-11-29T05:37:03+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "d32cb546cf2219cfb14e655324d64e31184cdf253081f94693e0128a3e1b956c",
+  "bytes": 49204,
+  "pages": 0,
+  "http_last_modified": "Tue, 07 Sep 2021 15:15:41 GMT",
+  "etag": "\"1680319-c034-5cb693d1f0140\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/youth-services-commission-2021/2021-07-08_Youth-Services-July--d32cb546cf22.pdf",
+  "versions": [
+    {
+      "sha256": "d32cb546cf2219cfb14e655324d64e31184cdf253081f94693e0128a3e1b956c",
+      "bytes": 49204,
+      "retrieved_utc": "2026-11-29T05:37:03+00:00",
+      "http_last_modified": "Tue, 07 Sep 2021 15:15:41 GMT"
+    }
+  ]
+}

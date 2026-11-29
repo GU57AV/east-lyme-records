@@ -1,0 +1,29 @@
+{
+  "board": "youth-services-commission",
+  "kind": "minutes",
+  "year": "2022",
+  "subcommittee": false,
+  "link_text": "Youth Services May 12 2022 Minutes (pdf)",
+  "filename": "Youth-Services-May-12-2022-Minutes.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2022/07/Youth-Services-May-12-2022-Minutes.pdf",
+  "listing_page": "https://eltownhall.com/government/boards-commissions/youth-services-commission/youth-services-commission-2022-minutes/",
+  "upload_folder": "2022-07",
+  "first_seen_utc": "2026-11-29T05:36:02+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "0046073785d80285c6aa16f0487057e2ded22eca7bc2757f183035bac77bbb07",
+  "bytes": 66579,
+  "pages": 0,
+  "http_last_modified": "Wed, 13 Jul 2022 12:14:44 GMT",
+  "etag": "\"16a1454-10413-5e3aebaf53500\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/youth-services-commission-2022/2022-05-12_Youth-Services-May-12-2022-Minutes--0046073785d8.pdf",
+  "versions": [
+    {
+      "sha256": "0046073785d80285c6aa16f0487057e2ded22eca7bc2757f183035bac77bbb07",
+      "bytes": 66579,
+      "retrieved_utc": "2026-11-29T05:36:02+00:00",
+      "http_last_modified": "Wed, 13 Jul 2022 12:14:44 GMT"
+    }
+  ]
+}

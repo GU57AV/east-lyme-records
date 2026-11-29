@@ -1,0 +1,29 @@
+{
+  "board": "youth-services-commission",
+  "kind": "minutes",
+  "year": "2014",
+  "subcommittee": false,
+  "link_text": "Youth Services Minutes 03-20-2014 (pdf)",
+  "filename": "Youth-Services-Minutes-03-20-2014.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2014/03/Youth-Services-Minutes-03-20-2014.pdf",
+  "listing_page": "https://eltownhall.com/government/boards-commissions/youth-services-commission/youth-services-commission-minutes-2014/",
+  "upload_folder": "2014-03",
+  "first_seen_utc": "2026-11-29T06:08:30+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "32ad83074a00ad7b6388e1ab12da545209fc2e0a69bb6afad619222a62dec5ad",
+  "bytes": 46284,
+  "pages": 0,
+  "http_last_modified": "Thu, 24 Sep 2015 18:10:15 GMT",
+  "etag": "\"16630e8-b4cc-520822492efc0\"",
+  "text_method": "ocrmypdf (OCR)",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/youth-services-commission-2014/2014-03-20_Youth-Services-Minutes-03-20-2014--32ad83074a00.pdf",
+  "versions": [
+    {
+      "sha256": "32ad83074a00ad7b6388e1ab12da545209fc2e0a69bb6afad619222a62dec5ad",
+      "bytes": 46284,
+      "retrieved_utc": "2026-11-29T06:08:30+00:00",
+      "http_last_modified": "Thu, 24 Sep 2015 18:10:15 GMT"
+    }
+  ]
+}

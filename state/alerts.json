@@ -29,6 +29,7 @@
   "water-sewer-commission",
   "waterford-east-lyme-shellfish-commission",
   "yfhs-commission",
+  "youth-services-commission",
   "zoning-board-of-appeals",
   "zoning-commission"
  ],
@@ -256,7 +257,10 @@
   }
  },
  "reminders": [
+  "agenda:historic-properties-commission:False:2026-12-01",
   "agenda:inland-wetlands-agency:False:2026-11-28",
+  "agenda:water-sewer-commission:False:2026-12-01",
+  "minutes:board-of-education:True:2026-11-23:meeting",
   "minutes:board-of-selectmen:False:2026-11-18:meeting",
   "minutes:zoning-commission:False:2026-11-19:hearing",
   "minutes:zoning-commission:False:2026-11-19:meeting"

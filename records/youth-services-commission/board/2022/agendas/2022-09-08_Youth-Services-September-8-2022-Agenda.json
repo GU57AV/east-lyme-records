@@ -1,0 +1,29 @@
+{
+  "board": "youth-services-commission",
+  "kind": "agendas",
+  "year": "2022",
+  "subcommittee": false,
+  "link_text": "Youth Services September 8 2022 Agenda (pdf)",
+  "filename": "Youth-Services-September-8-2022-Agenda.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2022/09/Youth-Services-September-8-2022-Agenda.pdf",
+  "listing_page": "https://eltownhall.com/government/boards-commissions/youth-services-commission/youth-services-commission-2022-agendas/",
+  "upload_folder": "2022-09",
+  "first_seen_utc": "2026-11-29T05:34:00+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "6db5e6be1175040b8834199f02d4c7e2922d5278daed9d4e132cb787ae38a516",
+  "bytes": 30520,
+  "pages": 0,
+  "http_last_modified": "Fri, 02 Sep 2022 14:00:57 GMT",
+  "etag": "\"16a1171-7738-5e7b228b99840\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/youth-services-commission-2022/2022-09-08_Youth-Services-September-8-2022-Agenda--6db5e6be1175.pdf",
+  "versions": [
+    {
+      "sha256": "6db5e6be1175040b8834199f02d4c7e2922d5278daed9d4e132cb787ae38a516",
+      "bytes": 30520,
+      "retrieved_utc": "2026-11-29T05:34:00+00:00",
+      "http_last_modified": "Fri, 02 Sep 2022 14:00:57 GMT"
+    }
+  ]
+}

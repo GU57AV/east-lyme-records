@@ -1,0 +1,29 @@
+{
+  "board": "youth-services-commission",
+  "kind": "agendas",
+  "year": "2017",
+  "subcommittee": false,
+  "link_text": "Youth Services January 17 2016 Special Meeting Agenda (pdf)",
+  "filename": "Youth-Services-January-17-2016-Special-Meeting-Agenda.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2016/11/Youth-Services-January-17-2016-Special-Meeting-Agenda.pdf",
+  "listing_page": "https://eltownhall.com/government/boards-commissions/youth-services-commission/youth-services-commission-2017-agendas/",
+  "upload_folder": "2016-11",
+  "first_seen_utc": "2026-11-29T05:50:35+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "67f0f11ea471d2fc80a025fcc9aecfdf5b28ac4f2102335e8d596e1b33ab75a5",
+  "bytes": 42929,
+  "pages": 0,
+  "http_last_modified": "Fri, 13 Jan 2017 15:16:40 GMT",
+  "etag": "\"166294d-a7b1-545fb52188600\"",
+  "text_method": "ocrmypdf (OCR)",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/youth-services-commission-2017/2016-01-17_Youth-Services-January-17-2016-Special-Meeting-Agenda--67f0f11ea471.pdf",
+  "versions": [
+    {
+      "sha256": "67f0f11ea471d2fc80a025fcc9aecfdf5b28ac4f2102335e8d596e1b33ab75a5",
+      "bytes": 42929,
+      "retrieved_utc": "2026-11-29T05:50:35+00:00",
+      "http_last_modified": "Fri, 13 Jan 2017 15:16:40 GMT"
+    }
+  ]
+}

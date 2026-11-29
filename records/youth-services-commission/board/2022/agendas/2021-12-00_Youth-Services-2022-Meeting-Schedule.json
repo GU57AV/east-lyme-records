@@ -1,0 +1,29 @@
+{
+  "board": "youth-services-commission",
+  "kind": "agendas",
+  "year": "2022",
+  "subcommittee": false,
+  "link_text": "Youth Services 2022 Meeting Schedule (pdf)",
+  "filename": "Youth-Services-2022-Meeting-Schedule.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2021/12/Youth-Services-2022-Meeting-Schedule.pdf",
+  "listing_page": "https://eltownhall.com/government/boards-commissions/youth-services-commission/youth-services-commission-2022-agendas/",
+  "upload_folder": "2021-12",
+  "first_seen_utc": "2026-11-29T05:35:21+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "0ad91417e3c6cdcc6354f58567acc850abf91973d6fe3ac8e4047952c4b578f2",
+  "bytes": 46044,
+  "pages": 0,
+  "http_last_modified": "Wed, 15 Dec 2021 20:46:04 GMT",
+  "etag": "\"166359f-b3dc-5d33564f41b00\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/youth-services-commission-2022/2021-12-00_Youth-Services-2022-Meeting-Schedule--0ad91417e3c6.pdf",
+  "versions": [
+    {
+      "sha256": "0ad91417e3c6cdcc6354f58567acc850abf91973d6fe3ac8e4047952c4b578f2",
+      "bytes": 46044,
+      "retrieved_utc": "2026-11-29T05:35:21+00:00",
+      "http_last_modified": "Wed, 15 Dec 2021 20:46:04 GMT"
+    }
+  ]
+}

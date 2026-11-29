@@ -1,0 +1,29 @@
+{
+  "board": "youth-services-commission",
+  "kind": "minutes",
+  "year": "2015",
+  "subcommittee": false,
+  "link_text": "Youth Services June 11 2015 Minutes (pdf)",
+  "filename": "Youth-Services-June-11-2015-Minutes.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/Youth-Services-June-11-2015-Minutes.pdf",
+  "listing_page": "https://eltownhall.com/government/boards-commissions/youth-services-commission/youth-services-commission-2015-minutes/",
+  "upload_folder": null,
+  "first_seen_utc": "2026-11-29T06:02:25+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "0f36bb3f3640f4606f86293e012c4050c2f7e7df56b2c9d0c4f10a30c0464331",
+  "bytes": 69646,
+  "pages": 0,
+  "http_last_modified": "Thu, 24 Sep 2015 18:58:02 GMT",
+  "etag": "\"166301b-1100e-52082cf75e280\"",
+  "text_method": "ocrmypdf (OCR)",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/youth-services-commission-2015/2015-06-11_Youth-Services-June-11-2015-Minutes--0f36bb3f3640.pdf",
+  "versions": [
+    {
+      "sha256": "0f36bb3f3640f4606f86293e012c4050c2f7e7df56b2c9d0c4f10a30c0464331",
+      "bytes": 69646,
+      "retrieved_utc": "2026-11-29T06:02:25+00:00",
+      "http_last_modified": "Thu, 24 Sep 2015 18:58:02 GMT"
+    }
+  ]
+}

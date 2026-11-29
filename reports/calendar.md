@@ -1,6 +1,6 @@
 # Town calendar cross-check
 
-_Updated Nov 28, 2026 10:50 PM ET. Unofficial and automatic._
+_Updated Nov 29, 2026 1:09 AM ET. Unofficial and automatic._
 
 Meetings on the [Town calendar](https://eltownhall.com/news-and-events/calendar/) in the 30 days before and after today, for boards whose records this archive has fully imported, with whether an agenda and minutes have been posted. Snapshots of the calendar, with every change to every entry, are kept in [calendar/](../calendar/). The calendar is not the legal notice of a meeting, and entries can be changed at any time, so this is a cross-check, not proof.
 
@@ -59,8 +59,6 @@ Meetings on the [Town calendar](https://eltownhall.com/news-and-events/calendar/
 | Tue Nov 3, 2026 7:00 PM | IWA (CANCELLED) | Inland Wetlands Agency | — | cancelled |
 | Tue Nov 3, 2026 2:00 PM | Sewer Capacity Subcommittee | Water & Sewer Commission | [posted](../records/water-sewer-commission/board/2026/agendas/2026-11-03_Water-Sewer-November-3-2026-Sewer-Capacity-SubCommittee-Agenda.md) | not yet |
 | Sat Oct 31, 2026 9:00 AM | IWA Site Walk (CANCELLED) | Inland Wetlands Agency | — | cancelled |
-
-**Not checked yet** (board still being imported): Youth Services Commission (repealed 2023) (23)
 
 **Calendar entries for bodies this archive doesn't follow** (not checked): POCD Sub-Committee (9), CIP Committee (8), CI Program Committee (5), America 250 (CANCELLED) (5), Agri-Business @ ELHS (4), America 250 (4), POCD Implementation Sub-Committee (3), Affordable Housing Sub-Committee (3), POCD Subcommittee (2), Route 161 Corridor Study – Public Meeting (2), CIP (2), Agri-Business (1), Run for the Hills (1), Test (1), Pattagansett Lake Association Annual Meeting (1), Capital Improvement Program (1), CIP Facilities Tour (Starts at Senior Center) (1), CIP Committee (Cancelled) (1)
 

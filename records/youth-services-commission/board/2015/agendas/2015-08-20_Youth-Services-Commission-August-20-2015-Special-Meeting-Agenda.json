@@ -1,0 +1,29 @@
+{
+  "board": "youth-services-commission",
+  "kind": "agendas",
+  "year": "2015",
+  "subcommittee": false,
+  "link_text": "Youth Services August 20 2015 Special Meeting Agenda (pdf)",
+  "filename": "Youth-Services-Commission-August-20-2015-Special-Meeting-Agenda.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/Youth-Services-Commission-August-20-2015-Special-Meeting-Agenda.pdf",
+  "listing_page": "https://eltownhall.com/government/boards-commissions/youth-services-commission/youth-services-commission-agendas-2015/",
+  "upload_folder": null,
+  "first_seen_utc": "2026-11-29T05:58:42+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "27313a4934199012f0f65c73c5f426b87e35113bad56477bf4293a71deca000d",
+  "bytes": 42217,
+  "pages": 0,
+  "http_last_modified": "Tue, 18 Aug 2015 19:36:16 GMT",
+  "etag": "\"16640eb-a4e9-51d9b0810ac00\"",
+  "text_method": "ocrmypdf (OCR)",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/youth-services-commission-2015/2015-08-20_Youth-Services-Commission-August-20-2015-Special-Meeting-Agenda--27313a493419.pdf",
+  "versions": [
+    {
+      "sha256": "27313a4934199012f0f65c73c5f426b87e35113bad56477bf4293a71deca000d",
+      "bytes": 42217,
+      "retrieved_utc": "2026-11-29T05:58:42+00:00",
+      "http_last_modified": "Tue, 18 Aug 2015 19:36:16 GMT"
+    }
+  ]
+}

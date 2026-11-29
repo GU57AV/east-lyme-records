@@ -1,0 +1,29 @@
+{
+  "board": "youth-services-commission",
+  "kind": "agendas",
+  "year": "2018",
+  "subcommittee": false,
+  "link_text": "Youth Services February 8 2018 Agenda (pdf)",
+  "filename": "YS-feb-8-agenda.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2018/02/YS-feb-8-agenda.pdf",
+  "listing_page": "https://eltownhall.com/government/boards-commissions/youth-services-commission/youth-services-commission-2018-agendas/",
+  "upload_folder": "2018-02",
+  "first_seen_utc": "2026-11-29T05:45:10+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "88761b3b90a8857e22521474aa6c2e7179ba67014abd513b39ae530732bd8cd0",
+  "bytes": 44347,
+  "pages": 0,
+  "http_last_modified": "Tue, 06 Feb 2018 14:32:37 GMT",
+  "etag": "\"16c1035-ad3b-5648c0cd46b40\"",
+  "text_method": "ocrmypdf (OCR)",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/youth-services-commission-2018/2018-02-08_YS-feb-8-agenda--88761b3b90a8.pdf",
+  "versions": [
+    {
+      "sha256": "88761b3b90a8857e22521474aa6c2e7179ba67014abd513b39ae530732bd8cd0",
+      "bytes": 44347,
+      "retrieved_utc": "2026-11-29T05:45:10+00:00",
+      "http_last_modified": "Tue, 06 Feb 2018 14:32:37 GMT"
+    }
+  ]
+}

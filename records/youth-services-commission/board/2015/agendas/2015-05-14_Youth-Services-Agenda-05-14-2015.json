@@ -1,0 +1,29 @@
+{
+  "board": "youth-services-commission",
+  "kind": "agendas",
+  "year": "2015",
+  "subcommittee": false,
+  "link_text": "Youth Services Agenda 05-14-2015 (pdf)",
+  "filename": "Youth-Services-Agenda-05-14-2015.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/Youth-Services-Agenda-05-14-2015.pdf",
+  "listing_page": "https://eltownhall.com/government/boards-commissions/youth-services-commission/youth-services-commission-agendas-2015/",
+  "upload_folder": null,
+  "first_seen_utc": "2026-11-29T05:59:22+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "4e727373df0d95b1eb018dee9f99d65819104fb16b61e8a44a6fd2610c157ccd",
+  "bytes": 45697,
+  "pages": 0,
+  "http_last_modified": "Thu, 24 Sep 2015 18:58:00 GMT",
+  "etag": "\"1663aa3-b281-52082cf575e00\"",
+  "text_method": "tesseract (OCR)",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/youth-services-commission-2015/2015-05-14_Youth-Services-Agenda-05-14-2015--4e727373df0d.pdf",
+  "versions": [
+    {
+      "sha256": "4e727373df0d95b1eb018dee9f99d65819104fb16b61e8a44a6fd2610c157ccd",
+      "bytes": 45697,
+      "retrieved_utc": "2026-11-29T05:59:22+00:00",
+      "http_last_modified": "Thu, 24 Sep 2015 18:58:00 GMT"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "board": "youth-services-commission",
+  "kind": "agendas",
+  "year": "2017",
+  "subcommittee": false,
+  "link_text": "Youth Services November 9 2017 Agenda (pdf)",
+  "filename": "Youth-Services-November-9-2017-Agenda.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2016/11/Youth-Services-November-9-2017-Agenda.pdf",
+  "listing_page": "https://eltownhall.com/government/boards-commissions/youth-services-commission/youth-services-commission-2017-agendas/",
+  "upload_folder": "2016-11",
+  "first_seen_utc": "2026-11-29T05:47:32+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "aed01f7cd00cba8d2c1e78405f3bf2d7fd54dc59437d926e5bdb45317f8af1bc",
+  "bytes": 46826,
+  "pages": 0,
+  "http_last_modified": "Mon, 06 Nov 2017 15:08:24 GMT",
+  "etag": "\"1662a31-b6ea-55d51d3668a00\"",
+  "text_method": "ocrmypdf (OCR)",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/youth-services-commission-2017/2017-11-09_Youth-Services-November-9-2017-Agenda--aed01f7cd00c.pdf",
+  "versions": [
+    {
+      "sha256": "aed01f7cd00cba8d2c1e78405f3bf2d7fd54dc59437d926e5bdb45317f8af1bc",
+      "bytes": 46826,
+      "retrieved_utc": "2026-11-29T05:47:32+00:00",
+      "http_last_modified": "Mon, 06 Nov 2017 15:08:24 GMT"
+    }
+  ]
+}
