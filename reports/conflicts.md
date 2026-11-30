@@ -6,7 +6,7 @@
 > may refer to a different business or a past role, and a shared last name usually means nothing at all.
 > Check the registry entry and the document before drawing any conclusion.
 
-_Updated Nov 29, 2026. 229 board members checked; 92 have a Connecticut Business Registry record tied to East Lyme or Niantic; 57 document mentions found._
+_Updated Nov 30, 2026. 229 board members checked; 92 have a Connecticut Business Registry record tied to East Lyme or Niantic; 57 document mentions found._
 
 **How it works.** Names are the board's appointed members since 2022, from the Town's official membership
 records ([directory](directory.md)); meeting attendees, applicants and staff are not checked as members.
@@ -16,6 +16,10 @@ registry record ties the person or the business to East Lyme or Niantic. Each bu
 in that board's agendas, minutes and notices from a year before to a year after the person's term.
 Registry home addresses are used only for that filter and are not shown. For what the rules require, see the
 Town's Code of Ethics (§ 35.18) and the [recusal list](recusals.md).
+
+Officer records from other states come from [OpenCorporates](https://opencorporates.com) when an API token is
+configured (Connecticut is left to the state registry), under the Open Database Licence; only records with an
+East Lyme or Niantic address are kept, and members are checked a few dozen a week.
 
 | Date | Board | Member | Registry business (role) | What the text suggests | Recusal recorded that day | Document |
 |---|---|---|---|---|---|---|

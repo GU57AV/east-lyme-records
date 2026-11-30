@@ -1,6 +1,6 @@
 # Boards, members and contacts
 
-_Updated 2026-11-29. Members, seats and terms come from the Town's membership site, [boards.eltownhall.com](https://boards.eltownhall.com); email addresses come from each board's page on [eltownhall.com](https://eltownhall.com): some board pages list members' Town email addresses, shown where they do; otherwise each board's **contact form** link reaches its listed contact. Where a page shows one address but its link opens another, both are noted. Machine-readable: [membership.json](membership.json)._
+_Updated 2026-11-30. Members, seats and terms come from the Town's membership site, [boards.eltownhall.com](https://boards.eltownhall.com); email addresses come from each board's page on [eltownhall.com](https://eltownhall.com): some board pages list members' Town email addresses, shown where they do; otherwise each board's **contact form** link reaches its listed contact. Where a page shows one address but its link opens another, both are noted. Machine-readable: [membership.json](membership.json)._
 
 ## Contents
 
