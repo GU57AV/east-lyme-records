@@ -1,0 +1,29 @@
+{
+  "board": "historic-properties-commission",
+  "kind": "agendas",
+  "year": "2026",
+  "subcommittee": false,
+  "link_text": "Historic Properties December 1 2026 Agenda (pdf)",
+  "filename": "Historic-Properties-December-1-2026-Agenda.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2026/11/Historic-Properties-December-1-2026-Agenda.pdf",
+  "listing_page": "https://eltownhall.com/government/boards-commissions/historic-properties-commission/historic-properties-commission-2026-agendas/",
+  "upload_folder": "2026-11",
+  "first_seen_utc": "2026-12-01T06:26:52+00:00",
+  "seen_in_initial_import": false,
+  "not_on_site_at_utc": "2026-11-30T16:11:36+00:00",
+  "sha256": "587ddc065debcaf6897609e1655c466bf3e7b386611e49d0649d57cab83b212e",
+  "bytes": 40998,
+  "pages": 0,
+  "http_last_modified": "Mon, 30 Nov 2026 16:18:23 GMT",
+  "etag": "\"17c01a3-a026-66180c246475e\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/historic-properties-commission-2026/2026-12-01_Historic-Properties-December-1-2026-Agenda--587ddc065deb.pdf",
+  "versions": [
+    {
+      "sha256": "587ddc065debcaf6897609e1655c466bf3e7b386611e49d0649d57cab83b212e",
+      "bytes": 40998,
+      "retrieved_utc": "2026-12-01T06:26:52+00:00",
+      "http_last_modified": "Mon, 30 Nov 2026 16:18:23 GMT"
+    }
+  ]
+}

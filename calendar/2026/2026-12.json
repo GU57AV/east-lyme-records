@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "source_url": "https://eltownhall.com/wp-json/my-calendar/v1/events?from=2026-12-01&to=2026-12-31",
- "sha256": "b8facbab5e43094e12f8654d0c3cef3587566645f8ede5173136231c666c92dd",
+ "sha256": "a4b4ae144f4cce40e5ec710f78bf370f5a49643219e20ecf9c1dbd6027b3ea1a",
  "note": "Unofficial snapshot of the Town of East Lyme calendar. Times are local (America/New_York).",
  "events": {
   "5529": {
@@ -11,11 +11,22 @@
    "begin": "2026-12-01 18:30",
    "end": "2026-12-01 20:00",
    "added": "2026-01-22 06:42",
-   "link": "",
+   "link": "https://eltownhall.com/wp-content/uploads/2026/11/Historic-Properties-December-1-2026-Agenda.pdf",
    "location": "",
    "category": "Meetings",
    "first_seen_utc": "2026-11-23T21:06:55+00:00",
-   "seen_in_backfill": true
+   "seen_in_backfill": true,
+   "history": [
+    {
+     "at": "2026-12-01T05:55:52+00:00",
+     "changes": {
+      "link": [
+       "",
+       "https://eltownhall.com/wp-content/uploads/2026/11/Historic-Properties-December-1-2026-Agenda.pdf"
+      ]
+     }
+    }
+   ]
   },
   "5274": {
    "occur_id": "5274",
