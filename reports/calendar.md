@@ -1,6 +1,6 @@
 # Town calendar cross-check
 
-_Updated Dec 1, 2026 1:34 AM ET. Unofficial and automatic._
+_Updated Dec 2, 2026 12:50 AM ET. Unofficial and automatic._
 
 Meetings on the [Town calendar](https://eltownhall.com/news-and-events/calendar/) in the 30 days before and after today, for boards whose records this archive has fully imported, with whether an agenda and minutes have been posted. Snapshots of the calendar, with every change to every entry, are kept in [calendar/](../calendar/). The calendar is not the legal notice of a meeting, and entries can be changed at any time, so this is a cross-check, not proof.
 
@@ -25,8 +25,8 @@ Meetings on the [Town calendar](https://eltownhall.com/news-and-events/calendar/
 | Thu Dec 3, 2026 6:00 PM | Niantic River Watershed | Niantic River Watershed Committee | not found | — |
 | Wed Dec 2, 2026 7:00 PM | Board of Selectmen | Board of Selectmen | [posted](../records/board-of-selectmen/board/2026/agendas/2026-12-02_BOS-December-2-2026-Agenda.md) | — |
 | Wed Dec 2, 2026 7:00 PM | Special Town Meeting | Town Meetings | [posted](../records/town-meetings/board/2026/agendas/2026-12-02_Special-Town-Meeting-December-2-2026-Notice.md) | — |
-| Tue Dec 1, 2026 7:00 PM | IWA | Inland Wetlands Agency | [posted](../records/inland-wetlands-agency/board/2026/agendas/2026-12-01_IWA-December-1-2026-Agenda.md) | — |
-| Tue Dec 1, 2026 6:30 PM | Historic Properties | Historic Properties Commission | [posted](../records/historic-properties-commission/board/2026/agendas/2026-12-01_Historic-Properties-December-1-2026-Agenda.md) | — |
+| Tue Dec 1, 2026 7:00 PM | IWA | Inland Wetlands Agency | [posted](../records/inland-wetlands-agency/board/2026/agendas/2026-12-01_IWA-December-1-2026-Agenda.md) | not yet |
+| Tue Dec 1, 2026 6:30 PM | Historic Properties | Historic Properties Commission | [posted](../records/historic-properties-commission/board/2026/agendas/2026-12-01_Historic-Properties-December-1-2026-Agenda.md) | not yet |
 | Sat Nov 28, 2026 9:00 AM | IWA Site Walk | Inland Wetlands Agency | not found | not yet |
 | Wed Nov 25, 2026 6:00 PM | Fair Rent Commission | Fair Rent Commission | not found | not yet |
 | Tue Nov 24, 2026 6:00 PM | Playground Replacement Sub-Committee | Parks & Recreation Commission | not found | not yet |

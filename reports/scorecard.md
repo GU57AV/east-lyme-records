@@ -1,20 +1,20 @@
 # Transparency scorecard
 
-_Updated Dec 1, 2026 1:34 AM ET. Unofficial and automatic._
+_Updated Dec 2, 2026 12:50 AM ET. Unofficial and automatic._
 
 How reliably and how promptly each board posts agendas and minutes, for boards whose records this archive has fully imported. Connecticut's Freedom of Information Act (CGS § 1-225) requires agendas at least 24 hours before a meeting and minutes within seven days after it.
 
 ## Last 12 months
 
-Meetings from Dec 1, 2025 through yesterday.
+Meetings from Dec 2, 2025 through yesterday.
 
 | Board | Meeting days | Agenda found | Agenda 24 h ahead | Minutes found | Minutes within 7 days | Median days to minutes | Open flags |
 |---|---|---|---|---|---|---|---|
 | Aquifer Protection Agency | 1 | 100% (1/1) | 100% (1/1) | 100% (1/1) | 100% (1/1) | 4 | 0 |
 | Board of Assessment Appeals | 3 | 67% (2/3) | 100% (2/2) | 100% (3/3) | 33% (1/3) | 9 | 0 |
-| Board of Education | 41 | 100% (41/41) | 100% (19/19) | 95% (38/40) | 100% (11/11) | 3 | 0 |
+| Board of Education | 41 | 100% (41/41) | 100% (19/19) | 93% (38/41) | 100% (11/11) | 3 | 0 |
 | Board of Finance | 24 | 100% (24/24) | 96% (23/24) | 100% (24/24) | 12% (3/24) | 15 | 0 |
-| Board of Police Commissioners | 14 | 100% (14/14) | 100% (14/14) | 100% (13/13) | 100% (13/13) | 3 | 3 |
+| Board of Police Commissioners | 14 | 100% (14/14) | 100% (14/14) | 100% (14/14) | 100% (14/14) | 3 | 3 |
 | Board of Selectmen | 29 | 100% (29/29) | 100% (29/29) | 100% (29/29) | 86% (25/29) | 6 | 1 |
 | Brookside Farm Museum Commission | 3 | 67% (2/3) | 100% (2/2) | 67% (2/3) | 0% (0/2) | 17 | 15 |
 | Cable TV Advisory Council | 6 | 100% (6/6) | 100% (6/6) | 100% (6/6) | 100% (6/6) | 0.5 | 0 |
@@ -24,8 +24,8 @@ Meetings from Dec 1, 2025 through yesterday.
 | Harbor Management/Shellfish Commission | 10 | 100% (10/10) | 100% (10/10) | 80% (8/10) | 12% (1/8) | 14.5 | 3 |
 | Hazard Mitigation Plan Committee | 2 | 100% (2/2) | 100% (2/2) | 0% (0/2) | — | — | 2 |
 | Health & Safety Committee | 8 | 100% (8/8) | 62% (5/8) | 100% (8/8) | 62% (5/8) | 4.5 | 5 |
-| Historic Properties Commission | 12 | 100% (12/12) | 83% (10/12) | 42% (5/12) | 0% (0/5) | 27 | 7 |
-| Inland Wetlands Agency | 16 | 81% (13/16) | 100% (13/13) | 67% (10/15) | 50% (5/10) | 7.5 | 19 |
+| Historic Properties Commission | 13 | 100% (13/13) | 83% (10/12) | 42% (5/12) | 0% (0/5) | 27 | 7 |
+| Inland Wetlands Agency | 17 | 82% (14/17) | 100% (14/14) | 67% (10/15) | 50% (5/10) | 7.5 | 19 |
 | Niantic River Watershed Committee | 12 | 100% (12/12) | 75% (9/12) | 75% (9/12) | 0% (0/9) | 63 | 3 |
 | Parks & Recreation Commission | 35 | 86% (30/35) | 100% (30/30) | 97% (33/34) | 100% (33/33) | 1 | 3 |
 | Pension Board | 6 | 100% (6/6) | 100% (6/6) | 100% (6/6) | 100% (6/6) | 6 | 1 |
@@ -45,9 +45,9 @@ Meetings from Dec 1, 2025 through yesterday.
 | Ad Hoc Short-Term Rental Committee | 16 | 100% (16/16) | 100% (16/16) | 100% (16/16) | 38% (6/16) | 9 | 0 |
 | Aquifer Protection Agency | 2 | 100% (2/2) | 100% (2/2) | 100% (2/2) | 100% (2/2) | 4 | 0 |
 | Board of Assessment Appeals | 9 | 89% (8/9) | 100% (8/8) | 100% (9/9) | 56% (5/9) | 7 | 0 |
-| Board of Education | 105 | 100% (105/105) | 100% (26/26) | 90% (94/104) | 100% (12/12) | 3.5 | 0 |
+| Board of Education | 105 | 100% (105/105) | 100% (26/26) | 90% (94/105) | 100% (12/12) | 3.5 | 0 |
 | Board of Finance | 62 | 97% (60/62) | 97% (58/60) | 100% (62/62) | 15% (9/61) | 12 | 0 |
-| Board of Police Commissioners | 51 | 94% (48/51) | 98% (47/48) | 94% (47/50) | 100% (47/47) | 3 | 3 |
+| Board of Police Commissioners | 51 | 94% (48/51) | 98% (47/48) | 94% (48/51) | 100% (48/48) | 3 | 3 |
 | Board of Selectmen | 86 | 99% (85/86) | 100% (85/85) | 99% (85/86) | 87% (74/85) | 5 | 1 |
 | Brookside Farm Museum Commission | 21 | 57% (12/21) | 92% (11/12) | 62% (13/21) | 69% (9/13) | 6 | 15 |
 | Cable TV Advisory Council | 18 | 100% (18/18) | 100% (18/18) | 100% (18/18) | 88% (15/17) | 0 | 0 |
@@ -57,8 +57,8 @@ Meetings from Dec 1, 2025 through yesterday.
 | Harbor Management/Shellfish Commission | 31 | 100% (31/31) | 97% (30/31) | 90% (28/31) | 57% (16/28) | 7 | 3 |
 | Hazard Mitigation Plan Committee | 4 | 75% (3/4) | 100% (3/3) | 50% (2/4) | 0% (0/2) | 89.5 | 2 |
 | Health & Safety Committee | 32 | 91% (29/32) | 86% (25/29) | 88% (28/32) | 57% (16/28) | 6 | 5 |
-| Historic Properties Commission | 34 | 100% (34/34) | 88% (30/34) | 79% (27/34) | 0% (0/27) | 27 | 7 |
-| Inland Wetlands Agency | 45 | 89% (40/45) | 98% (39/40) | 68% (30/44) | 63% (19/30) | 7 | 19 |
+| Historic Properties Commission | 35 | 100% (35/35) | 88% (30/34) | 79% (27/34) | 0% (0/27) | 27 | 7 |
+| Inland Wetlands Agency | 46 | 89% (41/46) | 98% (40/41) | 68% (30/44) | 63% (19/30) | 7 | 19 |
 | Niantic River Watershed Committee | 35 | 100% (35/35) | 80% (28/35) | 91% (32/35) | 0% (0/32) | 62 | 3 |
 | Parks & Recreation Commission | 69 | 91% (63/69) | 100% (63/63) | 94% (64/68) | 92% (59/64) | 2 | 3 |
 | Pension Board | 17 | 94% (16/17) | 100% (16/16) | 94% (16/17) | 62% (10/16) | 6.5 | 1 |
@@ -91,10 +91,11 @@ Meetings from Dec 1, 2025 through yesterday.
 
 </details>
 
-<details><summary>Board of Education (2)</summary>
+<details><summary>Board of Education (3)</summary>
 
 - Tue Mar 3, 2026: no minutes found ([document](../records/board-of-education/subcommittee/2026/agendas/2026-03-03_Student-Belonging-Experience-Committee-Meeting-Mar-03-2026-Agenda.md))
 - Mon Oct 26, 2026: no minutes found ([document](../records/board-of-education/subcommittee/2026/agendas/2026-10-26_Culture-Climate-and-Innovation-Committee-Meetings-Oct-26-2026-Agenda.md))
+- Mon Nov 23, 2026: no minutes found ([document](../records/board-of-education/subcommittee/2026/agendas/2026-11-23_Culture-Climate-and-Innovation-Committee-Meeting-Nov-23-2026-Agenda.md))
 
 </details>
 
