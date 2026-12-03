@@ -1,9 +1,21 @@
 {
  "month": "2027-02",
  "source_url": "https://eltownhall.com/wp-json/my-calendar/v1/events?from=2027-02-01&to=2027-02-28",
- "sha256": "b2a58185d4ef7dbdb0fceb41225ae585b59bf5e3db56de445ef03f6b276d41a5",
+ "sha256": "3acb75ceaba7a514fc6ae8ecba7e35cf69d3d46d5dcd636f86454faca57b1468",
  "note": "Unofficial snapshot of the Town of East Lyme calendar. Times are local (America/New_York).",
  "events": {
+  "5811": {
+   "occur_id": "5811",
+   "event_id": "5073",
+   "title": "Historic Properties",
+   "begin": "2027-02-02 18:30",
+   "end": "2027-02-02 19:30",
+   "added": "2026-12-02 13:07",
+   "link": "",
+   "location": "",
+   "category": "Meetings",
+   "first_seen_utc": "2026-12-03T02:40:28+00:00"
+  },
   "5798": {
    "occur_id": "5798",
    "event_id": "5060",

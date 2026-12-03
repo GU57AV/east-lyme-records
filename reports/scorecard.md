@@ -1,12 +1,12 @@
 # Transparency scorecard
 
-_Updated Dec 2, 2026 12:50 AM ET. Unofficial and automatic._
+_Updated Dec 3, 2026 12:12 AM ET. Unofficial and automatic._
 
 How reliably and how promptly each board posts agendas and minutes, for boards whose records this archive has fully imported. Connecticut's Freedom of Information Act (CGS § 1-225) requires agendas at least 24 hours before a meeting and minutes within seven days after it.
 
 ## Last 12 months
 
-Meetings from Dec 2, 2025 through yesterday.
+Meetings from Dec 3, 2025 through yesterday.
 
 | Board | Meeting days | Agenda found | Agenda 24 h ahead | Minutes found | Minutes within 7 days | Median days to minutes | Open flags |
 |---|---|---|---|---|---|---|---|
@@ -15,7 +15,7 @@ Meetings from Dec 2, 2025 through yesterday.
 | Board of Education | 41 | 100% (41/41) | 100% (19/19) | 93% (38/41) | 100% (11/11) | 3 | 0 |
 | Board of Finance | 24 | 100% (24/24) | 96% (23/24) | 100% (24/24) | 12% (3/24) | 15 | 0 |
 | Board of Police Commissioners | 14 | 100% (14/14) | 100% (14/14) | 100% (14/14) | 100% (14/14) | 3 | 3 |
-| Board of Selectmen | 29 | 100% (29/29) | 100% (29/29) | 100% (29/29) | 86% (25/29) | 6 | 1 |
+| Board of Selectmen | 30 | 100% (30/30) | 100% (30/30) | 100% (29/29) | 86% (25/29) | 6 | 1 |
 | Brookside Farm Museum Commission | 3 | 67% (2/3) | 100% (2/2) | 67% (2/3) | 0% (0/2) | 17 | 15 |
 | Cable TV Advisory Council | 6 | 100% (6/6) | 100% (6/6) | 100% (6/6) | 100% (6/6) | 0.5 | 0 |
 | Commission On Aging | 10 | 100% (10/10) | 100% (10/10) | 100% (10/10) | 100% (10/10) | 3 | 0 |
@@ -24,14 +24,14 @@ Meetings from Dec 2, 2025 through yesterday.
 | Harbor Management/Shellfish Commission | 10 | 100% (10/10) | 100% (10/10) | 80% (8/10) | 12% (1/8) | 14.5 | 3 |
 | Hazard Mitigation Plan Committee | 2 | 100% (2/2) | 100% (2/2) | 0% (0/2) | — | — | 2 |
 | Health & Safety Committee | 8 | 100% (8/8) | 62% (5/8) | 100% (8/8) | 62% (5/8) | 4.5 | 5 |
-| Historic Properties Commission | 13 | 100% (13/13) | 83% (10/12) | 42% (5/12) | 0% (0/5) | 27 | 7 |
-| Inland Wetlands Agency | 17 | 82% (14/17) | 100% (14/14) | 67% (10/15) | 50% (5/10) | 7.5 | 19 |
-| Niantic River Watershed Committee | 12 | 100% (12/12) | 75% (9/12) | 75% (9/12) | 0% (0/9) | 63 | 3 |
-| Parks & Recreation Commission | 35 | 86% (30/35) | 100% (30/30) | 97% (33/34) | 100% (33/33) | 1 | 3 |
+| Historic Properties Commission | 12 | 100% (12/12) | 82% (9/11) | 45% (5/11) | 0% (0/5) | 27 | 7 |
+| Inland Wetlands Agency | 16 | 81% (13/16) | 100% (13/13) | 64% (9/14) | 56% (5/9) | 7 | 19 |
+| Niantic River Watershed Committee | 12 | 100% (12/12) | 75% (9/12) | 83% (10/12) | 0% (0/10) | 62.5 | 3 |
+| Parks & Recreation Commission | 35 | 86% (30/35) | 100% (30/30) | 94% (33/35) | 100% (33/33) | 1 | 3 |
 | Pension Board | 6 | 100% (6/6) | 100% (6/6) | 100% (6/6) | 100% (6/6) | 6 | 1 |
 | Planning Commission | 15 | 100% (15/15) | 100% (15/15) | 93% (14/15) | 50% (7/14) | 7.5 | 0 |
 | Public Library Board of Trustees | 7 | 0% (0/7) | — | 86% (6/7) | 33% (2/6) | 16.5 | 15 |
-| Town Building Committee | 8 | 88% (7/8) | 86% (6/7) | 62% (5/8) | 100% (5/5) | 6 | 3 |
+| Town Building Committee | 7 | 86% (6/7) | 100% (6/6) | 57% (4/7) | 100% (4/4) | 6 | 3 |
 | Water & Sewer Commission | 21 | 100% (21/21) | 90% (19/21) | 76% (16/21) | 38% (6/16) | 8.5 | 0 |
 | Waterford-Shellfish Commission | 10 | 100% (10/10) | 100% (10/10) | 100% (10/10) | 100% (10/10) | 4 | 1 |
 | Youth, Family and Human Services Commission | 7 | 100% (7/7) | 100% (7/7) | 100% (7/7) | 100% (7/7) | 4 | 0 |
@@ -48,7 +48,7 @@ Meetings from Dec 2, 2025 through yesterday.
 | Board of Education | 105 | 100% (105/105) | 100% (26/26) | 90% (94/105) | 100% (12/12) | 3.5 | 0 |
 | Board of Finance | 62 | 97% (60/62) | 97% (58/60) | 100% (62/62) | 15% (9/61) | 12 | 0 |
 | Board of Police Commissioners | 51 | 94% (48/51) | 98% (47/48) | 94% (48/51) | 100% (48/48) | 3 | 3 |
-| Board of Selectmen | 86 | 99% (85/86) | 100% (85/85) | 99% (85/86) | 87% (74/85) | 5 | 1 |
+| Board of Selectmen | 87 | 99% (86/87) | 100% (86/86) | 99% (85/86) | 87% (74/85) | 5 | 1 |
 | Brookside Farm Museum Commission | 21 | 57% (12/21) | 92% (11/12) | 62% (13/21) | 69% (9/13) | 6 | 15 |
 | Cable TV Advisory Council | 18 | 100% (18/18) | 100% (18/18) | 100% (18/18) | 88% (15/17) | 0 | 0 |
 | Commission On Aging | 30 | 100% (30/30) | 100% (30/30) | 100% (30/30) | 97% (29/30) | 2 | 0 |
@@ -59,8 +59,8 @@ Meetings from Dec 2, 2025 through yesterday.
 | Health & Safety Committee | 32 | 91% (29/32) | 86% (25/29) | 88% (28/32) | 57% (16/28) | 6 | 5 |
 | Historic Properties Commission | 35 | 100% (35/35) | 88% (30/34) | 79% (27/34) | 0% (0/27) | 27 | 7 |
 | Inland Wetlands Agency | 46 | 89% (41/46) | 98% (40/41) | 68% (30/44) | 63% (19/30) | 7 | 19 |
-| Niantic River Watershed Committee | 35 | 100% (35/35) | 80% (28/35) | 91% (32/35) | 0% (0/32) | 62 | 3 |
-| Parks & Recreation Commission | 69 | 91% (63/69) | 100% (63/63) | 94% (64/68) | 92% (59/64) | 2 | 3 |
+| Niantic River Watershed Committee | 35 | 100% (35/35) | 80% (28/35) | 94% (33/35) | 0% (0/33) | 62 | 3 |
+| Parks & Recreation Commission | 69 | 91% (63/69) | 100% (63/63) | 93% (64/69) | 92% (59/64) | 2 | 3 |
 | Pension Board | 17 | 94% (16/17) | 100% (16/16) | 94% (16/17) | 62% (10/16) | 6.5 | 1 |
 | Planning Commission | 36 | 100% (36/36) | 100% (36/36) | 97% (35/36) | 69% (24/35) | 7 | 0 |
 | Public Library Board of Trustees | 19 | 26% (5/19) | 100% (5/5) | 89% (17/19) | 18% (3/17) | 21 | 15 |
@@ -202,9 +202,8 @@ Meetings from Dec 2, 2025 through yesterday.
 
 </details>
 
-<details><summary>Historic Properties Commission (12)</summary>
+<details><summary>Historic Properties Commission (11)</summary>
 
-- Tue Dec 2, 2025 — Historic Properties: no minutes found ([document](../records/historic-properties-commission/board/2025/agendas/2025-12-02_Historic-Properties-December-2-2025-Agenda.md))
 - Tue Jan 6, 2026 — Historic Properties: agenda not online 24 h ahead; current minutes file uploaded after 27 days ([document](../records/historic-properties-commission/board/2026/agendas/2026-01-06_Historic-Properties-January-6-2026-Agenda-1.md))
 - Tue Feb 3, 2026 — Historic Properties: current minutes file uploaded after 27 days ([document](../records/historic-properties-commission/board/2026/agendas/2026-02-03_Historic-Properties-Commission-February-3-2026-Agenda.md))
 - Tue Mar 3, 2026 — Historic Properties: current minutes file uploaded after 34 days ([document](../records/historic-properties-commission/board/2026/agendas/2026-03-03_Historic-Properties-March-3-2026-Agenda.md))
@@ -219,9 +218,8 @@ Meetings from Dec 2, 2025 through yesterday.
 
 </details>
 
-<details><summary>Inland Wetlands Agency (11)</summary>
+<details><summary>Inland Wetlands Agency (10)</summary>
 
-- Tue Dec 2, 2025 — IWA: current minutes file uploaded after 58 days ([document](../records/inland-wetlands-agency/board/2025/agendas/2025-12-02_IWA-December-2-2025-Agenda.md))
 - Tue Mar 3, 2026 — IWA: current minutes file uploaded after 10 days ([document](../records/inland-wetlands-agency/board/2026/agendas/2026-03-03_IWA-March-3-2026-Agenda.md))
 - Sat Apr 4, 2026 — IWA Site Walk: no agenda found; no minutes found
 - Sat May 30, 2026 — IWA Site Walk: no minutes found ([document](../records/inland-wetlands-agency/board/2026/agendas/2026-05-30_IWA-May-30-2026-Site-Walk-Agenda.md))
@@ -247,7 +245,7 @@ Meetings from Dec 2, 2025 through yesterday.
 - Thu Jul 2, 2026 — Niantic River Watershed: current minutes file uploaded after 90 days ([document](../records/niantic-river-watershed-committee/board/2026/agendas/2026-07-02_NRWC-July-2-2026-Agenda.md))
 - Thu Aug 6, 2026 — Niantic River Watershed: current minutes file uploaded after 55 days ([document](../records/niantic-river-watershed-committee/board/2026/agendas/2026-08-06_NRWC-August-6-2026-Agenda.md))
 - Thu Sep 3, 2026 — Niantic River Watershed: current minutes file uploaded after 63 days ([document](../records/niantic-river-watershed-committee/board/2026/agendas/2026-09-03_NRWC-September-3-2026-Agenda.md))
-- Thu Oct 1, 2026 — Niantic River Watershed: no minutes found ([document](../records/niantic-river-watershed-committee/board/2026/agendas/2026-10-01_NRWC-October-1-2026-Agenda.md))
+- Thu Oct 1, 2026 — Niantic River Watershed: minutes appeared after 62 days ([document](../records/niantic-river-watershed-committee/board/2026/agendas/2026-10-01_NRWC-October-1-2026-Agenda.md))
 - Thu Nov 5, 2026 — Niantic River Watershed: agenda not online 24 h ahead; no minutes found ([document](../records/niantic-river-watershed-committee/board/2026/agendas/2026-11-05_NRWC-November-5-2026-Agenda.md))
 
 </details>
@@ -258,7 +256,7 @@ Meetings from Dec 2, 2025 through yesterday.
 - Wed Oct 21, 2026: no agenda found ([document](../records/parks-recreation-commission/subcommittee/2026/minutes/2026-10-21_Multi-Sport-Field-Sub-Committee-October-21-2026-No-Quorum.md))
 - Tue Oct 27, 2026 — Playground Replacement Sub-Committee: no agenda found; no minutes found
 - Tue Nov 17, 2026: no agenda found ([document](../records/parks-recreation-commission/subcommittee/2026/minutes/2026-11-17_Playground-Subcommittee-November-17-2026-Minutes.md))
-- Tue Nov 24, 2026 — Playground Replacement Sub-Committee: no agenda found
+- Tue Nov 24, 2026 — Playground Replacement Sub-Committee: no agenda found; no minutes found
 
 </details>
 
@@ -287,9 +285,8 @@ Meetings from Dec 2, 2025 through yesterday.
 
 </details>
 
-<details><summary>Town Building Committee (5)</summary>
+<details><summary>Town Building Committee (4)</summary>
 
-- Tue Dec 2, 2025: agenda not online 24 h ahead ([document](../records/town-building-committee/board/2025/agendas/2025-12-02_School-Building-Committee-December-2-2025-Agenda.md))
 - Thu Jan 8, 2026: no agenda found ([document](../records/town-building-committee/board/2026/minutes/2026-01-08_School-Building-Committee-January-8-2026-Meeting-Minutes.md))
 - Wed Apr 29, 2026 — School Building Committee (Via Zoom): no minutes found ([document](../records/town-building-committee/board/2026/agendas/2026-04-29_School-Building-Committee-Meeting-April-29-2026-Agenda.md))
 - Thu Sep 10, 2026 — School Building Committee (Via Zoom): no minutes found ([document](../records/town-building-committee/board/2026/agendas/2026-09-10_School-Building-Committee-September-10-2026-Agenda.md))

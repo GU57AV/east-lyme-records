@@ -1,0 +1,29 @@
+{
+  "board": "niantic-river-watershed-committee",
+  "kind": "minutes",
+  "year": "2026",
+  "subcommittee": false,
+  "link_text": "NRWC October 1 2026 Minutes (pdf)",
+  "filename": "NRWC-October-1-2026-Minutes.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2026/12/NRWC-October-1-2026-Minutes.pdf",
+  "listing_page": "https://eltownhall.com/government/boards-commissions/niantic-river-watershed-committee/niantic-river-watershed-committee-2026-minutes/",
+  "upload_folder": "2026-12",
+  "first_seen_utc": "2026-12-03T04:55:09+00:00",
+  "seen_in_initial_import": false,
+  "not_on_site_at_utc": "2026-12-02T05:33:56+00:00",
+  "sha256": "70bf3f69e97c9d202388d03c681fa2367ab588b63f44ce8edb30417e33d845b3",
+  "bytes": 126359,
+  "pages": 0,
+  "http_last_modified": "Wed, 02 Dec 2026 17:01:51 GMT",
+  "etag": "\"17c01b3-1ed97-661a9997066f0\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/niantic-river-watershed-committee-2026/2026-10-01_NRWC-October-1-2026-Minutes--70bf3f69e97c.pdf",
+  "versions": [
+    {
+      "sha256": "70bf3f69e97c9d202388d03c681fa2367ab588b63f44ce8edb30417e33d845b3",
+      "bytes": 126359,
+      "retrieved_utc": "2026-12-03T04:55:09+00:00",
+      "http_last_modified": "Wed, 02 Dec 2026 17:01:51 GMT"
+    }
+  ]
+}

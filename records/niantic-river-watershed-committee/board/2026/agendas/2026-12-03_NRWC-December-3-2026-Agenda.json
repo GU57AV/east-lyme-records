@@ -1,0 +1,29 @@
+{
+  "board": "niantic-river-watershed-committee",
+  "kind": "agendas",
+  "year": "2026",
+  "subcommittee": false,
+  "link_text": "NRWC December 3 2026 Agenda (pdf)",
+  "filename": "NRWC-December-3-2026-Agenda.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2026/12/NRWC-December-3-2026-Agenda.pdf",
+  "listing_page": "https://eltownhall.com/government/boards-commissions/niantic-river-watershed-committee/niantic-river-watershed-committee-2026-agendas/",
+  "upload_folder": "2026-12",
+  "first_seen_utc": "2026-12-03T04:54:48+00:00",
+  "seen_in_initial_import": false,
+  "not_on_site_at_utc": "2026-12-02T05:33:36+00:00",
+  "sha256": "c4c3b6cf0b610788ae0cfe7e714fb5051dbb02bd2e4187114612f7f0437dbf9d",
+  "bytes": 173363,
+  "pages": 0,
+  "http_last_modified": "Wed, 02 Dec 2026 17:00:38 GMT",
+  "etag": "\"17c01b2-2a533-661a9950ceebc\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/niantic-river-watershed-committee-2026/2026-12-03_NRWC-December-3-2026-Agenda--c4c3b6cf0b61.pdf",
+  "versions": [
+    {
+      "sha256": "c4c3b6cf0b610788ae0cfe7e714fb5051dbb02bd2e4187114612f7f0437dbf9d",
+      "bytes": 173363,
+      "retrieved_utc": "2026-12-03T04:54:48+00:00",
+      "http_last_modified": "Wed, 02 Dec 2026 17:00:38 GMT"
+    }
+  ]
+}

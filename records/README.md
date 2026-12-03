@@ -26,9 +26,9 @@
 | [East Lyme Harbor Management/Shellfish Commission](harbor-mgt-shellfish-commission/INDEX.md) | 426 | complete |
 | [East Lyme Hazard Mitigation Plan Committee](hazard-mitigation-plan-committee/INDEX.md) | 7 | complete |
 | [East Lyme Health & Safety Committee](health-safety-committee/INDEX.md) | 232 | complete |
-| [East Lyme Historic Properties Commission](historic-properties-commission/INDEX.md) | 316 | complete |
-| [East Lyme Niantic River Watershed Committee](niantic-river-watershed-committee/INDEX.md) | 418 | complete |
-| [East Lyme Parks & Recreation Commission](parks-recreation-commission/INDEX.md) | 449 | complete |
+| [East Lyme Historic Properties Commission](historic-properties-commission/INDEX.md) | 317 | complete |
+| [East Lyme Niantic River Watershed Committee](niantic-river-watershed-committee/INDEX.md) | 420 | complete |
+| [East Lyme Parks & Recreation Commission](parks-recreation-commission/INDEX.md) | 450 | complete |
 | [East Lyme Pension Board](pension-board/INDEX.md) | 103 | complete |
 | [East Lyme Town Building Committee](town-building-committee/INDEX.md) | 216 | complete |
 | [East Lyme Waterford-East Lyme Shellfish Commission](waterford-east-lyme-shellfish-commission/INDEX.md) | 366 | complete |

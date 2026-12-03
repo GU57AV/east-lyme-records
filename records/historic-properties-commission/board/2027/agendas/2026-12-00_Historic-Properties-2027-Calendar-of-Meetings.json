@@ -1,0 +1,29 @@
+{
+  "board": "historic-properties-commission",
+  "kind": "agendas",
+  "year": "2027",
+  "subcommittee": false,
+  "link_text": "Historic Properties 2027 Calendar of Meetings (pdf)",
+  "filename": "Historic-Properties-2027-Calendar-of-Meetings.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2026/12/Historic-Properties-2027-Calendar-of-Meetings.pdf",
+  "listing_page": "https://eltownhall.com/government/boards-commissions/historic-properties-commission/historic-properties-commission-2027-agendas/",
+  "upload_folder": "2026-12",
+  "first_seen_utc": "2026-12-03T04:52:02+00:00",
+  "seen_in_initial_import": false,
+  "not_on_site_at_utc": "2026-12-02T05:30:29+00:00",
+  "sha256": "c0379240096ef0f9e02690acd8c0efc7c11e13c202d23b54433618f5c671555c",
+  "bytes": 32488,
+  "pages": 0,
+  "http_last_modified": "Wed, 02 Dec 2026 19:54:11 GMT",
+  "etag": "\"17c01b5-7ee8-661ac01b737b8\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/historic-properties-commission-2027/2026-12-00_Historic-Properties-2027-Calendar-of-Meetings--c0379240096e.pdf",
+  "versions": [
+    {
+      "sha256": "c0379240096ef0f9e02690acd8c0efc7c11e13c202d23b54433618f5c671555c",
+      "bytes": 32488,
+      "retrieved_utc": "2026-12-03T04:52:02+00:00",
+      "http_last_modified": "Wed, 02 Dec 2026 19:54:11 GMT"
+    }
+  ]
+}

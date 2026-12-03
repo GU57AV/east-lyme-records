@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "source_url": "https://eltownhall.com/wp-json/my-calendar/v1/events?from=2026-12-01&to=2026-12-31",
- "sha256": "a4b4ae144f4cce40e5ec710f78bf370f5a49643219e20ecf9c1dbd6027b3ea1a",
+ "sha256": "e6cf2a786e86d6477391910cafb8181c21a2c37f5d0dc4fe9457427c4a4e9b94",
  "note": "Unofficial snapshot of the Town of East Lyme calendar. Times are local (America/New_York).",
  "events": {
   "5529": {
@@ -96,11 +96,22 @@
    "begin": "2026-12-03 18:00",
    "end": "2026-12-03 19:00",
    "added": "2025-11-25 13:18",
-   "link": "",
+   "link": "https://eltownhall.com/wp-content/uploads/2026/12/NRWC-December-3-2026-Agenda.pdf",
    "location": "",
    "category": "Meetings",
    "first_seen_utc": "2026-11-23T21:06:55+00:00",
-   "seen_in_backfill": true
+   "seen_in_backfill": true,
+   "history": [
+    {
+     "at": "2026-12-03T02:40:28+00:00",
+     "changes": {
+      "link": [
+       "",
+       "https://eltownhall.com/wp-content/uploads/2026/12/NRWC-December-3-2026-Agenda.pdf"
+      ]
+     }
+    }
+   ]
   },
   "5388": {
    "occur_id": "5388",
@@ -138,6 +149,18 @@
      }
     }
    ]
+  },
+  "5809": {
+   "occur_id": "5809",
+   "event_id": "5071",
+   "title": "Playground Replacement Subcommittee",
+   "begin": "2026-12-08 18:00",
+   "end": "2026-12-08 18:00",
+   "added": "2026-12-02 12:50",
+   "link": "https://eltownhall.com/wp-content/uploads/2026/12/Playground-Replacement-Subcommittee-December-8-2026-Agenda.pdf",
+   "location": "",
+   "category": "Meetings",
+   "first_seen_utc": "2026-12-03T02:40:28+00:00"
   },
   "5262": {
    "occur_id": "5262",
