@@ -5,6 +5,7 @@ Unofficial archive, newest meeting first. **Date** is the meeting date taken fro
 
 | Date | Body | Type | Document | Text | Original | Archived |
 |---|---|---|---|---|---|---|
+| Dec 10, 2026 | Board | agendas | YFHS December 10 2026 Agenda (pdf) | [text](board/2026/agendas/2026-12-10_YFHS-December-10-2026-Agenda.md) | [original](https://github.com/GU57AV/east-lyme-records/releases/download/yfhs-commission-2026/2026-12-10_YFHS-December-10-2026-Agenda--4d0d774aa01a.pdf) | 2026-12-04 |
 | Nov 12, 2026 | Board | agendas | YFHS November 12 2026 Agenda (pdf) | [text](board/2026/agendas/2026-11-12_YFHS-November-12-2026-Agenda.md) | [original](https://github.com/GU57AV/east-lyme-records/releases/download/yfhs-commission-2026/2026-11-12_YFHS-November-12-2026-Agenda--10d11a111c04.pdf) | 2026-11-29 |
 | Nov 12, 2026 | Board | minutes | YFHSC November 12 2026 Minutes (pdf) | [text](board/2026/minutes/2026-11-12_YFHSC-November-12-2026-Minutes.md) | [original](https://github.com/GU57AV/east-lyme-records/releases/download/yfhs-commission-2026/2026-11-12_YFHSC-November-12-2026-Minutes--96e4af3809c4.pdf) | 2026-11-29 |
 | ~2026-11 (posted) | Board | agendas | YFHSC 2027 Schedule of Meetings (pdf) | [text](board/2027/agendas/2026-11-00_YFHSC-2027-Schedule-of-Meetings-1.md) | [original](https://github.com/GU57AV/east-lyme-records/releases/download/yfhs-commission-2027/2026-11-00_YFHSC-2027-Schedule-of-Meetings-1--7e30f6252b38.pdf) | 2026-11-29 |

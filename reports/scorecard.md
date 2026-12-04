@@ -1,12 +1,12 @@
 # Transparency scorecard
 
-_Updated Dec 3, 2026 12:12 AM ET. Unofficial and automatic._
+_Updated Dec 4, 2026 2:57 AM ET. Unofficial and automatic._
 
 How reliably and how promptly each board posts agendas and minutes, for boards whose records this archive has fully imported. Connecticut's Freedom of Information Act (CGS § 1-225) requires agendas at least 24 hours before a meeting and minutes within seven days after it.
 
 ## Last 12 months
 
-Meetings from Dec 3, 2025 through yesterday.
+Meetings from Dec 4, 2025 through yesterday.
 
 | Board | Meeting days | Agenda found | Agenda 24 h ahead | Minutes found | Minutes within 7 days | Median days to minutes | Open flags |
 |---|---|---|---|---|---|---|---|
@@ -15,18 +15,18 @@ Meetings from Dec 3, 2025 through yesterday.
 | Board of Education | 41 | 100% (41/41) | 100% (19/19) | 93% (38/41) | 100% (11/11) | 3 | 0 |
 | Board of Finance | 24 | 100% (24/24) | 96% (23/24) | 100% (24/24) | 12% (3/24) | 15 | 0 |
 | Board of Police Commissioners | 14 | 100% (14/14) | 100% (14/14) | 100% (14/14) | 100% (14/14) | 3 | 3 |
-| Board of Selectmen | 30 | 100% (30/30) | 100% (30/30) | 100% (29/29) | 86% (25/29) | 6 | 1 |
+| Board of Selectmen | 29 | 100% (29/29) | 100% (29/29) | 100% (28/28) | 86% (24/28) | 6 | 1 |
 | Brookside Farm Museum Commission | 3 | 67% (2/3) | 100% (2/2) | 67% (2/3) | 0% (0/2) | 17 | 15 |
 | Cable TV Advisory Council | 6 | 100% (6/6) | 100% (6/6) | 100% (6/6) | 100% (6/6) | 0.5 | 0 |
 | Commission On Aging | 10 | 100% (10/10) | 100% (10/10) | 100% (10/10) | 100% (10/10) | 3 | 0 |
 | Conservation of Natural Resources Commission | 24 | 100% (24/24) | 96% (23/24) | 79% (19/24) | 53% (10/19) | 7 | 9 |
-| Fair Rent Commission | 4 | 25% (1/4) | 100% (1/1) | 33% (1/3) | 100% (1/1) | 0 | 3 |
+| Fair Rent Commission | 4 | 25% (1/4) | 100% (1/1) | 25% (1/4) | 100% (1/1) | 0 | 4 |
 | Harbor Management/Shellfish Commission | 10 | 100% (10/10) | 100% (10/10) | 80% (8/10) | 12% (1/8) | 14.5 | 3 |
 | Hazard Mitigation Plan Committee | 2 | 100% (2/2) | 100% (2/2) | 0% (0/2) | — | — | 2 |
 | Health & Safety Committee | 8 | 100% (8/8) | 62% (5/8) | 100% (8/8) | 62% (5/8) | 4.5 | 5 |
 | Historic Properties Commission | 12 | 100% (12/12) | 82% (9/11) | 45% (5/11) | 0% (0/5) | 27 | 7 |
 | Inland Wetlands Agency | 16 | 81% (13/16) | 100% (13/13) | 64% (9/14) | 56% (5/9) | 7 | 19 |
-| Niantic River Watershed Committee | 12 | 100% (12/12) | 75% (9/12) | 83% (10/12) | 0% (0/10) | 62.5 | 3 |
+| Niantic River Watershed Committee | 13 | 100% (13/13) | 75% (9/12) | 83% (10/12) | 0% (0/10) | 62.5 | 3 |
 | Parks & Recreation Commission | 35 | 86% (30/35) | 100% (30/30) | 94% (33/35) | 100% (33/33) | 1 | 3 |
 | Pension Board | 6 | 100% (6/6) | 100% (6/6) | 100% (6/6) | 100% (6/6) | 6 | 1 |
 | Planning Commission | 15 | 100% (15/15) | 100% (15/15) | 93% (14/15) | 50% (7/14) | 7.5 | 0 |
@@ -36,7 +36,7 @@ Meetings from Dec 3, 2025 through yesterday.
 | Waterford-Shellfish Commission | 10 | 100% (10/10) | 100% (10/10) | 100% (10/10) | 100% (10/10) | 4 | 1 |
 | Youth, Family and Human Services Commission | 7 | 100% (7/7) | 100% (7/7) | 100% (7/7) | 100% (7/7) | 4 | 0 |
 | Zoning Board of Appeals | 2 | 100% (2/2) | 100% (2/2) | 50% (1/2) | 0% (0/1) | 9 | 2 |
-| Zoning Commission | 22 | 95% (21/22) | 100% (21/21) | 95% (21/22) | 52% (11/21) | 7 | 2 |
+| Zoning Commission | 23 | 96% (22/23) | 100% (22/22) | 95% (21/22) | 52% (11/21) | 7 | 2 |
 
 ## Since January 1, 2024
 
@@ -53,13 +53,13 @@ Meetings from Dec 3, 2025 through yesterday.
 | Cable TV Advisory Council | 18 | 100% (18/18) | 100% (18/18) | 100% (18/18) | 88% (15/17) | 0 | 0 |
 | Commission On Aging | 30 | 100% (30/30) | 100% (30/30) | 100% (30/30) | 97% (29/30) | 2 | 0 |
 | Conservation of Natural Resources Commission | 69 | 100% (69/69) | 97% (67/69) | 86% (59/69) | 56% (33/59) | 7 | 9 |
-| Fair Rent Commission | 10 | 70% (7/10) | 100% (7/7) | 78% (7/9) | 86% (6/7) | 6 | 3 |
+| Fair Rent Commission | 10 | 70% (7/10) | 100% (7/7) | 70% (7/10) | 86% (6/7) | 6 | 4 |
 | Harbor Management/Shellfish Commission | 31 | 100% (31/31) | 97% (30/31) | 90% (28/31) | 57% (16/28) | 7 | 3 |
 | Hazard Mitigation Plan Committee | 4 | 75% (3/4) | 100% (3/3) | 50% (2/4) | 0% (0/2) | 89.5 | 2 |
 | Health & Safety Committee | 32 | 91% (29/32) | 86% (25/29) | 88% (28/32) | 57% (16/28) | 6 | 5 |
 | Historic Properties Commission | 35 | 100% (35/35) | 88% (30/34) | 79% (27/34) | 0% (0/27) | 27 | 7 |
 | Inland Wetlands Agency | 46 | 89% (41/46) | 98% (40/41) | 68% (30/44) | 63% (19/30) | 7 | 19 |
-| Niantic River Watershed Committee | 35 | 100% (35/35) | 80% (28/35) | 94% (33/35) | 0% (0/33) | 62 | 3 |
+| Niantic River Watershed Committee | 36 | 100% (36/36) | 80% (28/35) | 94% (33/35) | 0% (0/33) | 62 | 3 |
 | Parks & Recreation Commission | 69 | 91% (63/69) | 100% (63/63) | 93% (64/69) | 92% (59/64) | 2 | 3 |
 | Pension Board | 17 | 94% (16/17) | 100% (16/16) | 94% (16/17) | 62% (10/16) | 6.5 | 1 |
 | Planning Commission | 36 | 100% (36/36) | 100% (36/36) | 97% (35/36) | 69% (24/35) | 7 | 0 |
@@ -69,7 +69,7 @@ Meetings from Dec 3, 2025 through yesterday.
 | Waterford-Shellfish Commission | 33 | 97% (32/33) | 100% (32/32) | 97% (32/33) | 100% (32/32) | 4 | 1 |
 | Youth, Family and Human Services Commission | 26 | 100% (26/26) | 96% (25/26) | 100% (26/26) | 100% (26/26) | 4 | 0 |
 | Zoning Board of Appeals | 10 | 90% (9/10) | 100% (9/9) | 90% (9/10) | 89% (8/9) | 2 | 2 |
-| Zoning Commission | 65 | 92% (60/65) | 100% (60/60) | 98% (64/65) | 81% (52/64) | 4 | 2 |
+| Zoning Commission | 66 | 92% (61/66) | 100% (61/61) | 98% (64/65) | 81% (52/64) | 4 | 2 |
 
 ## How to read this
 
@@ -167,7 +167,7 @@ Meetings from Dec 3, 2025 through yesterday.
 - Fri Dec 5, 2025: no minutes found ([document](../records/fair-rent-commission/board/2025/agendas/2025-12-05_Fair-Rent-Commission-December-5-2025-Special-Mtg-Agenda.md))
 - Mon Dec 8, 2025 — Fair Rent Commission Special Meeting Via Zoom: no agenda found; no minutes found
 - Fri Dec 12, 2025: no agenda found ([document](../records/fair-rent-commission/board/2025/minutes/2025-12-12_Fair-Rent-Commission-December-12-2025-Special-Meeting-Minutes.md))
-- Wed Nov 25, 2026 — Fair Rent Commission: no agenda found
+- Wed Nov 25, 2026 — Fair Rent Commission: no agenda found; no minutes found
 
 </details>
 

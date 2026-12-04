@@ -1,0 +1,29 @@
+{
+  "board": "town-meetings",
+  "kind": "minutes",
+  "year": "2026",
+  "subcommittee": false,
+  "link_text": "Special Town Meeting December 2 2026 Minutes (pdf)",
+  "filename": "Special-Town-Meeting-December-2-2026-Minutes.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2026/12/Special-Town-Meeting-December-2-2026-Minutes.pdf",
+  "listing_page": "https://eltownhall.com/government/boards-commissions/town-meetings/town-meetings-2026-minutes/",
+  "upload_folder": "2026-12",
+  "first_seen_utc": "2026-12-04T05:35:34+00:00",
+  "seen_in_initial_import": false,
+  "not_on_site_at_utc": "2026-12-03T02:48:09+00:00",
+  "sha256": "3ce8c33c1992bb8471be2c5823157afa6e58e3b7235a8b71e550be2538a723ad",
+  "bytes": 114331,
+  "pages": 0,
+  "http_last_modified": "Thu, 03 Dec 2026 16:51:15 GMT",
+  "etag": "\"17c01cc-1be9b-661bd915f4b6b\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/town-meetings-2026/2026-12-02_Special-Town-Meeting-December-2-2026-Minutes--3ce8c33c1992.pdf",
+  "versions": [
+    {
+      "sha256": "3ce8c33c1992bb8471be2c5823157afa6e58e3b7235a8b71e550be2538a723ad",
+      "bytes": 114331,
+      "retrieved_utc": "2026-12-04T05:35:34+00:00",
+      "http_last_modified": "Thu, 03 Dec 2026 16:51:15 GMT"
+    }
+  ]
+}

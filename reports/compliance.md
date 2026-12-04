@@ -1,6 +1,6 @@
 # Posting-deadline report
 
-_Updated Dec 3, 2026 12:12 AM ET. Unofficial and automatic: each flag is a lead to review, not a finding._
+_Updated Dec 4, 2026 2:57 AM ET. Unofficial and automatic: each flag is a lead to review, not a finding._
 
 **How this works.** For documents first seen after the archive started, the archive records the last check of the Town's page that did *not* show the document and the check that first did. A flag is raised only when the document was provably missing at a check made after its deadline. Documents already online when the archive started are not checked.
 
@@ -8,12 +8,13 @@ _Updated Dec 3, 2026 12:12 AM ET. Unofficial and automatic: each flag is a lead 
 
 **Limits.** The archive sees only the board pages it watches; a document posted somewhere else, or a meeting that was cancelled, can produce a flag. Times are only as precise as the checks.
 
-## Flags (97)
+## Flags (98)
 
 | Meeting date | Board | Document | Issue | Evidence |
 |---|---|---|---|---|
 | 2026-11-28 | Inland Wetlands Agency | [Calendar: IWA Site Walk](../calendar/2026/2026-11.json) ([calendar](https://eltownhall.com/news-and-events/calendar/)) | Meeting on the Town calendar; no agenda found | The calendar lists “IWA Site Walk” on Nov 28, 2026 9:00 AM (entry created Dec 12, 2025). No agenda or notice for that date was found on the board's pages, and the calendar entry links none. |
 | 2026-11-25 | Fair Rent Commission | [Calendar: Fair Rent Commission](../calendar/2026/2026-11.json) ([calendar](https://eltownhall.com/news-and-events/calendar/)) | Meeting on the Town calendar; no agenda found | The calendar lists “Fair Rent Commission” on Nov 25, 2026 6:00 PM (entry created Dec 8, 2025). No agenda or notice for that date was found on the board's pages, and the calendar entry links none. |
+| 2026-11-25 | Fair Rent Commission | [Calendar: Fair Rent Commission](../calendar/2026/2026-11.json) ([calendar](https://eltownhall.com/news-and-events/calendar/)) | No minutes found more than 8 days after the meeting | The Town calendar lists “Fair Rent Commission” on Nov 25, 2026, and no minutes for that date have appeared on the board's pages (the meeting may not have been held). |
 | 2026-11-19 | Conservation of Natural Resources Commission | [Calendar: Agri-Business Subcommittee](../calendar/2026/2026-11.json) ([calendar](https://eltownhall.com/wp-content/uploads/2026/11/Agri-Business-November-19-2026-Agenda-1.pdf)) | No minutes found more than 8 days after the meeting | The Town calendar lists “Agri-Business Subcommittee” on Nov 19, 2026, and no minutes for that date have appeared on the board's pages (the meeting may not have been held). |
 | 2026-11-17 | Harbor Management/Shellfish Commission | [Calendar: Harbor Management Shellfish Commission](../calendar/2026/2026-11.json) ([calendar](https://eltownhall.com/wp-content/uploads/2026/11/Harbor-Management-Shellfish-Commission-November-17-2026-Agenda.pdf)) | No minutes found more than 8 days after the meeting | The Town calendar lists “Harbor Management Shellfish Commission” on Nov 17, 2026, and no minutes for that date have appeared on the board's pages (the meeting may not have been held). |
 | 2026-11-10 | Historic Properties Commission | [Calendar: Historic Properties](../calendar/2026/2026-11.json) ([calendar](https://eltownhall.com/wp-content/uploads/2026/11/Historic-Properties-November-10-2026-Agenda.pdf)) | No minutes found more than 8 days after the meeting | The Town calendar lists “Historic Properties” on Nov 10, 2026, and no minutes for that date have appeared on the board's pages (the meeting may not have been held). |

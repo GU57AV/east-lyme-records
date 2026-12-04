@@ -1,0 +1,29 @@
+{
+  "board": "yfhs-commission",
+  "kind": "agendas",
+  "year": "2026",
+  "subcommittee": false,
+  "link_text": "YFHS December 10 2026 Agenda (pdf)",
+  "filename": "YFHS-December-10-2026-Agenda.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2026/12/YFHS-December-10-2026-Agenda.pdf",
+  "listing_page": "https://eltownhall.com/government/boards-commissions/yfhs-commission/yfhs-commission-2026-agendas/",
+  "upload_folder": "2026-12",
+  "first_seen_utc": "2026-12-04T07:56:03+00:00",
+  "seen_in_initial_import": false,
+  "not_on_site_at_utc": "2026-12-03T05:10:03+00:00",
+  "sha256": "4d0d774aa01a9dfb4067cdd6ef885aacf69d10158981d001f51289dfeb310f53",
+  "bytes": 45395,
+  "pages": 0,
+  "http_last_modified": "Thu, 03 Dec 2026 21:13:18 GMT",
+  "etag": "\"17c01ce-b153-661c13a835762\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/yfhs-commission-2026/2026-12-10_YFHS-December-10-2026-Agenda--4d0d774aa01a.pdf",
+  "versions": [
+    {
+      "sha256": "4d0d774aa01a9dfb4067cdd6ef885aacf69d10158981d001f51289dfeb310f53",
+      "bytes": 45395,
+      "retrieved_utc": "2026-12-04T07:56:03+00:00",
+      "http_last_modified": "Thu, 03 Dec 2026 21:13:18 GMT"
+    }
+  ]
+}

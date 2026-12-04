@@ -3,14 +3,14 @@
 | Board or commission | Documents | Status |
 |---|---|---|
 | [East Lyme Board of Selectmen](board-of-selectmen/INDEX.md) | 1723 | complete |
-| [East Lyme Town Meetings](town-meetings/INDEX.md) | 185 | complete |
+| [East Lyme Town Meetings](town-meetings/INDEX.md) | 186 | complete |
 | [East Lyme Zoning Commission](zoning-commission/INDEX.md) | 2010 | complete |
-| [East Lyme Planning Commission](planning-commission/INDEX.md) | 668 | complete |
+| [East Lyme Planning Commission](planning-commission/INDEX.md) | 670 | complete |
 | [East Lyme Board of Finance](board-of-finance/INDEX.md) | 876 | complete |
 | [East Lyme Board of Police Commissioners](police-commission/INDEX.md) | 373 | complete |
 | [East Lyme Board of Education](board-of-education/INDEX.md) | 1497 | complete |
 | [East Lyme Zoning Board of Appeals](zoning-board-of-appeals/INDEX.md) | 141 | complete |
-| [East Lyme Inland Wetlands Agency](inland-wetlands-agency/INDEX.md) | 679 | complete |
+| [East Lyme Inland Wetlands Agency](inland-wetlands-agency/INDEX.md) | 680 | complete |
 | [East Lyme Water & Sewer Commission](water-sewer-commission/INDEX.md) | 570 | complete |
 | [East Lyme Charter Revision Commission](charter-revision-commission/INDEX.md) | 88 | complete |
 | [East Lyme Ad Hoc Short-Term Rental Committee](ad-hoc-short-term-rental-committee/INDEX.md) | 69 | complete |
@@ -28,9 +28,9 @@
 | [East Lyme Health & Safety Committee](health-safety-committee/INDEX.md) | 232 | complete |
 | [East Lyme Historic Properties Commission](historic-properties-commission/INDEX.md) | 317 | complete |
 | [East Lyme Niantic River Watershed Committee](niantic-river-watershed-committee/INDEX.md) | 420 | complete |
-| [East Lyme Parks & Recreation Commission](parks-recreation-commission/INDEX.md) | 450 | complete |
+| [East Lyme Parks & Recreation Commission](parks-recreation-commission/INDEX.md) | 451 | complete |
 | [East Lyme Pension Board](pension-board/INDEX.md) | 103 | complete |
 | [East Lyme Town Building Committee](town-building-committee/INDEX.md) | 216 | complete |
 | [East Lyme Waterford-East Lyme Shellfish Commission](waterford-east-lyme-shellfish-commission/INDEX.md) | 366 | complete |
-| [East Lyme Youth, Family and Human Services Commission](yfhs-commission/INDEX.md) | 70 | complete |
+| [East Lyme Youth, Family and Human Services Commission](yfhs-commission/INDEX.md) | 71 | complete |
 | [East Lyme Youth Services Commission (repealed 2023)](youth-services-commission/INDEX.md) | 118 | complete |

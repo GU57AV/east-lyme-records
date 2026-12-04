@@ -1,0 +1,29 @@
+{
+  "board": "planning-commission",
+  "kind": "agendas",
+  "year": "2026",
+  "subcommittee": false,
+  "link_text": "Planning Commission December 8 2026 Agenda (pdf)",
+  "filename": "Planning-Commission-December-8-2026-Agenda.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2026/12/Planning-Commission-December-8-2026-Agenda.pdf",
+  "listing_page": "https://eltownhall.com/government/boards-commissions/planning-commission/planning-commission-2026-agendas/",
+  "upload_folder": "2026-12",
+  "first_seen_utc": "2026-12-04T05:46:33+00:00",
+  "seen_in_initial_import": false,
+  "not_on_site_at_utc": "2026-12-03T03:21:33+00:00",
+  "sha256": "5b7f93cb9a7bdcc8f83a262495189ce6d23014861cc91381af6b5db696a0fe3e",
+  "bytes": 141209,
+  "pages": 0,
+  "http_last_modified": "Thu, 03 Dec 2026 21:14:25 GMT",
+  "etag": "\"17c01cf-22799-661c13e7a8058\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/planning-commission-2026/2026-12-08_Planning-Commission-December-8-2026-Agenda--5b7f93cb9a7b.pdf",
+  "versions": [
+    {
+      "sha256": "5b7f93cb9a7bdcc8f83a262495189ce6d23014861cc91381af6b5db696a0fe3e",
+      "bytes": 141209,
+      "retrieved_utc": "2026-12-04T05:46:33+00:00",
+      "http_last_modified": "Thu, 03 Dec 2026 21:14:25 GMT"
+    }
+  ]
+}

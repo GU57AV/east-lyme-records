@@ -1,0 +1,29 @@
+{
+  "board": "parks-recreation-commission",
+  "kind": "agendas",
+  "year": "2026",
+  "subcommittee": false,
+  "link_text": "Parks & Rec December 10 2026 Agenda (pdf)",
+  "filename": "Parks-Rec-December-10-2026-Agenda.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2026/12/Parks-Rec-December-10-2026-Agenda.pdf",
+  "listing_page": "https://eltownhall.com/government/boards-commissions/parks-recreation-commission/parks-recreation-commission-2026-agendas/",
+  "upload_folder": "2026-12",
+  "first_seen_utc": "2026-12-04T07:45:05+00:00",
+  "seen_in_initial_import": false,
+  "not_on_site_at_utc": "2026-12-03T04:56:53+00:00",
+  "sha256": "cc01ddf68395af35d9f8b279c988c17d81477807ffac2866c00884bb778329ca",
+  "bytes": 89107,
+  "pages": 0,
+  "http_last_modified": "Thu, 03 Dec 2026 19:27:26 GMT",
+  "etag": "\"17c01cd-15c13-661bfbfe9a723\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/parks-recreation-commission-2026/2026-12-10_Parks-Rec-December-10-2026-Agenda--cc01ddf68395.pdf",
+  "versions": [
+    {
+      "sha256": "cc01ddf68395af35d9f8b279c988c17d81477807ffac2866c00884bb778329ca",
+      "bytes": 89107,
+      "retrieved_utc": "2026-12-04T07:45:05+00:00",
+      "http_last_modified": "Thu, 03 Dec 2026 19:27:26 GMT"
+    }
+  ]
+}
