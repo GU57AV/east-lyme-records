@@ -5,6 +5,7 @@ Unofficial archive, newest meeting first. **Date** is the meeting date taken fro
 
 | Date | Body | Type | Document | Text | Original | Archived |
 |---|---|---|---|---|---|---|
+| ~2026-12 (posted) | Board | agendas | BAA 2027 Calendar of Meetings (pdf) | [text](board/2027/agendas/2026-12-00_BAA-2027-Calendar-of-Meetings-1.md) | [original](https://github.com/GU57AV/east-lyme-records/releases/download/board-of-assessment-appeals-2027/2026-12-00_BAA-2027-Calendar-of-Meetings-1--2660dfc4e31c.pdf) | 2026-12-04 |
 | Sep 12, 2026 | Board | agendas | BAA September 12 2026 Agenda (pdf) | [text](board/2026/agendas/2026-09-12_BAA-September-12-2026-Agenda.md) | [original](https://github.com/GU57AV/east-lyme-records/releases/download/board-of-assessment-appeals-2026/2026-09-12_BAA-September-12-2026-Agenda--0436267dc733.pdf) | 2026-11-27 |
 | Sep 12, 2026 | Board | minutes | BAA September 12 2026 Minutes (pdf) | [text](board/2026/minutes/2026-09-12_BAA-September-12-2026-Minutes.md) | [original](https://github.com/GU57AV/east-lyme-records/releases/download/board-of-assessment-appeals-2026/2026-09-12_BAA-September-12-2026-Minutes--a3850733f57d.pdf) | 2026-11-27 |
 | ~2026-08 (posted) | Board | other | 2026 BAA Appeals Form Information (pdf) | [text](board/2026/other/2026-08-00_BAA-LEGAL-09_2026.md) | [original](https://github.com/GU57AV/east-lyme-records/releases/download/board-of-assessment-appeals-2026/2026-08-00_BAA-LEGAL-09_2026--4690f3c2dfbc.pdf) | 2026-11-27 |

@@ -1,0 +1,29 @@
+{
+  "board": "board-of-assessment-appeals",
+  "kind": "agendas",
+  "year": "2027",
+  "subcommittee": false,
+  "link_text": "BAA 2027 Calendar of Meetings (pdf)",
+  "filename": "BAA-2027-Calendar-of-Meetings-1.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2026/12/BAA-2027-Calendar-of-Meetings-1.pdf",
+  "listing_page": "https://eltownhall.com/government/boards-commissions/board-of-assessment-appeals/board-of-assessment-appeals-2027-agendas/",
+  "upload_folder": "2026-12",
+  "first_seen_utc": "2026-12-04T22:59:18+00:00",
+  "seen_in_initial_import": false,
+  "not_on_site_at_utc": "2026-12-04T15:25:20+00:00",
+  "sha256": "2660dfc4e31cfa24e15e38afec65c211d54f9495c2d26cb152cbedad34464035",
+  "bytes": 53646,
+  "pages": 0,
+  "http_last_modified": "Fri, 04 Dec 2026 15:56:36 GMT",
+  "etag": "\"17c01d4-d18e-661d0ebc079db\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/board-of-assessment-appeals-2027/2026-12-00_BAA-2027-Calendar-of-Meetings-1--2660dfc4e31c.pdf",
+  "versions": [
+    {
+      "sha256": "2660dfc4e31cfa24e15e38afec65c211d54f9495c2d26cb152cbedad34464035",
+      "bytes": 53646,
+      "retrieved_utc": "2026-12-04T22:59:18+00:00",
+      "http_last_modified": "Fri, 04 Dec 2026 15:56:36 GMT"
+    }
+  ]
+}

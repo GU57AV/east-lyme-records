@@ -1,6 +1,6 @@
 # Topic index
 
-_Updated Dec 4, 2026 10:45 AM ET. Every archived document that mentions each watched topic, newest meeting first. Edit `topics` in config.json to change the list._
+_Updated Dec 4, 2026 6:18 PM ET. Every archived document that mentions each watched topic, newest meeting first. Edit `topics` in config.json to change the list._
 
 ## speed camera (20)
 
@@ -179,8 +179,9 @@ _Updated Dec 4, 2026 10:45 AM ET. Every archived document that mentions each wat
 - undated — Harbor Management/Shellfish Commission: [East Lyme Shellfish Management Plan](../records/harbor-mgt-shellfish-commission/board/2018/other/2018-06-00_East-Lyme-Shellfish-Management-Plan.md) — “…ively the area may be classified as prohibited. Restricted areas will require much closer surveillance than prohibited areas. State shellfish control authorities should establish a restricted…”
 - undated — Waterford-Shellfish Commission: [2023 Comprehensive Sanitary Shoreline Survey Report](../records/waterford-east-lyme-shellfish-commission/board/2025/other/2025-08-00_2023-045-152-Sanitary-Survey-FINAL.md) — “…sump pump/roof leader Surveillance Outdoor shower,…”
 
-## executive session (1289)
+## executive session (1290)
 
+- 2026-12-07 — Board of Education: [Board of Education Regular Meeting - Dec 07 2026 - Agenda Packet](../records/board-of-education/board/2026/other/2026-12-07_Board-of-Education-Regular-Meeting-Dec-07-2026-Agenda-Packet.md) — “…ed by the Administration or the student. 2. The hearing will be conducted in executive session. A verbatim record of the hearing will be made, either by tape recording or by a…”
 - 2026-12-02 — Board of Selectmen: [BOS December 2 2026 Agenda (pdf)](../records/board-of-selectmen/board/2026/agendas/2026-12-02_BOS-December-2-2026-Agenda.md) — “…b) Discussion and Possible Action - Cannabis Funds - Pollinator Pathway 4. Executive Session - For the Purpose of Discussing Potential Litigation 5 a) Ex-Officio Reports…”
 - 2026-11-23 — Board of Police Commissioners: [Board of Police Commissioners November 23 2026 Special Meeting Agenda (pdf)](../records/police-commission/board/2026/agendas/2026-11-23_Police-Commission-November-23-2026-Special-Meeting-Agenda.md) — “…AGENDA L Call to order and Pledge ofAllegiance 2. Executive Session: For the purpose of conducting new hire applicant interview 3. Discussion and possible…”
 - 2026-11-23 — Board of Police Commissioners: [Board of Police Commissioners November 23 2026 Special Meeting Minutes (pdf)](../records/police-commission/board/2026/minutes/2026-11-23_Police-Commission-November-23-2026-Special-Meeting-Minutes.md) — “…ephen Rebelowski 1. Chair R. Hitchery called the meeting to order at 4:08 p.m. 2. Executive Session: For the putpose of interviewing one new hire candidate. MOTION: Made by J. Perkins…”
@@ -480,7 +481,6 @@ _Updated Dec 4, 2026 10:45 AM ET. Every archived document that mentions each wat
 - 2024-02-27 — Water & Sewer Commission: [Water & Sewer February 27 2024 Supporting Documentation (pdf)](../records/water-sewer-commission/board/2024/agendas/2024-02-27_Water-Sewer-February-27-2024-Supporting-Documentation.md) — “…gations. There were none. ***Recording Secretary left the meeting room at 7:52 PM*** 5. Executive Session — Pending Litigation Re Landmark LLC Mr. Cunningham called to enter the executive sessio…”
 - 2024-01-23 — Water & Sewer Commission: [Water & Sewer January 23 2024 Agenda (pdf)](../records/water-sewer-commission/board/2024/agendas/2024-01-23_Water-Sewer-January-23-2024-Agenda.md) — “…:t9 4. Delegations w F 5. Executive Session - Pending Litigation Re Landmark LLG 6. Gorrespondence Log 7 . Billing Adjustments/Disp…”
 - 2024-01-23 — Water & Sewer Commission: [Water & Sewer January 23 2024 Supporting Documentation (pdf)](../records/water-sewer-commission/board/2024/agendas/2024-01-23_Water-Sewer-January-23-2024-Supporting-Documentation.md) — “…cember 27, 2023 om ~ Xo Be Um, 3. PFAS Informational Session te en Ww 4. Delegations 5. Executive Session — Pending Litigation Re Landmark LLC 6. Correspondence Log 7. Billing Adjustments/Disput…”
-- 2024-01-23 — Water & Sewer Commission: [Water & Sewer January 23 2024 Minutes (pdf)](../records/water-sewer-commission/board/2024/minutes/2024-01-23_Water-Sewer-January-23-2024-Minutes.md) — “…egations. There were none. ***Recording Secretary left the meeting room at 7:52 PM*** 5. Executive Session - Pending Litigation Re Landmark ILC Mr. Cunningham called to enter the executive session…”
 
 ## notice of adoption (21)
 
