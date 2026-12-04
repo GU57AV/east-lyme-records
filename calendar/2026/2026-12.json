@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "source_url": "https://eltownhall.com/wp-json/my-calendar/v1/events?from=2026-12-01&to=2026-12-31",
- "sha256": "ab4ab74fc83760d7a28e7cd8676371891f7e8fb8679372e6c41a18fb13d227ff",
+ "sha256": "9c415ada0839716d7f852d26ec8d374d50cfc9e29ea67871648ed614d371d74c",
  "note": "Unofficial snapshot of the Town of East Lyme calendar. Times are local (America/New_York).",
  "events": {
   "5529": {
@@ -169,7 +169,7 @@
    "begin": "2026-12-08 19:00",
    "end": "2026-12-08 20:00",
    "added": "2025-12-12 07:02",
-   "link": "https://eltownhall.com/wp-content/uploads/2026/12/Planning-Commission-December-8-2026-Agenda.pdf",
+   "link": "https://eltownhall.com/wp-content/uploads/2026/12/Planning-Commission-December-8-2026-Amended-Agenda.pdf",
    "location": "",
    "category": "Meetings",
    "first_seen_utc": "2026-11-23T21:06:55+00:00",
@@ -181,6 +181,15 @@
       "link": [
        "",
        "https://eltownhall.com/wp-content/uploads/2026/12/Planning-Commission-December-8-2026-Agenda.pdf"
+      ]
+     }
+    },
+    {
+     "at": "2026-12-04T15:06:03+00:00",
+     "changes": {
+      "link": [
+       "https://eltownhall.com/wp-content/uploads/2026/12/Planning-Commission-December-8-2026-Agenda.pdf",
+       "https://eltownhall.com/wp-content/uploads/2026/12/Planning-Commission-December-8-2026-Amended-Agenda.pdf"
       ]
      }
     }

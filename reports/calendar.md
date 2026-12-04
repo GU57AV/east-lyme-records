@@ -1,6 +1,6 @@
 # Town calendar cross-check
 
-_Updated Dec 4, 2026 2:57 AM ET. Unofficial and automatic._
+_Updated Dec 4, 2026 10:45 AM ET. Unofficial and automatic._
 
 Meetings on the [Town calendar](https://eltownhall.com/news-and-events/calendar/) in the 30 days before and after today, for boards whose records this archive has fully imported, with whether an agenda and minutes have been posted. Snapshots of the calendar, with every change to every entry, are kept in [calendar/](../calendar/). The calendar is not the legal notice of a meeting, and entries can be changed at any time, so this is a cross-check, not proof.
 
@@ -21,7 +21,7 @@ Meetings on the [Town calendar](https://eltownhall.com/news-and-events/calendar/
 | Thu Dec 10, 2026 6:00 PM | Youth Family & Human Services | Youth, Family and Human Services Commission | [posted](../records/yfhs-commission/board/2026/agendas/2026-12-10_YFHS-December-10-2026-Agenda.md) | — |
 | Wed Dec 9, 2026 7:00 PM | Conservation Of Natural Resources | Conservation of Natural Resources Commission | not found | — |
 | Wed Dec 9, 2026 5:30 PM | Board of Finance | Board of Finance | not found | — |
-| Tue Dec 8, 2026 7:00 PM | Planning Commission | Planning Commission | [posted](../records/planning-commission/board/2026/agendas/2026-12-08_Planning-Commission-December-8-2026-Agenda.md) | — |
+| Tue Dec 8, 2026 7:00 PM | Planning Commission | Planning Commission | [posted](../records/planning-commission/board/2026/agendas/2026-12-08_Planning-Commission-December-8-2026-Amended-Agenda.md) | — |
 | Tue Dec 8, 2026 6:00 PM | Playground Replacement Subcommittee | Parks & Recreation Commission | [posted](../records/parks-recreation-commission/subcommittee/2026/agendas/2026-12-08_Playground-Replacement-Subcommittee-December-8-2026-Agenda.md) | — |
 | Thu Dec 3, 2026 7:30 PM | Zoning Commission | Zoning Commission | [posted](../records/zoning-commission/board/2026/agendas/2026-12-03_Zoning-Commission-December-3-2026-Agenda.md) | not yet |
 | Thu Dec 3, 2026 6:00 PM | Niantic River Watershed | Niantic River Watershed Committee | [posted](../records/niantic-river-watershed-committee/board/2026/agendas/2026-12-03_NRWC-December-3-2026-Agenda.md) | not yet |
