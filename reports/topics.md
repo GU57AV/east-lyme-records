@@ -1,6 +1,6 @@
 # Topic index
 
-_Updated Dec 4, 2026 6:18 PM ET. Every archived document that mentions each watched topic, newest meeting first. Edit `topics` in config.json to change the list._
+_Updated Dec 5, 2026 5:31 AM ET. Every archived document that mentions each watched topic, newest meeting first. Edit `topics` in config.json to change the list._
 
 ## speed camera (20)
 

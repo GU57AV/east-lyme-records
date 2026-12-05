@@ -1,11 +1,12 @@
 # Town calendar cross-check
 
-_Updated Dec 4, 2026 6:18 PM ET. Unofficial and automatic._
+_Updated Dec 5, 2026 5:31 AM ET. Unofficial and automatic._
 
 Meetings on the [Town calendar](https://eltownhall.com/news-and-events/calendar/) in the 30 days before and after today, for boards whose records this archive has fully imported, with whether an agenda and minutes have been posted. Snapshots of the calendar, with every change to every entry, are kept in [calendar/](../calendar/). The calendar is not the legal notice of a meeting, and entries can be changed at any time, so this is a cross-check, not proof.
 
 | When | Meeting | Board | Agenda | Minutes |
 |---|---|---|---|---|
+| Mon Jan 4, 2027 7:00 PM | East Lyme Library BOT | Public Library Board of Trustees | not found | — |
 | Sat Jan 2, 2027 9:00 AM | IWA Site Walk | Inland Wetlands Agency | not found | — |
 | Wed Dec 23, 2026 6:00 PM | Fair Rent Commission | Fair Rent Commission | not found | — |
 | Tue Dec 22, 2026 6:00 PM | Playground Replacement Sub-Committee | Parks & Recreation Commission | not found | — |
@@ -57,7 +58,6 @@ Meetings on the [Town calendar](https://eltownhall.com/news-and-events/calendar/
 | Mon Nov 9, 2026 5:00 PM | COA | Commission On Aging | [posted](../records/commission-on-aging/board/2026/agendas/2026-11-09_COA-November-9-2026-Agenda.md) | posted |
 | Thu Nov 5, 2026 7:30 PM | Zoning Commission | Zoning Commission | [posted](../records/zoning-commission/board/2026/agendas/2026-11-05_Zoning-Commission-November-5-2026-Agenda.md) | posted |
 | Thu Nov 5, 2026 6:00 PM | Niantic River Watershed | Niantic River Watershed Committee | [posted](../records/niantic-river-watershed-committee/board/2026/agendas/2026-11-05_NRWC-November-5-2026-Agenda.md) | not yet |
-| Wed Nov 4, 2026 7:00 PM | Board of Selectmen | Board of Selectmen | [posted](../records/board-of-selectmen/board/2026/agendas/2026-11-04_BOS-November-4-2026-Agenda.md) | posted |
 
 **Calendar entries for bodies this archive doesn't follow** (not checked): POCD Sub-Committee (9), CIP Committee (8), CI Program Committee (5), America 250 (CANCELLED) (5), Agri-Business @ ELHS (4), America 250 (4), POCD Implementation Sub-Committee (3), Affordable Housing Sub-Committee (3), POCD Subcommittee (2), Route 161 Corridor Study – Public Meeting (2), CIP (2), Housing Growth Plan Sub-Committee (2), Agri-Business (1), Run for the Hills (1), Test (1), Pattagansett Lake Association Annual Meeting (1), Capital Improvement Program (1), CIP Facilities Tour (Starts at Senior Center) (1), CIP Committee (Cancelled) (1)
 

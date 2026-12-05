@@ -1,12 +1,12 @@
 # Transparency scorecard
 
-_Updated Dec 4, 2026 6:18 PM ET. Unofficial and automatic._
+_Updated Dec 5, 2026 5:31 AM ET. Unofficial and automatic._
 
 How reliably and how promptly each board posts agendas and minutes, for boards whose records this archive has fully imported. Connecticut's Freedom of Information Act (CGS § 1-225) requires agendas at least 24 hours before a meeting and minutes within seven days after it.
 
 ## Last 12 months
 
-Meetings from Dec 4, 2025 through yesterday.
+Meetings from Dec 5, 2025 through yesterday.
 
 | Board | Meeting days | Agenda found | Agenda 24 h ahead | Minutes found | Minutes within 7 days | Median days to minutes | Open flags |
 |---|---|---|---|---|---|---|---|
@@ -26,7 +26,7 @@ Meetings from Dec 4, 2025 through yesterday.
 | Health & Safety Committee | 8 | 100% (8/8) | 62% (5/8) | 100% (8/8) | 62% (5/8) | 4.5 | 5 |
 | Historic Properties Commission | 12 | 100% (12/12) | 82% (9/11) | 45% (5/11) | 0% (0/5) | 27 | 7 |
 | Inland Wetlands Agency | 16 | 81% (13/16) | 100% (13/13) | 64% (9/14) | 56% (5/9) | 7 | 19 |
-| Niantic River Watershed Committee | 13 | 100% (13/13) | 75% (9/12) | 83% (10/12) | 0% (0/10) | 62.5 | 3 |
+| Niantic River Watershed Committee | 13 | 92% (12/13) | 82% (9/11) | 91% (10/11) | 0% (0/10) | 62.5 | 3 |
 | Parks & Recreation Commission | 35 | 86% (30/35) | 100% (30/30) | 94% (33/35) | 100% (33/33) | 1 | 3 |
 | Pension Board | 6 | 100% (6/6) | 100% (6/6) | 100% (6/6) | 100% (6/6) | 6 | 1 |
 | Planning Commission | 15 | 100% (15/15) | 100% (15/15) | 93% (14/15) | 50% (7/14) | 7.5 | 0 |
@@ -36,7 +36,7 @@ Meetings from Dec 4, 2025 through yesterday.
 | Waterford-Shellfish Commission | 10 | 100% (10/10) | 100% (10/10) | 100% (10/10) | 100% (10/10) | 4 | 1 |
 | Youth, Family and Human Services Commission | 7 | 100% (7/7) | 100% (7/7) | 100% (7/7) | 100% (7/7) | 4 | 0 |
 | Zoning Board of Appeals | 2 | 100% (2/2) | 100% (2/2) | 50% (1/2) | 0% (0/1) | 9 | 2 |
-| Zoning Commission | 23 | 96% (22/23) | 100% (22/22) | 95% (21/22) | 52% (11/21) | 7 | 2 |
+| Zoning Commission | 22 | 95% (21/22) | 100% (21/21) | 95% (20/21) | 50% (10/20) | 7.5 | 2 |
 
 ## Since January 1, 2024
 
@@ -59,7 +59,7 @@ Meetings from Dec 4, 2025 through yesterday.
 | Health & Safety Committee | 32 | 91% (29/32) | 86% (25/29) | 88% (28/32) | 57% (16/28) | 6 | 5 |
 | Historic Properties Commission | 35 | 100% (35/35) | 88% (30/34) | 79% (27/34) | 0% (0/27) | 27 | 7 |
 | Inland Wetlands Agency | 46 | 89% (41/46) | 98% (40/41) | 68% (30/44) | 63% (19/30) | 7 | 19 |
-| Niantic River Watershed Committee | 36 | 100% (36/36) | 80% (28/35) | 94% (33/35) | 0% (0/33) | 62 | 3 |
+| Niantic River Watershed Committee | 37 | 97% (36/37) | 80% (28/35) | 94% (33/35) | 0% (0/33) | 62 | 3 |
 | Parks & Recreation Commission | 69 | 91% (63/69) | 100% (63/63) | 93% (64/69) | 92% (59/64) | 2 | 3 |
 | Pension Board | 17 | 94% (16/17) | 100% (16/16) | 94% (16/17) | 62% (10/16) | 6.5 | 1 |
 | Planning Commission | 36 | 100% (36/36) | 100% (36/36) | 97% (35/36) | 69% (24/35) | 7 | 0 |
@@ -235,7 +235,6 @@ Meetings from Dec 4, 2025 through yesterday.
 
 <details><summary>Niantic River Watershed Committee (12)</summary>
 
-- Thu Dec 4, 2025 — NRWC: agenda not online 24 h ahead; no minutes found ([document](../records/niantic-river-watershed-committee/board/2025/agendas/2025-12-04_NRWC-December-4-2025-Agenda.md))
 - Thu Jan 8, 2026 — Niantic River Watershed: current minutes file uploaded after 56 days ([document](../records/niantic-river-watershed-committee/board/2026/agendas/2026-01-08_NRWC-January-8-2026-Agenda.md))
 - Thu Feb 5, 2026 — Niantic River Watershed: current minutes file uploaded after 56 days ([document](../records/niantic-river-watershed-committee/board/2026/agendas/2026-02-05_NRWC-February-5-2026-Agenda.md))
 - Thu Mar 5, 2026 — Niantic River Watershed: current minutes file uploaded after 62 days ([document](../records/niantic-river-watershed-committee/board/2026/agendas/2026-03-05_NRWC-March-5-2026-Agenda.md))
@@ -247,6 +246,7 @@ Meetings from Dec 4, 2025 through yesterday.
 - Thu Sep 3, 2026 — Niantic River Watershed: current minutes file uploaded after 63 days ([document](../records/niantic-river-watershed-committee/board/2026/agendas/2026-09-03_NRWC-September-3-2026-Agenda.md))
 - Thu Oct 1, 2026 — Niantic River Watershed: minutes appeared after 62 days ([document](../records/niantic-river-watershed-committee/board/2026/agendas/2026-10-01_NRWC-October-1-2026-Agenda.md))
 - Thu Nov 5, 2026 — Niantic River Watershed: agenda not online 24 h ahead; no minutes found ([document](../records/niantic-river-watershed-committee/board/2026/agendas/2026-11-05_NRWC-November-5-2026-Agenda.md))
+- Fri Dec 4, 2026: no agenda found ([document](../records/niantic-river-watershed-committee/board/2025/minutes/2026-12-04_NRWC-December-4-2026-Minutes.md))
 
 </details>
 
