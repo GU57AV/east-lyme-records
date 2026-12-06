@@ -460,9 +460,9 @@ and its time, on a public Bitcoin block explorer. Every proof is listed on the
 <!-- proofs:start -->
 | Manifest | Documents | Bitcoin block | Block time | Proof |
 |---|---|---|---|---|
+| [2026-12-06T183913Z](manifests/2026-12-06T183913Z.txt) | 13591 | pending (usually confirms within a few hours) | | [.ots](manifests/2026-12-06T183913Z.txt.ots) |
 | [2026-12-04T231757Z](manifests/2026-12-04T231757Z.txt) | 13589 | [978,825](https://mempool.space/block/978825) | 2026-12-05 02:27 UTC | [.ots](manifests/2026-12-04T231757Z.txt.ots) |
 | [2026-12-04T154428Z](manifests/2026-12-04T154428Z.txt) | 13586 | [978,770](https://mempool.space/block/978770) | 2026-12-04 17:08 UTC | [.ots](manifests/2026-12-04T154428Z.txt.ots) |
-| [2026-12-04T150645Z](manifests/2026-12-04T150645Z.txt) | 13585 | [978,770](https://mempool.space/block/978770) | 2026-12-04 17:08 UTC | [.ots](manifests/2026-12-04T150645Z.txt.ots) |
 
 [All proofs](manifests/PROOFS.md)
 <!-- proofs:end -->
