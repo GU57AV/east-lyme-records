@@ -1,12 +1,12 @@
 # Transparency scorecard
 
-_Updated Dec 5, 2026 7:54 PM ET. Unofficial and automatic._
+_Updated Dec 6, 2026 5:17 AM ET. Unofficial and automatic._
 
 How reliably and how promptly each board posts agendas and minutes, for boards whose records this archive has fully imported. Connecticut's Freedom of Information Act (CGS § 1-225) requires agendas at least 24 hours before a meeting and minutes within seven days after it.
 
 ## Last 12 months
 
-Meetings from Dec 5, 2025 through yesterday.
+Meetings from Dec 6, 2025 through yesterday.
 
 | Board | Meeting days | Agenda found | Agenda 24 h ahead | Minutes found | Minutes within 7 days | Median days to minutes | Open flags |
 |---|---|---|---|---|---|---|---|
@@ -20,7 +20,7 @@ Meetings from Dec 5, 2025 through yesterday.
 | Cable TV Advisory Council | 6 | 100% (6/6) | 100% (6/6) | 100% (6/6) | 100% (6/6) | 0.5 | 0 |
 | Commission On Aging | 10 | 100% (10/10) | 100% (10/10) | 100% (10/10) | 100% (10/10) | 3 | 0 |
 | Conservation of Natural Resources Commission | 24 | 100% (24/24) | 96% (23/24) | 79% (19/24) | 53% (10/19) | 7 | 9 |
-| Fair Rent Commission | 4 | 25% (1/4) | 100% (1/1) | 25% (1/4) | 100% (1/1) | 0 | 4 |
+| Fair Rent Commission | 3 | 0% (0/3) | — | 33% (1/3) | 100% (1/1) | 0 | 4 |
 | Harbor Management/Shellfish Commission | 10 | 100% (10/10) | 100% (10/10) | 80% (8/10) | 12% (1/8) | 14.5 | 3 |
 | Hazard Mitigation Plan Committee | 2 | 100% (2/2) | 100% (2/2) | 0% (0/2) | — | — | 2 |
 | Health & Safety Committee | 8 | 100% (8/8) | 62% (5/8) | 100% (8/8) | 62% (5/8) | 4.5 | 5 |
@@ -162,9 +162,8 @@ Meetings from Dec 5, 2025 through yesterday.
 
 </details>
 
-<details><summary>Fair Rent Commission (4)</summary>
+<details><summary>Fair Rent Commission (3)</summary>
 
-- Fri Dec 5, 2025: no minutes found ([document](../records/fair-rent-commission/board/2025/agendas/2025-12-05_Fair-Rent-Commission-December-5-2025-Special-Mtg-Agenda.md))
 - Mon Dec 8, 2025 — Fair Rent Commission Special Meeting Via Zoom: no agenda found; no minutes found
 - Fri Dec 12, 2025: no agenda found ([document](../records/fair-rent-commission/board/2025/minutes/2025-12-12_Fair-Rent-Commission-December-12-2025-Special-Meeting-Minutes.md))
 - Wed Nov 25, 2026 — Fair Rent Commission: no agenda found; no minutes found
