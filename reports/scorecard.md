@@ -1,12 +1,12 @@
 # Transparency scorecard
 
-_Updated Dec 6, 2026 8:02 PM ET. Unofficial and automatic._
+_Updated Dec 7, 2026 6:09 AM ET. Unofficial and automatic._
 
 How reliably and how promptly each board posts agendas and minutes, for boards whose records this archive has fully imported. Connecticut's Freedom of Information Act (CGS § 1-225) requires agendas at least 24 hours before a meeting and minutes within seven days after it.
 
 ## Last 12 months
 
-Meetings from Dec 6, 2025 through yesterday.
+Meetings from Dec 7, 2025 through yesterday.
 
 | Board | Meeting days | Agenda found | Agenda 24 h ahead | Minutes found | Minutes within 7 days | Median days to minutes | Open flags |
 |---|---|---|---|---|---|---|---|
@@ -25,7 +25,7 @@ Meetings from Dec 6, 2025 through yesterday.
 | Hazard Mitigation Plan Committee | 2 | 100% (2/2) | 100% (2/2) | 0% (0/2) | — | — | 2 |
 | Health & Safety Committee | 8 | 100% (8/8) | 62% (5/8) | 100% (8/8) | 62% (5/8) | 4.5 | 5 |
 | Historic Properties Commission | 12 | 100% (12/12) | 82% (9/11) | 45% (5/11) | 0% (0/5) | 27 | 7 |
-| Inland Wetlands Agency | 16 | 81% (13/16) | 100% (13/13) | 64% (9/14) | 56% (5/9) | 7 | 19 |
+| Inland Wetlands Agency | 16 | 81% (13/16) | 100% (13/13) | 60% (9/15) | 56% (5/9) | 7 | 20 |
 | Niantic River Watershed Committee | 13 | 92% (12/13) | 82% (9/11) | 91% (10/11) | 0% (0/10) | 62.5 | 3 |
 | Parks & Recreation Commission | 35 | 86% (30/35) | 100% (30/30) | 94% (33/35) | 100% (33/33) | 1 | 3 |
 | Pension Board | 6 | 100% (6/6) | 100% (6/6) | 100% (6/6) | 100% (6/6) | 6 | 1 |
@@ -58,7 +58,7 @@ Meetings from Dec 6, 2025 through yesterday.
 | Hazard Mitigation Plan Committee | 4 | 75% (3/4) | 100% (3/3) | 50% (2/4) | 0% (0/2) | 89.5 | 2 |
 | Health & Safety Committee | 32 | 91% (29/32) | 86% (25/29) | 88% (28/32) | 57% (16/28) | 6 | 5 |
 | Historic Properties Commission | 35 | 100% (35/35) | 88% (30/34) | 79% (27/34) | 0% (0/27) | 27 | 7 |
-| Inland Wetlands Agency | 46 | 89% (41/46) | 98% (40/41) | 68% (30/44) | 63% (19/30) | 7 | 19 |
+| Inland Wetlands Agency | 46 | 89% (41/46) | 98% (40/41) | 67% (30/45) | 63% (19/30) | 7 | 20 |
 | Niantic River Watershed Committee | 37 | 97% (36/37) | 80% (28/35) | 94% (33/35) | 0% (0/33) | 62 | 3 |
 | Parks & Recreation Commission | 69 | 91% (63/69) | 100% (63/63) | 93% (64/69) | 92% (59/64) | 2 | 3 |
 | Pension Board | 17 | 94% (16/17) | 100% (16/16) | 94% (16/17) | 62% (10/16) | 6.5 | 1 |
@@ -228,7 +228,7 @@ Meetings from Dec 6, 2025 through yesterday.
 - Tue Aug 4, 2026 — IWA: current minutes file uploaded after 8 days ([document](../records/inland-wetlands-agency/board/2026/agendas/2026-08-04_IWA-August-4-2026-Agenda.md))
 - Sat Aug 29, 2026 — IWA Site Walk: no minutes found ([document](../records/inland-wetlands-agency/board/2026/agendas/2026-08-29_IWA-August-29-2026-Site-Walk-Agenda.md))
 - Sat Oct 3, 2026 — IWA Site Walk: no minutes found ([document](../records/inland-wetlands-agency/board/2026/agendas/2026-10-03_IWA-October-3-2026-Site-Walk-Agenda.md))
-- Sat Nov 28, 2026 — IWA Site Walk: no agenda found
+- Sat Nov 28, 2026 — IWA Site Walk: no agenda found; no minutes found
 
 </details>
 

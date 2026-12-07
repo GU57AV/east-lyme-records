@@ -1,11 +1,12 @@
 # Town calendar cross-check
 
-_Updated Dec 6, 2026 8:02 PM ET. Unofficial and automatic._
+_Updated Dec 7, 2026 6:09 AM ET. Unofficial and automatic._
 
 Meetings on the [Town calendar](https://eltownhall.com/news-and-events/calendar/) in the 30 days before and after today, for boards whose records this archive has fully imported, with whether an agenda and minutes have been posted. Snapshots of the calendar, with every change to every entry, are kept in [calendar/](../calendar/). The calendar is not the legal notice of a meeting, and entries can be changed at any time, so this is a cross-check, not proof.
 
 | When | Meeting | Board | Agenda | Minutes |
 |---|---|---|---|---|
+| Wed Jan 6, 2027 7:00 PM | BOS | Board of Selectmen | not found | — |
 | Tue Jan 5, 2027 7:00 PM | IWA | Inland Wetlands Agency | not found | — |
 | Tue Jan 5, 2027 6:30 PM | Historic Properties | Historic Properties Commission | not found | — |
 | Mon Jan 4, 2027 7:00 PM | East Lyme Library BOT | Public Library Board of Trustees | not found | — |
