@@ -1,6 +1,6 @@
 # Recusals
 
-_Updated Dec 7, 2026 7:41 PM ET. Unofficial and automatic._
+_Updated Dec 8, 2026 8:29 AM ET. Unofficial and automatic._
 
 Each time the minutes record a named member stepping aside from a matter: recusing, leaving the room during a vote, or abstaining for a stated conflict-type reason. Recusal is what East Lyme's Ethics Code (Town Code § 35.18) and state law (for example CGS § 8-11 for zoning boards) call for when a member has an interest in a matter, so these entries show the rules being followed, not wrongdoing.
 
@@ -10,7 +10,7 @@ Each time the minutes record a named member stepping aside from a matter: recusi
 
 | Board | Recusals |
 |---|---|
-| Zoning Commission | 121 |
+| Zoning Commission | 122 |
 | Board of Selectmen | 20 |
 | Board of Assessment Appeals | 16 |
 | Water & Sewer Commission | 12 |
@@ -25,6 +25,7 @@ Each time the minutes record a named member stepping aside from a matter: recusi
 
 | Date | Board | Member(s) | How | Reason given | Matter | Minutes |
 |---|---|---|---|---|---|---|
+| 2026-12-03 | Zoning Commission | Mr. Peck | recused | — | — | [minutes](../records/zoning-commission/board/2026/minutes/2026-12-03_Zoning-Commission-December-3-2026-Minutes.md) |
 | 2026-11-05 | Zoning Commission | Mr. Peck | recused | — | Application of Harry Heller for proposed TextAmendment to Section 25 | [minutes](../records/zoning-commission/board/2026/minutes/2026-11-05_Zoning-Commission-November-5-2026-Minutes.md) |
 | 2026-06-23 | Water & Sewer Commission | Mr. Zoller | recused | — | — | [minutes](../records/water-sewer-commission/board/2026/minutes/2026-06-23_Water-Sewer-June-23-2026-Meeting-Minutes-1.md) |
 | 2025-07-22 | Water & Sewer Commission | Mr. Zoller | recused | since he lives at Spinnaker | — | [minutes](../records/water-sewer-commission/board/2025/minutes/2025-07-22_Minutes-of-East-Lyme-Water-and-Sewer-Commission-Regular-Meeting-07_22_25-1.md) |

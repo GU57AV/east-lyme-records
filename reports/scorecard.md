@@ -1,18 +1,18 @@
 # Transparency scorecard
 
-_Updated Dec 7, 2026 7:41 PM ET. Unofficial and automatic._
+_Updated Dec 8, 2026 8:29 AM ET. Unofficial and automatic._
 
 How reliably and how promptly each board posts agendas and minutes, for boards whose records this archive has fully imported. Connecticut's Freedom of Information Act (CGS § 1-225) requires agendas at least 24 hours before a meeting and minutes within seven days after it.
 
 ## Last 12 months
 
-Meetings from Dec 7, 2025 through yesterday.
+Meetings from Dec 8, 2025 through yesterday.
 
 | Board | Meeting days | Agenda found | Agenda 24 h ahead | Minutes found | Minutes within 7 days | Median days to minutes | Open flags |
 |---|---|---|---|---|---|---|---|
 | Aquifer Protection Agency | 1 | 100% (1/1) | 100% (1/1) | 100% (1/1) | 100% (1/1) | 4 | 0 |
 | Board of Assessment Appeals | 3 | 67% (2/3) | 100% (2/2) | 100% (3/3) | 33% (1/3) | 9 | 0 |
-| Board of Education | 41 | 100% (41/41) | 100% (19/19) | 93% (38/41) | 100% (11/11) | 3 | 0 |
+| Board of Education | 42 | 100% (42/42) | 100% (20/20) | 93% (38/41) | 100% (11/11) | 3 | 0 |
 | Board of Finance | 24 | 100% (24/24) | 96% (23/24) | 100% (24/24) | 12% (3/24) | 15 | 0 |
 | Board of Police Commissioners | 14 | 100% (14/14) | 100% (14/14) | 100% (14/14) | 100% (14/14) | 3 | 3 |
 | Board of Selectmen | 29 | 100% (29/29) | 100% (29/29) | 100% (28/28) | 86% (24/28) | 6 | 1 |
@@ -45,7 +45,7 @@ Meetings from Dec 7, 2025 through yesterday.
 | Ad Hoc Short-Term Rental Committee | 16 | 100% (16/16) | 100% (16/16) | 100% (16/16) | 38% (6/16) | 9 | 0 |
 | Aquifer Protection Agency | 2 | 100% (2/2) | 100% (2/2) | 100% (2/2) | 100% (2/2) | 4 | 0 |
 | Board of Assessment Appeals | 9 | 89% (8/9) | 100% (8/8) | 100% (9/9) | 56% (5/9) | 7 | 0 |
-| Board of Education | 105 | 100% (105/105) | 100% (26/26) | 90% (94/105) | 100% (12/12) | 3.5 | 0 |
+| Board of Education | 106 | 100% (106/106) | 100% (27/27) | 90% (94/105) | 100% (12/12) | 3.5 | 0 |
 | Board of Finance | 62 | 97% (60/62) | 97% (58/60) | 100% (62/62) | 15% (9/61) | 12 | 0 |
 | Board of Police Commissioners | 51 | 94% (48/51) | 98% (47/48) | 94% (48/51) | 100% (48/48) | 3 | 3 |
 | Board of Selectmen | 87 | 99% (86/87) | 100% (86/86) | 99% (85/86) | 87% (74/85) | 5 | 1 |

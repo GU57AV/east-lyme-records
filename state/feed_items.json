@@ -518,5 +518,13 @@
   "message": "Changed: COA — Mon Dec 14, 2026 5:00 PM (agenda link changed)",
   "link": "https://github.com/GU57AV/east-lyme-records/blob/main/reports/calendar.md",
   "at": "2026-12-08T00:04:15+00:00"
+ },
+ {
+  "id": "03afdfa6b2970988",
+  "feed": "reminders",
+  "title": "Deadline tomorrow: minutes for Board of Selectmen",
+  "message": "Minutes for the Dec 2 meeting should be posted by the end of Wed Dec 9.",
+  "link": "https://github.com/GU57AV/east-lyme-records/blob/main/reports/upcoming.md",
+  "at": "2026-12-08T13:30:20+00:00"
  }
 ]

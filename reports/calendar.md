@@ -1,11 +1,13 @@
 # Town calendar cross-check
 
-_Updated Dec 7, 2026 7:41 PM ET. Unofficial and automatic._
+_Updated Dec 8, 2026 8:29 AM ET. Unofficial and automatic._
 
 Meetings on the [Town calendar](https://eltownhall.com/news-and-events/calendar/) in the 30 days before and after today, for boards whose records this archive has fully imported, with whether an agenda and minutes have been posted. Snapshots of the calendar, with every change to every entry, are kept in [calendar/](../calendar/). The calendar is not the legal notice of a meeting, and entries can be changed at any time, so this is a cross-check, not proof.
 
 | When | Meeting | Board | Agenda | Minutes |
 |---|---|---|---|---|
+| Thu Jan 7, 2027 7:30 PM | Zoning Commission | Zoning Commission | not found | — |
+| Thu Jan 7, 2027 6:00 PM | Niantic River Watershed | Niantic River Watershed Committee | not found | — |
 | Wed Jan 6, 2027 7:00 PM | BOS | Board of Selectmen | not found | — |
 | Tue Jan 5, 2027 7:00 PM | IWA | Inland Wetlands Agency | not found | — |
 | Tue Jan 5, 2027 6:30 PM | Historic Properties | Historic Properties Commission | not found | — |
@@ -27,7 +29,7 @@ Meetings on the [Town calendar](https://eltownhall.com/news-and-events/calendar/
 | Wed Dec 9, 2026 5:30 PM | Board of Finance | Board of Finance | not found | — |
 | Tue Dec 8, 2026 7:00 PM | Planning Commission | Planning Commission | [posted](../records/planning-commission/board/2026/agendas/2026-12-08_Planning-Commission-December-8-2026-Amended-Agenda.md) | — |
 | Tue Dec 8, 2026 6:00 PM | Playground Replacement Subcommittee | Parks & Recreation Commission | [posted](../records/parks-recreation-commission/subcommittee/2026/agendas/2026-12-08_Playground-Replacement-Subcommittee-December-8-2026-Agenda.md) | — |
-| Thu Dec 3, 2026 7:30 PM | Zoning Commission | Zoning Commission | [posted](../records/zoning-commission/board/2026/agendas/2026-12-03_Zoning-Commission-December-3-2026-Agenda.md) | not yet |
+| Thu Dec 3, 2026 7:30 PM | Zoning Commission | Zoning Commission | [posted](../records/zoning-commission/board/2026/agendas/2026-12-03_Zoning-Commission-December-3-2026-Agenda.md) | posted |
 | Thu Dec 3, 2026 6:00 PM | Niantic River Watershed | Niantic River Watershed Committee | [posted](../records/niantic-river-watershed-committee/board/2026/agendas/2026-12-03_NRWC-December-3-2026-Agenda.md) | not yet |
 | Wed Dec 2, 2026 7:00 PM | Board of Selectmen | Board of Selectmen | [posted](../records/board-of-selectmen/board/2026/agendas/2026-12-02_BOS-December-2-2026-Agenda.md) | not yet |
 | Wed Dec 2, 2026 7:00 PM | Special Town Meeting | Town Meetings | [posted](../records/town-meetings/board/2026/agendas/2026-12-02_Special-Town-Meeting-December-2-2026-Notice.md) | posted |

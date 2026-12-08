@@ -1,5 +1,19 @@
 [
  {
+  "date": "2026-12-03",
+  "board": "zoning-commission",
+  "board_name": "Zoning Commission",
+  "members": [
+   "Mr. Peck"
+  ],
+  "type": "recused",
+  "reason": "",
+  "item": "",
+  "excerpt": "-Mr. Peck recused himself and Ms. Edwards was seated.",
+  "minutes": "records/zoning-commission/board/2026/minutes/2026-12-03_Zoning-Commission-December-3-2026-Minutes.md",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2026/12/Zoning-Commission-December-3-2026-Minutes.pdf"
+ },
+ {
   "date": "2026-11-05",
   "board": "zoning-commission",
   "board_name": "Zoning Commission",
