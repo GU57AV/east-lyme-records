@@ -1,0 +1,29 @@
+{
+  "board": "commission-on-aging",
+  "kind": "agendas",
+  "year": "2026",
+  "subcommittee": false,
+  "link_text": "COA December 14 2026 Agenda (pdf)",
+  "filename": "COA-December-14-2026-Agenda.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2026/12/COA-December-14-2026-Agenda.pdf",
+  "listing_page": "https://eltownhall.com/government/boards-commissions/commission-on-aging/commission-on-aging-2026-agendas/",
+  "upload_folder": "2026-12",
+  "first_seen_utc": "2026-12-08T00:25:37+00:00",
+  "seen_in_initial_import": false,
+  "not_on_site_at_utc": "2026-12-07T10:26:59+00:00",
+  "sha256": "4d93a21442326cdffc5eace4f697419ee460c136a821bb0218aba7d8e0e8b714",
+  "bytes": 42930,
+  "pages": 0,
+  "http_last_modified": "Mon, 07 Dec 2026 20:18:03 GMT",
+  "etag": "\"17c01d6-a7b2-66210ec446ba7\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/commission-on-aging-2026/2026-12-14_COA-December-14-2026-Agenda--4d93a2144232.pdf",
+  "versions": [
+    {
+      "sha256": "4d93a21442326cdffc5eace4f697419ee460c136a821bb0218aba7d8e0e8b714",
+      "bytes": 42930,
+      "retrieved_utc": "2026-12-08T00:25:37+00:00",
+      "http_last_modified": "Mon, 07 Dec 2026 20:18:03 GMT"
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 # Town calendar cross-check
 
-_Updated Dec 7, 2026 6:09 AM ET. Unofficial and automatic._
+_Updated Dec 7, 2026 7:41 PM ET. Unofficial and automatic._
 
 Meetings on the [Town calendar](https://eltownhall.com/news-and-events/calendar/) in the 30 days before and after today, for boards whose records this archive has fully imported, with whether an agenda and minutes have been posted. Snapshots of the calendar, with every change to every entry, are kept in [calendar/](../calendar/). The calendar is not the legal notice of a meeting, and entries can be changed at any time, so this is a cross-check, not proof.
 
@@ -20,7 +20,7 @@ Meetings on the [Town calendar](https://eltownhall.com/news-and-events/calendar/
 | Tue Dec 15, 2026 7:00 PM | Water & Sewer | Water & Sewer Commission | not found | — |
 | Tue Dec 15, 2026 2:00 PM | Health & Safety (CANCELLED) | Health & Safety Committee | — | cancelled |
 | Mon Dec 14, 2026 6:00 PM | Board of Police Commissioners | Board of Police Commissioners | not found | — |
-| Mon Dec 14, 2026 5:00 PM | COA | Commission On Aging | not found | — |
+| Mon Dec 14, 2026 5:00 PM | COA | Commission On Aging | [posted](../records/commission-on-aging/board/2026/agendas/2026-12-14_COA-December-14-2026-Agenda.md) | — |
 | Thu Dec 10, 2026 7:00 PM | Parks & Rec Commission | Parks & Recreation Commission | [posted](../records/parks-recreation-commission/board/2026/agendas/2026-12-10_Parks-Rec-December-10-2026-Agenda.md) | — |
 | Thu Dec 10, 2026 6:00 PM | Youth Family & Human Services | Youth, Family and Human Services Commission | [posted](../records/yfhs-commission/board/2026/agendas/2026-12-10_YFHS-December-10-2026-Agenda.md) | — |
 | Wed Dec 9, 2026 7:00 PM | Conservation Of Natural Resources | Conservation of Natural Resources Commission | not found | — |

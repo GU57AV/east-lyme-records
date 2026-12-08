@@ -1,6 +1,6 @@
 # Transparency scorecard
 
-_Updated Dec 7, 2026 6:09 AM ET. Unofficial and automatic._
+_Updated Dec 7, 2026 7:41 PM ET. Unofficial and automatic._
 
 How reliably and how promptly each board posts agendas and minutes, for boards whose records this archive has fully imported. Connecticut's Freedom of Information Act (CGS § 1-225) requires agendas at least 24 hours before a meeting and minutes within seven days after it.
 

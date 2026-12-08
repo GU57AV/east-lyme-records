@@ -1,6 +1,6 @@
 # Ordinance enactments: notice and publication check
 
-_Updated 2026-12-07 11:09 UTC._
+_Updated 2026-12-08 00:41 UTC._
 
 Every Board of Selectmen vote enacting an ordinance that the archive can read in the minutes, checked against the Charter:
 

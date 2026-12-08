@@ -5,6 +5,7 @@ Unofficial archive, newest meeting first. **Date** is the meeting date taken fro
 
 | Date | Body | Type | Document | Text | Original | Archived |
 |---|---|---|---|---|---|---|
+| Dec 14, 2026 | Board | agendas | COA December 14 2026 Agenda (pdf) | [text](board/2026/agendas/2026-12-14_COA-December-14-2026-Agenda.md) | [original](https://github.com/GU57AV/east-lyme-records/releases/download/commission-on-aging-2026/2026-12-14_COA-December-14-2026-Agenda--4d93a2144232.pdf) | 2026-12-08 |
 | Nov 9, 2026 | Board | agendas | COA November 9 2026 Agenda (pdf) | [text](board/2026/agendas/2026-11-09_COA-November-9-2026-Agenda.md) | [original](https://github.com/GU57AV/east-lyme-records/releases/download/commission-on-aging-2026/2026-11-09_COA-November-9-2026-Agenda--69e130fc9ec1.pdf) | 2026-11-27 |
 | Nov 9, 2026 | Board | minutes | COA November 9 2026 Minutes (pdf) | [text](board/2026/minutes/2026-11-09_COA-November-9-2026-Minutes.md) | [original](https://github.com/GU57AV/east-lyme-records/releases/download/commission-on-aging-2026/2026-11-09_COA-November-9-2026-Minutes--74dc930e4e05.pdf) | 2026-11-27 |
 | Oct 19, 2026 | Board | agendas | COA October 19 2026 Agenda (pdf) | [text](board/2026/agendas/2026-10-19_COA-October-19-2026-Agenda.md) | [original](https://github.com/GU57AV/east-lyme-records/releases/download/commission-on-aging-2026/2026-10-19_COA-October-19-2026-Agenda--3571d5a685a8.pdf) | 2026-11-27 |

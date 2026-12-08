@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "source_url": "https://eltownhall.com/wp-json/my-calendar/v1/events?from=2026-12-01&to=2026-12-31",
- "sha256": "9c415ada0839716d7f852d26ec8d374d50cfc9e29ea67871648ed614d371d74c",
+ "sha256": "6c76a2a8a205bbf1307e8b774bdafcc1f51d4c0734c363ede718d07730bd00c6",
  "note": "Unofficial snapshot of the Town of East Lyme calendar. Times are local (America/New_York).",
  "events": {
   "5529": {
@@ -278,11 +278,22 @@
    "begin": "2026-12-14 17:00",
    "end": "2026-12-14 18:00",
    "added": "2025-11-25 07:58",
-   "link": "",
+   "link": "https://eltownhall.com/wp-content/uploads/2026/12/COA-December-14-2026-Agenda.pdf",
    "location": "",
    "category": "Meetings",
    "first_seen_utc": "2026-11-23T21:06:55+00:00",
-   "seen_in_backfill": true
+   "seen_in_backfill": true,
+   "history": [
+    {
+     "at": "2026-12-08T00:03:34+00:00",
+     "changes": {
+      "link": [
+       "",
+       "https://eltownhall.com/wp-content/uploads/2026/12/COA-December-14-2026-Agenda.pdf"
+      ]
+     }
+    }
+   ]
   },
   "5250": {
    "occur_id": "5250",
