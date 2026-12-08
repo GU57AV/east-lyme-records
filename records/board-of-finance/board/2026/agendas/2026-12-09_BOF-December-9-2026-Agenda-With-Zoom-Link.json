@@ -1,0 +1,29 @@
+{
+  "board": "board-of-finance",
+  "kind": "agendas",
+  "year": "2026",
+  "subcommittee": false,
+  "link_text": "BOF December 9 2026 Agenda (With Zoom Link) (pdf)",
+  "filename": "BOF-December-9-2026-Agenda-With-Zoom-Link.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2026/12/BOF-December-9-2026-Agenda-With-Zoom-Link.pdf",
+  "listing_page": "https://eltownhall.com/government/boards-commissions/board-of-finance/board-of-finance-2026-agendas/",
+  "upload_folder": "2026-12",
+  "first_seen_utc": "2026-12-08T21:38:17+00:00",
+  "seen_in_initial_import": false,
+  "not_on_site_at_utc": "2026-12-08T11:23:23+00:00",
+  "sha256": "a1a2710b536e0a08197698f7545df3e4c4ab421bd6cf2ddfb392381a6d8b90b0",
+  "bytes": 123240,
+  "pages": 0,
+  "http_last_modified": "Tue, 08 Dec 2026 19:32:33 GMT",
+  "etag": "\"17c01d9-1e168-6622467620d79\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/board-of-finance-2026/2026-12-09_BOF-December-9-2026-Agenda-With-Zoom-Link--a1a2710b536e.pdf",
+  "versions": [
+    {
+      "sha256": "a1a2710b536e0a08197698f7545df3e4c4ab421bd6cf2ddfb392381a6d8b90b0",
+      "bytes": 123240,
+      "retrieved_utc": "2026-12-08T21:38:17+00:00",
+      "http_last_modified": "Tue, 08 Dec 2026 19:32:33 GMT"
+    }
+  ]
+}

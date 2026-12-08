@@ -1,0 +1,29 @@
+{
+  "board": "water-sewer-commission",
+  "kind": "agendas",
+  "year": "2026",
+  "subcommittee": false,
+  "link_text": "Water & Sewer December 15 2026 Agenda (pdf)",
+  "filename": "Water-Sewer-December-15-2026-Agenda.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2026/12/Water-Sewer-December-15-2026-Agenda.pdf",
+  "listing_page": "https://eltownhall.com/government/boards-commissions/water-sewer-commission/water-sewer-commission-2026-agendas/",
+  "upload_folder": "2026-12",
+  "first_seen_utc": "2026-12-08T21:47:29+00:00",
+  "seen_in_initial_import": false,
+  "not_on_site_at_utc": "2026-12-08T11:44:49+00:00",
+  "sha256": "e1d534ab4fe87c4d757081417658ae0b7ab396b9543a9f3d17e6d2cafecf1a2e",
+  "bytes": 66772,
+  "pages": 0,
+  "http_last_modified": "Tue, 08 Dec 2026 17:07:30 GMT",
+  "etag": "\"17c01d7-104d4-6622260a5e9ad\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/water-sewer-commission-2026/2026-12-15_Water-Sewer-December-15-2026-Agenda--e1d534ab4fe8.pdf",
+  "versions": [
+    {
+      "sha256": "e1d534ab4fe87c4d757081417658ae0b7ab396b9543a9f3d17e6d2cafecf1a2e",
+      "bytes": 66772,
+      "retrieved_utc": "2026-12-08T21:47:29+00:00",
+      "http_last_modified": "Tue, 08 Dec 2026 17:07:30 GMT"
+    }
+  ]
+}

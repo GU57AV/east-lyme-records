@@ -526,5 +526,37 @@
   "message": "Minutes for the Dec 2 meeting should be posted by the end of Wed Dec 9.",
   "link": "https://github.com/GU57AV/east-lyme-records/blob/main/reports/upcoming.md",
   "at": "2026-12-08T13:30:20+00:00"
+ },
+ {
+  "id": "40d1d55245236558",
+  "feed": "calendar",
+  "title": "Changed: Board of Finance",
+  "message": "Changed: Board of Finance — Wed Dec 9, 2026 5:30 PM (agenda link changed)",
+  "link": "https://github.com/GU57AV/east-lyme-records/blob/main/reports/calendar.md",
+  "at": "2026-12-08T21:31:27+00:00"
+ },
+ {
+  "id": "10fb7994d73a3f33",
+  "feed": "calendar",
+  "title": "Changed: Conservation Of Natural Resources",
+  "message": "Changed: Conservation Of Natural Resources — Wed Dec 9, 2026 7:00 PM (agenda link changed)",
+  "link": "https://github.com/GU57AV/east-lyme-records/blob/main/reports/calendar.md",
+  "at": "2026-12-08T21:31:27+00:00"
+ },
+ {
+  "id": "ebbe60c39c7c96f6",
+  "feed": "calendar",
+  "title": "Changed: Water & Sewer",
+  "message": "Changed: Water & Sewer — Tue Dec 15, 2026 7:00 PM (agenda link changed)",
+  "link": "https://github.com/GU57AV/east-lyme-records/blob/main/reports/calendar.md",
+  "at": "2026-12-08T21:31:27+00:00"
+ },
+ {
+  "id": "85d6e6af0c5c3f20",
+  "feed": "alerts",
+  "title": "East Lyme: 1 posting-deadline flag",
+  "message": "Board of Education, 2026-11-16: Minutes not on the Town site within 7 days",
+  "link": "https://github.com/GU57AV/east-lyme-records/blob/main/reports/compliance.md",
+  "at": "2026-12-08T22:10:59+00:00"
  }
 ]

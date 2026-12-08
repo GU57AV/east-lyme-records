@@ -1,6 +1,6 @@
 # Posting-deadline report
 
-_Updated Dec 8, 2026 8:29 AM ET. Unofficial and automatic: each flag is a lead to review, not a finding._
+_Updated Dec 8, 2026 5:10 PM ET. Unofficial and automatic: each flag is a lead to review, not a finding._
 
 **How this works.** For documents first seen after the archive started, the archive records the last check of the Town's page that did *not* show the document and the check that first did. A flag is raised only when the document was provably missing at a check made after its deadline. Documents already online when the archive started are not checked.
 
@@ -8,7 +8,7 @@ _Updated Dec 8, 2026 8:29 AM ET. Unofficial and automatic: each flag is a lead t
 
 **Limits.** The archive sees only the board pages it watches; a document posted somewhere else, or a meeting that was cancelled, can produce a flag. Times are only as precise as the checks.
 
-## Flags (99)
+## Flags (100)
 
 | Meeting date | Board | Document | Issue | Evidence |
 |---|---|---|---|---|
@@ -18,6 +18,7 @@ _Updated Dec 8, 2026 8:29 AM ET. Unofficial and automatic: each flag is a lead t
 | 2026-11-25 | Fair Rent Commission | [Calendar: Fair Rent Commission](../calendar/2026/2026-11.json) ([calendar](https://eltownhall.com/news-and-events/calendar/)) | No minutes found more than 8 days after the meeting | The Town calendar lists “Fair Rent Commission” on Nov 25, 2026, and no minutes for that date have appeared on the board's pages (the meeting may not have been held). |
 | 2026-11-19 | Conservation of Natural Resources Commission | [Calendar: Agri-Business Subcommittee](../calendar/2026/2026-11.json) ([calendar](https://eltownhall.com/wp-content/uploads/2026/11/Agri-Business-November-19-2026-Agenda-1.pdf)) | No minutes found more than 8 days after the meeting | The Town calendar lists “Agri-Business Subcommittee” on Nov 19, 2026, and no minutes for that date have appeared on the board's pages (the meeting may not have been held). |
 | 2026-11-17 | Harbor Management/Shellfish Commission | [Calendar: Harbor Management Shellfish Commission](../calendar/2026/2026-11.json) ([calendar](https://eltownhall.com/wp-content/uploads/2026/11/Harbor-Management-Shellfish-Commission-November-17-2026-Agenda.pdf)) | No minutes found more than 8 days after the meeting | The Town calendar lists “Harbor Management Shellfish Commission” on Nov 17, 2026, and no minutes for that date have appeared on the board's pages (the meeting may not have been held). |
+| 2026-11-16 | Board of Education | [Board of Education Regular Meeting - Nov 16 2026 - Signed Minutes](../records/board-of-education/board/2026/minutes/2026-11-16_Board-of-Education-Regular-Meeting-Nov-16-2026-Signed-Minutes--71b5d0fa.md) ([Town](https://eastlymeschools.community.highbond.com/document/19863)) | Minutes not on the Town site within 7 days | Due by Nov 23, 2026 11:59 PM ET; still not on the site at Dec 8, 2026 6:29 AM ET (22 days after the meeting). |
 | 2026-11-10 | Historic Properties Commission | [Calendar: Historic Properties](../calendar/2026/2026-11.json) ([calendar](https://eltownhall.com/wp-content/uploads/2026/11/Historic-Properties-November-10-2026-Agenda.pdf)) | No minutes found more than 8 days after the meeting | The Town calendar lists “Historic Properties” on Nov 10, 2026, and no minutes for that date have appeared on the board's pages (the meeting may not have been held). |
 | 2026-11-09 | Public Library Board of Trustees | [Calendar: East Lyme Library BOT](../calendar/2026/2026-11.json) ([calendar](https://eltownhall.com/news-and-events/calendar/)) | Meeting on the Town calendar; no agenda found | The calendar lists “East Lyme Library BOT” on Nov 9, 2026 7:00 PM (entry created Nov 25, 2025). No agenda or notice for that date was found on the board's pages, and the calendar entry links none. |
 | 2026-11-09 | Public Library Board of Trustees | [Calendar: East Lyme Library BOT](../calendar/2026/2026-11.json) ([calendar](https://eltownhall.com/news-and-events/calendar/)) | No minutes found more than 8 days after the meeting | The Town calendar lists “East Lyme Library BOT” on Nov 9, 2026, and no minutes for that date have appeared on the board's pages (the meeting may not have been held). |

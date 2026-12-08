@@ -6,12 +6,12 @@
 | [East Lyme Town Meetings](town-meetings/INDEX.md) | 186 | complete |
 | [East Lyme Zoning Commission](zoning-commission/INDEX.md) | 2011 | complete |
 | [East Lyme Planning Commission](planning-commission/INDEX.md) | 671 | complete |
-| [East Lyme Board of Finance](board-of-finance/INDEX.md) | 876 | complete |
+| [East Lyme Board of Finance](board-of-finance/INDEX.md) | 877 | complete |
 | [East Lyme Board of Police Commissioners](police-commission/INDEX.md) | 373 | complete |
-| [East Lyme Board of Education](board-of-education/INDEX.md) | 1499 | complete |
+| [East Lyme Board of Education](board-of-education/INDEX.md) | 1500 | complete |
 | [East Lyme Zoning Board of Appeals](zoning-board-of-appeals/INDEX.md) | 141 | complete |
 | [East Lyme Inland Wetlands Agency](inland-wetlands-agency/INDEX.md) | 680 | complete |
-| [East Lyme Water & Sewer Commission](water-sewer-commission/INDEX.md) | 570 | complete |
+| [East Lyme Water & Sewer Commission](water-sewer-commission/INDEX.md) | 571 | complete |
 | [East Lyme Charter Revision Commission](charter-revision-commission/INDEX.md) | 88 | complete |
 | [East Lyme Ad Hoc Short-Term Rental Committee](ad-hoc-short-term-rental-committee/INDEX.md) | 69 | complete |
 | [East Lyme Aquifer Protection Agency](aquifer-protection-agency/INDEX.md) | 69 | complete |
@@ -19,7 +19,7 @@
 | [East Lyme Brookside Farm Museum Commission](brookside-farm-museum-commission/INDEX.md) | 271 | complete |
 | [East Lyme Cable TV Advisory Council](cable-tv-advisory-council/INDEX.md) | 163 | complete |
 | [East Lyme Commission On Aging](commission-on-aging/INDEX.md) | 359 | complete |
-| [East Lyme Conservation of Natural Resources Commission](conservation-of-natural-resources-commission/INDEX.md) | 574 | complete |
+| [East Lyme Conservation of Natural Resources Commission](conservation-of-natural-resources-commission/INDEX.md) | 575 | complete |
 | [East Lyme East Lyme Public Library Board of Trustees](east-lyme-public-library-meetings-page/INDEX.md) | 156 | complete |
 | [East Lyme Economic Development Commission](economic-development-commission/INDEX.md) | 12 | complete |
 | [East Lyme Fair Rent Commission](fair-rent-commission/INDEX.md) | 40 | complete |

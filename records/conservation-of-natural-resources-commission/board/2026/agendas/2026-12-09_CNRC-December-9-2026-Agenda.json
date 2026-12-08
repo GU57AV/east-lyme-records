@@ -1,0 +1,29 @@
+{
+  "board": "conservation-of-natural-resources-commission",
+  "kind": "agendas",
+  "year": "2026",
+  "subcommittee": false,
+  "link_text": "CNRC December 9 2026 Agenda (pdf)",
+  "filename": "CNRC-December-9-2026-Agenda.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2026/12/CNRC-December-9-2026-Agenda.pdf",
+  "listing_page": "https://eltownhall.com/government/boards-commissions/conservation-of-natural-resources-commission/conservation-of-natural-resources-commission-2026-agendas/",
+  "upload_folder": "2026-12",
+  "first_seen_utc": "2026-12-08T21:55:21+00:00",
+  "seen_in_initial_import": false,
+  "not_on_site_at_utc": "2026-12-08T12:50:47+00:00",
+  "sha256": "b357db0082a0d6476d1f95cbc83e2211f3a584c31c0c4e5eb1a459430671d33f",
+  "bytes": 34054,
+  "pages": 0,
+  "http_last_modified": "Tue, 08 Dec 2026 18:29:06 GMT",
+  "etag": "\"17c01d8-8506-66223848157f4\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/conservation-of-natural-resources-commission-2026/2026-12-09_CNRC-December-9-2026-Agenda--b357db0082a0.pdf",
+  "versions": [
+    {
+      "sha256": "b357db0082a0d6476d1f95cbc83e2211f3a584c31c0c4e5eb1a459430671d33f",
+      "bytes": 34054,
+      "retrieved_utc": "2026-12-08T21:55:21+00:00",
+      "http_last_modified": "Tue, 08 Dec 2026 18:29:06 GMT"
+    }
+  ]
+}
