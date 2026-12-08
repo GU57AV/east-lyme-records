@@ -772,9 +772,21 @@ def meeting_date(*texts, default_year=None):
         s = re.sub(r"[_+]", " ", t)
         s = re.sub(r"(?<=[a-z])(?=\d)|(?<=\d)(?=[a-z])", " ", s, flags=re.I)  # 17Jan2024 -> 17 Jan 2024
         low = s.replace("-", " ").replace(".", " ").replace(",", " ").lower()
-        m = re.search(MON + r"\s+(\d{1,2})(?:st|nd|rd|th)?\s+(\d{4}|\d{2})\b", low)
+        # Multi-day titles ("March 13-14 2017", "April 6, 8, 9 & 27 2020"): take the first day and the
+        # four-digit year, so a second day number is never read as a two-digit year.
+        m = re.search(MON + r"\s+(\d{1,2})(?:st|nd|rd|th)?"
+                      r"(?:\s+(?:&|and)?\s*\d{1,2}(?:st|nd|rd|th)?)+\s+(\d{4})\b", low)
         if m and (d := _mk(m.group(3), MONTHS[m.group(1)[:3]], m.group(2))):
             return d
+        m = re.search(MON + r"\s+(\d{1,2})(?:st|nd|rd|th)?\s+(\d{4}|\d{2})\b", low)
+        if m:
+            yy = m.group(3)
+            # "March 9-11" listed under 2020 is a day range, not March 9, 2011.
+            if (len(yy) == 2 and default_year and str(default_year).isdigit()
+                    and abs(2000 + int(yy) - int(default_year)) > 1):
+                yy = str(default_year)
+            if d := _mk(yy, MONTHS[m.group(1)[:3]], m.group(2)):
+                return d
         m = re.search(r"\b(\d{1,2})\s+" + MON + r"\s+(\d{4}|\d{2})\b", low)
         if m and (d := _mk(m.group(3), MONTHS[m.group(2)[:3]], m.group(1))):
             return d
@@ -877,6 +889,9 @@ def write_index(bdir: Path, board: dict) -> None:
                      str(rel.with_suffix(".md")), orig, m.get("first_seen_utc", "")[:10],
                      m.get("removed_from_listing_utc")))
     # Newest meeting first; within a meeting, agendas before minutes, then by title.
+    # File path is the final tie-breaker so identical titles keep a fixed order from run to run
+    # (rglob order varies by filesystem, which otherwise reshuffles rows and creates empty commits).
+    rows.sort(key=lambda r: r[5])
     rows.sort(key=lambda r: str(r[4]).lower())
     rows.sort(key=lambda r: r[3])
     rows.sort(key=lambda r: r[0], reverse=True)
