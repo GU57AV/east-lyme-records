@@ -1,6 +1,6 @@
 # Boards, members and contacts
 
-_Updated 2026-11-30. Members, seats and terms come from the Town's membership site, [boards.eltownhall.com](https://boards.eltownhall.com); email addresses come from each board's page on [eltownhall.com](https://eltownhall.com): some board pages list members' Town email addresses, shown where they do; otherwise each board's **contact form** link reaches its listed contact. Where a page shows one address but its link opens another, both are noted. Machine-readable: [membership.json](membership.json)._
+_Updated 2026-12-07. Members, seats and terms come from the Town's membership site, [boards.eltownhall.com](https://boards.eltownhall.com); email addresses come from each board's page on [eltownhall.com](https://eltownhall.com): some board pages list members' Town email addresses, shown where they do; otherwise each board's **contact form** link reaches its listed contact. Where a page shows one address but its link opens another, both are noted. Machine-readable: [membership.json](membership.json)._
 
 ## Contents
 
@@ -222,11 +222,11 @@ _2 vacant seats._
 
 | Member | Title | Party | Seat | Term | Email (Town page) |
 |---|---|---|---|---|---|
+| Mary (Betsey) Goetsch | Member | Unaffiliated | Seat 1 | 2026-01-05 to 2030-01-07 |  |
 | Sandra Bullock | Chairman | Republican | Seat 2 | 2026-01-05 to 2030-01-07 |  |
 | Stephen Marks-Hamilton | Member | Democrat | Seat 3 | 2026-01-05 to 2030-01-07 |  |
 | CarolAnn Gordon | Member | Democrat | Seat 4 | 2024-01-08 to 2028-01-03 |  |
 | Mark James Christensen | Member | Unaffiliated | Seat 5 | 2024-01-08 to 2028-01-03 |  |
-| Mary (Betsey) Goetsch | Alternate Member | Unaffiliated | Alternate Member | 2024-01-08 to 2028-01-03 |  |
 
 _3 vacant seats._
 

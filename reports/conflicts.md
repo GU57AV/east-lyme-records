@@ -6,7 +6,7 @@
 > may refer to a different business or a past role, and a shared last name usually means nothing at all.
 > Check the registry entry and the document before drawing any conclusion.
 
-_Updated Nov 30, 2026. 229 board members checked; 92 have a Connecticut Business Registry record tied to East Lyme or Niantic; 57 document mentions found._
+_Updated Dec 08, 2026. 229 board members checked; 92 have a Connecticut Business Registry record tied to East Lyme or Niantic; 57 document mentions found._
 
 **How it works.** Names are the board's appointed members since 2022, from the Town's official membership
 records ([directory](directory.md)); meeting attendees, applicants and staff are not checked as members.

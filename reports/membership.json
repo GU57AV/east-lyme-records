@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-11-30T23:19:19+00:00",
+ "updated_utc": "2026-12-07T23:35:55+00:00",
  "source": "https://boards.eltownhall.com",
  "boards": {
   "5509": {
@@ -1095,7 +1095,7 @@
      "title": "East Lyme Representative",
      "party": "Unaffiliated",
      "seat": "Member",
-     "status": "Active",
+     "status": "Expired",
      "start": "2024-01-02",
      "term_start": "2023-12-04",
      "term_end": "2026-12-07"
@@ -1103,7 +1103,7 @@
    ],
    "contact": {
     "type": "Board",
-    "total vacancies": "0",
+    "total vacancies": "1",
     "expiring soon": "1"
    }
   },
@@ -1398,10 +1398,15 @@
    "url": "https://boards.eltownhall.com/board/4451",
    "seats": [
     {
-     "member": null,
-     "title": "",
-     "seat": "Seat 1 (N/A)",
-     "status": "Vacant"
+     "member": "Mary (Betsey) Goetsch",
+     "member_id": "73304",
+     "title": "Member",
+     "party": "Unaffiliated",
+     "seat": "Seat 1",
+     "status": "Active",
+     "start": "2026-12-03",
+     "term_start": "2026-01-05",
+     "term_end": "2030-01-07"
     },
     {
      "member": "Sandra Bullock",
@@ -1448,15 +1453,10 @@
      "term_end": "2028-01-03"
     },
     {
-     "member": "Mary (Betsey) Goetsch",
-     "member_id": "73304",
-     "title": "Alternate Member",
-     "party": "Unaffiliated",
-     "seat": "Alternate Member",
-     "status": "Active",
-     "start": "2025-03-11",
-     "term_start": "2024-01-08",
-     "term_end": "2028-01-03"
+     "member": null,
+     "title": "",
+     "seat": "Alternate Member (N/A)",
+     "status": "Vacant"
     },
     {
      "member": null,
@@ -5739,9 +5739,16 @@
     {
      "board_id": "4451",
      "board": "Historic Properties Commission",
+     "seat": "Member - Seat 1",
+     "start": "2026-12-03",
+     "end": "2030-01-07"
+    },
+    {
+     "board_id": "4451",
+     "board": "Historic Properties Commission",
      "seat": "Alternate Member - Alternate Member",
      "start": "2025-03-11",
-     "end": "2028-01-03"
+     "end": "2026-12-03"
     }
    ]
   },
