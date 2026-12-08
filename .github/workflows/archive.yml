@@ -55,6 +55,22 @@ jobs:
           # Each full run also re-checks the 150 archived documents checked longest ago
           # (current and previous year first) to catch silent replacements.
           ARGS="$ARGS --verify 150"
+          # A full run takes 2-3 hours at the polite request rate, so first do a quick pass over every
+          # board's current agenda pages. New agendas then land in the first half hour of the run.
+          # (Skipped when this run is itself a quick check, so those pages aren't read twice.)
+          FULL=$(python3 - "$ARGS" <<'PY'
+          import datetime as d, json, sys
+          s = json.load(open("state/state.json")); c = json.load(open("config.json"))
+          last = s.get("last_full_run_utc")
+          age = (d.datetime.now(d.timezone.utc) - d.datetime.fromisoformat(last)).total_seconds() / 3600 if last else 1e9
+          full = "--force" in sys.argv[1] or age >= float(c.get("min_hours_between_runs", 20))
+          print("yes" if full and s.get("initial_import_complete") else "no")
+          PY
+          )
+          if [ "$FULL" = "yes" ]; then
+            echo "Agenda-first pass before the full run"
+            python archiver/crawl.py --quick --time-budget 60 || echo "Agenda-first pass failed; continuing with the full run"
+          fi
           python archiver/crawl.py $ARGS
 
       - name: Check posting deadlines and watched topics
