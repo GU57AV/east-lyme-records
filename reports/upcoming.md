@@ -1,13 +1,12 @@
 # Upcoming posting deadlines
 
-_Updated Dec 8, 2026 5:10 PM ET. Unofficial and automatic._
+_Updated Dec 8, 2026 7:16 PM ET. Unofficial and automatic._
 
 Meetings come from the Town calendar (including special meetings, once they are on it) and from each board's published schedule of meetings. Agendas and special-meeting notices are due at least 24 hours before the meeting; minutes are due within seven days after a meeting (Connecticut FOI Act, CGS § 1-225). A special meeting not yet on the calendar can't be predicted, and a scheduled meeting may be cancelled. Schedules are often scanned, so a date can occasionally be misread or missed.
 
 | Due | What | Board | Meeting | Status |
 |---|---|---|---|---|
 | by Mon Dec 7, 6:00 PM | Agenda | Board of Police Commissioners | Tue Dec 8, 2026 | not posted yet |
-| by Mon Dec 7, 6:00 PM | Agenda | Parks & Recreation Commission | Tue Dec 8, 2026 | posted |
 | by Mon Dec 7, 7:00 PM | Agenda | Planning Commission | Tue Dec 8, 2026 | posted |
 | by Tue Dec 8, 5:30 PM | Agenda | Board of Finance | Wed Dec 9, 2026 | posted |
 | by Tue Dec 8, 7:00 PM | Agenda | Conservation of Natural Resources Commission | Wed Dec 9, 2026 | posted |
@@ -21,5 +20,6 @@ Meetings come from the Town calendar (including special meetings, once they are 
 | by the end of Mon Dec 14 | Minutes | Board of Education | Mon Dec 7, 2026 | not posted yet |
 | by Mon Dec 14, 7:00 PM | Agenda | Harbor Management/Shellfish Commission | Tue Dec 15, 2026 | not posted yet |
 | by Mon Dec 14, 2:00 PM | Agenda | Health & Safety Committee | Tue Dec 15, 2026 | not posted yet |
+| by Mon Dec 14, 7:00 PM | Agenda | Water & Sewer Commission | Tue Dec 15, 2026 | posted |
 | by the end of Tue Dec 15 | Minutes | Parks & Recreation Commission (subcommittee) | Tue Dec 8, 2026 | not posted yet |
 | by the end of Tue Dec 15 | Minutes | Planning Commission | Tue Dec 8, 2026 | not posted yet |
