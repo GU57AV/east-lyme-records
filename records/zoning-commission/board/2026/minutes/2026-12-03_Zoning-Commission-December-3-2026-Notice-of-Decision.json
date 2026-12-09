@@ -1,0 +1,29 @@
+{
+  "board": "zoning-commission",
+  "kind": "minutes",
+  "year": "2026",
+  "subcommittee": false,
+  "link_text": "Zoning Commission December 3 2026 Notice of Decision (pdf)",
+  "filename": "Zoning-Commission-December-3-2026-Notice-of-Decision.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2026/12/Zoning-Commission-December-3-2026-Notice-of-Decision.pdf",
+  "listing_page": "https://eltownhall.com/government/boards-commissions/zoning-commission/zoning-commission-2026-minutes/",
+  "upload_folder": "2026-12",
+  "first_seen_utc": "2026-12-09T12:34:47+00:00",
+  "seen_in_initial_import": false,
+  "not_on_site_at_utc": "2026-12-08T11:12:47+00:00",
+  "sha256": "b331638604839430cec525cb8388a779051adbebb0b758a7a81e5ed8c0139a00",
+  "bytes": 57012,
+  "pages": 0,
+  "http_last_modified": "Tue, 08 Dec 2026 21:38:49 GMT",
+  "etag": "\"17c01da-deb4-662262af4efc4\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/zoning-commission-2026/2026-12-03_Zoning-Commission-December-3-2026-Notice-of-Decision--b33163860483.pdf",
+  "versions": [
+    {
+      "sha256": "b331638604839430cec525cb8388a779051adbebb0b758a7a81e5ed8c0139a00",
+      "bytes": 57012,
+      "retrieved_utc": "2026-12-09T12:34:47+00:00",
+      "http_last_modified": "Tue, 08 Dec 2026 21:38:49 GMT"
+    }
+  ]
+}

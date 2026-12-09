@@ -1,35 +1,35 @@
 # Transparency scorecard
 
-_Updated Dec 8, 2026 5:10 PM ET. Unofficial and automatic._
+_Updated Dec 9, 2026 9:51 AM ET. Unofficial and automatic._
 
 How reliably and how promptly each board posts agendas and minutes, for boards whose records this archive has fully imported. Connecticut's Freedom of Information Act (CGS § 1-225) requires agendas at least 24 hours before a meeting and minutes within seven days after it.
 
 ## Last 12 months
 
-Meetings from Dec 8, 2025 through yesterday.
+Meetings from Dec 9, 2025 through yesterday.
 
 | Board | Meeting days | Agenda found | Agenda 24 h ahead | Minutes found | Minutes within 7 days | Median days to minutes | Open flags |
 |---|---|---|---|---|---|---|---|
 | Aquifer Protection Agency | 1 | 100% (1/1) | 100% (1/1) | 100% (1/1) | 100% (1/1) | 4 | 0 |
 | Board of Assessment Appeals | 3 | 67% (2/3) | 100% (2/2) | 100% (3/3) | 33% (1/3) | 9 | 0 |
-| Board of Education | 42 | 100% (42/42) | 100% (20/20) | 93% (38/41) | 100% (11/11) | 3 | 1 |
+| Board of Education | 41 | 100% (41/41) | 100% (20/20) | 92% (37/40) | 100% (11/11) | 3 | 1 |
 | Board of Finance | 24 | 100% (24/24) | 96% (23/24) | 100% (24/24) | 12% (3/24) | 15 | 0 |
-| Board of Police Commissioners | 14 | 100% (14/14) | 100% (14/14) | 100% (14/14) | 100% (14/14) | 3 | 3 |
+| Board of Police Commissioners | 13 | 100% (13/13) | 100% (13/13) | 100% (13/13) | 100% (13/13) | 3 | 3 |
 | Board of Selectmen | 29 | 100% (29/29) | 100% (29/29) | 100% (28/28) | 86% (24/28) | 6 | 1 |
 | Brookside Farm Museum Commission | 3 | 67% (2/3) | 100% (2/2) | 67% (2/3) | 0% (0/2) | 17 | 15 |
 | Cable TV Advisory Council | 6 | 100% (6/6) | 100% (6/6) | 100% (6/6) | 100% (6/6) | 0.5 | 0 |
-| Commission On Aging | 10 | 100% (10/10) | 100% (10/10) | 100% (10/10) | 100% (10/10) | 3 | 0 |
+| Commission On Aging | 9 | 100% (9/9) | 100% (9/9) | 100% (9/9) | 100% (9/9) | 3 | 0 |
 | Conservation of Natural Resources Commission | 24 | 100% (24/24) | 96% (23/24) | 79% (19/24) | 53% (10/19) | 7 | 9 |
-| Fair Rent Commission | 3 | 0% (0/3) | — | 33% (1/3) | 100% (1/1) | 0 | 4 |
+| Fair Rent Commission | 2 | 0% (0/2) | — | 50% (1/2) | 100% (1/1) | 0 | 4 |
 | Harbor Management/Shellfish Commission | 10 | 100% (10/10) | 100% (10/10) | 80% (8/10) | 12% (1/8) | 14.5 | 3 |
 | Hazard Mitigation Plan Committee | 2 | 100% (2/2) | 100% (2/2) | 0% (0/2) | — | — | 2 |
 | Health & Safety Committee | 8 | 100% (8/8) | 62% (5/8) | 100% (8/8) | 62% (5/8) | 4.5 | 5 |
 | Historic Properties Commission | 12 | 100% (12/12) | 82% (9/11) | 45% (5/11) | 0% (0/5) | 27 | 7 |
 | Inland Wetlands Agency | 16 | 81% (13/16) | 100% (13/13) | 60% (9/15) | 56% (5/9) | 7 | 20 |
 | Niantic River Watershed Committee | 13 | 92% (12/13) | 82% (9/11) | 91% (10/11) | 0% (0/10) | 62.5 | 3 |
-| Parks & Recreation Commission | 35 | 86% (30/35) | 100% (30/30) | 94% (33/35) | 100% (33/33) | 1 | 3 |
+| Parks & Recreation Commission | 36 | 86% (31/36) | 100% (31/31) | 94% (33/35) | 100% (33/33) | 1 | 3 |
 | Pension Board | 6 | 100% (6/6) | 100% (6/6) | 100% (6/6) | 100% (6/6) | 6 | 1 |
-| Planning Commission | 15 | 100% (15/15) | 100% (15/15) | 93% (14/15) | 50% (7/14) | 7.5 | 0 |
+| Planning Commission | 16 | 100% (16/16) | 100% (16/16) | 93% (14/15) | 50% (7/14) | 7.5 | 0 |
 | Public Library Board of Trustees | 7 | 0% (0/7) | — | 86% (6/7) | 33% (2/6) | 16.5 | 15 |
 | Town Building Committee | 7 | 86% (6/7) | 100% (6/6) | 57% (4/7) | 100% (4/4) | 6 | 3 |
 | Water & Sewer Commission | 21 | 100% (21/21) | 90% (19/21) | 76% (16/21) | 38% (6/16) | 8.5 | 0 |
@@ -60,9 +60,9 @@ Meetings from Dec 8, 2025 through yesterday.
 | Historic Properties Commission | 35 | 100% (35/35) | 88% (30/34) | 79% (27/34) | 0% (0/27) | 27 | 7 |
 | Inland Wetlands Agency | 46 | 89% (41/46) | 98% (40/41) | 67% (30/45) | 63% (19/30) | 7 | 20 |
 | Niantic River Watershed Committee | 37 | 97% (36/37) | 80% (28/35) | 94% (33/35) | 0% (0/33) | 62 | 3 |
-| Parks & Recreation Commission | 69 | 91% (63/69) | 100% (63/63) | 93% (64/69) | 92% (59/64) | 2 | 3 |
+| Parks & Recreation Commission | 70 | 91% (64/70) | 100% (64/64) | 93% (64/69) | 92% (59/64) | 2 | 3 |
 | Pension Board | 17 | 94% (16/17) | 100% (16/16) | 94% (16/17) | 62% (10/16) | 6.5 | 1 |
-| Planning Commission | 36 | 100% (36/36) | 100% (36/36) | 97% (35/36) | 69% (24/35) | 7 | 0 |
+| Planning Commission | 37 | 100% (37/37) | 100% (37/37) | 97% (35/36) | 69% (24/35) | 7 | 0 |
 | Public Library Board of Trustees | 19 | 26% (5/19) | 100% (5/5) | 89% (17/19) | 18% (3/17) | 21 | 15 |
 | Town Building Committee | 10 | 90% (9/10) | 89% (8/9) | 60% (6/10) | 100% (6/6) | 5 | 3 |
 | Water & Sewer Commission | 46 | 98% (45/46) | 96% (43/45) | 87% (40/46) | 45% (18/40) | 8 | 0 |
@@ -162,9 +162,8 @@ Meetings from Dec 8, 2025 through yesterday.
 
 </details>
 
-<details><summary>Fair Rent Commission (3)</summary>
+<details><summary>Fair Rent Commission (2)</summary>
 
-- Mon Dec 8, 2025 — Fair Rent Commission Special Meeting Via Zoom: no agenda found; no minutes found
 - Fri Dec 12, 2025: no agenda found ([document](../records/fair-rent-commission/board/2025/minutes/2025-12-12_Fair-Rent-Commission-December-12-2025-Special-Meeting-Minutes.md))
 - Wed Nov 25, 2026 — Fair Rent Commission: no agenda found; no minutes found
 
