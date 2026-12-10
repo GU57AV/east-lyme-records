@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "source_url": "https://eltownhall.com/wp-json/my-calendar/v1/events?from=2026-12-01&to=2026-12-31",
- "sha256": "fe5996e7d73944dbc7192f5599a16da2995483fca89c43e2ce1bc49b92efd442",
+ "sha256": "c6c3a8f5a8b2468d054ddc9c125fab625eda2e84e3e88accf607a02fec1c3467",
  "note": "Unofficial snapshot of the Town of East Lyme calendar. Times are local (America/New_York).",
  "events": {
   "5529": {
@@ -274,11 +274,22 @@
    "begin": "2026-12-10 19:00",
    "end": "2026-12-10 20:00",
    "added": "2026-02-18 13:03",
-   "link": "",
+   "link": "https://eltownhall.com/wp-content/uploads/2026/12/Parks-Rec-December-10-2026-Agenda.pdf",
    "location": "",
    "category": "Meetings",
    "first_seen_utc": "2026-11-23T21:06:55+00:00",
-   "seen_in_backfill": true
+   "seen_in_backfill": true,
+   "history": [
+    {
+     "at": "2026-12-10T18:36:56+00:00",
+     "changes": {
+      "link": [
+       "",
+       "https://eltownhall.com/wp-content/uploads/2026/12/Parks-Rec-December-10-2026-Agenda.pdf"
+      ]
+     }
+    }
+   ]
   },
   "5845": {
    "occur_id": "5845",
@@ -375,7 +386,7 @@
    "begin": "2026-12-15 19:00",
    "end": "2026-12-15 20:00",
    "added": "2026-02-18 08:58",
-   "link": "https://eltownhall.com/wp-content/uploads/2026/12/Water-Sewer-December-15-2026-Agenda.pdf",
+   "link": "https://eltownhall.com/wp-content/uploads/2026/12/Water-Sewer-December-15-2026-Revised-Agenda.pdf",
    "location": "",
    "category": "Meetings",
    "first_seen_utc": "2026-11-23T21:06:55+00:00",
@@ -389,6 +400,15 @@
        "https://eltownhall.com/wp-content/uploads/2026/12/Water-Sewer-December-15-2026-Agenda.pdf"
       ]
      }
+    },
+    {
+     "at": "2026-12-10T18:36:56+00:00",
+     "changes": {
+      "link": [
+       "https://eltownhall.com/wp-content/uploads/2026/12/Water-Sewer-December-15-2026-Agenda.pdf",
+       "https://eltownhall.com/wp-content/uploads/2026/12/Water-Sewer-December-15-2026-Revised-Agenda.pdf"
+      ]
+     }
     }
    ]
   },
@@ -399,11 +419,22 @@
    "begin": "2026-12-16 19:00",
    "end": "2026-12-16 20:00",
    "added": "2025-11-25 06:45",
-   "link": "",
+   "link": "https://eltownhall.com/wp-content/uploads/2026/12/BOS-December-16-2026-Agenda.pdf",
    "location": "",
    "category": "Meetings",
    "first_seen_utc": "2026-11-23T21:06:55+00:00",
-   "seen_in_backfill": true
+   "seen_in_backfill": true,
+   "history": [
+    {
+     "at": "2026-12-10T18:36:56+00:00",
+     "changes": {
+      "link": [
+       "",
+       "https://eltownhall.com/wp-content/uploads/2026/12/BOS-December-16-2026-Agenda.pdf"
+      ]
+     }
+    }
+   ]
   },
   "5188": {
    "occur_id": "5188",

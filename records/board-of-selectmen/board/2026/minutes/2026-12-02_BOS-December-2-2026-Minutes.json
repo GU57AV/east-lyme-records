@@ -1,0 +1,29 @@
+{
+  "board": "board-of-selectmen",
+  "kind": "minutes",
+  "year": "2026",
+  "subcommittee": false,
+  "link_text": "BOS December 2 2026 Minutes (pdf)",
+  "filename": "BOS-December-2-2026-Minutes.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2026/12/BOS-December-2-2026-Minutes.pdf",
+  "listing_page": "https://eltownhall.com/government/boards-commissions/board-of-selectmen/board-of-selectmen-2026-minutes/",
+  "upload_folder": "2026-12",
+  "first_seen_utc": "2026-12-10T19:25:35+00:00",
+  "seen_in_initial_import": false,
+  "not_on_site_at_utc": "2026-12-09T12:25:49+00:00",
+  "sha256": "65fdf6a194b2adc4e416ccc4d8976a7fdcc26905d25e287268edae82792d66cc",
+  "bytes": 478336,
+  "pages": 0,
+  "http_last_modified": "Wed, 09 Dec 2026 21:19:22 GMT",
+  "etag": "\"17c01dc-74c80-6623a033a1bb8\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/board-of-selectmen-2026/2026-12-02_BOS-December-2-2026-Minutes--65fdf6a194b2.pdf",
+  "versions": [
+    {
+      "sha256": "65fdf6a194b2adc4e416ccc4d8976a7fdcc26905d25e287268edae82792d66cc",
+      "bytes": 478336,
+      "retrieved_utc": "2026-12-10T19:25:35+00:00",
+      "http_last_modified": "Wed, 09 Dec 2026 21:19:22 GMT"
+    }
+  ]
+}

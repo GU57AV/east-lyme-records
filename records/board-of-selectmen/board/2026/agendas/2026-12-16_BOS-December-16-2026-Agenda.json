@@ -1,0 +1,29 @@
+{
+  "board": "board-of-selectmen",
+  "kind": "agendas",
+  "year": "2026",
+  "subcommittee": false,
+  "link_text": "BOS December 16 2026 Agenda (pdf)",
+  "filename": "BOS-December-16-2026-Agenda.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2026/12/BOS-December-16-2026-Agenda.pdf",
+  "listing_page": "https://eltownhall.com/government/boards-commissions/board-of-selectmen/board-of-selectmen-2026-agendas/",
+  "upload_folder": "2026-12",
+  "first_seen_utc": "2026-12-10T18:39:43+00:00",
+  "seen_in_initial_import": false,
+  "not_on_site_at_utc": "2026-12-10T03:23:14+00:00",
+  "sha256": "823d2938a70a0d4f25c5b92233d3d2247bd5d45d4c27604c383f53f56a499b37",
+  "bytes": 52744,
+  "pages": 0,
+  "http_last_modified": "Thu, 10 Dec 2026 17:21:47 GMT",
+  "etag": "\"17c01e5-ce08-6624acf6ff6eb\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/board-of-selectmen-2026/2026-12-16_BOS-December-16-2026-Agenda--823d2938a70a.pdf",
+  "versions": [
+    {
+      "sha256": "823d2938a70a0d4f25c5b92233d3d2247bd5d45d4c27604c383f53f56a499b37",
+      "bytes": 52744,
+      "retrieved_utc": "2026-12-10T18:39:43+00:00",
+      "http_last_modified": "Thu, 10 Dec 2026 17:21:47 GMT"
+    }
+  ]
+}

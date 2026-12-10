@@ -1,0 +1,29 @@
+{
+  "board": "planning-commission",
+  "kind": "minutes",
+  "year": "2026",
+  "subcommittee": false,
+  "link_text": "Planning Commission December 8 2026 Minutes (pdf)",
+  "filename": "Planning-Commission-December-8-2026-Minutes.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2026/12/Planning-Commission-December-8-2026-Minutes.pdf",
+  "listing_page": "https://eltownhall.com/government/boards-commissions/planning-commission/planning-commission-2026-minutes/",
+  "upload_folder": "2026-12",
+  "first_seen_utc": "2026-12-10T19:39:06+00:00",
+  "seen_in_initial_import": false,
+  "not_on_site_at_utc": "2026-12-09T12:37:32+00:00",
+  "sha256": "1ffc88717d9ae9656326655b393eea08e546f18a3df5756f63402a0622731932",
+  "bytes": 430711,
+  "pages": 0,
+  "http_last_modified": "Thu, 10 Dec 2026 14:51:15 GMT",
+  "etag": "\"17c01dd-69277-66248b518914e\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/planning-commission-2026/2026-12-08_Planning-Commission-December-8-2026-Minutes--1ffc88717d9a.pdf",
+  "versions": [
+    {
+      "sha256": "1ffc88717d9ae9656326655b393eea08e546f18a3df5756f63402a0622731932",
+      "bytes": 430711,
+      "retrieved_utc": "2026-12-10T19:39:06+00:00",
+      "http_last_modified": "Thu, 10 Dec 2026 14:51:15 GMT"
+    }
+  ]
+}

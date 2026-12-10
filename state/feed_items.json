@@ -574,5 +574,45 @@
   "message": "Added: Water & Sewer (Sewer Capacity) — Fri Dec 11, 2026 9:00 AM",
   "link": "https://github.com/GU57AV/east-lyme-records/blob/main/reports/calendar.md",
   "at": "2026-12-10T03:22:12+00:00"
+ },
+ {
+  "id": "a1782a38ff07da6f",
+  "feed": "calendar",
+  "title": "Changed: Parks & Rec Commission",
+  "message": "Changed: Parks & Rec Commission — Thu Dec 10, 2026 7:00 PM (agenda link changed)",
+  "link": "https://github.com/GU57AV/east-lyme-records/blob/main/reports/calendar.md",
+  "at": "2026-12-10T18:37:38+00:00"
+ },
+ {
+  "id": "bfee68973678f99a",
+  "feed": "calendar",
+  "title": "Changed: Water & Sewer",
+  "message": "Changed: Water & Sewer — Tue Dec 15, 2026 7:00 PM (agenda link changed)",
+  "link": "https://github.com/GU57AV/east-lyme-records/blob/main/reports/calendar.md",
+  "at": "2026-12-10T18:37:38+00:00"
+ },
+ {
+  "id": "212d9d304afc695c",
+  "feed": "calendar",
+  "title": "Changed: Board of Selectmen",
+  "message": "Changed: Board of Selectmen — Wed Dec 16, 2026 7:00 PM (agenda link changed)",
+  "link": "https://github.com/GU57AV/east-lyme-records/blob/main/reports/calendar.md",
+  "at": "2026-12-10T18:37:38+00:00"
+ },
+ {
+  "id": "e4de539b2a8f51c3",
+  "feed": "alerts",
+  "title": "East Lyme: 1 posting-deadline flag",
+  "message": "Historic Properties Commission, 2026-12-01: No minutes found more than 8 days after the meeting",
+  "link": "https://github.com/GU57AV/east-lyme-records/blob/main/reports/compliance.md",
+  "at": "2026-12-10T21:49:54+00:00"
+ },
+ {
+  "id": "7aec757f63ea8e90",
+  "feed": "alerts",
+  "title": "East Lyme topic alert: executive session, proposed ordinance, speed camera",
+  "message": "speed camera: BOS December 2 2026 Minutes (pdf) (Board of Selectmen)\nexecutive session: BOS December 16 2026 Agenda (pdf) (Board of Selectmen)\nexecutive session: BOS December 2 2026 Minutes (pdf) (Board of Selectmen)\nexecutive session: Water & Sewer December 15 2026 Revised Agenda (pdf) (Water & Sewer Commission)\nexecutive session: Water & Sewer December 15 2026 Supporting Documentation (pdf) (Water & Sewer Commission)\nproposed ordinance: BOS December 2 2026 Minutes (pdf) (Board of Selectmen)",
+  "link": "https://github.com/GU57AV/east-lyme-records/blob/main/reports/topics.md",
+  "at": "2026-12-10T21:49:54+00:00"
  }
 ]
