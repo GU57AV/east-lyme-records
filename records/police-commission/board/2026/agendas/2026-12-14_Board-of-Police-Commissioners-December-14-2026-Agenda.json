@@ -1,0 +1,29 @@
+{
+  "board": "police-commission",
+  "kind": "agendas",
+  "year": "2026",
+  "subcommittee": false,
+  "link_text": "Board of Police Commissioners December 14 2026 Agenda (pdf)",
+  "filename": "Board-of-Police-Commissioners-December-14-2026-Agenda.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2026/12/Board-of-Police-Commissioners-December-14-2026-Agenda.pdf",
+  "listing_page": "https://eltownhall.com/government/boards-commissions/police-commission/police-commission-2026-agendas/",
+  "upload_folder": "2026-12",
+  "first_seen_utc": "2026-12-11T11:08:08+00:00",
+  "seen_in_initial_import": false,
+  "not_on_site_at_utc": "2026-12-10T19:43:57+00:00",
+  "sha256": "9e74bb774b5b684abb72b886cd8c28eee95f5bc599e5328892986061c64ea4d1",
+  "bytes": 38896,
+  "pages": 0,
+  "http_last_modified": "Thu, 10 Dec 2026 20:40:29 GMT",
+  "etag": "\"17c01e6-97f0-6624d96079916\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/police-commission-2026/2026-12-14_Board-of-Police-Commissioners-December-14-2026-Agenda--9e74bb774b5b.pdf",
+  "versions": [
+    {
+      "sha256": "9e74bb774b5b684abb72b886cd8c28eee95f5bc599e5328892986061c64ea4d1",
+      "bytes": 38896,
+      "retrieved_utc": "2026-12-11T11:08:08+00:00",
+      "http_last_modified": "Thu, 10 Dec 2026 20:40:29 GMT"
+    }
+  ]
+}

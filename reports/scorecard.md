@@ -1,25 +1,25 @@
 # Transparency scorecard
 
-_Updated Dec 10, 2026 4:49 PM ET. Unofficial and automatic._
+_Updated Dec 11, 2026 6:37 AM ET. Unofficial and automatic._
 
 How reliably and how promptly each board posts agendas and minutes, for boards whose records this archive has fully imported. Connecticut's Freedom of Information Act (CGS § 1-225) requires agendas at least 24 hours before a meeting and minutes within seven days after it.
 
 ## Last 12 months
 
-Meetings from Dec 10, 2025 through yesterday.
+Meetings from Dec 11, 2025 through yesterday.
 
 | Board | Meeting days | Agenda found | Agenda 24 h ahead | Minutes found | Minutes within 7 days | Median days to minutes | Open flags |
 |---|---|---|---|---|---|---|---|
 | Aquifer Protection Agency | 1 | 100% (1/1) | 100% (1/1) | 100% (1/1) | 100% (1/1) | 4 | 0 |
 | Board of Assessment Appeals | 3 | 67% (2/3) | 100% (2/2) | 100% (3/3) | 33% (1/3) | 9 | 0 |
-| Board of Education | 41 | 100% (41/41) | 100% (20/20) | 92% (37/40) | 100% (11/11) | 3 | 1 |
-| Board of Finance | 25 | 100% (25/25) | 96% (24/25) | 100% (24/24) | 12% (3/24) | 15 | 0 |
+| Board of Education | 42 | 100% (42/42) | 100% (20/20) | 92% (37/40) | 100% (11/11) | 3 | 1 |
+| Board of Finance | 24 | 100% (24/24) | 96% (23/24) | 100% (23/23) | 13% (3/23) | 15 | 0 |
 | Board of Police Commissioners | 13 | 100% (13/13) | 100% (13/13) | 100% (13/13) | 100% (13/13) | 3 | 3 |
-| Board of Selectmen | 29 | 100% (29/29) | 100% (29/29) | 100% (28/28) | 86% (24/28) | 6 | 1 |
+| Board of Selectmen | 29 | 100% (29/29) | 100% (29/29) | 100% (29/29) | 86% (24/28) | 6 | 1 |
 | Brookside Farm Museum Commission | 3 | 67% (2/3) | 100% (2/2) | 67% (2/3) | 0% (0/2) | 17 | 15 |
 | Cable TV Advisory Council | 6 | 100% (6/6) | 100% (6/6) | 100% (6/6) | 100% (6/6) | 0.5 | 0 |
 | Commission On Aging | 9 | 100% (9/9) | 100% (9/9) | 100% (9/9) | 100% (9/9) | 3 | 0 |
-| Conservation of Natural Resources Commission | 25 | 100% (25/25) | 96% (24/25) | 79% (19/24) | 53% (10/19) | 7 | 9 |
+| Conservation of Natural Resources Commission | 24 | 100% (24/24) | 96% (23/24) | 78% (18/23) | 56% (10/18) | 7 | 9 |
 | Fair Rent Commission | 2 | 0% (0/2) | — | 50% (1/2) | 100% (1/1) | 0 | 4 |
 | Harbor Management/Shellfish Commission | 10 | 100% (10/10) | 100% (10/10) | 80% (8/10) | 12% (1/8) | 14.5 | 3 |
 | Hazard Mitigation Plan Committee | 2 | 100% (2/2) | 100% (2/2) | 0% (0/2) | — | — | 2 |
@@ -27,14 +27,14 @@ Meetings from Dec 10, 2025 through yesterday.
 | Historic Properties Commission | 12 | 100% (12/12) | 82% (9/11) | 42% (5/12) | 0% (0/5) | 27 | 8 |
 | Inland Wetlands Agency | 16 | 81% (13/16) | 100% (13/13) | 62% (10/16) | 60% (6/10) | 6.5 | 20 |
 | Niantic River Watershed Committee | 13 | 92% (12/13) | 82% (9/11) | 91% (10/11) | 0% (0/10) | 62.5 | 3 |
-| Parks & Recreation Commission | 36 | 86% (31/36) | 100% (31/31) | 94% (33/35) | 100% (33/33) | 1 | 3 |
+| Parks & Recreation Commission | 37 | 86% (32/37) | 100% (32/32) | 94% (33/35) | 100% (33/33) | 1 | 3 |
 | Pension Board | 6 | 100% (6/6) | 100% (6/6) | 100% (6/6) | 100% (6/6) | 6 | 1 |
 | Planning Commission | 15 | 100% (15/15) | 100% (15/15) | 93% (13/14) | 46% (6/13) | 8 | 0 |
 | Public Library Board of Trustees | 7 | 0% (0/7) | — | 86% (6/7) | 33% (2/6) | 16.5 | 15 |
 | Town Building Committee | 7 | 86% (6/7) | 100% (6/6) | 57% (4/7) | 100% (4/4) | 6 | 3 |
 | Water & Sewer Commission | 21 | 100% (21/21) | 90% (19/21) | 76% (16/21) | 38% (6/16) | 8.5 | 0 |
 | Waterford-Shellfish Commission | 10 | 100% (10/10) | 100% (10/10) | 100% (10/10) | 100% (10/10) | 4 | 1 |
-| Youth, Family and Human Services Commission | 7 | 100% (7/7) | 100% (7/7) | 100% (7/7) | 100% (7/7) | 4 | 0 |
+| Youth, Family and Human Services Commission | 8 | 100% (8/8) | 100% (8/8) | 100% (7/7) | 100% (7/7) | 4 | 0 |
 | Zoning Board of Appeals | 2 | 100% (2/2) | 100% (2/2) | 50% (1/2) | 0% (0/1) | 9 | 2 |
 | Zoning Commission | 22 | 95% (21/22) | 100% (21/21) | 95% (20/21) | 50% (10/20) | 7.5 | 2 |
 
@@ -45,10 +45,10 @@ Meetings from Dec 10, 2025 through yesterday.
 | Ad Hoc Short-Term Rental Committee | 16 | 100% (16/16) | 100% (16/16) | 100% (16/16) | 38% (6/16) | 9 | 0 |
 | Aquifer Protection Agency | 2 | 100% (2/2) | 100% (2/2) | 100% (2/2) | 100% (2/2) | 4 | 0 |
 | Board of Assessment Appeals | 9 | 89% (8/9) | 100% (8/8) | 100% (9/9) | 56% (5/9) | 7 | 0 |
-| Board of Education | 106 | 100% (106/106) | 100% (27/27) | 90% (94/105) | 100% (12/12) | 3.5 | 1 |
+| Board of Education | 107 | 100% (107/107) | 100% (27/27) | 90% (94/105) | 100% (12/12) | 3.5 | 1 |
 | Board of Finance | 63 | 97% (61/63) | 97% (59/61) | 100% (62/62) | 15% (9/61) | 12 | 0 |
 | Board of Police Commissioners | 51 | 94% (48/51) | 98% (47/48) | 94% (48/51) | 100% (48/48) | 3 | 3 |
-| Board of Selectmen | 87 | 99% (86/87) | 100% (86/86) | 99% (85/86) | 87% (74/85) | 5 | 1 |
+| Board of Selectmen | 87 | 99% (86/87) | 100% (86/86) | 99% (86/87) | 87% (74/85) | 5.5 | 1 |
 | Brookside Farm Museum Commission | 21 | 57% (12/21) | 92% (11/12) | 62% (13/21) | 69% (9/13) | 6 | 15 |
 | Cable TV Advisory Council | 18 | 100% (18/18) | 100% (18/18) | 100% (18/18) | 88% (15/17) | 0 | 0 |
 | Commission On Aging | 30 | 100% (30/30) | 100% (30/30) | 100% (30/30) | 97% (29/30) | 2 | 0 |
@@ -60,14 +60,14 @@ Meetings from Dec 10, 2025 through yesterday.
 | Historic Properties Commission | 35 | 100% (35/35) | 88% (30/34) | 77% (27/35) | 0% (0/27) | 27 | 8 |
 | Inland Wetlands Agency | 46 | 89% (41/46) | 98% (40/41) | 67% (31/46) | 65% (20/31) | 7 | 20 |
 | Niantic River Watershed Committee | 37 | 97% (36/37) | 80% (28/35) | 94% (33/35) | 0% (0/33) | 62 | 3 |
-| Parks & Recreation Commission | 70 | 91% (64/70) | 100% (64/64) | 93% (64/69) | 92% (59/64) | 2 | 3 |
+| Parks & Recreation Commission | 71 | 92% (65/71) | 100% (65/65) | 93% (64/69) | 92% (59/64) | 2 | 3 |
 | Pension Board | 17 | 94% (16/17) | 100% (16/16) | 94% (16/17) | 62% (10/16) | 6.5 | 1 |
 | Planning Commission | 37 | 100% (37/37) | 100% (37/37) | 97% (35/36) | 69% (24/35) | 7 | 0 |
 | Public Library Board of Trustees | 19 | 26% (5/19) | 100% (5/5) | 89% (17/19) | 18% (3/17) | 21 | 15 |
 | Town Building Committee | 10 | 90% (9/10) | 89% (8/9) | 60% (6/10) | 100% (6/6) | 5 | 3 |
 | Water & Sewer Commission | 46 | 98% (45/46) | 96% (43/45) | 87% (40/46) | 45% (18/40) | 8 | 0 |
 | Waterford-Shellfish Commission | 33 | 97% (32/33) | 100% (32/32) | 97% (32/33) | 100% (32/32) | 4 | 1 |
-| Youth, Family and Human Services Commission | 26 | 100% (26/26) | 96% (25/26) | 100% (26/26) | 100% (26/26) | 4 | 0 |
+| Youth, Family and Human Services Commission | 27 | 100% (27/27) | 96% (26/27) | 100% (26/26) | 100% (26/26) | 4 | 0 |
 | Zoning Board of Appeals | 10 | 90% (9/10) | 100% (9/9) | 90% (9/10) | 89% (8/9) | 2 | 2 |
 | Zoning Commission | 66 | 92% (61/66) | 100% (61/61) | 98% (64/65) | 81% (52/64) | 4 | 2 |
 
@@ -99,9 +99,8 @@ Meetings from Dec 10, 2025 through yesterday.
 
 </details>
 
-<details><summary>Board of Finance (21)</summary>
+<details><summary>Board of Finance (20)</summary>
 
-- Wed Dec 10, 2025 — Board of Finance: current minutes file uploaded after 19 days ([document](../records/board-of-finance/board/2025/agendas/2025-12-10_BOF-December-10-2025-Agenda-With-Zoom-Link.md))
 - Wed Feb 11, 2026 — Board of Finance: agenda not online 24 h ahead; current minutes file uploaded after 19 days ([document](../records/board-of-finance/board/2026/agendas/2026-02-11_BOF-February-11-2026-Regular-Meeting-Agenda-With-Zoom-Link.md))
 - Wed Mar 11, 2026 — Board of Finance: current minutes file uploaded after 14 days ([document](../records/board-of-finance/board/2026/agendas/2026-03-11_BOF-March-11-2026-Regular-Meeting-Agenda.md))
 - Mon Mar 16, 2026 — BOF (Special): current minutes file uploaded after 15 days ([document](../records/board-of-finance/board/2026/agendas/2026-03-16_BOF-March-16-2026-Special-Meeting-Agenda.md))
@@ -142,9 +141,8 @@ Meetings from Dec 10, 2025 through yesterday.
 
 </details>
 
-<details><summary>Conservation of Natural Resources Commission (15)</summary>
+<details><summary>Conservation of Natural Resources Commission (14)</summary>
 
-- Wed Dec 10, 2025 — CNRC: current minutes file uploaded after 8 days ([document](../records/conservation-of-natural-resources-commission/board/2025/agendas/2025-12-10_CNRC-December-10-2025-Agenda.md))
 - Sat Jan 10, 2026 — Agri-Business: no minutes found ([document](../records/conservation-of-natural-resources-commission/subcommittee/2026/agendas/2026-01-10_Agri-Business-January-10-2026-Agenda.md))
 - Wed Jan 21, 2026 — Agri-Business Subcommittee: current minutes file uploaded after 21 days ([document](../records/conservation-of-natural-resources-commission/subcommittee/2026/agendas/2026-01-21_Agri-Business-January-21-2026-Agenda.md))
 - Wed Feb 18, 2026 — Agri-Business Subcommittee: current minutes file uploaded after 16 days ([document](../records/conservation-of-natural-resources-commission/subcommittee/2026/agendas/2026-02-18_Agri-Business-February-18-2026-Agenda.md))

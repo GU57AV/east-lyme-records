@@ -7,7 +7,7 @@
 | [East Lyme Zoning Commission](zoning-commission/INDEX.md) | 2012 | complete |
 | [East Lyme Planning Commission](planning-commission/INDEX.md) | 672 | complete |
 | [East Lyme Board of Finance](board-of-finance/INDEX.md) | 877 | complete |
-| [East Lyme Board of Police Commissioners](police-commission/INDEX.md) | 373 | complete |
+| [East Lyme Board of Police Commissioners](police-commission/INDEX.md) | 374 | complete |
 | [East Lyme Board of Education](board-of-education/INDEX.md) | 1502 | complete |
 | [East Lyme Zoning Board of Appeals](zoning-board-of-appeals/INDEX.md) | 141 | complete |
 | [East Lyme Inland Wetlands Agency](inland-wetlands-agency/INDEX.md) | 680 | complete |

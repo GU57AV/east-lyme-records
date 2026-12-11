@@ -1,6 +1,6 @@
 # Topic index
 
-_Updated Dec 10, 2026 4:49 PM ET. Every archived document that mentions each watched topic, newest meeting first. Edit `topics` in config.json to change the list._
+_Updated Dec 11, 2026 6:37 AM ET. Every archived document that mentions each watched topic, newest meeting first. Edit `topics` in config.json to change the list._
 
 ## speed camera (21)
 
@@ -180,11 +180,12 @@ _Updated Dec 10, 2026 4:49 PM ET. Every archived document that mentions each wat
 - undated — Harbor Management/Shellfish Commission: [East Lyme Shellfish Management Plan](../records/harbor-mgt-shellfish-commission/board/2018/other/2018-06-00_East-Lyme-Shellfish-Management-Plan.md) — “…ively the area may be classified as prohibited. Restricted areas will require much closer surveillance than prohibited areas. State shellfish control authorities should establish a restricted…”
 - undated — Waterford-Shellfish Commission: [2023 Comprehensive Sanitary Shoreline Survey Report](../records/waterford-east-lyme-shellfish-commission/board/2025/other/2025-08-00_2023-045-152-Sanitary-Survey-FINAL.md) — “…sump pump/roof leader Surveillance Outdoor shower,…”
 
-## executive session (1294)
+## executive session (1295)
 
 - 2026-12-16 — Board of Selectmen: [BOS December 16 2026 Agenda (pdf)](../records/board-of-selectmen/board/2026/agendas/2026-12-16_BOS-December-16-2026-Agenda.md) — “…cn 6. Public Comment 7 Selectman's Response 8 Executive Session - For the Purpose of Discussing Real Estate Matters 9 Adjourn…”
 - 2026-12-15 — Water & Sewer Commission: [Water & Sewer December 15 2026 Revised Agenda (pdf)](../records/water-sewer-commission/board/2026/agendas/2026-12-15_Water-Sewer-December-15-2026-Revised-Agenda.md) — “…7,2026 3. Delegations 4. Discussion and Possible Action on Draft Sewer Gapacity Report 5. Executive Session: Pending Litigation - Trakas Sewer Capacity Appeal 6. Discussion and Possible Action on 2…”
 - 2026-12-15 — Water & Sewer Commission: [Water & Sewer December 15 2026 Supporting Documentation (pdf)](../records/water-sewer-commission/board/2026/agendas/2026-12-15_Water-Sewer-December-15-2026-Supporting-Documentation-1.md) — “…7,2026 3. Delegations 4. Discussion and Possible Action on Draft Sewer Gapacity Report 5. Executive Session: Pending Litigation - Trakas Sewer Capacity Appeal 6. Discussion and Possible Action on 2…”
+- 2026-12-14 — Board of Police Commissioners: [Board of Police Commissioners December 14 2026 Agenda (pdf)](../records/police-commission/board/2026/agendas/2026-12-14_Board-of-Police-Commissioners-December-14-2026-Agenda.md) — “…cio Repo.rt 7. Commission(s) Report 8. Public Comment 9. Commissioner(s) Respgnse 10. Executive Session: For the purpose of discussing personnel matters 11. Discussion and possible action lel…”
 - 2026-12-07 — Board of Education: [Board of Education Regular Meeting - Dec 07 2026 - Agenda Packet](../records/board-of-education/board/2026/other/2026-12-07_Board-of-Education-Regular-Meeting-Dec-07-2026-Agenda-Packet.md) — “…ed by the Administration or the student. 2. The hearing will be conducted in executive session. A verbatim record of the hearing will be made, either by tape recording or by a…”
 - 2026-12-02 — Board of Selectmen: [BOS December 2 2026 Agenda (pdf)](../records/board-of-selectmen/board/2026/agendas/2026-12-02_BOS-December-2-2026-Agenda.md) — “…b) Discussion and Possible Action - Cannabis Funds - Pollinator Pathway 4. Executive Session - For the Purpose of Discussing Potential Litigation 5 a) Ex-Officio Reports…”
 - 2026-12-02 — Board of Selectmen: [BOS December 2 2026 Minutes (pdf)](../records/board-of-selectmen/board/2026/minutes/2026-12-02_BOS-December-2-2026-Minutes.md) — “…a term to expire on January 7, 2030, Seconded by Mr, Deeble. Motion passed 5-0. 4, Executive Session MOTTON (7) Ms. Cicchiello MOVED to enter into executive session for the purpose of discus…”
@@ -481,7 +482,6 @@ _Updated Dec 10, 2026 4:49 PM ET. Every archived document that mentions each wat
 - 2024-03-26 — Water & Sewer Commission: [Water & Sewer March 26 2024 Amended Agenda (pdf)](../records/water-sewer-commission/board/2024/agendas/2024-03-26_Water-Sewer-March-26-2024-Amended-Agenda.md) — “…February 27,2024 3. Delegations 4. Gorrespondence Log 5. Billing Adjustments/Disputes 6. Executive Session - Pending Litigation RE Sewer Assessments 7. Approval of Bills - Attachment A 8. Finance…”
 - 2024-03-26 — Water & Sewer Commission: [Water & Sewer March 26 2024 Supporting Documentation (pdf)](../records/water-sewer-commission/board/2024/agendas/2024-03-26_Water-Sewer-March-26-2024-Supporting-Documentation.md) — “…ruary 27, 2024 3. Delegations 4. Correspondence Log 5. Billing Adjustments/Disputes 6. Executive Session - Pending Litigation RE Sewer Assessments 7. Approval of Bills — Attachment A 8. Financ…”
 - 2024-03-26 — Water & Sewer Commission: [Water & Sewer March 26 2024 Minutes (pdf)](../records/water-sewer-commission/board/2024/minutes/2024-03-26_Water-Sewer-March-26-2024-Minutes.md) — “…o ocJ 6. Executive Session - Pending Litigation RE Sewer Assessments xxMorroN (3) Mr, Murphy MOVED to enter into exe…”
-- 2024-03-04 — Board of Education: [East Lyme Board of Education Regular Meeting, 6:00 p.m. - Mar 04 2024 - Agenda](../records/board-of-education/board/2024/agendas/2024-03-04_East-Lyme-Board-of-Education-Regular-Meeting-6-00-p-m-Mar-04-2024-Agenda.md) — “…te, but provide for follow-up by Board of Education members or staff. File Attachments 2. EXECUTIVE SESSION 3. APPROVAL OF MINUTES Subject A. Minutes of February 5, 2024 Board of Education Regular…”
 
 ## notice of adoption (21)
 

@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "source_url": "https://eltownhall.com/wp-json/my-calendar/v1/events?from=2026-12-01&to=2026-12-31",
- "sha256": "c6c3a8f5a8b2468d054ddc9c125fab625eda2e84e3e88accf607a02fec1c3467",
+ "sha256": "b4bfd6c49f637107e7b2ee233aedcf8e48e1cb0c9bee4a5ccecedfc312971b66",
  "note": "Unofficial snapshot of the Town of East Lyme calendar. Times are local (America/New_York).",
  "events": {
   "5529": {
@@ -346,12 +346,23 @@
    "title": "Board of Police Commissioners",
    "begin": "2026-12-14 18:00",
    "end": "2026-12-14 19:00",
-   "added": "2025-12-10 12:04",
-   "link": "",
+   "added": "2026-12-10 13:41",
+   "link": "https://eltownhall.com/wp-content/uploads/2026/12/Board-of-Police-Commissioners-December-14-2026-Agenda.pdf",
    "location": "",
    "category": "Meetings",
    "first_seen_utc": "2026-11-23T21:06:55+00:00",
-   "seen_in_backfill": true
+   "seen_in_backfill": true,
+   "history": [
+    {
+     "at": "2026-12-11T10:59:29+00:00",
+     "changes": {
+      "link": [
+       "",
+       "https://eltownhall.com/wp-content/uploads/2026/12/Board-of-Police-Commissioners-December-14-2026-Agenda.pdf"
+      ]
+     }
+    }
+   ]
   },
   "5350": {
    "occur_id": "5350",
