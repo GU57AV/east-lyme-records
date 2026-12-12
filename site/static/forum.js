@@ -188,7 +188,10 @@
     if (!roots.length) return;
     try { me = await api("me"); }
     catch (x) {
-      for (const [r] of roots) r.replaceChildren(el("p", { class: "small" }, "Discussion isn't available right now."));
+      const soon = /set up yet/.test(x.message || "");
+      for (const [r] of roots) r.replaceChildren(
+        r.id === "discuss" ? el("h2", {}, "Discussion") : "",
+        el("p", { class: "small" }, soon ? "Discussion opens soon." : "Discussion isn't available right now."));
       return;
     }
     for (const [r, fn] of roots) {

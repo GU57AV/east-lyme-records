@@ -291,27 +291,51 @@ SCORE_ALIASES = {"waterford-shellfish commission": "waterford-east-lyme-shellfis
                  "public library board of trustees": "east-lyme-public-library-meetings-page"}
 
 
+GRADES = [(90, "A"), (80, "B"), (70, "C"), (60, "D"), (0, "F")]
+
+
+def _frac(cell):
+    m = re.search(r"\((\d+)/(\d+)\)", cell)
+    return (int(m.group(1)), int(m.group(2))) if m else (0, 0)
+
+
 def load_scores(site):
-    """Per-board on-time score from the scorecard's last-12-months table: the average of its four percentages."""
+    """Per-board share of documents posted on time, for each period table in the transparency scorecard.
+
+    On time: agendas posted at least 24 hours ahead and minutes posted within 7 days. A document that was never
+    posted counts as late. Documents that were posted but whose posting time can't be established are left out.
+    Returns [(period label, {slug: {...}})] in the scorecard's order."""
     f = ROOT / "reports" / "scorecard.md"
     if not f.exists():
-        return {}
-    m = re.search(r"## Last 12 months(.*?)(?:\n## |\Z)", f.read_text(encoding="utf-8"), re.S)
-    if not m:
-        return {}
+        return []
     names = {re.sub(r"^east lyme ", "", site.board_name(s).lower()).strip(): s for s in site.boards}
     names.update(SCORE_ALIASES)
-    out = {}
-    for line in m.group(1).splitlines():
-        cells = [c.strip() for c in line.strip().strip("|").split("|")]
-        if len(cells) < 8 or not cells[1].isdigit():
-            continue
-        slug = names.get(cells[0].lower())
-        pcts = [int(c.split("%")[0]) for c in cells[2:6] if re.match(r"\d+%", c)]
-        if slug and pcts:
-            out[slug] = {"score": round(sum(pcts) / len(pcts)), "meetings": int(cells[1]),
-                         "min7": cells[5].split(" ")[0]}
-    return out
+    periods = []
+    for sec in re.split(r"\n## ", f.read_text(encoding="utf-8"))[1:]:
+        label, _, rest = sec.partition("\n")
+        out = {}
+        for line in rest.splitlines():
+            cells = [c.strip() for c in line.strip().strip("|").split("|")]
+            if len(cells) < 8 or not cells[1].isdigit():
+                continue
+            slug = names.get(cells[0].lower())
+            if not slug:
+                continue
+            meetings = int(cells[1])
+            a_found, _ = _frac(cells[2])
+            a_on, a_timed = _frac(cells[3])
+            m_found, m_due = _frac(cells[4])
+            m_on, m_timed = _frac(cells[5])
+            due = (meetings - (a_found - a_timed)) + (m_due - (m_found - m_timed))
+            if due <= 0:
+                continue
+            pct = round(100 * (a_on + m_on) / due)
+            grade = next(g for floor, g in GRADES if pct >= floor)
+            out[slug] = {"pct": pct, "grade": grade, "on": a_on + m_on, "due": due, "meetings": meetings}
+        if out:
+            short = re.sub(r"^Since January 1, (\d{4})$", r"Since \1", label.strip())
+            periods.append((short, out))
+    return periods
 
 
 def record_date(rel, info):
@@ -438,23 +462,34 @@ def build(out, base):
         f'<p><a href="{SUBSTACK}">Read and subscribe</a></p></div>')
     scores = load_scores(site)
 
+    periods = scores
+
     def bcard(b):
-        s = scores.get(b)
-        if s:
-            cls = "good" if s["score"] >= 90 else "ok" if s["score"] >= 70 else "poor"
-            w = max(5, round(s["score"] / 5) * 5)
-            sc = (f'<span class="srow"><span class="score {cls}"><b>{s["score"]}%</b> on time</span></span>'
-                  f'<span class="bar {cls}" title="On-time score {s["score"]}%"><i class="w{w}"></i></span>'
-                  f'<span class="sdetail">Minutes within 7 days: {esc(s["min7"])} · {s["meetings"]} meeting'
-                  f'{"" if s["meetings"] == 1 else "s"}</span>')
-        else:
-            sc = '<span class="srow"><span class="score none">No score yet</span></span>'
+        sc = ""
+        for i, (label, data) in enumerate(periods):
+            d = data.get(b)
+            hide = " hidden" if i else ""
+            if d:
+                g = d["grade"].lower()
+                sc += (f'<span class="sc" data-period="{i}"{hide}>'
+                       f'<span class="srow"><span class="grade g{g}">{d["grade"]}</span>'
+                       f'<span class="spct"><b>{d["pct"]}%</b> posted on time</span></span>'
+                       f'<span class="bar g{g}"><i class="w{max(5, round(d["pct"] / 5) * 5)}"></i></span>'
+                       f'<span class="sdetail">{d["on"]} of {d["due"]} agendas and minutes on time · '
+                       f'{d["meetings"]} meeting{"" if d["meetings"] == 1 else "s"}</span></span>')
+            else:
+                sc += (f'<span class="sc" data-period="{i}"{hide}><span class="srow">'
+                       f'<span class="grade gnone">–</span><span class="spct">No grade for this period</span></span></span>')
+        if not periods:
+            sc = '<span class="srow"><span class="spct">No grade yet</span></span>'
         return (f'<a class="bcard" href="/records/{b}/"><span class="bname">{esc(site.short_name(b))}</span>'
                 f'<span class="brow"><span class="bnum">{counts[b]:,}</span><span class="bdocs">documents</span></span>'
                 f'{sc}</a>')
+    toggle = "".join(f'<button type="button" class="ptab" data-period="{i}" aria-pressed="{"true" if i == 0 else "false"}">'
+                     f'{esc(label)}</button>' for i, (label, _) in enumerate(periods))
     bcards = "".join(bcard(b) for b in sorted(blist, key=lambda b: -counts[b]))
     home = HOME_BODY.format(n=f"{len(docs):,}", nb=len(blist), added=f"{added30:,}", fy=first_year, ly=today.year,
-                            cards=cards, bcards=bcards, asof=esc(site.built))
+                            cards=cards, bcards=bcards, asof=esc(site.built), toggle=toggle)
     site.write("/", SITE_NAME, home)
 
     # 404, robots, sitemap
@@ -582,10 +617,13 @@ saved the moment they're posted and kept even if they're later changed or taken 
 </section>
 <section class="band">
 <div class="band-head"><h2>Boards and commissions</h2><a class="asof" href="/records/">Full list</a></div>
-<p class="small scorenote"><b>On time</b> is the average of four checks from the
-<a href="/reports/scorecard.html">transparency scorecard</a> over the last 12 months: agenda posted, agenda posted
-24 hours ahead, minutes posted, and minutes posted within 7 days, as state law requires. Unofficial and automatic.</p>
+<p class="small scorenote"><b>Grades</b> show the share of each board's agendas and minutes posted on time, from the
+<a href="/reports/scorecard.html">transparency scorecard</a>: agendas at least 24 hours before the meeting and minutes
+within 7 days after it, as state law requires. A document never posted counts as late. A: 90% and up, B: 80%, C: 70%,
+D: 60%, F: below 60%. Unofficial and automatic.</p>
+<div class="ptabs" role="group" aria-label="Period">{toggle}</div>
 <div class="bgrid">{bcards}</div>
+<script src="/home.js" defer></script>
 </section>
 """
 
