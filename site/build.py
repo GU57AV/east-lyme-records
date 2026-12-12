@@ -149,9 +149,15 @@ def front_matter(text):
 
 # ---------------------------------------------------------------- page template
 
-NAV = [("/records/", "Boards"), ("/search/", "Search"), ("/foia/", "FOIA"), ("/reports/", "Reports"),
+NAV = [("/records/", "Boards"), ("/search/", "Search"), ("/foia/", "FOIA"), ("/forum/", "Forum"), ("/reports/", "Reports"),
        ("/charter_code/", "Charter & Code"), ("/downloads/", "Downloads"), ("/about/", "About"),
        (SUBSTACK, "Newsletter")]
+
+
+def discuss(url, title):
+    """Discussion box at the bottom of a document or FOIA page; filled in by forum.js."""
+    return (f'<section class="discuss" id="discuss" data-page="{esc(url, quote=True)}" data-title="{esc(title, quote=True)}">'
+            '<h2>Discussion</h2><p class="small">Loading the discussion…</p></section><script src="/forum.js" defer></script>')
 
 
 def page(title, body, url, base, description="", built=""):
@@ -273,7 +279,7 @@ class Site:
                 f"<h1>{esc(title)}</h1><table class=\"meta\">{table}</table>"
                 f'<p class="note">Unofficial text copy made automatically from the Town\'s file. OCR may contain '
                 f'errors; the original is authoritative.</p>'
-                f'<pre class="doc">{esc(content)}</pre>')
+                f'<pre class="doc">{esc(content)}</pre>' + discuss(site_path(rel), title))
         self.write(site_path(rel), title, body,
                    description=f"{title}: {self.board_name(board)}, {pretty_date(date)}. Unofficial text copy.")
         return {"t": title, "b": board, "k": meta.get("kind", ""), "d": date, "u": site_path(rel),
@@ -387,6 +393,11 @@ def build(out, base):
             "docs": [[d["t"], bidx[d["b"]], d["k"], d["d"], d["u"], d["s"]] for d in docs]}
     (out / "search.json").write_text(json.dumps(data, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     site.write("/search/", "Search", SEARCH_BODY, description="Search East Lyme meeting records by title, board and date.")
+
+    # forum (the pages are shells; forum.js fills them from /api/)
+    site.write("/forum/", "Forum", FORUM_BODY, description="Discuss East Lyme's public meetings and records.")
+    site.write("/forum/t/", "Forum topic", '<div id="forum-thread"><p class="small">Loading…</p></div>'
+               '<script src="/forum.js" defer></script>', sitemap=False)
 
     # downloads
     site.write("/downloads/", "Downloads", DOWNLOADS_BODY.format(rel=RELEASES, repo=REPO))
@@ -522,7 +533,7 @@ def build_foia(site):
                 f'<h2>Files ({len(files)})</h2><div class="tbl"><table><tr><th>File</th><th>Type</th><th>Size</th></tr>'
                 f'{"".join(rows)}</table></div>'
                 f'<p class="small src"><a href="{TREE}foia/{urllib.parse.quote(d.name)}">This request on GitHub</a>'
-                ' (history and fingerprints)</p>')
+                ' (history and fingerprints)</p>' + discuss(url, info.get("subject") or d.name))
         site.write(url, info.get("subject") or d.name, body,
                    description=f"FOIA request to {info.get('agency', '')}: {info.get('subject', '')}")
         reqs.append((info, url, len(files), status))
@@ -576,6 +587,19 @@ saved the moment they're posted and kept even if they're later changed or taken 
 24 hours ahead, minutes posted, and minutes posted within 7 days, as state law requires. Unofficial and automatic.</p>
 <div class="bgrid">{bcards}</div>
 </section>
+"""
+
+FORUM_BODY = """
+<p class="kicker">Talk it over</p>
+<h1>Forum</h1>
+<p class="lede">Discuss what East Lyme's boards are deciding, the records behind it, and what residents can do.
+Every document and FOIA request page also has its own discussion at the bottom.</p>
+<div class="rules small"><b>House rules.</b> Sign in with a Google account; your name shows as first name and last
+initial. Stick to public business and the records. Be civil: no personal attacks, no threats, and no one's personal
+information (home addresses, phone numbers, family). Moderators may hide posts or close accounts that break these
+rules. This forum is run by a resident, not the Town of East Lyme.</div>
+<div id="forum-list"><p class="small">Loading…</p></div>
+<script src="/forum.js" defer></script>
 """
 
 SEARCH_BODY = """

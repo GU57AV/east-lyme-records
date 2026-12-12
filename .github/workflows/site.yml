@@ -4,6 +4,8 @@ name: Publish website
 # https://eastlyme.org). Runs after every archive run, when the site code changes, and by hand.
 # Needs repository secrets CLOUDFLARE_API_TOKEN (account token, permission "Pages Write" only)
 # and CLOUDFLARE_ACCOUNT_ID. Without them the build still runs as a check but nothing is published.
+# The forum API in site/functions needs, in the Pages project settings: a D1 binding named DB, and the variables
+# GOOGLE_CLIENT_ID, GOOGLE_CLIENT_SECRET (secret) and ADMIN_EMAILS. Until then it answers "not set up yet".
 
 on:
   workflow_run:
@@ -35,6 +37,15 @@ jobs:
           pip install --quiet markdown
           python3 site/build.py --out _site
 
+      # The forum API (site/functions) runs against a throwaway local database; a failure stops the publish.
+      - name: Test forum
+        working-directory: site
+        run: |
+          npx --yes wrangler@4 pages dev ../_site --port 8788 --compatibility-date=2025-01-01 \
+            --d1 DB --binding DEV_LOGIN=1 --binding ADMIN_EMAILS=mod@example.com > /tmp/wrangler.log 2>&1 &
+          for i in $(seq 1 60); do curl -sf http://127.0.0.1:8788/api/me > /dev/null && break; sleep 2; done
+          python3 tests/test_forum.py http://127.0.0.1:8788 || { tail -50 /tmp/wrangler.log; exit 1; }
+
       - name: Publish to Cloudflare Pages
         env:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
@@ -43,5 +54,6 @@ jobs:
           if [ -z "$CLOUDFLARE_API_TOKEN" ] || [ -z "$CLOUDFLARE_ACCOUNT_ID" ]; then
             echo "Cloudflare secrets not set; built only."; exit 0
           fi
-          npx --yes wrangler@4 pages deploy _site --project-name eastlyme --branch main \
+          cd site   # wrangler picks up the forum API from ./functions
+          npx --yes wrangler@4 pages deploy ../_site --project-name eastlyme --branch main \
             --commit-hash "$(git rev-parse HEAD)" --commit-message "$(git log -1 --format=%s)" --commit-dirty=true

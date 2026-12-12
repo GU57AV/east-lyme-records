@@ -1,0 +1,33 @@
+name: Test website
+
+# Builds the site and runs the forum API tests on branches other than main. Never publishes.
+
+on:
+  push:
+    branches-ignore: [main]
+    paths: ["site/**", ".github/workflows/site*.yml"]
+  pull_request:
+    paths: ["site/**", ".github/workflows/site*.yml"]
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Build site
+        run: |
+          pip install --quiet markdown
+          python3 site/build.py --out _site
+
+      - name: Test forum
+        working-directory: site
+        run: |
+          npx --yes wrangler@4 pages dev ../_site --port 8788 --compatibility-date=2025-01-01 \
+            --d1 DB --binding DEV_LOGIN=1 --binding ADMIN_EMAILS=mod@example.com > /tmp/wrangler.log 2>&1 &
+          for i in $(seq 1 60); do curl -sf http://127.0.0.1:8788/api/me > /dev/null && break; sleep 2; done
+          python3 tests/test_forum.py http://127.0.0.1:8788 || { tail -50 /tmp/wrangler.log; exit 1; }
