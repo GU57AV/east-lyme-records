@@ -222,6 +222,7 @@ class Site:
         text = (ROOT / rel).read_text(encoding="utf-8")
         title = first_heading(text, Path(rel).stem)
         body = rewrite_links(rel, md_to_html(text))
+        body = re.sub(r"(<p>Source: <a [^>]+>[^<]*</a>)<br />\n", r"\1</p>\n<p>", body)
         gh = f'<p class="small src"><a href="{BLOB}{rel}">View this page on GitHub</a></p>'
         self.write(site_path(rel), title, extra_top + body + gh)
         return title
@@ -278,6 +279,33 @@ class Site:
         return {"t": title, "b": board, "k": meta.get("kind", ""), "d": date, "u": site_path(rel),
                 "s": 1 if info.get("subcommittee") else 0, "f": meta.get("first_seen_utc", "")[:10],
                 "new": 0 if info.get("seen_in_initial_import") else 1}
+
+
+SCORE_ALIASES = {"waterford-shellfish commission": "waterford-east-lyme-shellfish-commission",
+                 "public library board of trustees": "east-lyme-public-library-meetings-page"}
+
+
+def load_scores(site):
+    """Per-board on-time score from the scorecard's last-12-months table: the average of its four percentages."""
+    f = ROOT / "reports" / "scorecard.md"
+    if not f.exists():
+        return {}
+    m = re.search(r"## Last 12 months(.*?)(?:\n## |\Z)", f.read_text(encoding="utf-8"), re.S)
+    if not m:
+        return {}
+    names = {re.sub(r"^east lyme ", "", site.board_name(s).lower()).strip(): s for s in site.boards}
+    names.update(SCORE_ALIASES)
+    out = {}
+    for line in m.group(1).splitlines():
+        cells = [c.strip() for c in line.strip().strip("|").split("|")]
+        if len(cells) < 8 or not cells[1].isdigit():
+            continue
+        slug = names.get(cells[0].lower())
+        pcts = [int(c.split("%")[0]) for c in cells[2:6] if re.match(r"\d+%", c)]
+        if slug and pcts:
+            out[slug] = {"score": round(sum(pcts) / len(pcts)), "meetings": int(cells[1]),
+                         "min7": cells[5].split(" ")[0]}
+    return out
 
 
 def record_date(rel, info):
@@ -398,10 +426,22 @@ def build(out, base):
         f'<div class="card"><p class="kicker">Newsletter</p><h3><a href="{SUBSTACK}">East Lyme Privacy</a></h3>'
         '<p>Reporting and analysis drawn from these records, on Substack.</p>'
         f'<p><a href="{SUBSTACK}">Read and subscribe</a></p></div>')
-    bcards = "".join(
-        f'<a class="bcard" href="/records/{b}/"><span class="bname">{esc(site.short_name(b))}</span>'
-        f'<span class="bnum">{counts[b]:,}</span><span class="bar"><i style="width:{max(2, round(100 * counts[b] / top))}%"></i></span></a>'
-        for b in sorted(blist, key=lambda b: -counts[b]))
+    scores = load_scores(site)
+
+    def bcard(b):
+        w = max(5, round(20 * counts[b] / top) * 5)
+        s = scores.get(b)
+        if s:
+            cls = "good" if s["score"] >= 90 else "ok" if s["score"] >= 70 else "poor"
+            sc = (f'<span class="score {cls}"><b>{s["score"]}%</b> on time</span>'
+                  f'<span class="sdetail">Minutes within 7 days: {esc(s["min7"])} · {s["meetings"]} meeting'
+                  f'{"" if s["meetings"] == 1 else "s"}</span>')
+        else:
+            sc = '<span class="score none">No score yet</span>'
+        return (f'<a class="bcard" href="/records/{b}/"><span class="bname">{esc(site.short_name(b))}</span>'
+                f'<span class="brow"><span class="bnum">{counts[b]:,}</span><span class="bdocs">documents</span></span>'
+                f'<span class="bar"><i class="w{w}"></i></span>{sc}</a>')
+    bcards = "".join(bcard(b) for b in sorted(blist, key=lambda b: -counts[b]))
     home = HOME_BODY.format(n=f"{len(docs):,}", nb=len(blist), added=f"{added30:,}", fy=first_year, ly=today.year,
                             cards=cards, bcards=bcards, asof=esc(site.built))
     site.write("/", SITE_NAME, home)
@@ -531,6 +571,9 @@ saved the moment they're posted and kept even if they're later changed or taken 
 </section>
 <section class="band">
 <div class="band-head"><h2>Boards and commissions</h2><a class="asof" href="/records/">Full list</a></div>
+<p class="small scorenote"><b>On time</b> is the average of four checks from the
+<a href="/reports/scorecard.html">transparency scorecard</a> over the last 12 months: agenda posted, agenda posted
+24 hours ahead, minutes posted, and minutes posted within 7 days, as state law requires. Unofficial and automatic.</p>
 <div class="bgrid">{bcards}</div>
 </section>
 """
