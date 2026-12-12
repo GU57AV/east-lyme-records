@@ -19,6 +19,7 @@ import os
 import re
 import shutil
 import sys
+import urllib.parse
 from pathlib import Path
 
 import markdown
@@ -30,6 +31,7 @@ BLOB = REPO + "/blob/main/"
 TREE = REPO + "/tree/main/"
 RELEASES = REPO + "/releases/download/download/"
 SITE_NAME = "East Lyme Records"
+SUBSTACK = "https://eastlymeprivacy.substack.com/"
 MAX_FILES = 19500
 MD_DIRS = ("records", "reports", "charter_code", "changes")
 KIND = {"agendas": "Agenda", "minutes": "Minutes", "other": "Other document"}
@@ -44,6 +46,12 @@ def site_path(rel):
     rel = rel.replace("\\", "/")
     if rel == "README.md":
         return "/about/"
+    if rel == "foia/INDEX.md":
+        return "/foia/"
+    if rel == "foia/README.md":
+        return "/foia/about.html"
+    if rel.startswith("foia/") and not rel.startswith("foia/_template"):
+        return "/" + (rel[:-3] + ".html" if rel.endswith(".md") else urllib.parse.quote(rel))
     if not rel.endswith(".md") or rel.split("/")[0] not in MD_DIRS:
         return None
     d, name = os.path.split(rel)
@@ -53,7 +61,7 @@ def site_path(rel):
 
 
 def out_file(url):
-    p = url.lstrip("/")
+    p = urllib.parse.unquote(url.lstrip("/"))
     return Path(p + "index.html") if url.endswith("/") else Path(p)
 
 
@@ -77,6 +85,8 @@ def resolve_link(src_rel, href):
     if url:
         return url + anchor
     full = ROOT / target
+    if full.is_dir() and (full / "request.json").exists():
+        return "/" + urllib.parse.quote(target.rstrip("/")) + "/" + anchor
     if full.is_dir():
         for idx in ("README.md", "INDEX.md"):
             if (full / idx).exists() and site_path(f"{target.rstrip('/')}/{idx}"):
@@ -139,8 +149,9 @@ def front_matter(text):
 
 # ---------------------------------------------------------------- page template
 
-NAV = [("/records/", "Boards"), ("/search/", "Search"), ("/reports/", "Reports"),
-       ("/charter_code/", "Charter & Code"), ("/downloads/", "Downloads"), ("/about/", "About")]
+NAV = [("/records/", "Boards"), ("/search/", "Search"), ("/foia/", "FOIA"), ("/reports/", "Reports"),
+       ("/charter_code/", "Charter & Code"), ("/downloads/", "Downloads"), ("/about/", "About"),
+       (SUBSTACK, "Newsletter")]
 
 
 def page(title, body, url, base, description="", built=""):
@@ -155,15 +166,17 @@ def page(title, body, url, base, description="", built=""):
 <title>{esc(full_title)}</title>
 <meta name="description" content="{esc(desc, quote=True)}">
 <link rel="canonical" href="{esc(base + url, quote=True)}">
+<script src="/theme.js"></script>
 <link rel="stylesheet" href="/style.css">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="alternate" type="application/rss+xml" title="New documents" href="https://raw.githubusercontent.com/GU57AV/east-lyme-records/main/feeds/documents.xml">
 </head>
 <body>
 <header class="site">
-  <a class="brand" href="/">{SITE_NAME}</a>
-  <form class="qs" action="/search/" role="search"><input name="q" type="search" placeholder="Search titles" aria-label="Search document titles"></form>
+  <a class="brand" href="/"><img src="/favicon.svg" alt="" width="22" height="22">{SITE_NAME}</a>
   <nav>{nav}</nav>
+  <form class="qs" action="/search/" role="search"><input name="q" type="search" placeholder="Search" aria-label="Search document titles"></form>
+  <button class="theme" id="theme" type="button" aria-label="Switch light or dark theme" title="Light or dark">&#9680;</button>
 </header>
 <p class="banner">Unofficial archive run by a resident. Not a Town of East Lyme website; the Town's
 <a href="https://eltownhall.com">eltownhall.com</a> is the official source.</p>
@@ -172,7 +185,8 @@ def page(title, body, url, base, description="", built=""):
 </main>
 <footer>
   <p>East Lyme Records is an independent public-records archive. Source, data and history:
-  <a href="{REPO}">GitHub</a>. Report a problem: <a href="{REPO}/issues">open an issue</a>.</p>
+  <a href="{REPO}">GitHub</a>. Report a problem: <a href="{REPO}/issues">open an issue</a>.
+  News and analysis: <a href="{SUBSTACK}">East Lyme Privacy on Substack</a>.</p>
   <p class="small">Site built {esc(built)}.</p>
 </footer>
 </body>
@@ -254,6 +268,7 @@ class Site:
         table = "".join(f"<tr><th>{k}</th><td>{v}</td></tr>" for k, v in rows)
         body = (f'<p class="crumbs"><a href="/records/">Boards</a> › <a href="/records/{esc(board)}/">'
                 f'{esc(self.board_name(board))}</a></p>'
+                f'<p class="kicker">{esc(kind)} · {esc(pretty_date(date))}</p>'
                 f"<h1>{esc(title)}</h1><table class=\"meta\">{table}</table>"
                 f'<p class="note">Unofficial text copy made automatically from the Town\'s file. OCR may contain '
                 f'errors; the original is authoritative.</p>'
@@ -335,6 +350,8 @@ def build(out, base):
                    "<h1>Daily change logs</h1><p>What each day's runs added, changed or found removed.</p>"
                    f"<ul>{lst}</ul>")
 
+    foia_count = build_foia(site)
+
     # search data
     blist = sorted({d["b"] for d in docs})
     bidx = {b: i for i, b in enumerate(blist)}
@@ -347,19 +364,46 @@ def build(out, base):
     site.write("/downloads/", "Downloads", DOWNLOADS_BODY.format(rel=RELEASES, repo=REPO))
 
     # home
-    recent = sorted((d for d in docs if d["new"]), key=lambda d: d["f"] + d["d"], reverse=True)[:25]
-    upcoming = sorted((d for d in docs if d["d"][:1].isdigit() and d["d"] >= dt.date.today().isoformat()),
-                      key=lambda d: d["d"])[:15]
-    def rows(lst):
-        return "".join(f'<tr><td class="nw">{esc(pretty_date(d["d"]))}</td><td>{esc(site.short_name(d["b"]))}</td>'
-                       f'<td><a href="{d["u"]}">{esc(d["t"])}</a></td></tr>' for d in lst)
-    board_list = "".join(
-        f'<li><a href="/records/{b}/">{esc(site.short_name(b))}</a> <span class="small">'
-        f'{sum(1 for d in docs if d["b"] == b):,}</span></li>'
-        for b in sorted(blist, key=site.short_name))
-    home = HOME_BODY.format(n=f"{len(docs):,}", nb=len(blist), boards=board_list,
-                            upcoming=rows(upcoming) or '<tr><td colspan="3">None posted yet.</td></tr>',
-                            recent=rows(recent), rel=RELEASES)
+    today = dt.date.today()
+    recent = sorted((d for d in docs if d["new"]), key=lambda d: d["f"] + d["d"], reverse=True)
+    upcoming = sorted((d for d in docs if d["d"][:1].isdigit() and d["d"] >= today.isoformat()), key=lambda d: d["d"])
+    month_ago = (today - dt.timedelta(days=30)).isoformat()
+    added30 = sum(1 for d in recent if d["f"] >= month_ago)
+    years = sorted(int(d["d"].lstrip("~")[:4]) for d in docs if d["d"].lstrip("~")[:4].isdigit())
+    first_year = next((y for y in years if y >= 1990), years[0] if years else today.year)
+    counts = {b: sum(1 for d in docs if d["b"] == b) for b in blist}
+    top = max(counts.values() or [1])
+
+    def items(lst, n):
+        return "".join(f'<li><a href="{d["u"]}">{esc(d["t"])}</a><span>{esc(site.short_name(d["b"]))} · '
+                       f'{esc(pretty_date(d["d"]))}</span></li>' for d in lst[:n]) or "<li>Nothing yet.</li>"
+    nxt = upcoming[0] if upcoming else None
+    cards = (
+        '<div class="card"><p class="kicker">Coming up</p>'
+        + (f'<h3><a href="{nxt["u"]}">{esc(site.short_name(nxt["b"]))}</a></h3><p class="when">{esc(pretty_date(nxt["d"]))}</p>'
+           if nxt else "<h3>No agendas posted yet</h3>")
+        + f'<ul class="mini">{items(upcoming[1:], 4)}</ul></div>'
+        f'<div class="card"><p class="kicker">Just added</p><h3>{added30:,} new in 30 days</h3>'
+        f'<ul class="mini">{items(recent, 5)}</ul></div>'
+        '<div class="card"><p class="kicker">Transparency</p><h3><a href="/reports/scorecard.html">Scorecard</a></h3>'
+        '<p>How reliably each board posts agendas 24 hours ahead and minutes within 7 days, as state law requires.</p>'
+        '<p><a href="/reports/">All reports</a> · <a href="/changes/">Daily change logs</a></p></div>'
+        '<div class="card"><p class="kicker">The law</p><h3><a href="/charter_code/">Charter &amp; Code</a></h3>'
+        '<p>The Town Charter and Code of Ordinances, with every section linkable, plus ordinances adopted since.</p>'
+        '<p><a href="/charter_code/new-ordinances.html">New ordinances</a></p></div>'
+        f'<div class="card"><p class="kicker">Public records requests</p><h3><a href="/foia/">FOIA</a></h3>'
+        f'<p>{foia_count} Freedom of Information request{"" if foia_count == 1 else "s"} to East Lyme agencies, '
+        'with everything that came back: contracts, policies, audits, emails and studies.</p>'
+        '<p><a href="/foia/about.html">Add a request</a></p></div>'
+        f'<div class="card"><p class="kicker">Newsletter</p><h3><a href="{SUBSTACK}">East Lyme Privacy</a></h3>'
+        '<p>Reporting and analysis drawn from these records, on Substack.</p>'
+        f'<p><a href="{SUBSTACK}">Read and subscribe</a></p></div>')
+    bcards = "".join(
+        f'<a class="bcard" href="/records/{b}/"><span class="bname">{esc(site.short_name(b))}</span>'
+        f'<span class="bnum">{counts[b]:,}</span><span class="bar"><i style="width:{max(2, round(100 * counts[b] / top))}%"></i></span></a>'
+        for b in sorted(blist, key=lambda b: -counts[b]))
+    home = HOME_BODY.format(n=f"{len(docs):,}", nb=len(blist), added=f"{added30:,}", fy=first_year, ly=today.year,
+                            cards=cards, bcards=bcards, asof=esc(site.built))
     site.write("/", SITE_NAME, home)
 
     # 404, robots, sitemap
@@ -381,40 +425,118 @@ def build(out, base):
         sys.exit(f"Files over 24 MB: {big}")
 
 
+STATUS = {"pending": "Pending", "partial": "Partly answered", "complete": "Complete", "denied": "Denied",
+          "withdrawn": "Withdrawn", "appealed": "Appealed to the FOI Commission"}
+
+
+def build_foia(site):
+    """FOIA section from foia/<request>/request.json. New request folders appear automatically."""
+    base = ROOT / "foia"
+    if not base.is_dir():
+        return 0
+    reqs = []
+    for d in sorted(base.iterdir()):
+        if not d.is_dir() or d.name.startswith(("_", ".")) or not (d / "request.json").exists():
+            continue
+        try:
+            info = json.loads((d / "request.json").read_text(encoding="utf-8"))
+        except ValueError:
+            continue
+        url = "/foia/" + urllib.parse.quote(d.name) + "/"
+        files = sorted(f for f in d.rglob("*") if f.is_file() and f.name != "request.json")
+        rows = []
+        for f in files:
+            rel = f.relative_to(ROOT).as_posix()
+            if f.suffix == ".md":
+                site.md_page(rel)
+                href, kind = site_path(rel), "page"
+            else:
+                dest = site.out / out_file("/" + rel)
+                dest.parent.mkdir(parents=True, exist_ok=True)
+                shutil.copy2(f, dest)
+                href = "/" + urllib.parse.quote(rel)
+                kind = "machine-read text" if f.name.endswith(".ocr.txt") else f.suffix.lstrip(".").upper()
+            size = f.stat().st_size
+            rows.append(f'<tr><td><a href="{esc(href, quote=True)}">{esc(f.relative_to(d).as_posix())}</a></td>'
+                        f'<td class="nw">{esc(kind)}</td><td class="nw">{size / 1024 / 1024:.1f} MB</td></tr>'
+                        if size > 1024 * 1024 else
+                        f'<tr><td><a href="{esc(href, quote=True)}">{esc(f.relative_to(d).as_posix())}</a></td>'
+                        f'<td class="nw">{esc(kind)}</td><td class="nw">{max(1, size // 1024)} KB</td></tr>')
+        status = STATUS.get(info.get("status") or "", (info.get("status") or "").title())
+        facts = [("Agency", esc(info.get("agency") or "")), ("Status", esc(status)),
+                 ("Sent", esc(pretty_date(info.get("sent") or ""))
+                  + (f" ({esc(info['sent_by'])})" if info.get("sent_by") else ""))]
+        for key, label in (("acknowledged", "Acknowledged"), ("first_response", "First response"),
+                           ("completed", "Completed")):
+            if info.get(key):
+                facts.append((label, esc(pretty_date(info[key]))))
+        if info.get("foic_case"):
+            facts.append(("FOI Commission case", esc(str(info["foic_case"]))))
+        if info.get("submitted_by"):
+            facts.append(("Contributed by", esc(str(info["submitted_by"]))))
+        table = "".join(f"<tr><th>{k}</th><td>{v}</td></tr>" for k, v in facts)
+        notes = f'<h2>Notes</h2><p>{esc(info["notes"])}</p>' if info.get("notes") else ""
+        body = (f'<p class="crumbs"><a href="/foia/">FOIA requests</a></p>'
+                f'<p class="kicker">Freedom of Information request · {esc(status)}</p>'
+                f'<h1>{esc(info.get("subject") or d.name)}</h1><table class="meta">{table}</table>{notes}'
+                f'<h2>Files ({len(files)})</h2><div class="tbl"><table><tr><th>File</th><th>Type</th><th>Size</th></tr>'
+                f'{"".join(rows)}</table></div>'
+                f'<p class="small src"><a href="{TREE}foia/{urllib.parse.quote(d.name)}">This request on GitHub</a>'
+                ' (history and fingerprints)</p>')
+        site.write(url, info.get("subject") or d.name, body,
+                   description=f"FOIA request to {info.get('agency', '')}: {info.get('subject', '')}")
+        reqs.append((info, url, len(files), status))
+
+    if (base / "README.md").exists():
+        site.md_page("foia/README.md")
+    reqs.sort(key=lambda r: r[0].get("sent") or "", reverse=True)
+    cards = "".join(
+        f'<a class="fcard" href="{u}"><span class="kicker">{esc(pretty_date(i.get("sent") or ""))} · {esc(st)}</span>'
+        f'<span class="ftitle">{esc(i.get("subject") or "")}</span><span class="fmeta">{esc(i.get("agency") or "")}'
+        f' · {n} file{"" if n == 1 else "s"}</span></a>' for i, u, n, st in reqs)
+    site.write("/foia/", "FOIA requests",
+               '<p class="kicker">Freedom of Information Act · CGS § 1-200</p><h1>Public records requests</h1>'
+               '<p class="lede">Requests made to East Lyme agencies under Connecticut\'s Freedom of Information Act, '
+               'with everything that came back, so anyone can read what was asked, what was released and how long it took.</p>'
+               f'<div class="fgrid">{cards}</div>'
+               '<h2>Add a request</h2><p>Made a request to an East Lyme agency? It can be added here, with the '
+               'response. See <a href="/foia/about.html">how to add a request</a>, or use the '
+               f'<a href="{REPO}/issues/new?template=foia-submission.yml">submission form</a> '
+               '(a free GitHub account is needed; black out personal information first).</p>',
+               description="Connecticut FOIA requests to East Lyme agencies and the records released.")
+    return len(reqs)
+
+
 HOME_BODY = """
 <section class="hero">
-<h1>East Lyme, CT meeting records</h1>
-<p>Agendas and minutes of all of the Town's boards and commissions, plus the Board of Education,
-saved as they are posted and kept even if they are later changed or removed. {n} documents from {nb} boards.</p>
-<form action="/search/" class="big-search" role="search"><input name="q" type="search"
- placeholder="Search by title, board or date, e.g. zoning 2026 minutes" aria-label="Search"><button>Search</button></form>
-</section>
-<div class="cols">
-<section>
-<h2>Upcoming meetings</h2>
-<p class="small">Agendas already posted for meetings from today on.</p>
-<div class="tbl"><table class="list">{upcoming}</table></div>
-<h2>Recently added</h2>
-<p class="small">Newest documents found on the Town's sites. Also as an
-<a href="https://raw.githubusercontent.com/GU57AV/east-lyme-records/main/feeds/documents.xml">RSS feed</a>.</p>
-<div class="tbl"><table class="list">{recent}</table></div>
-</section>
-<aside>
-<h2>Boards and commissions</h2>
-<ul class="boards">{boards}</ul>
-<h2>More</h2>
-<ul>
-<li><a href="/charter_code/">Town Charter and Code of Ordinances</a></li>
-<li><a href="/reports/scorecard.html">Transparency scorecard</a></li>
-<li><a href="/reports/">All reports</a> · <a href="/changes/">Daily change logs</a></li>
-<li><a href="/downloads/">Download everything</a></li>
-<li><a href="/about/">How this archive works</a></li>
-</ul>
-</aside>
+<div class="hero-main">
+<p class="kicker">East Lyme, Connecticut · from the records</p>
+<h1>What is East Lyme deciding?</h1>
+<p class="lede">Every agenda and set of minutes from the Town's boards and commissions and the Board of Education,
+saved the moment they're posted and kept even if they're later changed or taken down. Every page links to the original.</p>
+<form action="/search/" class="big-search" role="search">
+<label for="hq">Find a document</label>
+<div><input id="hq" name="q" type="search" placeholder="e.g. zoning minutes 2026, budget, Niantic" aria-label="Search">
+<button>Search</button></div></form>
 </div>
+<div class="stats">
+<div class="stat"><b>{n}</b><span>documents archived from {nb} boards</span></div>
+<div class="stat hot"><b>{added}</b><span>new documents in the last 30 days</span></div>
+<div class="stat"><b>{fy}–{ly}</b><span>years of meetings covered</span></div>
+</div>
+</section>
+<section class="band">
+<div class="band-head"><h2>This week</h2><span class="asof">Updated {asof}</span></div>
+<div class="cards">{cards}</div>
+</section>
+<section class="band">
+<div class="band-head"><h2>Boards and commissions</h2><a class="asof" href="/records/">Full list</a></div>
+<div class="bgrid">{bcards}</div>
+</section>
 """
 
 SEARCH_BODY = """
+<p class="kicker">Search the archive</p>
 <h1>Search</h1>
 <form id="sf" class="big-search" role="search">
 <input id="q" name="q" type="search" placeholder="Words from the title, board or date" aria-label="Search" autofocus>
@@ -434,6 +556,7 @@ SEARCH_BODY = """
 """
 
 DOWNLOADS_BODY = """
+<p class="kicker">Take it with you</p>
 <h1>Download everything</h1>
 <p>Rebuilt every day from the archive.</p>
 <div class="tbl"><table>
