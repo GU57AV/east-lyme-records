@@ -17,7 +17,7 @@
 | [East Lyme Aquifer Protection Agency](aquifer-protection-agency/INDEX.md) | 69 | complete |
 | [East Lyme Board of Assessment Appeals](board-of-assessment-appeals/INDEX.md) | 187 | complete |
 | [East Lyme Brookside Farm Museum Commission](brookside-farm-museum-commission/INDEX.md) | 271 | complete |
-| [East Lyme Cable TV Advisory Council](cable-tv-advisory-council/INDEX.md) | 163 | complete |
+| [East Lyme Cable TV Advisory Council](cable-tv-advisory-council/INDEX.md) | 164 | complete |
 | [East Lyme Commission On Aging](commission-on-aging/INDEX.md) | 359 | complete |
 | [East Lyme Conservation of Natural Resources Commission](conservation-of-natural-resources-commission/INDEX.md) | 575 | complete |
 | [East Lyme East Lyme Public Library Board of Trustees](east-lyme-public-library-meetings-page/INDEX.md) | 156 | complete |

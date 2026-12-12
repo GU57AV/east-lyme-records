@@ -1,0 +1,29 @@
+{
+  "board": "cable-tv-advisory-council",
+  "kind": "agendas",
+  "year": "2027",
+  "subcommittee": false,
+  "link_text": "Cable Advisory Council Agenda 2027-01-20 (pdf)",
+  "filename": "Cable-Advisory-Council-Agenda-2027-01-20.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2026/12/Cable-Advisory-Council-Agenda-2027-01-20.pdf",
+  "listing_page": "https://eltownhall.com/government/boards-commissions/cable-tv-advisory-council/cable-tv-advisory-council-2027-agendas/",
+  "upload_folder": "2026-12",
+  "first_seen_utc": "2026-12-12T22:51:44+00:00",
+  "seen_in_initial_import": false,
+  "not_on_site_at_utc": "2026-12-12T07:38:02+00:00",
+  "sha256": "ee1d652b8a8ff1b4b0bf9b1a8843f8e16aec286d411fc5ac06f4fcce53a7578f",
+  "bytes": 155879,
+  "pages": 0,
+  "http_last_modified": "Sat, 12 Dec 2026 19:13:52 GMT",
+  "etag": "\"17c01e7-260e7-662749bf56840\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/cable-tv-advisory-council-2027/2027-01-20_Cable-Advisory-Council-Agenda-2027-01-20--ee1d652b8a8f.pdf",
+  "versions": [
+    {
+      "sha256": "ee1d652b8a8ff1b4b0bf9b1a8843f8e16aec286d411fc5ac06f4fcce53a7578f",
+      "bytes": 155879,
+      "retrieved_utc": "2026-12-12T22:51:44+00:00",
+      "http_last_modified": "Sat, 12 Dec 2026 19:13:52 GMT"
+    }
+  ]
+}
