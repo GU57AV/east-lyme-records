@@ -4,3 +4,4 @@ records/**/*.doc
 records/**/*.docx
 __pycache__/
 dist/
+_site/

@@ -8,6 +8,8 @@ remain the Town's and the district's own websites.
 It covers all 32 of the Town's boards and commissions. The first full import finished on
 November 29, 2026; since then the archive keeps itself current on its own.
 
+**Website: [eastlyme.org](https://eastlyme.org)**: browse every board's documents and search them by title, board and date.
+
 **Just want the records?** No GitHub needed. These downloads are rebuilt every day:
 
 | Download | What it is | Opens with |

@@ -1,0 +1,47 @@
+name: Publish website
+
+# Builds the static site (site/build.py) and publishes it to Cloudflare Pages (project "eastlyme",
+# https://eastlyme.org). Runs after every archive run, when the site code changes, and by hand.
+# Needs repository secrets CLOUDFLARE_API_TOKEN (account token, permission "Pages Write" only)
+# and CLOUDFLARE_ACCOUNT_ID. Without them the build still runs as a check but nothing is published.
+
+on:
+  workflow_run:
+    workflows: ["Archive East Lyme meeting records"]
+    types: [completed]
+  push:
+    branches: [main]
+    paths: ["site/**", ".github/workflows/site.yml"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: site
+  cancel-in-progress: true
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main   # the newest archive state, including the commit the archive run just made
+
+      - name: Build site
+        run: |
+          pip install --quiet markdown
+          python3 site/build.py --out _site
+
+      - name: Publish to Cloudflare Pages
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+        run: |
+          if [ -z "$CLOUDFLARE_API_TOKEN" ] || [ -z "$CLOUDFLARE_ACCOUNT_ID" ]; then
+            echo "Cloudflare secrets not set; built only."; exit 0
+          fi
+          npx --yes wrangler@4 pages deploy _site --project-name eastlyme --branch main \
+            --commit-hash "$(git rev-parse HEAD)" --commit-message "$(git log -1 --format=%s)" --commit-dirty=true
