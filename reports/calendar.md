@@ -1,11 +1,12 @@
 # Town calendar cross-check
 
-_Updated Dec 11, 2026 6:37 AM ET. Unofficial and automatic._
+_Updated Dec 12, 2026 4:13 AM ET. Unofficial and automatic._
 
 Meetings on the [Town calendar](https://eltownhall.com/news-and-events/calendar/) in the 30 days before and after today, for boards whose records this archive has fully imported, with whether an agenda and minutes have been posted. Snapshots of the calendar, with every change to every entry, are kept in [calendar/](../calendar/). The calendar is not the legal notice of a meeting, and entries can be changed at any time, so this is a cross-check, not proof.
 
 | When | Meeting | Board | Agenda | Minutes |
 |---|---|---|---|---|
+| Mon Jan 11, 2027 5:00 PM | COA | Commission On Aging | not found | — |
 | Fri Jan 8, 2027 7:00 PM | Parks & Rec Commission | Parks & Recreation Commission | not found | — |
 | Thu Jan 7, 2027 7:30 PM | Zoning Commission | Zoning Commission | not found | — |
 | Thu Jan 7, 2027 6:00 PM | Niantic River Watershed | Niantic River Watershed Committee | not found | — |
@@ -24,7 +25,7 @@ Meetings on the [Town calendar](https://eltownhall.com/news-and-events/calendar/
 | Tue Dec 15, 2026 2:00 PM | Health & Safety (CANCELLED) | Health & Safety Committee | — | cancelled |
 | Mon Dec 14, 2026 6:00 PM | Board of Police Commissioners | Board of Police Commissioners | [posted](../records/police-commission/board/2026/agendas/2026-12-14_Board-of-Police-Commissioners-December-14-2026-Agenda.md) | — |
 | Mon Dec 14, 2026 5:00 PM | COA | Commission On Aging | [posted](../records/commission-on-aging/board/2026/agendas/2026-12-14_COA-December-14-2026-Agenda.md) | — |
-| Fri Dec 11, 2026 9:00 AM | Water & Sewer (Sewer Capacity) | Water & Sewer Commission | [posted](../records/water-sewer-commission/board/2026/agendas/2026-12-11_Water-Sewer-Sewer-Capacity-Sub-Committee-December-11-2026-Agenda.md) | — |
+| Fri Dec 11, 2026 9:00 AM | Water & Sewer (Sewer Capacity) | Water & Sewer Commission | [posted](../records/water-sewer-commission/board/2026/agendas/2026-12-11_Water-Sewer-Sewer-Capacity-Sub-Committee-December-11-2026-Agenda.md) | not yet |
 | Thu Dec 10, 2026 7:00 PM | Parks & Rec Commission | Parks & Recreation Commission | [posted](../records/parks-recreation-commission/board/2026/agendas/2026-12-10_Parks-Rec-December-10-2026-Agenda.md) | not yet |
 | Thu Dec 10, 2026 6:00 PM | Youth Family & Human Services | Youth, Family and Human Services Commission | [posted](../records/yfhs-commission/board/2026/agendas/2026-12-10_YFHS-December-10-2026-Agenda.md) | not yet |
 | Wed Dec 9, 2026 7:00 PM | Conservation Of Natural Resources | Conservation of Natural Resources Commission | [posted](../records/conservation-of-natural-resources-commission/board/2026/agendas/2026-12-09_CNRC-December-9-2026-Agenda.md) | not yet |
@@ -56,7 +57,6 @@ Meetings on the [Town calendar](https://eltownhall.com/news-and-events/calendar/
 | Thu Nov 12, 2026 6:00 PM | Youth Family & Human Services | Youth, Family and Human Services Commission | [posted](../records/yfhs-commission/board/2026/agendas/2026-11-12_YFHS-November-12-2026-Agenda.md) | posted |
 | Thu Nov 12, 2026 5:30 PM | BOF Hybrid Meeting | Board of Finance | [posted](../records/board-of-finance/board/2026/agendas/2026-11-12_BOF-November-12-2026-Agenda-with-Zoom-Link.md) | posted |
 | Thu Nov 12, 2026 3:00 PM | Pension Board | Pension Board | [posted](../records/pension-board/board/2026/agendas/2026-11-12_Pension-Board-November-12-2026-Agenda.md) | posted |
-| Wed Nov 11, 2026 5:30 PM | Board of Finance (Cancelled) | Board of Finance | — | cancelled |
 
 **Calendar entries for bodies this archive doesn't follow** (not checked): POCD Sub-Committee (9), CIP Committee (8), CI Program Committee (5), America 250 (CANCELLED) (5), Agri-Business @ ELHS (4), America 250 (4), POCD Implementation Sub-Committee (3), Affordable Housing Sub-Committee (3), POCD Subcommittee (2), Route 161 Corridor Study – Public Meeting (2), CIP (2), Housing Growth Plan Sub-Committee (2), Agri-Business (1), Run for the Hills (1), Test (1), Pattagansett Lake Association Annual Meeting (1), Capital Improvement Program (1), CIP Facilities Tour (Starts at Senior Center) (1), CIP Committee (Cancelled) (1)
 

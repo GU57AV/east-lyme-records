@@ -1,12 +1,12 @@
 # Transparency scorecard
 
-_Updated Dec 11, 2026 6:37 AM ET. Unofficial and automatic._
+_Updated Dec 12, 2026 4:13 AM ET. Unofficial and automatic._
 
 How reliably and how promptly each board posts agendas and minutes, for boards whose records this archive has fully imported. Connecticut's Freedom of Information Act (CGS § 1-225) requires agendas at least 24 hours before a meeting and minutes within seven days after it.
 
 ## Last 12 months
 
-Meetings from Dec 11, 2025 through yesterday.
+Meetings from Dec 12, 2025 through yesterday.
 
 | Board | Meeting days | Agenda found | Agenda 24 h ahead | Minutes found | Minutes within 7 days | Median days to minutes | Open flags |
 |---|---|---|---|---|---|---|---|
@@ -26,17 +26,17 @@ Meetings from Dec 11, 2025 through yesterday.
 | Health & Safety Committee | 8 | 100% (8/8) | 62% (5/8) | 100% (8/8) | 62% (5/8) | 4.5 | 5 |
 | Historic Properties Commission | 12 | 100% (12/12) | 82% (9/11) | 42% (5/12) | 0% (0/5) | 27 | 8 |
 | Inland Wetlands Agency | 16 | 81% (13/16) | 100% (13/13) | 62% (10/16) | 60% (6/10) | 6.5 | 20 |
-| Niantic River Watershed Committee | 13 | 92% (12/13) | 82% (9/11) | 91% (10/11) | 0% (0/10) | 62.5 | 3 |
-| Parks & Recreation Commission | 37 | 86% (32/37) | 100% (32/32) | 94% (33/35) | 100% (33/33) | 1 | 3 |
+| Niantic River Watershed Committee | 13 | 92% (12/13) | 82% (9/11) | 83% (10/12) | 0% (0/10) | 62.5 | 4 |
+| Parks & Recreation Commission | 36 | 86% (31/36) | 100% (31/31) | 94% (32/34) | 100% (32/32) | 1 | 3 |
 | Pension Board | 6 | 100% (6/6) | 100% (6/6) | 100% (6/6) | 100% (6/6) | 6 | 1 |
 | Planning Commission | 15 | 100% (15/15) | 100% (15/15) | 93% (13/14) | 46% (6/13) | 8 | 0 |
 | Public Library Board of Trustees | 7 | 0% (0/7) | — | 86% (6/7) | 33% (2/6) | 16.5 | 15 |
 | Town Building Committee | 7 | 86% (6/7) | 100% (6/6) | 57% (4/7) | 100% (4/4) | 6 | 3 |
-| Water & Sewer Commission | 21 | 100% (21/21) | 90% (19/21) | 76% (16/21) | 38% (6/16) | 8.5 | 0 |
+| Water & Sewer Commission | 22 | 100% (22/22) | 91% (20/22) | 76% (16/21) | 38% (6/16) | 8.5 | 0 |
 | Waterford-Shellfish Commission | 10 | 100% (10/10) | 100% (10/10) | 100% (10/10) | 100% (10/10) | 4 | 1 |
-| Youth, Family and Human Services Commission | 8 | 100% (8/8) | 100% (8/8) | 100% (7/7) | 100% (7/7) | 4 | 0 |
+| Youth, Family and Human Services Commission | 7 | 100% (7/7) | 100% (7/7) | 100% (6/6) | 100% (6/6) | 4 | 0 |
 | Zoning Board of Appeals | 2 | 100% (2/2) | 100% (2/2) | 50% (1/2) | 0% (0/1) | 9 | 2 |
-| Zoning Commission | 22 | 95% (21/22) | 100% (21/21) | 95% (20/21) | 50% (10/20) | 7.5 | 2 |
+| Zoning Commission | 22 | 95% (21/22) | 100% (21/21) | 95% (21/22) | 52% (11/21) | 7 | 2 |
 
 ## Since January 1, 2024
 
@@ -59,17 +59,17 @@ Meetings from Dec 11, 2025 through yesterday.
 | Health & Safety Committee | 32 | 91% (29/32) | 86% (25/29) | 88% (28/32) | 57% (16/28) | 6 | 5 |
 | Historic Properties Commission | 35 | 100% (35/35) | 88% (30/34) | 77% (27/35) | 0% (0/27) | 27 | 8 |
 | Inland Wetlands Agency | 46 | 89% (41/46) | 98% (40/41) | 67% (31/46) | 65% (20/31) | 7 | 20 |
-| Niantic River Watershed Committee | 37 | 97% (36/37) | 80% (28/35) | 94% (33/35) | 0% (0/33) | 62 | 3 |
+| Niantic River Watershed Committee | 37 | 97% (36/37) | 80% (28/35) | 92% (33/36) | 0% (0/33) | 62 | 4 |
 | Parks & Recreation Commission | 71 | 92% (65/71) | 100% (65/65) | 93% (64/69) | 92% (59/64) | 2 | 3 |
 | Pension Board | 17 | 94% (16/17) | 100% (16/16) | 94% (16/17) | 62% (10/16) | 6.5 | 1 |
 | Planning Commission | 37 | 100% (37/37) | 100% (37/37) | 97% (35/36) | 69% (24/35) | 7 | 0 |
 | Public Library Board of Trustees | 19 | 26% (5/19) | 100% (5/5) | 89% (17/19) | 18% (3/17) | 21 | 15 |
 | Town Building Committee | 10 | 90% (9/10) | 89% (8/9) | 60% (6/10) | 100% (6/6) | 5 | 3 |
-| Water & Sewer Commission | 46 | 98% (45/46) | 96% (43/45) | 87% (40/46) | 45% (18/40) | 8 | 0 |
+| Water & Sewer Commission | 47 | 98% (46/47) | 96% (44/46) | 87% (40/46) | 45% (18/40) | 8 | 0 |
 | Waterford-Shellfish Commission | 33 | 97% (32/33) | 100% (32/32) | 97% (32/33) | 100% (32/32) | 4 | 1 |
 | Youth, Family and Human Services Commission | 27 | 100% (27/27) | 96% (26/27) | 100% (26/26) | 100% (26/26) | 4 | 0 |
 | Zoning Board of Appeals | 10 | 90% (9/10) | 100% (9/9) | 90% (9/10) | 89% (8/9) | 2 | 2 |
-| Zoning Commission | 66 | 92% (61/66) | 100% (61/61) | 98% (64/65) | 81% (52/64) | 4 | 2 |
+| Zoning Commission | 66 | 92% (61/66) | 100% (61/61) | 98% (65/66) | 82% (53/65) | 4 | 2 |
 
 ## How to read this
 
@@ -230,7 +230,7 @@ Meetings from Dec 11, 2025 through yesterday.
 
 </details>
 
-<details><summary>Niantic River Watershed Committee (12)</summary>
+<details><summary>Niantic River Watershed Committee (13)</summary>
 
 - Thu Jan 8, 2026 — Niantic River Watershed: current minutes file uploaded after 56 days ([document](../records/niantic-river-watershed-committee/board/2026/agendas/2026-01-08_NRWC-January-8-2026-Agenda.md))
 - Thu Feb 5, 2026 — Niantic River Watershed: current minutes file uploaded after 56 days ([document](../records/niantic-river-watershed-committee/board/2026/agendas/2026-02-05_NRWC-February-5-2026-Agenda.md))
@@ -243,6 +243,7 @@ Meetings from Dec 11, 2025 through yesterday.
 - Thu Sep 3, 2026 — Niantic River Watershed: current minutes file uploaded after 63 days ([document](../records/niantic-river-watershed-committee/board/2026/agendas/2026-09-03_NRWC-September-3-2026-Agenda.md))
 - Thu Oct 1, 2026 — Niantic River Watershed: minutes appeared after 62 days ([document](../records/niantic-river-watershed-committee/board/2026/agendas/2026-10-01_NRWC-October-1-2026-Agenda.md))
 - Thu Nov 5, 2026 — Niantic River Watershed: agenda not online 24 h ahead; no minutes found ([document](../records/niantic-river-watershed-committee/board/2026/agendas/2026-11-05_NRWC-November-5-2026-Agenda.md))
+- Thu Dec 3, 2026 — Niantic River Watershed: no minutes found ([document](../records/niantic-river-watershed-committee/board/2026/agendas/2026-12-03_NRWC-December-3-2026-Agenda.md))
 - Fri Dec 4, 2026: no agenda found ([document](../records/niantic-river-watershed-committee/board/2025/minutes/2026-12-04_NRWC-December-4-2026-Minutes.md))
 
 </details>

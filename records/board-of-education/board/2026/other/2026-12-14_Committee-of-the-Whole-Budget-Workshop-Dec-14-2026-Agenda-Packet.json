@@ -1,0 +1,35 @@
+{
+  "board": "board-of-education",
+  "kind": "other",
+  "year": "2026",
+  "subcommittee": false,
+  "link_text": "Committee of the Whole Budget Workshop - Dec 14 2026 - Agenda Packet",
+  "filename": "Committee-of-the-Whole-Budget-Workshop-Dec-14-2026-Agenda-Packet.pdf",
+  "source_url": "https://eastlymeschools.community.highbond.com/document/19899",
+  "listing_page": "https://eastlymeschools.community.highbond.com/Portal/MeetingInformation.aspx?Org=Cal&Id=579",
+  "upload_folder": null,
+  "first_seen_utc": "2026-12-12T06:15:13+00:00",
+  "seen_in_initial_import": false,
+  "not_on_site_at_utc": null,
+  "sha256": "1122030b80254a474e6e193e2eee9262063d4af60830a3ca9445389010e76c00",
+  "bytes": 3971652,
+  "pages": 0,
+  "http_last_modified": "Fri, 11 Dec 2026 21:09:10",
+  "etag": null,
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/board-of-education-2026/2026-12-14_Committee-of-the-Whole-Budget-Workshop-Dec-14-2026-Agenda-Packet--1122030b8025.pdf",
+  "versions": [
+    {
+      "sha256": "1122030b80254a474e6e193e2eee9262063d4af60830a3ca9445389010e76c00",
+      "bytes": 3971652,
+      "retrieved_utc": "2026-12-12T06:15:13+00:00",
+      "http_last_modified": "Fri, 11 Dec 2026 21:09:10"
+    }
+  ],
+  "source": "highbond",
+  "meeting_id": 579,
+  "meeting_date": "2026-12-14",
+  "meeting_type": "Ad Hoc Committee Meeting",
+  "portal_document_id": 19899,
+  "portal_last_modified_utc": "2026-12-11T21:09:10+00:00"
+}
