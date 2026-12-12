@@ -400,7 +400,6 @@ def build(out, base):
     years = sorted(int(d["d"].lstrip("~")[:4]) for d in docs if d["d"].lstrip("~")[:4].isdigit())
     first_year = next((y for y in years if y >= 1990), years[0] if years else today.year)
     counts = {b: sum(1 for d in docs if d["b"] == b) for b in blist}
-    top = max(counts.values() or [1])
 
     def items(lst, n):
         return "".join(f'<li><a href="{d["u"]}">{esc(d["t"])}</a><span>{esc(site.short_name(d["b"]))} · '
@@ -429,18 +428,19 @@ def build(out, base):
     scores = load_scores(site)
 
     def bcard(b):
-        w = max(5, round(20 * counts[b] / top) * 5)
         s = scores.get(b)
         if s:
             cls = "good" if s["score"] >= 90 else "ok" if s["score"] >= 70 else "poor"
-            sc = (f'<span class="score {cls}"><b>{s["score"]}%</b> on time</span>'
+            w = max(5, round(s["score"] / 5) * 5)
+            sc = (f'<span class="srow"><span class="score {cls}"><b>{s["score"]}%</b> on time</span></span>'
+                  f'<span class="bar {cls}" title="On-time score {s["score"]}%"><i class="w{w}"></i></span>'
                   f'<span class="sdetail">Minutes within 7 days: {esc(s["min7"])} · {s["meetings"]} meeting'
                   f'{"" if s["meetings"] == 1 else "s"}</span>')
         else:
-            sc = '<span class="score none">No score yet</span>'
+            sc = '<span class="srow"><span class="score none">No score yet</span></span>'
         return (f'<a class="bcard" href="/records/{b}/"><span class="bname">{esc(site.short_name(b))}</span>'
                 f'<span class="brow"><span class="bnum">{counts[b]:,}</span><span class="bdocs">documents</span></span>'
-                f'<span class="bar"><i class="w{w}"></i></span>{sc}</a>')
+                f'{sc}</a>')
     bcards = "".join(bcard(b) for b in sorted(blist, key=lambda b: -counts[b]))
     home = HOME_BODY.format(n=f"{len(docs):,}", nb=len(blist), added=f"{added30:,}", fy=first_year, ly=today.year,
                             cards=cards, bcards=bcards, asof=esc(site.built))
