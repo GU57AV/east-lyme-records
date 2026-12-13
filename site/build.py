@@ -473,7 +473,7 @@ def build(out, base):
     build_grants_page(site)
 
     # search data
-    blist = sorted({d["b"] for d in docs} - {"town-budget"})  # budget pages are on /budget/, not a board
+    blist = sorted({d["b"] for d in docs})  # includes town-budget: its documents are searchable too
     bidx = {b: i for i, b in enumerate(blist)}
     data = {"boards": [[b, site.short_name(b)] for b in blist],
             "docs": [[d["t"], bidx[d["b"]], d["k"], d["d"], d["u"], d["s"]] for d in docs]}
