@@ -555,7 +555,7 @@ def build(out, base):
     toggle = "".join(f'<button type="button" class="ptab" data-period="{i}" aria-pressed="{"true" if i == 0 else "false"}">'
                      f'{esc(label)}</button>' for i, (label, _) in enumerate(periods))
     bcards = "".join(bcard(b) for b in sorted(blist, key=lambda b: -counts[b]))
-    home = HOME_BODY.format(recap=latest_budget() + latest_recap(), budget_banner=budget_banner(), numbers=numbers_band(docs, periods, site), n=f"{len(docs):,}", nb=len(blist), added=f"{added30:,}", fy=first_year, ly=today.year,
+    home = HOME_BODY.format(mill=home_mill(), recap=latest_budget() + latest_recap(), budget_banner=budget_banner(), numbers=numbers_band(docs, periods, site), n=f"{len(docs):,}", nb=len(blist), added=f"{added30:,}", fy=first_year, ly=today.year,
                             cards=cards, bcards=bcards, asof=esc(site.built), toggle=toggle)
     site.write("/", SITE_NAME, home)
 
@@ -1003,6 +1003,25 @@ def mill_box(m):
             '</aside>')
 
 
+def home_mill():
+    """The projected mill rate as the first card beside the home page's headline, linking to the Budget page."""
+    m = mill_projection()
+    if not m:
+        return ""
+    p, c = m["p"], m["cases"]
+    fy, prior = p["fiscal_year"], p["prior"]
+    if p.get("adopted_mill_rate"):
+        head, big, sub = f"FY{fy} mill rate", f'{p["adopted_mill_rate"]:.2f}', "set by the Board of Finance"
+    else:
+        head, big = f"FY{fy} mill rate, projected", f'{c["mid"]["mill"]:.1f}'
+        sub = f'likely {c["low"]["mill"]:.1f}–{c["high"]["mill"]:.1f}, down from {prior["mill_rate"]:.2f}'
+    why = (f'Revaluation lowers the rate, but homeowners\' taxes are projected to rise about '
+           f'{c["mid"]["re_tax_change"]:.0f}%.' if p["grand_list"].get("revaluation") else "")
+    return (f'<a class="stat millcard" href="/budget/#mill-rate"><span class="mc-k">{esc(head)}</span>'
+            f'<b>{esc(big)} <small>mills</small></b><span>{esc(sub)}. {esc(why)}</span>'
+            f'<span class="mc-go">See the budget and how it\'s calculated &rarr;</span></a>')
+
+
 def mill_section(m):
     if not m:
         return ""
@@ -1416,7 +1435,7 @@ saved the moment they're posted and kept even if they're later changed or taken 
 <button>Search</button></div></form>
 </div>
 <div class="stats">
-<div class="stat"><b>{n}</b><span>documents archived from {nb} boards</span></div>
+{mill}<div class="stat"><b>{n}</b><span>documents archived from {nb} boards</span></div>
 <div class="stat hot"><b>{added}</b><span>new documents in the last 30 days</span></div>
 <div class="stat"><b>{fy}–{ly}</b><span>years of meetings covered</span></div>
 </div>

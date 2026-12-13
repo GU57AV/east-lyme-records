@@ -330,3 +330,12 @@ svg.chart { display: block; width: 100%; height: auto; overflow: visible; }
 .millbox .mb-r { color: var(--muted); }
 .millbox .mb-u { font-size: .78rem; color: var(--muted); margin: .3rem 0 0; }
 @media (max-width: 720px) { .millbox { float: none; width: auto; margin: 0 0 1.2rem; } }
+
+/* projected mill rate card, first in the home page's stats column */
+a.stat.millcard { display: block; color: inherit; text-decoration: none; border-left-color: var(--rust-hi); }
+a.stat.millcard:hover { border-color: var(--rust-hi); }
+.millcard .mc-k { display: block; font: 500 .72rem/1.3 var(--mono); letter-spacing: .1em; text-transform: uppercase; color: var(--rust-hi); margin-bottom: .2rem; }
+.millcard b { font-size: clamp(2.3rem, 4vw, 3rem); }
+.millcard b small { font: 500 1rem var(--sans, system-ui); color: var(--muted); }
+.millcard .mc-go { display: block; margin-top: .45rem; color: var(--teal); font-weight: 600; font-size: .9rem; }
+@media (max-width: 900px) { .stats .millcard { grid-column: 1 / -1; } }
