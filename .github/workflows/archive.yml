@@ -83,6 +83,11 @@ jobs:
           NTFY_REMINDER_TOPIC: ${{ secrets.NTFY_REMINDER_TOPIC }}
         run: python archiver/compliance.py --open-issues
 
+      # The weekly recap (written in a sandbox that can't reach YouTube) reads this saved list of meeting videos.
+      - name: Save new meeting videos from the YouTube channel feeds
+        continue-on-error: true
+        run: python archiver/recap.py videos
+
       - name: Build RSS feeds
         continue-on-error: true
         run: python archiver/feeds.py

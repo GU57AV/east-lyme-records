@@ -13,6 +13,7 @@ Two steps around a writer (Claude, run weekly as a Claude Code scheduled task in
 Usage:
   python archiver/recap.py brief [--week 2026-W49] [--out recap-brief.md]   (also writes recap-brief.json)
   python archiver/recap.py finish --brief recap-brief.md --body draft.md [--pr-body pr.md]
+  python archiver/recap.py videos      (run by the archive workflow: saves new meeting videos to state/videos.json)
 --week defaults to the last full week before today. "brief" exits with code 3 if the week had no meetings.
 """
 from __future__ import annotations
@@ -228,29 +229,66 @@ def parse_video(title: str) -> tuple[str, dt.date, str] | None:
     return None
 
 
-def find_videos(meetings: list[dict]) -> tuple[dict, list[str], list[str]]:
-    """{(board, date): [video]} for the meetings, plus unmatched recent meeting videos and feed errors."""
-    found, unmatched, errors = {}, [], []
-    wanted = {(mt["board"], mt["date"]) for mt in meetings}
-    dates = [mt["date"] for mt in meetings]
+VIDEOS = ROOT / "state" / "videos.json"  # meeting videos seen in the channel feeds, kept by save_videos()
+
+
+def save_videos() -> int:
+    """Add the meeting videos now in both channel feeds to state/videos.json. The feeds list only the latest
+    15 videos and some places (the cloud sandbox that writes the recap) cannot reach YouTube, so the archive
+    workflow calls this on every run and the recap reads the saved list. Returns the number of new videos."""
+    try:
+        saved = json.loads(VIDEOS.read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        saved = {}
+    now = dt.datetime.now(dt.timezone.utc).replace(microsecond=0).isoformat()
+    added = 0
     for name, cid in CHANNELS.items():
         try:
             entries = fetch_feed(cid)
-        except Exception as e:  # the recap still works without videos
-            errors.append(f"{name} channel feed: {e}")
+        except Exception as e:
+            print(f"{name} channel feed: {e}")
             continue
         for v in entries:
             p = parse_video(v["title"])
-            if not p:
+            if not p or v["id"] in saved:
                 continue
             slug, d, label = p
-            v = dict(v, url=f"https://www.youtube.com/watch?v={v['id']}", label=label)
-            if (slug, d) in wanted:
-                found.setdefault((slug, d), []).append(v)
-            elif dates and min(dates) <= d <= max(dates):
-                unmatched.append(f"[{v['title']}]({v['url']})")
-    return found, unmatched, errors
+            saved[v["id"]] = {"title": v["title"], "board": slug, "date": d.isoformat(), "label": label,
+                              "channel": name, "first_seen_utc": now}
+            added += 1
+    VIDEOS.write_text(json.dumps(dict(sorted(saved.items(), key=lambda kv: (kv[1]["date"], kv[0]))),
+                                 indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
+    return added
 
+
+def find_videos(meetings: list[dict]) -> tuple[dict, list[str], list[str]]:
+    """{(board, date): [video]} for the meetings, plus unmatched meeting videos from those dates and notes.
+    Reads the saved list (state/videos.json) and, where YouTube is reachable, the live feeds too."""
+    videos, errors = {}, []
+    try:
+        for vid, v in json.loads(VIDEOS.read_text(encoding="utf-8")).items():
+            videos[vid] = (v["board"], dt.date.fromisoformat(v["date"]), v["title"])
+    except (OSError, ValueError) as e:
+        errors.append(f"No saved video list ({VIDEOS.name}): {e}")
+    for name, cid in CHANNELS.items():
+        try:
+            for v in fetch_feed(cid):
+                p = parse_video(v["title"])
+                if p and v["id"] not in videos:
+                    videos[v["id"]] = (p[0], p[1], v["title"])
+        except Exception as e:  # expected in the cloud sandbox; the saved list covers it
+            if not videos:
+                errors.append(f"{name} channel feed: {e}")
+    found, unmatched = {}, []
+    wanted = {(mt["board"], mt["date"]) for mt in meetings}
+    dates = [mt["date"] for mt in meetings]
+    for vid, (slug, d, title) in videos.items():
+        v = {"id": vid, "title": title, "url": f"https://www.youtube.com/watch?v={vid}"}
+        if (slug, d) in wanted:
+            found.setdefault((slug, d), []).append(v)
+        elif dates and min(dates) <= d <= max(dates):
+            unmatched.append(f"[{title}]({v['url']})")
+    return found, unmatched, errors
 
 
 # ---------------------------------------------------------------- step 1: the brief
@@ -420,11 +458,16 @@ def main() -> int:
     b = sp.add_parser("brief", help="gather a week's documents into a brief for the writer")
     b.add_argument("--week")
     b.add_argument("--out", default="recap-brief.md")
+    sp.add_parser("videos", help="save the meeting videos now in the channel feeds to state/videos.json")
     f = sp.add_parser("finish", help="check the draft, link its sources, write reports/recap/<week>.md")
     f.add_argument("--brief", default="recap-brief.md")
     f.add_argument("--body", required=True, help="the draft: Markdown with [S#] source tags")
     f.add_argument("--pr-body", help="write a pull request description to this file")
     a = ap.parse_args()
+
+    if a.cmd == "videos":
+        print(f"{save_videos()} new meeting video(s) saved to state/{VIDEOS.name}")
+        return 0
 
     if a.cmd == "brief":
         monday, sunday = week_bounds(a.week, dt.datetime.now(ET).date())
