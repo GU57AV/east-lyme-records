@@ -686,6 +686,9 @@ def budget_documents():
         url = site_path(md.relative_to(ROOT).as_posix()) if md.exists() else None
         if not url or m.get("removed_from_listing_utc"):
             continue
+        # when the archive first saved it; blank for files saved in a board's first (initial) import, when years
+        # of old documents are saved at once, so an old file isn't shown as newly posted
+        seen = "" if m.get("seen_in_initial_import") else m.get("first_seen_utc", "")
         if board == "town-budget":
             parts = [p for p in urllib.parse.urlparse(m.get("listing_page", "")).path.split("/") if p]
             sub = parts[parts.index("budget-information") + 1:] if "budget-information" in parts else []
@@ -697,14 +700,14 @@ def budget_documents():
                            lambda w: w.group(0).capitalize() if w.group(0).lower() not in ("proposed", "approved",
                                                                 "adopted", "budget") else w.group(0).lower(), stage)
             stage = stage[:1].upper() + stage[1:]
-            out.append(("town", fy, stage, title, url, m.get("first_seen_utc", "")))
+            out.append(("town", fy, stage, title, url, seen))
         elif m.get("kind") == "other" and re.search(r"budget", title, re.I):
             fy = fy_of(title, m.get("filename", ""))
             if not fy:
                 head = md.read_text(encoding="utf-8", errors="replace")[:8000]
                 pairs = [int(a) for a, b in FY_RE.findall(head) if int(b) == (int(a) + 1) % 100]
                 fy = f"{max(pairs)}-{str(max(pairs) + 1)[2:]}" if pairs else ""
-            out.append(("school", fy, "", title, url, m.get("first_seen_utc", "")))
+            out.append(("school", fy, "", title, url, seen))
     return sorted(out, key=lambda r: (r[1], r[5]), reverse=True)
 
 
@@ -713,7 +716,8 @@ def budget_banner():
     docs = budget_documents()
     if not docs:
         return ""
-    newest = max(docs, key=lambda r: r[5])
+    # the newest document posted since the archive started watching; failing that, the latest fiscal year's
+    newest = max(docs, key=lambda r: r[5]) if any(r[5] for r in docs) else docs[0]
     upd = budget_files()
     latest = ""
     if upd:
