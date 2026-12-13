@@ -1,19 +1,19 @@
 """Weekly recap: a short news-style article about one week of East Lyme's public meetings.
 
-Gathers the week's agendas and minutes from the archive (meetings held Monday to Sunday, Eastern time,
-plus minutes posted that week for earlier meetings, plus agendas for the following week), finds the
-meetings' videos on the Town's and the schools' YouTube channels (public channel feeds), and asks the
-Claude API to draft the article from those documents only. Every sentence the model writes is tied to
-the documents through the API's citations; the script turns them into links and marks any paragraph
-without one. The draft goes to reports/recap/<week>.md; the weekly workflow opens a pull request with it,
-and nothing is published until the editor merges it.
+Two steps around a writer (Claude, run weekly as a Claude Code scheduled task in the cloud):
+
+  brief   gathers the week's agendas and minutes from the archive (meetings held Monday to Sunday, Eastern
+          time, plus minutes posted that week for earlier meetings, plus agendas for the following week),
+          finds the meetings' videos on the Town's and the schools' YouTube channels (public channel feeds),
+          and writes a brief: the writing rules, then every document as a numbered source [S1], [S2], ...
+  finish  reads the writer's draft, turns its [S#] tags into numbered links to the archive pages, marks
+          every line that has no source, writes reports/recap/<week>.md and the index, and a description
+          for the pull request. Nothing is published until the editor merges that pull request.
 
 Usage:
-  python archiver/recap.py [--week 2026-W49] [--dry-run] [--pr-body FILE]
-    --week      ISO week to recap (default: the last full week before today, Eastern time)
-    --dry-run   gather the sources and print the plan; no API call, nothing written
-    --pr-body   write a summary for the pull request (sources, checks, cost) to FILE
-Needs: ANTHROPIC_API_KEY (or another credential the anthropic SDK accepts) unless --dry-run.
+  python archiver/recap.py brief [--week 2026-W49] [--out recap-brief.md]   (also writes recap-brief.json)
+  python archiver/recap.py finish --brief recap-brief.md --body draft.md [--pr-body pr.md]
+--week defaults to the last full week before today. "brief" exits with code 3 if the week had no meetings.
 """
 from __future__ import annotations
 
@@ -34,8 +34,6 @@ try:
     ET = ZoneInfo("America/New_York")
 except Exception:  # Windows without the tzdata package: standard time is close enough for dates
     ET = dt.timezone(dt.timedelta(hours=-5), "ET")
-MODEL = "claude-opus-5-5"
-PRICE_IN, PRICE_OUT = 4.00, 20.00  # US$ per million tokens for MODEL
 MAX_CHARS = 80_000  # per document; longer texts are cut and the cut is reported
 UA = "east-lyme-records weekly recap (+https://github.com/GU57AV/east-lyme-records)"
 
@@ -62,24 +60,25 @@ MONTHS = {m: i for i, m in enumerate(
     ["january", "february", "march", "april", "may", "june", "july", "august", "september", "october",
      "november", "december"], 1)}
 
-SYSTEM = """You write a weekly recap of the Town of East Lyme, Connecticut's public meetings for eastlyme.org, \
-a resident-run archive of the Town's meeting records. Readers are residents who want to know what their boards \
-and commissions did this week without reading every document.
+RULES = """You are writing the weekly recap of the Town of East Lyme, Connecticut's public meetings for \
+eastlyme.org, a resident-run archive of the Town's meeting records. Readers are residents who want to know what their \
+boards and commissions did this week without reading every document.
 
 Rules, all of them strict:
-- Use only the documents provided. Do not add background, history, context or explanations from outside them, \
+- Use only the sources in this brief. Do not add background, history, context or explanations from anywhere else, \
 and do not guess at anything they leave out (outcomes, reasons, motives, vote counts, amounts, dates, names).
-- Every factual sentence must be supported by a passage in the documents, so that it can be cited.
+- End every sentence and every bullet with the tag of the source(s) it rests on, like [S3] or [S3][S7]. \
+A sentence you cannot tag does not belong in the recap. Tag only sources that actually say it.
 - An agenda only shows what a board planned to discuss. Never describe an agenda item as discussed, decided or \
 approved; say it was "on the agenda" or "scheduled". Outcomes come only from minutes.
 - If a meeting has an agenda but no minutes yet, say the minutes have not been posted yet.
 - Neutral, factual tone, like a wire-service local news brief. No opinions, praise, criticism, adjectives of \
 judgment ("controversial", "important", "heated"), or speculation about what will happen.
-- Name people only as the documents name them, with the role the documents give them. Do not name members of \
+- Name people only as the sources name them, with the role the sources give them. Do not name members of \
 the public who spoke; say "a resident" or "members of the public" instead.
 - Keep motions and votes exact: who moved, the result, and the count when the minutes give it.
-- Plain language. Spell out abbreviations on first use when the documents make their meaning clear.
-- OCR text may contain errors. If a passage is too garbled to be sure what it says, leave it out.
+- Plain language. Spell out abbreviations on first use when the sources make their meaning clear.
+- The texts come from OCR and may contain errors. If a passage is too garbled to be sure what it says, leave it out.
 
 Format (Markdown, no title; the page adds its own):
 ## Highlights
@@ -92,7 +91,7 @@ One bullet per meeting scheduled next week with the main items on its agenda. Le
 are no agendas for next week.
 
 Length: about 500 to 900 words in all. Skip routine items (approval of prior minutes, adjournment, \
-correspondence lists) unless something notable happened."""
+correspondence lists) unless something notable happened. Do not add a list of sources; the page adds one."""
 
 
 # ---------------------------------------------------------------- dates
@@ -253,13 +252,15 @@ def find_videos(meetings: list[dict]) -> tuple[dict, list[str], list[str]]:
     return found, unmatched, errors
 
 
-# ---------------------------------------------------------------- the draft
+
+# ---------------------------------------------------------------- step 1: the brief
 
 def sources(meetings: list[dict], nxt: list[dict], names: dict, monday: dt.date) -> tuple[list[dict], list[str]]:
-    """Numbered sources (one per document) and notes about cut texts."""
+    """Numbered sources S1, S2, ... (one per document) and notes about missing or cut texts."""
     out, notes = [], []
     for group, mts in (("this week", meetings), ("next week", nxt)):
         for mt in mts:
+            mt["srcs"] = []
             for d in mt["docs"]:
                 text = doc_text(d["md"])
                 if not text:
@@ -273,92 +274,83 @@ def sources(meetings: list[dict], nxt: list[dict], names: dict, monday: dt.date)
                 if group == "this week" and d["date"] < monday:
                     when += " (earlier meeting; minutes posted this week)"
                 kind = "Agenda" if d["kind"] == "agendas" else "Minutes"
-                out.append({"doc": d, "link": UP + d["md"].relative_to(ROOT).as_posix().replace(" ", "%20"),
+                n = len(out) + 1
+                mt["srcs"].append(n)
+                out.append({"n": n, "kind": d["kind"], "doc_title": d["title"],
+                            "link": UP + d["md"].relative_to(ROOT).as_posix().replace(" ", "%20"),
                             "title": f"{kind} — {board} — meeting {when} — {d['title']}", "text": text})
     return out, notes
 
 
-def prompt(srcs: list[dict], meetings: list[dict], nxt: list[dict], names: dict, monday: dt.date, sunday: dt.date):
-    blocks = [{"type": "document", "source": {"type": "text", "media_type": "text/plain", "data": s["text"]},
-               "title": s["title"], "citations": {"enabled": True}} for s in srcs]
+def meeting_rows(mts: list[dict], names: dict, videos: dict) -> list[dict]:
+    return [{"name": names.get(mt["board"], mt["board"]) + (" (subcommittee)" if mt["sub"] else ""),
+             "date": mt["date"].isoformat(), "srcs": mt["srcs"],
+             "videos": [v["url"] for v in videos.get((mt["board"], mt["date"]), [])]} for mt in mts]
 
+
+def write_brief(path: Path, monday, sunday, srcs, meetings, nxt, names, videos, unmatched, notes) -> None:
     def lst(mts):
         rows = []
         for mt in mts:
-            have = sorted({"agenda" if d["kind"] == "agendas" else "minutes" for d in mt["docs"]})
+            tags = "".join(f"[S{n}]" for n in mt["srcs"]) or "(no readable documents)"
             rows.append(f"- {names.get(mt['board'], mt['board'])}{' (subcommittee)' if mt['sub'] else ''}, "
-                        f"{day(mt['date'])}: {' and '.join(have)}")
+                        f"{day(mt['date'])}: {tags}")
         return "\n".join(rows) or "- none"
-    blocks.append({"type": "text", "text":
-                   f"Write the recap for the week of {day(monday)} to {day(sunday)}, {sunday.year}.\n\n"
-                   f"Meetings to cover (with the documents available for each):\n{lst(meetings)}\n\n"
-                   f"Meetings scheduled next week:\n{lst(nxt)}"})
-    return blocks
+    fence = "`" * 3
+    L = [f"# Brief: weekly recap for {day(monday)} to {day(sunday)}, {sunday.year}", "",
+         "## Rules", "", RULES, "",
+         "## Meetings to cover (sources for each)", "", lst(meetings), "",
+         "## Meetings scheduled next week", "", lst(nxt), "", "## Sources", ""]
+    for s in srcs:
+        L += [f"### [S{s['n']}] {s['title']}", "", fence + "text", s["text"].replace(fence, "'" * 3), fence, ""]
+    path.write_text("\n".join(L), encoding="utf-8")
+    meta = {"week": week_id(monday), "monday": monday.isoformat(),
+            "sources": [{k: s[k] for k in ("n", "kind", "doc_title", "link", "title")} for s in srcs],
+            "meetings": meeting_rows(meetings, names, videos), "next": meeting_rows(nxt, names, videos),
+            "unmatched_videos": unmatched, "notes": notes}
+    path.with_suffix(".json").write_text(json.dumps(meta, indent=1, ensure_ascii=False), encoding="utf-8")
 
 
-def draft(blocks: list) -> tuple[list, dict]:
-    import anthropic
-    client = anthropic.Anthropic()
-    with client.beta.messages.stream(
-        model=MODEL,
-        max_tokens=64000,
-        thinking={"type": "adaptive"},
-        output_config={"effort": "high"},
-        betas=["server-side-fallback-2026-07-01"],
-        fallbacks="default",  # if the model declines, the API reruns the request on a fallback model
-        system=SYSTEM,
-        messages=[{"role": "user", "content": blocks}],
-    ) as stream:
-        msg = stream.get_final_message()
-    if msg.stop_reason == "refusal":
-        sys.exit(f"The model declined to write the recap: {msg.stop_details}")
-    if msg.stop_reason == "max_tokens":
-        sys.exit("The recap was cut off at the output limit.")
-    u = msg.usage
-    usage = {"model": msg.model, "in": u.input_tokens + (u.cache_read_input_tokens or 0)
-             + (u.cache_creation_input_tokens or 0), "out": u.output_tokens, "request_id": msg._request_id}
-    return [b for b in msg.content if b.type == "text"], usage
+# ---------------------------------------------------------------- step 2: check and publish the draft
+
+TAG = re.compile(r"\s*((?:\[S\d+(?:\s*,\s*S?\d+)*\])+)")
 
 
-def render(text_blocks: list, srcs: list[dict]) -> tuple[str, list[str], set]:
-    """Markdown with a numbered source link after each cited passage; flags paragraphs with no citation."""
-    num: dict = {}  # source index -> number shown to readers, in order of first use
-    parts = []
-    for b in text_blocks:
-        parts.append(b.text)
-        cites = []
-        for c in (b.citations or []):
-            i = getattr(c, "document_index", None)
-            if i is None or not 0 <= i < len(srcs):
+def render(body: str, srcs: list[dict]) -> tuple[str, list[str], set, list[str]]:
+    """Turn [S3] / [S3][S5] / [S3, S5] tags into numbered links to the archive pages. Returns the Markdown,
+    lines without any source, the source numbers used, and tags naming sources that don't exist."""
+    by_n = {s["n"]: s for s in srcs}
+    num: dict = {}  # source number -> number shown to readers, in order of first use
+    bad: list = []
+
+    def sub(m):
+        out = []
+        for n in (int(x) for x in re.findall(r"\d+", m.group(1))):
+            if n not in by_n:
+                bad.append(f"S{n}")
                 continue
-            n = num.setdefault(i, len(num) + 1)
-            if n not in cites:
-                cites.append(n)
-        if cites:
-            mark = "".join(f"[[{n}]]({srcs[i]['link']})" for i, n in sorted(num.items(), key=lambda x: x[1])
-                           if n in cites)
-            # keep the marker before a line break so it stays with its sentence
-            stripped = parts[-1].rstrip("\n")
-            parts[-1] = stripped + mark + parts[-1][len(stripped):]
-    body = "".join(parts).strip()
-    # "transfer [1]." -> "transfer.[1]": source numbers go after the punctuation that ends the passage
+            link = f"[[{num.setdefault(n, len(num) + 1)}]]({by_n[n]['link']})"
+            if link not in out:
+                out.append(link)
+        return "".join(out)
+    body = TAG.sub(sub, body.strip())
+    # "transfer[1]." -> "transfer.[1]": source numbers go after the punctuation that ends the passage
     body = re.sub(r"((?:\[\[\d+\]\]\([^)\s]*\))+)([.,;:])", r"\2\1", body)
     flagged, out = [], []
-    for para in re.split(r"\n{2,}", body):
-        lines = []
-        for line in para.split("\n"):
-            s = line.strip()
-            is_claim = s and not s.startswith("#") and not re.fullmatch(r"[-*_]{3,}", s)
-            if is_claim and "](" + UP not in s:
-                flagged.append(s)
-                line += " **⚠ No source cited: check or remove before merging.**"
-            lines.append(line)
-        out.append("\n".join(lines))
-    return "\n\n".join(out), flagged, set(num)
+    for line in body.split("\n"):
+        s = line.strip()
+        is_claim = s and not s.startswith("#") and not re.fullmatch(r"[-*_]{3,}", s)
+        if is_claim and "](" + UP not in s:
+            flagged.append(s)
+            line += " **⚠ No source cited: check or remove before merging.**"
+        out.append(line)
+    return "\n".join(out), flagged, set(num), bad
 
 
-def write_page(monday, sunday, body, srcs, used, meetings, nxt, videos, names, usage) -> str:
-    wid = week_id(monday)
+def write_page(meta: dict, body: str) -> str:
+    monday = dt.date.fromisoformat(meta["monday"])
+    by_n = {s["n"]: s for s in meta["sources"]}
+    now = dt.datetime.now(ET)
     L = [f"# This week in East Lyme: {span(monday)}", "",
          "> **Written automatically.** An AI model (Claude, by Anthropic) drafted this recap from the agendas and "
          "minutes linked in it; numbers in brackets link to the document each statement comes from. The site's "
@@ -367,21 +359,18 @@ def write_page(monday, sunday, body, srcs, used, meetings, nxt, videos, names, u
          body, "", "## Documents and videos", "",
          "| Meeting | Agenda | Minutes | Video |", "|---|---|---|---|"]
 
-    def row(mt):
-        ag = [s for s in srcs if s["doc"] in mt["docs"] and s["doc"]["kind"] == "agendas"]
-        mi = [s for s in srcs if s["doc"] in mt["docs"] and s["doc"]["kind"] == "minutes"]
-        cell = lambda lst, none: " · ".join(f"[{'view' if len(lst) == 1 else s['doc']['title']}]({s['link']})"
-                                            for s in lst) or none
-        vids = videos.get((mt["board"], mt["date"]), [])
-        vid = " · ".join(f"[watch]({v['url']})" for v in vids) or "—"
-        name = names.get(mt["board"], mt["board"]) + (" (subcommittee)" if mt["sub"] else "")
-        return f"| {name}, {mt['date']:%b} {mt['date'].day} | {cell(ag, '—')} | {cell(mi, 'not posted yet')} | {vid} |"
-    L += [row(mt) for mt in meetings] + [row(mt) for mt in nxt]
+    def cell(lst, none):
+        return " · ".join(f"[{'view' if len(lst) == 1 else s['doc_title']}]({s['link']})" for s in lst) or none
+    for mt in meta["meetings"] + meta["next"]:
+        d = dt.date.fromisoformat(mt["date"])
+        ss = [by_n[n] for n in mt["srcs"]]
+        vid = " · ".join(f"[watch]({u})" for u in mt["videos"]) or "—"
+        L.append(f"| {mt['name']}, {d:%b} {d.day} | {cell([s for s in ss if s['kind'] == 'agendas'], '—')} "
+                 f"| {cell([s for s in ss if s['kind'] == 'minutes'], 'not posted yet')} | {vid} |")
     L += ["", "Videos are listed when the Town or the school district has posted a recording on YouTube. "
           "Meetings of other boards are not recorded.", "",
-          f"_Drafted {dt.datetime.now(ET):%b} {dt.datetime.now(ET).day}, {dt.datetime.now(ET).year} by "
-          f"`{usage.get('model', MODEL)}` from {len(srcs)} documents. "
-          f"[All weekly recaps](README.md) · [Weekly digest for the same week](../digest/{wid}.md)._", ""]
+          f"_Drafted {now:%b} {now.day}, {now.year} by Claude from {len(meta['sources'])} documents. "
+          f"[All weekly recaps](README.md) · [Weekly digest for the same week](../digest/{meta['week']}.md)._", ""]
     return "\n".join(L)
 
 
@@ -399,60 +388,76 @@ def write_index() -> None:
         encoding="utf-8")
 
 
+def pr_body(meta: dict, flagged: list, used: set, bad: list) -> str:
+    monday = dt.date.fromisoformat(meta["monday"])
+    unused = [s["title"] for s in meta["sources"] if s["n"] not in used]
+    P = [f"Automatic draft of the weekly recap for **{span(monday)}**. "
+         f"**Merging this pull request publishes it** on eastlyme.org; close it to discard.", "",
+         "Before merging, read it against the linked documents: every statement should match its source, "
+         "agenda items must not be described as decided, and nothing should go beyond the documents. "
+         "Edit the file in this branch to fix anything.", "",
+         f"- Sources: {len(meta['sources'])} documents from {len(meta['meetings'])} meetings this week and "
+         f"{len(meta['next'])} next week; {len(used)} cited", ""]
+    if flagged:
+        P += [f"### ⚠ {len(flagged)} passage(s) without a cited source", "",
+              "Marked in the text. Check each one against the documents, or remove it.", ""]
+        P += [f"- {f[:200]}" for f in flagged] + [""]
+    if bad:
+        P += ["### ⚠ Tags naming sources that don't exist (removed)", "", ", ".join(sorted(set(bad))), ""]
+    if unused:
+        P += ["### Documents not cited", ""] + [f"- {t}" for t in unused] + [""]
+    if meta["unmatched_videos"]:
+        P += ["### Videos from these dates not matched to a meeting", ""]
+        P += [f"- {u}" for u in meta["unmatched_videos"]] + [""]
+    if meta["notes"]:
+        P += ["### Notes", ""] + [f"- {n}" for n in meta["notes"]] + [""]
+    return "\n".join(P)
+
+
 def main() -> int:
     ap = argparse.ArgumentParser(description=__doc__.split("\n")[0])
-    ap.add_argument("--week")
-    ap.add_argument("--dry-run", action="store_true")
-    ap.add_argument("--pr-body")
+    sp = ap.add_subparsers(dest="cmd", required=True)
+    b = sp.add_parser("brief", help="gather a week's documents into a brief for the writer")
+    b.add_argument("--week")
+    b.add_argument("--out", default="recap-brief.md")
+    f = sp.add_parser("finish", help="check the draft, link its sources, write reports/recap/<week>.md")
+    f.add_argument("--brief", default="recap-brief.md")
+    f.add_argument("--body", required=True, help="the draft: Markdown with [S#] source tags")
+    f.add_argument("--pr-body", help="write a pull request description to this file")
     a = ap.parse_args()
-    monday, sunday = week_bounds(a.week, dt.datetime.now(ET).date())
-    wid = week_id(monday)
-    names = board_names()
-    meetings, nxt = gather(load_docs(), monday, sunday)
-    if not meetings:
-        print(f"{wid}: no meetings with documents; nothing to recap.")
+
+    if a.cmd == "brief":
+        monday, sunday = week_bounds(a.week, dt.datetime.now(ET).date())
+        names = board_names()
+        meetings, nxt = gather(load_docs(), monday, sunday)
+        if not meetings:
+            print(f"{week_id(monday)}: no meetings with documents; nothing to recap.")
+            return 3
+        srcs, notes = sources(meetings, nxt, names, monday)
+        videos, unmatched, feed_errors = find_videos(meetings + nxt)
+        out = Path(a.out)
+        write_brief(out, monday, sunday, srcs, meetings, nxt, names, videos, unmatched, notes + feed_errors)
+        chars = sum(len(s["text"]) for s in srcs)
+        print(f"{week_id(monday)} ({span(monday)}): {len(meetings)} meetings, {len(nxt)} next week, "
+              f"{len(srcs)} sources ({chars:,} characters), {sum(map(len, videos.values()))} videos. "
+              f"Brief: {out} (+ {out.with_suffix('.json').name})")
+        for n in notes + feed_errors:
+            print("  note:", n)
         return 0
-    srcs, notes = sources(meetings, nxt, names, monday)
-    videos, unmatched, feed_errors = find_videos(meetings + nxt)
-    chars = sum(len(s["text"]) for s in srcs)
-    print(f"{wid} ({span(monday)}): {len(meetings)} meetings, {len(nxt)} next week, {len(srcs)} documents, "
-          f"{chars:,} characters (~{chars // 4:,} tokens), {sum(map(len, videos.values()))} videos")
-    for s in srcs:
-        print(f"  {s['title'][:150]}")
-    for n in notes + feed_errors:
-        print("  note:", n)
-    if a.dry_run:
-        return 0
-    text_blocks, usage = draft(prompt(srcs, meetings, nxt, names, monday, sunday))
-    body, flagged, used = render(text_blocks, srcs)
+
+    meta = json.loads(Path(a.brief).with_suffix(".json").read_text(encoding="utf-8"))
+    body = Path(a.body).read_text(encoding="utf-8")
+    body = re.sub(r"\A\s*#\s[^\n]*\n", "", body)  # the page adds its own title
+    body, flagged, used, bad = render(body, meta["sources"])
     OUT.mkdir(parents=True, exist_ok=True)
-    (OUT / f"{wid}.md").write_text(write_page(monday, sunday, body, srcs, used, meetings, nxt, videos, names, usage),
-                                   encoding="utf-8")
+    (OUT / f"{meta['week']}.md").write_text(write_page(meta, body), encoding="utf-8")
     write_index()
-    cost = usage["in"] / 1e6 * PRICE_IN + usage["out"] / 1e6 * PRICE_OUT
-    print(f"Wrote reports/recap/{wid}.md: {usage['in']:,} tokens in, {usage['out']:,} out, about ${cost:.2f}")
     if a.pr_body:
-        unused = [s["title"] for i, s in enumerate(srcs) if i not in used]
-        P = [f"Automatic draft of the weekly recap for **{span(monday)}**. "
-             f"**Merging this pull request publishes it** on eastlyme.org; close it to discard.", "",
-             "Before merging, read it against the linked documents: every statement should match its source, "
-             "agenda items must not be described as decided, and nothing should go beyond the documents. "
-             "Edit the file in this branch to fix anything.", "",
-             f"- Sources: {len(srcs)} documents from {len(meetings)} meetings this week and {len(nxt)} next week; "
-             f"{len(used)} cited",
-             f"- Model: `{usage['model']}`; {usage['in']:,} input and {usage['out']:,} output tokens, "
-             f"about ${cost:.2f} (request `{usage['request_id']}`)", ""]
-        if flagged:
-            P += [f"### ⚠ {len(flagged)} passage(s) without a cited source", "",
-                  "Marked in the text. Check each one against the documents, or remove it.", ""]
-            P += [f"- {f[:200]}" for f in flagged] + [""]
-        if unused:
-            P += ["### Documents not cited", ""] + [f"- {t}" for t in unused] + [""]
-        if unmatched:
-            P += ["### Videos from these dates not matched to a meeting", ""] + [f"- {u}" for u in unmatched] + [""]
-        if notes or feed_errors:
-            P += ["### Notes", ""] + [f"- {n}" for n in notes + feed_errors] + [""]
-        Path(a.pr_body).write_text("\n".join(P), encoding="utf-8")
+        Path(a.pr_body).write_text(pr_body(meta, flagged, used, bad), encoding="utf-8")
+    print(f"Wrote reports/recap/{meta['week']}.md: {len(used)} of {len(meta['sources'])} sources cited, "
+          f"{len(flagged)} passage(s) without a source, {len(set(bad))} unknown tag(s).")
+    for s in flagged:
+        print("  no source:", s[:160])
     return 0
 
 
