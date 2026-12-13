@@ -24,16 +24,22 @@ from pathlib import Path
 
 import markdown
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import charts  # noqa: E402  (inline SVG charts)
+
 ROOT = Path(__file__).resolve().parent.parent
 STATIC = Path(__file__).resolve().parent / "static"
 REPO = "https://github.com/GU57AV/east-lyme-records"
 BLOB = REPO + "/blob/main/"
 TREE = REPO + "/tree/main/"
 RELEASES = REPO + "/releases/download/download/"
-SITE_NAME = "East Lyme Records"
+SITE_NAME = "East Lyme Watch"
 SUBSTACK = "https://eastlymeprivacy.substack.com/"
 MAX_FILES = 19500
 MD_DIRS = ("records", "reports", "charter_code", "changes")
+PAGES = Path(__file__).resolve().parent / "pages"  # pages written for the website (About, FOIA how-to)
+CONTACT = "hello@eastlyme.org"
+FOIA_EMAIL = "foia@eastlyme.org"
 KIND = {"agendas": "Agenda", "minutes": "Minutes", "other": "Other document"}
 
 esc = html.escape
@@ -151,8 +157,8 @@ def front_matter(text):
 
 # ---------------------------------------------------------------- page template
 
-NAV = [("/records/", "Boards"), ("/budget/", "Budget"), ("/search/", "Search"), ("/foia/", "FOIA"), ("/forum/", "Forum"), ("/reports/", "Reports"),
-       ("/charter_code/", "Charter & Code"), ("/downloads/", "Downloads"), ("/about/", "About"),
+NAV = [("/records/", "Boards"), ("/budget/", "Budget"), ("/grants/", "Grants"), ("/foia/", "FOIA"), ("/forum/", "Forum"), ("/reports/", "Reports"),
+       ("/charter_code/", "Charter & Code"), ("/about/", "About"),
        (SUBSTACK, "Newsletter")]
 
 
@@ -194,8 +200,8 @@ def page(title, body, url, base, description="", built=""):
 {body}
 </main>
 <footer>
-  <p>East Lyme Records is an independent public-records archive. Source, data and history:
-  <a href="{REPO}">GitHub</a>. Report a problem: <a href="{REPO}/issues">open an issue</a>.
+  <p>East Lyme Watch is an independent, resident-run site that archives East Lyme's public records and tracks its budgets and grants. Source, data and history:
+  <a href="{REPO}">GitHub</a>. <a href="/downloads/">Download everything</a> · <a href="/search/">Search by title, board and date</a>. Report a problem: <a href="mailto:{CONTACT}">{CONTACT}</a>.
   News and analysis: <a href="{SUBSTACK}">East Lyme Privacy on Substack</a>.</p>
   <p class="small">Site built {esc(built)}.</p>
 </footer>
@@ -228,12 +234,15 @@ class Site:
         return re.sub(r"^East Lyme (?=.)", "", self.board_name(slug))
 
     # -- generic Markdown pages
-    def md_page(self, rel, extra_top=""):
-        text = (ROOT / rel).read_text(encoding="utf-8")
+    def md_page(self, rel, extra_top="", src=None):
+        """Publish rel (repo-relative Markdown) at its site address. With src, the text comes from that file
+        instead (a page written for the website, such as site/pages/about.md for README.md); links in it are
+        read as if they were in rel."""
+        text = (src or ROOT / rel).read_text(encoding="utf-8")
         title = first_heading(text, Path(rel).stem)
         body = rewrite_links(rel, md_to_html(text))
         body = re.sub(r"(<p>Source: <a [^>]+>[^<]*</a>)<br />\n", r"\1</p>\n<p>", body)
-        gh = f'<p class="small src"><a href="{BLOB}{rel}">View this page on GitHub</a></p>'
+        gh = "" if src else f'<p class="small src"><a href="{BLOB}{rel}">View this page on GitHub</a></p>'
         self.write(site_path(rel), title, extra_top + body + gh)
         return title
 
@@ -395,7 +404,7 @@ def build(out, base):
                 changes.append((rel, title))
 
     # About = README
-    site.md_page("README.md")
+    site.md_page("README.md", src=PAGES / "about.md")  # the README is for GitHub; the site has its own About
 
     # reports index
     items = "".join(f'<li><a href="{site_path(r)}">{esc(t)}</a></li>'
@@ -431,9 +440,10 @@ def build(out, base):
     build_recap_feed(site)
     build_budget(site)
     build_budget_page(site)
+    build_grants_page(site)
 
     # search data
-    blist = sorted({d["b"] for d in docs})
+    blist = sorted({d["b"] for d in docs} - {"town-budget"})  # budget pages are on /budget/, not a board
     bidx = {b: i for i, b in enumerate(blist)}
     data = {"boards": [[b, site.short_name(b)] for b in blist],
             "docs": [[d["t"], bidx[d["b"]], d["k"], d["d"], d["u"], d["s"]] for d in docs]}
@@ -510,7 +520,7 @@ def build(out, base):
     toggle = "".join(f'<button type="button" class="ptab" data-period="{i}" aria-pressed="{"true" if i == 0 else "false"}">'
                      f'{esc(label)}</button>' for i, (label, _) in enumerate(periods))
     bcards = "".join(bcard(b) for b in sorted(blist, key=lambda b: -counts[b]))
-    home = HOME_BODY.format(recap=latest_budget() + latest_recap(), budget_banner=budget_banner(), n=f"{len(docs):,}", nb=len(blist), added=f"{added30:,}", fy=first_year, ly=today.year,
+    home = HOME_BODY.format(recap=latest_budget() + latest_recap(), budget_banner=budget_banner(), numbers=numbers_band(docs, periods, site), n=f"{len(docs):,}", nb=len(blist), added=f"{added30:,}", fy=first_year, ly=today.year,
                             cards=cards, bcards=bcards, asof=esc(site.built), toggle=toggle)
     site.write("/", SITE_NAME, home)
 
@@ -554,7 +564,7 @@ def build_recap_feed(site):
                      f'<guid isPermaLink="true">{esc(url)}</guid><pubDate>{format_datetime(when)}</pubDate>'
                      f"<description>{esc(html_body)}</description></item>")
     xml = ('<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0"><channel>'
-           f"<title>East Lyme Records: weekly recap</title><link>{esc(site.base)}/reports/recap/</link>"
+           f"<title>East Lyme Watch: weekly recap</title><link>{esc(site.base)}/reports/recap/</link>"
            "<description>A short article each week about what East Lyme's boards and commissions did, drafted "
            "automatically from the meeting agendas and minutes and checked before publishing. Unofficial; the "
            "Town's records are the official source.</description><language>en-us</language>"
@@ -594,7 +604,7 @@ def build_budget(site):
                      f'<guid isPermaLink="true">{esc(url)}</guid><pubDate>{format_datetime(when)}</pubDate>'
                      f"<description>{esc(html_body)}</description></item>")
     xml = ('<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0"><channel>'
-           f"<title>East Lyme Records: budget updates</title><link>{esc(site.base)}/reports/budget/</link>"
+           f"<title>East Lyme Watch: budget updates</title><link>{esc(site.base)}/reports/budget/</link>"
            "<description>When the Town of East Lyme or its schools post new budget documents: what changed and "
            "what explanation the documents give. Drafted automatically from the documents and checked before "
            "publishing. Unofficial; the Town's and the school district's documents are the official source."
@@ -686,6 +696,92 @@ def budget_banner():
             f'<a class="cta" href="/budget/">Review the budget &rarr;</a></section>')
 
 
+def town_finance():
+    f = ROOT / "state" / "town_finance.json"
+    try:
+        return json.loads(f.read_text(encoding="utf-8")) if f.exists() else {}
+    except ValueError:
+        return {}
+
+
+FIN_NAMES = {"adopted_budget": "Adopted budget", "total_spending": "Total spending (audited)",
+             "property_tax": "Property tax collected (audited)", "net_grand_list": "Grand list (assessed)",
+             "equalized_grand_list": "Grand list (market value, state estimate)"}
+
+
+def pct(a, b):
+    return 100 * (b - a) / a
+
+
+def growth_chart(fin, base="2019", keys=("adopted_budget", "net_grand_list", "equalized_grand_list"), w=640, h=300):
+    """Index chart: each series as a share of its value in fiscal year `base` (= 100)."""
+    ser = fin.get("series", {})
+    out = []
+    for k in keys:
+        s = ser.get(k, {})
+        if base in s:
+            out.append((FIN_NAMES[k], {f"FY{y[2:]}": 100 * v / s[base] for y, v in s.items() if y >= base}))
+    marks = {"FY23": "Revaluation"} if any("FY23" in s for _, s in out) else None
+    return charts.line(out, f"Growth since fiscal year {base}, {base} = 100", fmt=lambda v: f"{v:.0f}", w=w, h=h,
+                       marks=marks, baseline=100)
+
+
+def growth_summary(fin, base="2019"):
+    """Plain sentences comparing budget and grand list growth; every figure is computed from the state data."""
+    ser = fin.get("series", {})
+    bud, net, eq = (ser.get(k, {}) for k in ("adopted_budget", "net_grand_list", "equalized_grand_list"))
+    if not (base in bud and base in net):
+        return ""
+    end = max(y for y in bud if y in net)
+    b, n = pct(bud[base], bud[end]), pct(net[base], net[end])
+    txt = (f"From fiscal year {base} to {end}, the adopted budget grew <b>{b:.0f}%</b> and the assessed grand list "
+           f"grew <b>{n:.0f}%</b>, so the budget grew {'faster' if b > n else 'slower' if b < n else 'at the same rate'}. "
+           "The assessed figure includes the jump from the town-wide revaluation of October 2021, first taxed in "
+           "fiscal year 2023.")
+    if base in eq:
+        e_end = max(eq)
+        e = pct(eq[base], eq[e_end])
+        b2 = pct(bud[base], bud[e_end]) if e_end in bud else None
+        txt += (f" The state's estimate of full market value (the equalized grand list), which isn't affected by "
+                f"revaluations, grew <b>{e:.0f}%</b> from {base} to {e_end}"
+                + (f", while the budget grew {b2:.0f}% over the same years." if b2 is not None else "."))
+    return f'<p>{txt} <span class="small">(Percentages calculated from the state data below.)</span></p>'
+
+
+def finance_table(fin):
+    ser = fin.get("series", {})
+    keys = [k for k in ("adopted_budget", "total_spending", "property_tax", "net_grand_list", "equalized_grand_list")
+            if ser.get(k)]
+    years = sorted({y for k in keys for y in ser[k]}, reverse=True)
+    head = "".join(f"<th>{esc(FIN_NAMES[k])}</th>" for k in keys)
+    rows = ""
+    for y in years:
+        cells = ""
+        for k in keys:
+            v, prev = ser[k].get(y), ser[k].get(str(int(y) - 1))
+            ch = f' <span class="small">({pct(prev, v):+.1f}%)</span>' if v and prev else ""
+            cells += f'<td class="nw">{"$" + format(v, ",") + ch if v else "–"}</td>'
+        rows += f"<tr><th>FY{y}</th>{cells}</tr>"
+    srcs = " · ".join(f'<a href="{esc(v["url"])}">{esc(v["dataset"])}</a>'
+                      for v in {d["url"]: d for d in fin.get("sources", {}).values()}.values())
+    return (f'<details><summary>The numbers, by fiscal year (change from the year before)</summary><div class="tbl"><table>'
+            f'<tr><th>Fiscal year</th>{head}</tr>{rows}</table></div></details>'
+            f'<p class="small">Source: State of Connecticut open data, {srcs}. A fiscal year runs July 1 to June 30 '
+            'and is named by the year it ends; a grand list dated October 1 pays for the fiscal year that begins 21 '
+            'months later. The adopted budget is as certified for the state\'s municipal spending cap, which can leave '
+            'out some items such as debt service.</p>')
+
+
+def finance_section():
+    fin = town_finance()
+    if not fin.get("series"):
+        return ""
+    return ('<h2 id="growth">Is the budget growing faster than property values?</h2>'
+            '<p class="small">The grand list is the total value of taxable property in town; the budget is mostly '
+            'paid for by taxing it. When the budget grows faster than the grand list, the tax rate goes up.</p>'
+            f'<div class="chartbox">{growth_chart(fin)}</div>{growth_summary(fin)}{finance_table(fin)}')
+
+
 def build_budget_page(site):
     docs = budget_documents()
     upd = budget_files()
@@ -696,6 +792,7 @@ def build_budget_page(site):
              '<p class="lede">Where the money goes, year by year: the budget documents the Town and the Board of '
              'Education post, saved here as they are posted, and short updates on what changed each time new ones '
              'appear. Every document links to the Town\'s original file. The fiscal year runs July 1 to June 30.</p>',
+             finance_section(),
              '<h2>Budget updates</h2>',
              '<p class="small">Written automatically when new budget documents are posted: what changed, and what '
              'explanation, if any, the documents give, with charts over the years. Every statement and number links '
@@ -727,6 +824,161 @@ def build_budget_page(site):
                          f'{inner}</details>')
     site.write("/budget/", "Budget", "".join(parts),
                description="East Lyme's Town and school budget documents by fiscal year, with updates on what changed.")
+
+
+def grant_data():
+    """Published grants (reports/grants/, added by merged pull requests), one record per grant for totals."""
+    sys.path.insert(0, str(ROOT / "archiver"))
+    try:
+        import grants as g
+    except Exception:  # noqa: BLE001
+        return [], {}
+    data = g.load_json(g.DATA, {"grants": []})["grants"]
+    return g.counted(data), g.load_json(g.AFF, {"orgs": {}}).get("orgs", {})
+
+
+def grants_by_year(gr):
+    by = {}
+    for x in gr:
+        by[x["date"][:4]] = by.get(x["date"][:4], 0) + x["amount"]
+    return sorted(by.items())
+
+
+def build_grants_page(site):
+    gr, aff = grant_data()
+    head = ('<p class="kicker">Money the Town gives to organizations</p><h1>Grants</h1>'
+            '<p class="lede">Grants, donations and awards the Town of East Lyme, its boards, funds and town meetings '
+            'gave to outside organizations, as recorded in the minutes: nonprofits, community groups and businesses. '
+            'Add them up by organization and years below.</p>'
+            '<p class="small">Found and checked automatically: each record links to the minutes it comes from, and '
+            'its quoted words, amount and organization were checked against them before an editor reviewed it. A '
+            'grant recorded at several meetings (recommended, approved, paid) is counted once. Only grants recorded '
+            'in the archived minutes are included, so totals can be incomplete. '
+            '<a href="/reports/grants/">About the data</a>.</p>')
+    if not gr:
+        site.write("/grants/", "Grants", head + "<p><b>The first grants are being read from the minutes now</b> and "
+                   "will appear here once they've been reviewed.</p>",
+                   description="Grants the Town of East Lyme gave to organizations, from the minutes.")
+        return
+    years = sorted({x["date"][:4] for x in gr})
+    rows = [{"o": x["org"], "r": x["recipient"], "a": x["amount"], "y": x["date"][:4], "d": x["date"],
+             "p": x["purpose"], "f": x["fund"], "b": x["body"], "u": site_path(x["md"]) or ""} for x in gr]
+    orgs = {}
+    for x in gr:
+        o = orgs.setdefault(x["org"], {"name": x["recipient"], "total": 0.0, "n": 0})
+        o["total"] += x["amount"]
+        o["n"] += 1
+    opts = "".join(f'<option value="{esc(k)}">{esc(v["name"])}</option>'
+                   for k, v in sorted(orgs.items(), key=lambda kv: kv[1]["name"].lower()))
+    yopts = lambda sel: "".join(f'<option{" selected" if y == sel else ""}>{y}</option>' for y in years)
+    chart = charts.bars(grants_by_year(gr), "Grants to organizations by year", fmt=charts.money)
+    top = sorted(orgs.items(), key=lambda kv: -kv[1]["total"])[:12]
+    topchart = charts.hbars([(v["name"], v["total"], "ch-s0") for _, v in top], "Largest recipients, all years",
+                            maxv=max(v["total"] for _, v in top), suffix="", w=640) if top else ""
+    topchart = re.sub(r">(\d+(?:\.\d+)?)</text>", lambda m: ">" + charts.money(float(m.group(1))) + "</text>", topchart)
+    org_html = []
+    for k, v in sorted(orgs.items(), key=lambda kv: -kv[1]["total"]):
+        a = aff.get(k, {})
+        ppl = a.get("people") or []
+        reg = a.get("match")
+        if reg:
+            plist = "".join(f'<li>{esc(p["name"])}{" (" + esc(p["role"]) + ")" if p.get("role") else ""}'
+                            + (f'<span class="tag">Town board: {esc("; ".join(p["town_boards"]))}</span>' if p["town_boards"] else "")
+                            + "</li>" for p in ppl)
+            affil = (f'<p class="small">Affiliates listed in the state business registry for '
+                     f'<a href="{esc(reg["url"], quote=True)}">{esc(reg["name"] or "")}</a>'
+                     f'{" (" + esc(reg["status"]) + ")" if reg.get("status") else ""}:</p>'
+                     + (f"<ul>{plist}</ul>" if plist else '<p class="small">No people listed.</p>'))
+        else:
+            affil = '<p class="small">Not found in the state business registry under this name.</p>' if a else ""
+        org_html.append(f'<div class="org" data-org="{esc(k)}"><h3>{esc(v["name"])}</h3><p>{v["n"]} grant'
+                        f'{"" if v["n"] == 1 else "s"}, {charts.money(v["total"])} in all</p>{affil}</div>')
+    body = (head
+            + f'<div class="chartbox">{chart}</div>'
+            + '<h2>Grant calculator</h2><div class="calc">'
+            f'<label>Organization<select id="go" multiple size="6"><option value="" selected>All organizations</option>{opts}</select></label>'
+            f'<label>From<select id="gy0">{yopts(years[0])}</select></label>'
+            f'<label>To<select id="gy1">{yopts(years[-1])}</select></label>'
+            '<label>Search<input id="gq" type="search" placeholder="Purpose, fund, board"></label></div>'
+            '<p class="calc-total" id="gt"></p><p class="small" id="gn"></p>'
+            '<div class="tbl"><table class="list" id="gtab"></table></div>'
+            + (f'<h2>Largest recipients</h2><div class="chartbox">{topchart}</div>' if topchart else "")
+            + '<h2>Organizations and their affiliates</h2><p class="small">Affiliates are the principals (officers, '
+            'directors or members) the Connecticut business registry lists for an organization with a matching name; a '
+            'match by name can be wrong, and listings can be out of date. "Town board" marks someone whose name matches a '
+            'current or former member of a Town board or commission in the Town\'s membership records; it does not mean '
+            'they had any role in the grant.</p>' + "".join(org_html)
+            + '<script type="application/json" id="gdata">' + json.dumps(rows).replace("</", "<\\/") + '</script>'
+            + GRANTS_JS)
+    site.write("/grants/", "Grants", body, description="Grants the Town of East Lyme gave to organizations, by year and recipient.")
+
+
+GRANTS_JS = """<script>
+(() => {
+  const rows = JSON.parse(document.getElementById('gdata').textContent);
+  const $ = id => document.getElementById(id);
+  const money = v => '$' + v.toLocaleString('en-US', {maximumFractionDigits: 0});
+  const esc = s => String(s).replace(/[&<>"]/g, c => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;'}[c]));
+  function run() {
+    const orgs = [...$('go').selectedOptions].map(o => o.value).filter(Boolean);
+    const y0 = $('gy0').value, y1 = $('gy1').value, q = $('gq').value.trim().toLowerCase();
+    const hit = rows.filter(r => (!orgs.length || orgs.includes(r.o)) && r.y >= y0 && r.y <= y1 &&
+      (!q || (r.p + ' ' + r.f + ' ' + r.b + ' ' + r.r).toLowerCase().includes(q)));
+    const total = hit.reduce((s, r) => s + r.a, 0);
+    $('gt').textContent = money(total);
+    $('gn').textContent = hit.length + ' grant' + (hit.length === 1 ? '' : 's') + ', ' + y0 + (y1 !== y0 ? '–' + y1 : '') +
+      (orgs.length ? ', ' + orgs.length + ' organization' + (orgs.length === 1 ? '' : 's') : ', all organizations');
+    $('gtab').innerHTML = '<tr><th>Date</th><th>Organization</th><th>Amount</th><th>Purpose</th><th>Fund</th><th>Board</th></tr>' +
+      hit.map(r => '<tr><td class="nw"><a href="' + esc(r.u) + '">' + esc(r.d) + '</a></td><td>' + esc(r.r) + '</td><td class="nw">' +
+        money(r.a) + '</td><td>' + esc(r.p) + '</td><td>' + esc(r.f) + '</td><td>' + esc(r.b) + '</td></tr>').join('');
+  }
+  ['go', 'gy0', 'gy1', 'gq'].forEach(id => $(id).addEventListener('input', run));
+  run();
+})();
+</script>"""
+
+
+def numbers_band(docs, periods, site):
+    """Home page: a grid of charts, each opening the page with its details."""
+    tiles = []
+    fin = town_finance()
+    if fin.get("series"):
+        tiles.append(("Budget and property values", "/budget/#growth", "Growth since fiscal year 2019 (2019 = 100)",
+                      growth_chart(fin, w=560, h=280), "Compare budget growth with the grand list"))
+        bud = fin["series"].get("adopted_budget", {})
+        if bud:
+            tiles.append(("Adopted budget", "/budget/", "Town budget by fiscal year",
+                          charts.bars([(f"FY{y[2:]}", v) for y, v in bud.items()], "Adopted budget by fiscal year",
+                                      fmt=charts.money, w=560, h=280, highlight={f"FY{max(bud)[2:]}"}),
+                          "Budget documents, year by year"))
+    this_year = dt.date.today().year
+    per_year = {}
+    for d in docs:
+        y = (d.get("d") or "")[:4]
+        if d.get("k") == "minutes" and y.isdigit() and this_year - 11 <= int(y) <= this_year:
+            per_year[y] = per_year.get(y, 0) + 1
+    if per_year:
+        tiles.append(("Meetings on the record", "/records/", f"Sets of minutes archived, by meeting year ({this_year} so far)",
+                      charts.bars(sorted(per_year.items()), "Minutes archived by meeting year", w=560, h=280,
+                                  highlight={str(this_year)}), "Browse every board"))
+    if periods:
+        label, data = periods[0]
+        top = sorted(data.items(), key=lambda kv: -kv[1]["meetings"])[:10]
+        rows = [(site.short_name(b), d["pct"], f"ch-g{d['grade'].lower()}") for b, d in top]
+        tiles.append(("Posted on time", "/reports/scorecard.html",
+                      f"Agendas and minutes posted on time, {label.lower()}, the 10 busiest boards",
+                      charts.hbars(rows, "Share posted on time by board", w=560), "See the transparency scorecard"))
+    gr, _ = grant_data()
+    if gr:
+        tiles.append(("Grants", "/grants/", "Grants to organizations by year, from the minutes",
+                      charts.bars(grants_by_year(gr), "Grants to organizations by year", fmt=charts.money, w=560, h=280),
+                      "Add up grants by organization"))
+    if not tiles:
+        return ""
+    cells = "".join(f'<a class="ntile" href="{u}"><span class="kicker">{esc(k)}</span><span class="ncap">{esc(c)}</span>'
+                    f'{svg}<span class="nmore">{esc(more)} &rarr;</span></a>' for k, u, c, svg, more in tiles)
+    return (f'<section class="band"><div class="band-head"><h2>By the numbers</h2>'
+            f'<span class="asof">Click a chart for the details</span></div><div class="ngrid">{cells}</div></section>')
 
 
 def latest_budget():
@@ -826,7 +1078,7 @@ def build_foia(site):
         reqs.append((info, url, len(files), status))
 
     if (base / "README.md").exists():
-        site.md_page("foia/README.md")
+        site.md_page("foia/README.md", src=PAGES / "foia.md")
     reqs.sort(key=lambda r: r[0].get("sent") or "", reverse=True)
     cards = "".join(
         f'<a class="fcard" href="{u}"><span class="kicker">{esc(pretty_date(i.get("sent") or ""))} · {esc(st)}</span>'
@@ -837,10 +1089,9 @@ def build_foia(site):
                '<p class="lede">Requests made to East Lyme agencies under Connecticut\'s Freedom of Information Act, '
                'with everything that came back, so anyone can read what was asked, what was released and how long it took.</p>'
                f'<div class="fgrid">{cards}</div>'
-               '<h2>Add a request</h2><p>Made a request to an East Lyme agency? It can be added here, with the '
-               'response. See <a href="/foia/about.html">how to add a request</a>, or use the '
-               f'<a href="{REPO}/issues/new?template=foia-submission.yml">submission form</a> '
-               '(a free GitHub account is needed; black out personal information first).</p>',
+               '<h2>Share a request you made</h2><p>Made a request to an East Lyme agency? Email it, with what '
+               f'came back, to <a href="mailto:{FOIA_EMAIL}">{FOIA_EMAIL}</a>. Nothing is posted until it has been '
+               'reviewed, and contact details are never published. <a href="/foia/about.html">What to include</a>.</p>',
                description="Connecticut FOIA requests to East Lyme agencies and the records released.")
     return len(reqs)
 
@@ -863,7 +1114,7 @@ saved the moment they're posted and kept even if they're later changed or taken 
 <div class="stat"><b>{fy}–{ly}</b><span>years of meetings covered</span></div>
 </div>
 </section>
-{budget_banner}<section class="band">
+{budget_banner}{numbers}<section class="band">
 <div class="band-head"><h2>This week</h2><span class="asof">Updated {asof}</span></div>
 {recap}<div class="cards">{cards}</div>
 </section>

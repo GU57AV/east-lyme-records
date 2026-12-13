@@ -13,7 +13,7 @@ on:
     types: [completed]
   push:
     branches: [main]
-    paths: ["site/**", "reports/recap/**", "reports/budget/**", ".github/workflows/site.yml"]   # a merged recap or budget update publishes
+    paths: ["site/**", "reports/recap/**", "reports/budget/**", "reports/grants/**", ".github/workflows/site.yml"]   # a merged recap, budget update or grants batch publishes
   workflow_dispatch:
 
 permissions:

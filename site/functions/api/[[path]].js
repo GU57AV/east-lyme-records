@@ -1,4 +1,4 @@
-// East Lyme Records discussion forum: the server side.
+// East Lyme Watch discussion forum: the server side.
 // Runs as a Cloudflare Pages Function for every /api/* request (site/static/_routes.json keeps it off all other
 // pages). Data lives in a D1 database bound as DB. People sign in with Google. Tables are created on first use.
 //

@@ -1,4 +1,4 @@
-/* East Lyme Records. Dark by default; light via the header switch (saved) or when chosen. */
+/* East Lyme Watch. Dark by default; light via the header switch (saved) or when chosen. */
 :root {
   --bg: #2b2d42; --bg2: #25273a; --card: #34364c; --card-hi: #3c3e56; --line: #484a63; --fg: #eceef3; --muted: #aeb0c2;
   --teal: #4fb3a3; --teal-dim: #1f6f65; --rust: #b5432c; --rust-hi: #e0664b; --link: #7cc8bb;
@@ -260,3 +260,32 @@ main details { margin: .5rem 0 1rem; } main summary { cursor: pointer; color: va
 .budget-banner .cta:hover { background: var(--rust); }
 @media (max-width: 700px) { .budget-banner { flex-direction: column; align-items: flex-start; } }
 main details > ul, main details > h4 { margin-left: 1rem; }
+/* inline charts (site/charts.py): series colors work on both themes */
+:root { --s0: #4fb3a3; --s1: #e0664b; --s2: #d9a441; --s3: #8fa3ff; }
+:root[data-theme="light"] { --s0: #1f7a6d; --s1: #b84a33; --s2: #b7791f; --s3: #3d55c4; }
+svg.chart { display: block; width: 100%; height: auto; overflow: visible; }
+.ch-t { fill: var(--muted); font: 12px var(--sans); }
+.ch-y { text-anchor: end; } .ch-x, .ch-v { text-anchor: middle; } .ch-v { fill: var(--fg); font-size: 11px; }
+.ch-lab { text-anchor: end; fill: var(--fg); }
+.ch-note { fill: var(--muted); font-style: italic; font-size: 11px; }
+.ch-grid { stroke: var(--line); stroke-width: 1; } .ch-base { stroke: var(--muted); stroke-width: 1.2; }
+.ch-mark { stroke: var(--muted); stroke-dasharray: 4 4; }
+.ch-track { fill: var(--bg2); }
+.ch-s0 { fill: var(--s0); } .ch-s1 { fill: var(--s1); } .ch-s2 { fill: var(--s2); } .ch-s3 { fill: var(--s3); }
+.ch-l0, .ch-l1, .ch-l2, .ch-l3 { fill: none; stroke-width: 2.5; stroke-linejoin: round; stroke-linecap: round; }
+.ch-l0 { stroke: var(--s0); } .ch-l1 { stroke: var(--s1); } .ch-l2 { stroke: var(--s2); } .ch-l3 { stroke: var(--s3); }
+.ch-ga { fill: #2f9e6b; } .ch-gb { fill: #4fb3a3; } .ch-gc { fill: #d9a441; } .ch-gd { fill: #e0823b; } .ch-gf { fill: #d2503a; }
+.chartbox { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 1rem; margin: 1rem 0; }
+.ngrid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 26rem), 1fr)); gap: 1rem; }
+.ntile { display: flex; flex-direction: column; gap: .4rem; padding: 1rem 1.1rem; background: var(--card);
+  border: 1px solid var(--line); border-radius: 12px; color: var(--fg); text-decoration: none; box-shadow: var(--shadow);
+  transition: border-color .15s, transform .15s; }
+.ntile:hover { border-color: var(--teal); transform: translateY(-2px); }
+.ntile .kicker { margin: 0; } .ncap { font-weight: 600; } .nmore { color: var(--link); font-size: .9rem; margin-top: auto; }
+.chartbox svg.chart { max-width: 820px; margin: 0 auto; }
+.calc { display: flex; flex-wrap: wrap; gap: .75rem 1rem; align-items: end; margin: 1rem 0; }
+.calc label { display: flex; flex-direction: column; gap: .25rem; font-size: .9rem; color: var(--muted); }
+.calc input, .calc select { padding: .45rem .6rem; border-radius: 8px; border: 1px solid var(--line); background: var(--bg2); color: var(--fg); }
+.calc-total { font: 600 2rem/1.1 var(--serif); margin: .5rem 0 .25rem; }
+.org { border-top: 1px solid var(--line); padding: .75rem 0; }
+.org h3 { margin: 0 0 .25rem; font-size: 1.05rem; } .org .tag { font-size: .75rem; padding: .05rem .4rem; border-radius: 6px; background: var(--rust-hi); color: #fff; margin-left: .3rem; }

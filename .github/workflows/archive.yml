@@ -88,6 +88,14 @@ jobs:
         continue-on-error: true
         run: python archiver/recap.py videos
 
+      - name: Grand list and spending figures from the state's open data (for the Budget page)
+        continue-on-error: true
+        run: python archiver/finance.py
+
+      - name: Affiliates of grant recipients from the state business registry (for the Grants page)
+        continue-on-error: true
+        run: python archiver/grants.py affiliates
+
       - name: Build RSS feeds
         continue-on-error: true
         run: python archiver/feeds.py

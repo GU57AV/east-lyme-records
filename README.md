@@ -1,4 +1,4 @@
-# East Lyme Records (unofficial archive)
+# East Lyme Watch (unofficial archive)
 
 **This is not an official Town of East Lyme website.** It is a resident-run archive of public
 meeting records published on [eltownhall.com](https://eltownhall.com), plus the Board of Education's
@@ -262,9 +262,8 @@ Two automatic reports are built from what the archive records:
   membership site, plus each board's listed contact, phone, contact form and staff email addresses. Rebuilt weekly.
 - **[FOIA requests](foia/INDEX.md).** Freedom of Information requests to the Town and the agencies' responses,
   posted for anyone to read, with how many business days each agency took to respond. Every uploaded file is
-  fingerprinted and included in the blockchain-timestamped manifests. Made a request of your own? Share it with the
-  [FOIA submission form](https://github.com/GU57AV/east-lyme-records/issues/new?template=foia-submission.yml); see the
-  [FOIA folder's README](foia/README.md) for details.
+  fingerprinted and included in the blockchain-timestamped manifests. Made a request of your own? Email it to
+  [foia@eastlyme.org](mailto:foia@eastlyme.org); see the [FOIA folder's README](foia/README.md) for details.
 
 When a run finds new deadline flags, or a newly posted document mentions a watched topic, it opens an
 **issue** (see the **Issues** tab) describing what it found. If you watch this repository on GitHub (see
@@ -287,7 +286,7 @@ first import of everything took about a week.
 
 ### Downloading everything
 
-- **Easiest:** the three daily downloads at the [top of this page](#east-lyme-records-unofficial-archive):
+- **Easiest:** the three daily downloads at the [top of this page](#east-lyme-watch-unofficial-archive):
   a spreadsheet index, a zip of every document's text, and a searchable database. In the database,
   the `about` table has an example search you can copy into DB Browser's **Execute SQL** tab.
 - **Everything in the repository** (text copies, details, change reports and proofs): click the
@@ -391,9 +390,9 @@ message from that page; it should pop up on your phone.
 
 ### Problems and questions
 
-If something looks wrong, such as a missing document, a garbled text copy, or a broken link, click
-**Issues** at the top of the page, then **New issue**, and describe it. You'll need a free GitHub
-account.
+If something looks wrong, such as a missing document, a garbled text copy, or a broken link, email
+[hello@eastlyme.org](mailto:hello@eastlyme.org). If you have a GitHub account, you can also click **Issues**
+at the top of the page, then **New issue**, and describe it.
 
 ## How it works (technical details)
 

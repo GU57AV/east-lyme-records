@@ -24,10 +24,10 @@ Your own name as the requester is up to you.
 
 Anyone can add a request they made to an East Lyme agency, with what came back:
 
-- **Easiest:** open the [FOIA submission form](https://github.com/GU57AV/east-lyme-records/issues/new?template=foia-submission.yml)
-  (a free GitHub account is needed), fill in the agency, dates and status, and drag in the files. **The form is
-  public as soon as it's submitted,** so black out personal information first: home addresses, phone numbers,
-  personal email addresses, anything about minors, and your own contact details.
+- **Easiest:** email it to [foia@eastlyme.org](mailto:foia@eastlyme.org) with the agency, the dates, where it
+  stands, and the files (your request and each response). Nothing is public until it has been reviewed and
+  posted; contact details are never published. Black out home addresses, phone numbers, personal email
+  addresses and anything about minors first if you can.
 - **For GitHub users:** fork the repository, add a folder as described above, and open a pull request.
 
 Every submission is reviewed before it's posted. Files are posted as the agency produced them, apart from

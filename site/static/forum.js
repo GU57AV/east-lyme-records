@@ -1,4 +1,4 @@
-// East Lyme Records discussion forum: the browser side. Talks to /api/ (site/functions/api/[[path]].js).
+// East Lyme Watch discussion forum: the browser side. Talks to /api/ (site/functions/api/[[path]].js).
 // Three places use it: the forum index (#forum-list), a topic page (#forum-thread) and the discussion box at the
 // bottom of document and FOIA pages (#discuss). Everything is built with DOM methods; post text is never HTML.
 (function () {
@@ -149,7 +149,7 @@
     const id = new URLSearchParams(location.search).get("id");
     if (!/^\d+$/.test(id || "")) { root.textContent = "Topic not found."; return; }
     const { thread } = await api("threads/" + id);
-    document.title = thread.title + " · Forum · East Lyme Records";
+    document.title = thread.title + " · Forum · East Lyme Watch";
     root.replaceChildren(
       el("p", { class: "kicker" }, thread.page ? "Discussion of a document" : "Forum topic"),
       el("h1", {}, thread.title),
