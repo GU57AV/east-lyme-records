@@ -206,7 +206,7 @@ def page(title, body, url, base, description="", built=""):
 <script src="{asset("theme.js")}"></script>
 <link rel="stylesheet" href="{asset("style.css")}">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
-<link rel="alternate" type="application/rss+xml" title="New documents" href="https://raw.githubusercontent.com/GU57AV/east-lyme-records/main/feeds/documents.xml">
+<link rel="alternate" type="application/rss+xml" title="New documents" href="/feeds/documents.xml">
 <link rel="alternate" type="application/rss+xml" title="Weekly recap" href="/recap.xml">
 <link rel="alternate" type="application/rss+xml" title="Budget updates" href="/budget.xml">
 </head>
@@ -224,7 +224,7 @@ def page(title, body, url, base, description="", built=""):
 </main>
 <footer>
   <p>East Lyme Watch is an independent, resident-run site that archives East Lyme's public records and tracks its budgets and grants. Source, data and history:
-  <a href="{REPO}">GitHub</a>. <a href="/downloads/">Download everything</a> · <a href="/search/">Search by title, board and date</a>. Report a problem: <a href="mailto:{CONTACT}">{CONTACT}</a>.
+  <a href="{REPO}">GitHub</a>. <a href="/updates/">Get updates</a> · <a href="/downloads/">Download everything</a> · <a href="/search/">Search by title, board and date</a>. Report a problem: <a href="mailto:{CONTACT}">{CONTACT}</a>.
   News and analysis: <a href="{SUBSTACK}">East Lyme Privacy on Substack</a>.</p>
   <p class="small">Site built {esc(built)}.</p>
 </footer>
@@ -247,7 +247,7 @@ class Site:
         f = self.out / out_file(url)
         f.parent.mkdir(parents=True, exist_ok=True)
         html = page(title, body, url, self.base, description, self.built)
-        html = re.sub(r'src="/(forum|home|search)\.js"', lambda m: f'src="{asset(m.group(1) + ".js")}"', html)
+        html = re.sub(r'src="/(forum|home|search|updates)\.js"', lambda m: f'src="{asset(m.group(1) + ".js")}"', html)
         f.write_text(html, encoding="utf-8")
         if sitemap:
             self.urls.append(url)
@@ -411,6 +411,11 @@ def build(out, base):
     # static assets
     for f in STATIC.iterdir():
         shutil.copy2(f, out / f.name)
+    # the archive's RSS feeds (feeds/, rewritten by every archive run, which also rebuilds the site), served at
+    # /feeds/ so readers get short eastlyme.org addresses; the raw GitHub addresses keep working too
+    (out / "feeds").mkdir()
+    for f in (ROOT / "feeds").glob("*.xml"):
+        shutil.copy2(f, out / "feeds" / f.name)
 
     # records and other Markdown
     docs, reports, changes = [], [], []
@@ -479,6 +484,11 @@ def build(out, base):
     site.write("/forum/", "Forum", FORUM_BODY, description="Discuss East Lyme's public meetings and records.")
     site.write("/forum/t/", "Forum topic", '<div id="forum-thread"><p class="small">Loading…</p></div>'
                '<script src="/forum.js" defer></script>', sitemap=False)
+
+    # get updates
+    site.write("/updates/", "Get updates", UPDATES_BODY.format(substack=SUBSTACK),
+               description="Follow East Lyme's meetings, budgets and new public records with free RSS feeds: no "
+                           "account, no email, no tracking.")
 
     # downloads
     site.write("/downloads/", "Downloads", DOWNLOADS_BODY.format(rel=RELEASES, repo=REPO))
@@ -1296,6 +1306,50 @@ SEARCH_BODY = """
 <script src="/search.js"></script>
 """
 
+FEEDS = (
+    ("Weekly recap", "/recap.xml", "Start here. A plain-language article each week on what the Town's boards "
+     "discussed and decided, checked against the minutes."),
+    ("Budget updates", "/budget.xml", "What changed when the Town posts new budget documents, with charts."),
+    ("New documents", "/feeds/documents.xml", "Every agenda, minutes, notice and other document as soon as the "
+     "archive finds it on the Town's website. Busy: dozens a week."),
+    ("Deadline reminders", "/feeds/reminders.xml", "A heads-up about a day before an agenda or minutes is due "
+     "and hasn't been posted yet."),
+    ("Town calendar changes", "/feeds/calendar.xml", "Meetings added to, moved on, or removed from the Town "
+     "calendar."),
+    ("Alerts", "/feeds/alerts.xml", "Possible missed posting deadlines, watched topics, ordinance notices, and "
+     "documents the Town changed or removed. Leads to look into, not findings."),
+    ("Weekly digest", "/feeds/digest.xml", "One short weekly list of meetings, new documents, changes and alerts."),
+)
+UPDATES_BODY = """
+<p class="kicker">Follow along</p>
+<h1>Get updates</h1>
+<p>You can follow this site with <b>RSS</b>, a free and private way to get new posts from websites you choose. A feed
+reader app checks the site for you and shows what's new, like an inbox for websites. You don't need an account
+here, you don't give anyone your email, and nobody can track what you read.</p>
+
+<h2>1. Get a feed reader</h2>
+<ul>
+<li><b>Feedly</b> or <b>Inoreader</b>: free, in a web browser and on iPhone and Android.</li>
+<li><b>NetNewsWire</b>: free, for iPhone, iPad and Mac.</li>
+<li><b>Feeder</b>: free, for Android.</li>
+</ul>
+<p class="small">Any feed reader works. Some email apps, such as Thunderbird and Outlook, can follow feeds too.</p>
+
+<h2>2. Add the feeds you want</h2>
+<p>In your reader, choose <b>Add</b> or <b>Follow</b> and paste the address of a feed below. Not sure where to start?
+Add the <b>Weekly recap</b>.</p>
+<div class="feeds">
+""" + "".join(
+    f'<div class="feed"><h3>{name}</h3><p>{what}</p><p class="addr"><code>https://eastlyme.org{path}</code> '
+    f'<button type="button" class="btn copy" data-copy="https://eastlyme.org{path}">Copy address</button> '
+    f'<a href="{path}">Open</a></p></div>' for name, path, what in FEEDS).replace("{", "{{").replace("}", "}}") + """
+</div>
+
+<h2>Prefer email?</h2>
+<p>The <a href="{substack}">East Lyme Privacy newsletter on Substack</a> sends news and analysis by email.</p>
+<script src="/updates.js" defer></script>
+"""
+
 DOWNLOADS_BODY = """
 <p class="kicker">Take it with you</p>
 <h1>Download everything</h1>
@@ -1307,12 +1361,13 @@ DOWNLOADS_BODY = """
 <tr><td><a href="{rel}east-lyme-records.sqlite">Searchable database (SQLite)</a></td><td>All of the above in one file with full-text search</td><td><a href="https://sqlitebrowser.org">DB Browser for SQLite</a></td></tr>
 </table></div>
 <h2>Follow along (RSS)</h2>
+<p><a href="/updates/">Get updates</a> explains how to follow these in a feed reader.</p>
 <ul>
-<li><a href="https://raw.githubusercontent.com/GU57AV/east-lyme-records/main/feeds/documents.xml">New documents</a></li>
-<li><a href="https://raw.githubusercontent.com/GU57AV/east-lyme-records/main/feeds/alerts.xml">Alerts</a></li>
-<li><a href="https://raw.githubusercontent.com/GU57AV/east-lyme-records/main/feeds/reminders.xml">Deadline reminders</a></li>
-<li><a href="https://raw.githubusercontent.com/GU57AV/east-lyme-records/main/feeds/calendar.xml">Town calendar changes</a></li>
-<li><a href="https://raw.githubusercontent.com/GU57AV/east-lyme-records/main/feeds/digest.xml">Weekly digest</a></li>
+<li><a href="https://eastlyme.org/feeds/documents.xml">New documents</a></li>
+<li><a href="https://eastlyme.org/feeds/alerts.xml">Alerts</a></li>
+<li><a href="https://eastlyme.org/feeds/reminders.xml">Deadline reminders</a></li>
+<li><a href="https://eastlyme.org/feeds/calendar.xml">Town calendar changes</a></li>
+<li><a href="https://eastlyme.org/feeds/digest.xml">Weekly digest</a></li>
 <li><a href="https://eastlyme.org/recap.xml">Weekly recap</a> (the full article each week)</li>
 <li><a href="https://eastlyme.org/budget.xml">Budget updates</a> (what changed when new budget documents are posted)</li>
 </ul>
