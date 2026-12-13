@@ -1,0 +1,5 @@
+# Weekly recaps
+
+A short article each week about what East Lyme's boards and commissions did, drafted automatically by an AI model from the meeting agendas and minutes in this archive and checked by the site's editor before it is published. Every statement links to the document it comes from. For the full list of documents posted each week, see the [weekly digests](../digest/README.md).
+
+- [Week of Nov 30–Dec 6, 2026](2026-W49.md)
