@@ -1,0 +1,29 @@
+{
+  "board": "town-budget",
+  "kind": "other",
+  "year": "2026",
+  "subcommittee": false,
+  "link_text": "1054151 - Building Dept - FY2027 Operating Budget Request (pdf)",
+  "filename": "1054151-Building-Dept-FY2027-Operating-Budget-Request.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2026/03/1054151-Building-Dept-FY2027-Operating-Budget-Request.pdf",
+  "listing_page": "https://eltownhall.com/government/departments/finance/budget-information/budget-fiscal-year-2026-2027/budget-fiscal-year-2026-2027-board-of-selectmen/",
+  "upload_folder": "2026-03",
+  "first_seen_utc": "2026-12-13T22:40:27+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "c63481c8f66e5732d538727f7c659b982f9925cec9966652174226adc8b5cffc",
+  "bytes": 132696,
+  "pages": 0,
+  "http_last_modified": "Wed, 11 Mar 2026 21:23:09 GMT",
+  "etag": "\"1700250-20658-64cc63e1e6aa2\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/town-budget-2026/2026-03-00_1054151-Building-Dept-FY2027-Operating-Budget-Request--c63481c8f66e.pdf",
+  "versions": [
+    {
+      "sha256": "c63481c8f66e5732d538727f7c659b982f9925cec9966652174226adc8b5cffc",
+      "bytes": 132696,
+      "retrieved_utc": "2026-12-13T22:40:27+00:00",
+      "http_last_modified": "Wed, 11 Mar 2026 21:23:09 GMT"
+    }
+  ]
+}

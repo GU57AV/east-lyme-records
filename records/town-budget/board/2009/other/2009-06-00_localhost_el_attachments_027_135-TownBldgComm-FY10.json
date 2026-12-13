@@ -1,0 +1,29 @@
+{
+  "board": "town-budget",
+  "kind": "other",
+  "year": "2009",
+  "subcommittee": false,
+  "link_text": "135-TownBldgComm-FY10.pdf (pdf)",
+  "filename": "localhost_el_attachments_027_135-TownBldgComm-FY10.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2009/06/localhost_el_attachments_027_135-TownBldgComm-FY10.pdf",
+  "listing_page": "https://eltownhall.com/government/departments/finance/budget-information/proposed-budget-summary-pdfs/",
+  "upload_folder": "2009-06",
+  "first_seen_utc": "2026-12-13T22:09:15+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "4a5d1e68baac8ef149088182a34f8fce498399bfb517ab3fd829bddc9ddcebbb",
+  "bytes": 6810,
+  "pages": 0,
+  "http_last_modified": "Fri, 13 Jun 2014 03:30:28 GMT",
+  "etag": "\"1661c11-1a9a-4fbaf4c7dbd00\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/town-budget-2009/2009-06-00_localhost_el_attachments_027_135-TownBldgComm-FY10--4a5d1e68baac.pdf",
+  "versions": [
+    {
+      "sha256": "4a5d1e68baac8ef149088182a34f8fce498399bfb517ab3fd829bddc9ddcebbb",
+      "bytes": 6810,
+      "retrieved_utc": "2026-12-13T22:09:15+00:00",
+      "http_last_modified": "Fri, 13 Jun 2014 03:30:28 GMT"
+    }
+  ]
+}

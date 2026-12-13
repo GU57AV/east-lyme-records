@@ -34,4 +34,4 @@
 | [East Lyme Waterford-East Lyme Shellfish Commission](waterford-east-lyme-shellfish-commission/INDEX.md) | 366 | complete |
 | [East Lyme Youth, Family and Human Services Commission](yfhs-commission/INDEX.md) | 71 | complete |
 | [East Lyme Youth Services Commission (repealed 2023)](youth-services-commission/INDEX.md) | 118 | complete |
-| [Town Budget (Finance Department)](town-budget/INDEX.md) | 569 | import in progress |
+| [Town Budget (Finance Department)](town-budget/INDEX.md) | 912 | complete |

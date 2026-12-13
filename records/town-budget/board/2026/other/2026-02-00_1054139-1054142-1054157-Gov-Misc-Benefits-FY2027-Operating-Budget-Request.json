@@ -1,0 +1,29 @@
+{
+  "board": "town-budget",
+  "kind": "other",
+  "year": "2026",
+  "subcommittee": false,
+  "link_text": "1054139 1054142 & 1054157-Gov Misc & Benefits \u2013 FY2027 Operating Budget Request (pdf)",
+  "filename": "1054139-1054142-1054157-Gov-Misc-Benefits-FY2027-Operating-Budget-Request.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2026/02/1054139-1054142-1054157-Gov-Misc-Benefits-FY2027-Operating-Budget-Request.pdf",
+  "listing_page": "https://eltownhall.com/government/departments/finance/budget-information/budget-fiscal-year-2026-2027/fiscal-year-2026-2027-proposed-first-selectmen-budget/",
+  "upload_folder": "2026-02",
+  "first_seen_utc": "2026-12-13T22:25:49+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "bd4108b9bf78d6f80865540c541bd6bb9098f44984ae07e2c293e081a606abbe",
+  "bytes": 140882,
+  "pages": 0,
+  "http_last_modified": "Tue, 10 Feb 2026 22:32:01 GMT",
+  "etag": "\"1700500-22652-64a7fd305c824\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/town-budget-2026/2026-02-00_1054139-1054142-1054157-Gov-Misc-Benefits-FY2027-Operating-Budget-Request--bd4108b9bf78.pdf",
+  "versions": [
+    {
+      "sha256": "bd4108b9bf78d6f80865540c541bd6bb9098f44984ae07e2c293e081a606abbe",
+      "bytes": 140882,
+      "retrieved_utc": "2026-12-13T22:25:49+00:00",
+      "http_last_modified": "Tue, 10 Feb 2026 22:32:01 GMT"
+    }
+  ]
+}

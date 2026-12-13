@@ -1,0 +1,29 @@
+{
+  "board": "town-budget",
+  "kind": "other",
+  "year": "2026",
+  "subcommittee": false,
+  "link_text": "Parks & Recreation 2025 Annual report for Board of Finance (pdf)",
+  "filename": "Parks-Recreation-2025-Annual-report-for-Board-of-Finance.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2026/06/Parks-Recreation-2025-Annual-report-for-Board-of-Finance.pdf",
+  "listing_page": "https://eltownhall.com/government/departments/finance/budget-information/budget-fiscal-year-2026-2027/fy2026-2027-budget-presentations-and-supplemental-information/",
+  "upload_folder": "2026-06",
+  "first_seen_utc": "2026-12-13T22:51:23+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "699053d5721cde11d7fca5eff7c612608291e28775e36a8c7e2d05ab4781765e",
+  "bytes": 1540773,
+  "pages": 0,
+  "http_last_modified": "Tue, 02 Jun 2026 19:39:45 GMT",
+  "etag": "\"17006d3-1782a5-6534a792dae37\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/town-budget-2026/2026-06-00_Parks-Recreation-2025-Annual-report-for-Board-of-Finance--699053d5721c.pdf",
+  "versions": [
+    {
+      "sha256": "699053d5721cde11d7fca5eff7c612608291e28775e36a8c7e2d05ab4781765e",
+      "bytes": 1540773,
+      "retrieved_utc": "2026-12-13T22:51:23+00:00",
+      "http_last_modified": "Tue, 02 Jun 2026 19:39:45 GMT"
+    }
+  ]
+}

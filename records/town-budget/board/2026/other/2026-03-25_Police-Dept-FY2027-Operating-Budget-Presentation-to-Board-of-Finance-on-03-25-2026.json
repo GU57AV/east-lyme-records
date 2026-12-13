@@ -1,0 +1,29 @@
+{
+  "board": "town-budget",
+  "kind": "other",
+  "year": "2026",
+  "subcommittee": false,
+  "link_text": "Police Dept - FY2027 Operating Budget Presentation to Board of Finance on 03-25-2026 (pdf)",
+  "filename": "Police-Dept-FY2027-Operating-Budget-Presentation-to-Board-of-Finance-on-03-25-2026.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2026/06/Police-Dept-FY2027-Operating-Budget-Presentation-to-Board-of-Finance-on-03-25-2026.pdf",
+  "listing_page": "https://eltownhall.com/government/departments/finance/budget-information/budget-fiscal-year-2026-2027/fy2026-2027-budget-presentations-and-supplemental-information/",
+  "upload_folder": "2026-06",
+  "first_seen_utc": "2026-12-13T22:52:25+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "0fcd681a648933c4ca6424d5e107f45bba2eecdf3b143f08c3648c496ac8c409",
+  "bytes": 1212179,
+  "pages": 0,
+  "http_last_modified": "Tue, 02 Jun 2026 19:39:39 GMT",
+  "etag": "\"17006d0-127f13-6534a78c6509c\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/town-budget-2026/2026-03-25_Police-Dept-FY2027-Operating-Budget-Presentation-to-Board-of-Finance-on-03-25-2026--0fcd681a6489.pdf",
+  "versions": [
+    {
+      "sha256": "0fcd681a648933c4ca6424d5e107f45bba2eecdf3b143f08c3648c496ac8c409",
+      "bytes": 1212179,
+      "retrieved_utc": "2026-12-13T22:52:25+00:00",
+      "http_last_modified": "Tue, 02 Jun 2026 19:39:39 GMT"
+    }
+  ]
+}

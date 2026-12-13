@@ -1,0 +1,29 @@
+{
+  "board": "town-budget",
+  "kind": "other",
+  "year": "2009",
+  "subcommittee": false,
+  "link_text": "110-Narr-Registrars-FY10Narrative.pdf (pdf)",
+  "filename": "localhost_el_attachments_027_110-Narr-Registrars-FY10Narrative.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2009/06/localhost_el_attachments_027_110-Narr-Registrars-FY10Narrative.pdf",
+  "listing_page": "https://eltownhall.com/government/departments/finance/budget-information/proposed-budget-summary-pdfs/",
+  "upload_folder": "2009-06",
+  "first_seen_utc": "2026-12-13T21:58:08+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "319a98807b559a4204b2510b55c1a24f7a5eaa3a7710b97eae672bda8d4b4cf8",
+  "bytes": 8014,
+  "pages": 0,
+  "http_last_modified": "Fri, 13 Jun 2014 03:30:28 GMT",
+  "etag": "\"1661c0b-1f4e-4fbaf4c7dbd00\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/town-budget-2009/2009-06-00_localhost_el_attachments_027_110-Narr-Registrars-FY10Narrative--319a98807b55.pdf",
+  "versions": [
+    {
+      "sha256": "319a98807b559a4204b2510b55c1a24f7a5eaa3a7710b97eae672bda8d4b4cf8",
+      "bytes": 8014,
+      "retrieved_utc": "2026-12-13T21:58:08+00:00",
+      "http_last_modified": "Fri, 13 Jun 2014 03:30:28 GMT"
+    }
+  ]
+}

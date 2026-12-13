@@ -1,0 +1,29 @@
+{
+  "board": "town-budget",
+  "kind": "other",
+  "year": "2026",
+  "subcommittee": false,
+  "link_text": "D \u2013 FY2027 Town of East Lyme Operating Budget \u2013 Department by Summary \u2013 Board of Selectmen (pdf)",
+  "filename": "D-FY2027-Town-of-East-Lyme-Operating-Budget-Department-by-Summary-Board-of-Selectmen.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2026/03/D-FY2027-Town-of-East-Lyme-Operating-Budget-Department-by-Summary-Board-of-Selectmen.pdf",
+  "listing_page": "https://eltownhall.com/government/departments/finance/budget-information/budget-fiscal-year-2026-2027/fiscal-year-2026-2027-proposed-first-selectmen-budget/",
+  "upload_folder": "2026-03",
+  "first_seen_utc": "2026-12-13T22:23:06+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "be78b1eccb3253e96a72681b1a06f83e41e650da9773db166f52b3bdb8e48ed2",
+  "bytes": 55485,
+  "pages": 0,
+  "http_last_modified": "Tue, 10 Mar 2026 19:05:34 GMT",
+  "etag": "\"170028a-d8bd-64cb0343c46e0\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/town-budget-2026/2026-03-00_D-FY2027-Town-of-East-Lyme-Operating-Budget-Department-by-Summary-Board-of-Selectmen--be78b1eccb32.pdf",
+  "versions": [
+    {
+      "sha256": "be78b1eccb3253e96a72681b1a06f83e41e650da9773db166f52b3bdb8e48ed2",
+      "bytes": 55485,
+      "retrieved_utc": "2026-12-13T22:23:06+00:00",
+      "http_last_modified": "Tue, 10 Mar 2026 19:05:34 GMT"
+    }
+  ]
+}

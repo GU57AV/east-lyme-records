@@ -1,0 +1,29 @@
+{
+  "board": "town-budget",
+  "kind": "other",
+  "year": "2026",
+  "subcommittee": false,
+  "link_text": "East Lyme Fire Service FY2027 Operating Budget Request Presentation on 03-02-2026 (pdf)",
+  "filename": "East-Lyme-Fire-Service-FY2027-Operating-Budget-Request-Presentation-on-03-02-2026.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2026/06/East-Lyme-Fire-Service-FY2027-Operating-Budget-Request-Presentation-on-03-02-2026.pdf",
+  "listing_page": "https://eltownhall.com/government/departments/finance/budget-information/budget-fiscal-year-2026-2027/fy2026-2027-budget-presentations-and-supplemental-information/",
+  "upload_folder": "2026-06",
+  "first_seen_utc": "2026-12-13T22:50:01+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "ccb9e5e00282f5fe6786caa8c37568ee29ba2224c1f5b776c9aca3eef0d3ccdd",
+  "bytes": 803435,
+  "pages": 0,
+  "http_last_modified": "Tue, 02 Jun 2026 19:39:55 GMT",
+  "etag": "\"17006d7-c426b-6534a79bcfea4\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/town-budget-2026/2026-03-02_East-Lyme-Fire-Service-FY2027-Operating-Budget-Request-Presentation-on-03-02-2026--ccb9e5e00282.pdf",
+  "versions": [
+    {
+      "sha256": "ccb9e5e00282f5fe6786caa8c37568ee29ba2224c1f5b776c9aca3eef0d3ccdd",
+      "bytes": 803435,
+      "retrieved_utc": "2026-12-13T22:50:01+00:00",
+      "http_last_modified": "Tue, 02 Jun 2026 19:39:55 GMT"
+    }
+  ]
+}

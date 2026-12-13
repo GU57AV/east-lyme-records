@@ -1,0 +1,29 @@
+{
+  "board": "town-budget",
+  "kind": "other",
+  "year": "2025",
+  "subcommittee": false,
+  "link_text": "A \u2013 Fiscal Year 2026 Operating Budget Summary \u2013 BOS Approved 03-05-2025 (pdf)",
+  "filename": "A-Fiscal-Year-2026-Operating-Budget-Summary-BOS-Approved-03-05-2025.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2025/03/A-Fiscal-Year-2026-Operating-Budget-Summary-BOS-Approved-03-05-2025.pdf",
+  "listing_page": "https://eltownhall.com/government/departments/finance/budget-information/budget-fiscal-year-2025-2026/budget-fiscal-year-2025-2026-board-of-selectman-proposed-budget/",
+  "upload_folder": "2025-03",
+  "first_seen_utc": "2026-12-13T22:55:09+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "7278eaddcba4b41bf357ee94a462aa0f4fe7b300d70b7cc834ca5806e6e02a20",
+  "bytes": 206625,
+  "pages": 0,
+  "http_last_modified": "Thu, 06 Mar 2025 21:11:01 GMT",
+  "etag": "\"16a1510-32721-62fb2f166e340\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/town-budget-2025/2025-03-05_A-Fiscal-Year-2026-Operating-Budget-Summary-BOS-Approved-03-05-2025--7278eaddcba4.pdf",
+  "versions": [
+    {
+      "sha256": "7278eaddcba4b41bf357ee94a462aa0f4fe7b300d70b7cc834ca5806e6e02a20",
+      "bytes": 206625,
+      "retrieved_utc": "2026-12-13T22:55:09+00:00",
+      "http_last_modified": "Thu, 06 Mar 2025 21:11:01 GMT"
+    }
+  ]
+}

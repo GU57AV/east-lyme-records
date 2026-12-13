@@ -1,0 +1,29 @@
+{
+  "board": "town-budget",
+  "kind": "other",
+  "year": "2013",
+  "subcommittee": false,
+  "link_text": "999-BOE FY12 (2).pdf (pdf)",
+  "filename": "localhost_el_attachments_924_999-BOE FY12 (2).pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2012/05/localhost_el_attachments_924_999-BOE FY12 (2).pdf",
+  "listing_page": "https://eltownhall.com/government/departments/finance/budget-information/budget-information-updated-fy-2013/",
+  "upload_folder": "2012-05",
+  "first_seen_utc": "2026-12-13T21:12:24+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "82d0f6f2760674f0e90255e51c2188271906042de819692a8f2fde0c376df006",
+  "bytes": 51802,
+  "pages": 0,
+  "http_last_modified": "Thu, 24 Sep 2015 18:03:11 GMT",
+  "etag": "\"16c0533-ca5a-520820b4d35c0\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/town-budget-2013/2012-05-00_localhost_el_attachments_924_999-BOE-FY12-2--82d0f6f27606.pdf",
+  "versions": [
+    {
+      "sha256": "82d0f6f2760674f0e90255e51c2188271906042de819692a8f2fde0c376df006",
+      "bytes": 51802,
+      "retrieved_utc": "2026-12-13T21:12:24+00:00",
+      "http_last_modified": "Thu, 24 Sep 2015 18:03:11 GMT"
+    }
+  ]
+}

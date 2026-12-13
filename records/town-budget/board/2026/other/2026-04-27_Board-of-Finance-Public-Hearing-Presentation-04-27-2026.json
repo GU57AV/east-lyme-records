@@ -1,0 +1,29 @@
+{
+  "board": "town-budget",
+  "kind": "other",
+  "year": "2026",
+  "subcommittee": false,
+  "link_text": "Board of Finance Public Hearing Presentation 04-27-2026 (pdf)",
+  "filename": "Board-of-Finance-Public-Hearing-Presentation-04-27-2026.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2026/06/Board-of-Finance-Public-Hearing-Presentation-04-27-2026.pdf",
+  "listing_page": "https://eltownhall.com/government/departments/finance/budget-information/budget-fiscal-year-2026-2027/fy2026-2027-budget-presentations-and-supplemental-information/",
+  "upload_folder": "2026-06",
+  "first_seen_utc": "2026-12-13T22:48:59+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "327a3275435f91d5005ddd81c918f39b98b869b80b08268c1f5998b8ac9eed34",
+  "bytes": 308423,
+  "pages": 0,
+  "http_last_modified": "Tue, 02 Jun 2026 19:40:01 GMT",
+  "etag": "\"17006da-4b4c7-6534a7a1bc4f8\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/town-budget-2026/2026-04-27_Board-of-Finance-Public-Hearing-Presentation-04-27-2026--327a3275435f.pdf",
+  "versions": [
+    {
+      "sha256": "327a3275435f91d5005ddd81c918f39b98b869b80b08268c1f5998b8ac9eed34",
+      "bytes": 308423,
+      "retrieved_utc": "2026-12-13T22:48:59+00:00",
+      "http_last_modified": "Tue, 02 Jun 2026 19:40:01 GMT"
+    }
+  ]
+}

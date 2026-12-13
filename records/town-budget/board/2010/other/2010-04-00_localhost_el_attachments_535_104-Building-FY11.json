@@ -1,0 +1,29 @@
+{
+  "board": "town-budget",
+  "kind": "other",
+  "year": "2010",
+  "subcommittee": false,
+  "link_text": "104-Building-FY11.pdf (pdf)",
+  "filename": "localhost_el_attachments_535_104-Building-FY11.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2010/04/localhost_el_attachments_535_104-Building-FY11.pdf",
+  "listing_page": "https://eltownhall.com/government/departments/finance/budget-information/budget-information-fy-2010-2011/",
+  "upload_folder": "2010-04",
+  "first_seen_utc": "2026-12-13T21:37:30+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "6368cc77e6e0c5246a33f98d92415ad6f4a86d86278ed0313bc5d566df2fa432",
+  "bytes": 45974,
+  "pages": 0,
+  "http_last_modified": "Thu, 24 Sep 2015 17:54:52 GMT",
+  "etag": "\"1661e77-b396-52081ed8f1300\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/town-budget-2010/2010-04-00_localhost_el_attachments_535_104-Building-FY11--6368cc77e6e0.pdf",
+  "versions": [
+    {
+      "sha256": "6368cc77e6e0c5246a33f98d92415ad6f4a86d86278ed0313bc5d566df2fa432",
+      "bytes": 45974,
+      "retrieved_utc": "2026-12-13T21:37:30+00:00",
+      "http_last_modified": "Thu, 24 Sep 2015 17:54:52 GMT"
+    }
+  ]
+}

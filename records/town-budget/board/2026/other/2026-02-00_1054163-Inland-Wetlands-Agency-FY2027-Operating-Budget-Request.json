@@ -1,0 +1,29 @@
+{
+  "board": "town-budget",
+  "kind": "other",
+  "year": "2026",
+  "subcommittee": false,
+  "link_text": "1054163 \u2013 Inland Wetlands Agency \u2013 FY2027 Operating Budget Request (pdf)",
+  "filename": "1054163-Inland-Wetlands-Agency-FY2027-Operating-Budget-Request.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2026/02/1054163-Inland-Wetlands-Agency-FY2027-Operating-Budget-Request.pdf",
+  "listing_page": "https://eltownhall.com/government/departments/finance/budget-information/budget-fiscal-year-2026-2027/fiscal-year-2026-2027-proposed-first-selectmen-budget/",
+  "upload_folder": "2026-02",
+  "first_seen_utc": "2026-12-13T22:29:13+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "82ffddd37e9a8d5c0bac3f1746e268b7444ef16dc03a4a25d5151baed1b21fd6",
+  "bytes": 134882,
+  "pages": 0,
+  "http_last_modified": "Tue, 10 Feb 2026 22:32:57 GMT",
+  "etag": "\"1700547-20ee2-64a7fd6571b5e\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/town-budget-2026/2026-02-00_1054163-Inland-Wetlands-Agency-FY2027-Operating-Budget-Request--82ffddd37e9a.pdf",
+  "versions": [
+    {
+      "sha256": "82ffddd37e9a8d5c0bac3f1746e268b7444ef16dc03a4a25d5151baed1b21fd6",
+      "bytes": 134882,
+      "retrieved_utc": "2026-12-13T22:29:13+00:00",
+      "http_last_modified": "Tue, 10 Feb 2026 22:32:57 GMT"
+    }
+  ]
+}

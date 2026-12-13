@@ -1,6 +1,6 @@
 # Topic index
 
-_Updated Dec 13, 2026 2:16 PM ET. Every archived document that mentions each watched topic, newest meeting first. Edit `topics` in config.json to change the list._
+_Updated Dec 13, 2026 5:56 PM ET. Every archived document that mentions each watched topic, newest meeting first. Edit `topics` in config.json to change the list._
 
 ## speed camera (21)
 
@@ -96,7 +96,7 @@ _Updated Dec 13, 2026 2:16 PM ET. Every archived document that mentions each wat
 - 2026-04-01 — Board of Selectmen: [BOS April 1 2026 Regular Meeting Minutes (pdf)](../records/board-of-selectmen/board/2026/minutes/2026-04-01_BOS-April-1-2026-Minutes.md) — “…(s) Ms. Cicchiello MOVED to authorize the First Selectman to enter into an agreement with Altumint, Inc. entitled "Photo Enforcement Services Agreement". Seconded by Ms, Carlson, IN FAVOR;…”
 - 2026-03-18 — Board of Selectmen: [BOS March 18 2026 Agenda (pdf)](../records/board-of-selectmen/board/2026/agendas/2026-03-18_BOS-March-18-2026-Agenda.md) — “…Authorize First Selectman to Sign a Photo Enforcement Services Agreement with Altumint - Automated Traffic Enforcement Safety Devices 3 New Business a) Appoint…”
 
-## Flock (26)
+## Flock (28)
 
 - 2026-11-18 — Board of Selectmen: [BOS November 18 2026 Public Hearing Minutes (pdf)](../records/board-of-selectmen/board/2026/minutes/2026-11-18_BOS-November-18-2026-Public-Hearing-Minutes.md) — “…What residents were told, April 1, 2O26 (-49:37) "Each ATESD camera includes a Flock ALPR "It shouldn't be confused with Flock technolo…”
 - 2026-11-09 — Commission On Aging: [COA November 9 2026 Minutes (pdf)](../records/commission-on-aging/board/2026/minutes/2026-11-09_COA-November-9-2026-Minutes.md) — “…ant. She is hopeful we will be able to move money around. We have voted not to use Flock cameras. We will be using speed cameras. Mr. Bekech asked about closing Ni…”
@@ -124,8 +124,10 @@ _Updated Dec 13, 2026 2:16 PM ET. Every archived document that mentions each wat
 - 2020-05-20 — Board of Selectmen: [BOS May 20 2020 Regular Meeting Minutes (pdf)](../records/board-of-selectmen/board/2020/minutes/2020-05-20_BOS-May-20-2020-Regular-Meeting-Minutes.md) — “…social distancing, but that people need to utilize all available open spaces and not just flock to the beaches. First Selectman's Report Mr. Nickerson reported that there was…”
 - 2015-06-24 — Zoning Commission: [Zoning Commission June 24 2015 Regular Meeting Minutes (pdf)](../records/zoning-commission/board/2015/minutes/2015-06-24_Zoning-Commission-June-24-2015-Regular-Meeting-Minutes.md) — “…n Walker stated this sounds like it will be a real asset to the Community and people will flock there. Motion (2) Mr. McPherson moved to approve the application of David J. Haylon, Jr.…”
 - 2014-05-05 — Inland Wetlands Agency: [IWA May 5 2014 Show Cause Hearing Minutes (pdf)](../records/inland-wetlands-agency/board/2014/minutes/2014-05-05_May-5-2014-Show-Cause-Hearing-Minutes.md) — “…fe of the polymer. Mr. Klein said that it dissolves in the swale and once it performs a ‘flock’ it stays in the sediment — then it eventually dissolves and is gone. Ms. Lozanov asked…”
+- undated — Town Budget (Finance Department): [1054143 – Information Technology – FY2027 Operating Budget Request (pdf)](../records/town-budget/board/2026/other/2026-02-00_1054143-Information-Technology-FY2027-Operating-Budget-Request.md) — “…3,863 3,863 License Plate Readers Flock In town license plate readers 9,000 30,000 iA…”
+- undated — Town Budget (Finance Department): [1054143 - Information Technology - FY2027 Operating Budget Request (pdf)](../records/town-budget/board/2026/other/2026-03-00_1054143-Information-Technology-FY2027-Operating-Budget-Request.md) — “…3,863 3,863 License Plate Readers Flock In town license plate readers 9,000 30,000 iA…”
 
-## license plate (20)
+## license plate (24)
 
 - 2026-11-18 — Board of Selectmen: [BOS November 18 2026 Public Hearing Minutes (pdf)](../records/board-of-selectmen/board/2026/minutes/2026-11-18_BOS-November-18-2026-Public-Hearing-Minutes.md) — “…will provide a "ALPR or Video Cameras - One per each license plate reader as defined in Schedule operational VioCam Syst…”
 - 2026-09-17 — Zoning Commission: [Zoning Commission September 17 2026 Minutes (pdf)](../records/zoning-commission/board/2026/minutes/2026-09-17_Zoning-Commission-September-17-2026-Minutes.md) — “…ardy noted the late hour of the end of the BOS meeting and the discussion focused on license plate reader cameras (not Flock Cameras) no decision was made. Perhaps 5 people in support…”
@@ -147,8 +149,12 @@ _Updated Dec 13, 2026 2:16 PM ET. Every archived document that mentions each wat
 - 2020-11-03 — Board of Police Commissioners: [Police Commission November 3 2020 Special Meeting Minutes (pdf)](../records/police-commission/board/2020/minutes/2020-11-03_Police-Commission-November-3-2020-Special-Meeting-Minutes.md) — “…to the Axon network of people, devices, and apps. FLEET 2 FEATURES AND BENEFITS LICENSE PLATE READABILTTY: Up to 4X digital…”
 - undated — Town Budget (Finance Department): [5 Year Capital Improvement Plan (pdf)](../records/town-budget/board/2023/other/2023-05-00_5-Year-Capital-Improvement-Plan.md) — “…$ 250,000 $ 250,000 License Plate Reader $ 35,000…”
 - undated — Town Budget (Finance Department): [Capital Projects – 10 Year Plan](../records/town-budget/board/2024/other/2024-04-00_BOF-Proposed-10-Year-CIP-FY2024-2025.md) — “…$ 250,000 $ 25,000 License Plate Reader $ 35,000…”
+- undated — Town Budget (Finance Department): [B – FY2025 – 10 Year CIP (pdf)](../records/town-budget/board/2025/other/2025-03-00_B-FY2025-10-Year-CIP-1.md) — “…$ 250,000 $ 25,000 License Plate Reader…”
+- undated — Town Budget (Finance Department): [B – FY2025 – 10 Year CIP (pdf)](../records/town-budget/board/2025/other/2025-03-00_B-FY2025-10-Year-CIP.md) — “…$ 250,000 $ 25,000 License Plate Reader…”
+- undated — Town Budget (Finance Department): [1054143 – Information Technology – FY2027 Operating Budget Request (pdf)](../records/town-budget/board/2026/other/2026-02-00_1054143-Information-Technology-FY2027-Operating-Budget-Request.md) — “…aTime In-Time Bridge to Novatime 3,863 3,863 License Plate Readers Flock In town license plate readers…”
+- undated — Town Budget (Finance Department): [1054143 - Information Technology - FY2027 Operating Budget Request (pdf)](../records/town-budget/board/2026/other/2026-03-00_1054143-Information-Technology-FY2027-Operating-Budget-Request.md) — “…aTime In-Time Bridge to Novatime 3,863 3,863 License Plate Readers Flock In town license plate readers…”
 
-## surveillance (40)
+## surveillance (42)
 
 - 2026-12-14 — Board of Education: [Committee of the Whole Budget Workshop - Dec 14 2026 - Agenda Packet](../records/board-of-education/board/2026/other/2026-12-14_Committee-of-the-Whole-Budget-Workshop-Dec-14-2026-Agenda-Packet.md) — “…Page 18 of 23 Security • Maintain and proactively replace aging surveillance cameras, electronic door access controls and other Budget Prioritie…”
 - 2026-11-18 — Board of Selectmen: [BOS November 18 2026 Public Hearing Minutes (pdf)](../records/board-of-selectmen/board/2026/minutes/2026-11-18_BOS-November-18-2026-Public-Hearing-Minutes.md) — “…rs, Sept 16 - Ordinance 974.02(f): a plate with its time and location is "Not surveillance" Nov 4 perso…”
@@ -189,6 +195,8 @@ _Updated Dec 13, 2026 2:16 PM ET. Every archived document that mentions each wat
 - undated — Town Budget (Finance Department): [216_PS_Police Dept -FY23 (pdf)](../records/town-budget/board/2022/other/2022-03-00_216_PS_Police-Dept-FY23.md) — “…well as for training. This is also for follow up investigations, narcotics enforcement/surveillance, court subpeona, specialized call outs…”
 - undated — Town Budget (Finance Department): [216 Police Budget (pdf)](../records/town-budget/board/2023/other/2023-09-00_216-Police-Budget-FY24.md) — “…well as for training. This is also for follow up investigations, narcotics enforcement/surveillance, court subpeona, specialized call out…”
 - undated — Town Budget (Finance Department): [216-PS Police Dept-FY25 (pdf)](../records/town-budget/board/2024/other/2024-03-00_216-PS-Police-Dept-FY25.md) — “…well as for training. This is also for follow up investigations, narcotics enforcement/surveillance, court subpeona, specialized call out…”
+- undated — Town Budget (Finance Department): [1054201 – Police Department – FY2027 Operating Budget Request (pdf)](../records/town-budget/board/2026/other/2026-02-00_1054201-Police-Department-FY2027-Operating-Budget-Request.md) — “…well as for training. This is also for follow up investigations, narcotics enforcement/surveillance, court 51645 Overtime 505,050…”
+- undated — Town Budget (Finance Department): [1054201 - Police Department - FY2027 Operating Budget Request (pdf)](../records/town-budget/board/2026/other/2026-03-00_1054201-Police-Department-FY2027-Operating-Budget-Request.md) — “…well as for training. This is also for follow up investigations, narcotics enforcement/surveillance, court 51645 Overtime 505,050…”
 - undated — Waterford-Shellfish Commission: [2023 Comprehensive Sanitary Shoreline Survey Report](../records/waterford-east-lyme-shellfish-commission/board/2025/other/2025-08-00_2023-045-152-Sanitary-Survey-FINAL.md) — “…sump pump/roof leader Surveillance Outdoor shower,…”
 
 ## executive session (1297)

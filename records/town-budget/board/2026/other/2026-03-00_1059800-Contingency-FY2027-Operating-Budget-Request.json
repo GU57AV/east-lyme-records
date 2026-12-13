@@ -1,0 +1,29 @@
+{
+  "board": "town-budget",
+  "kind": "other",
+  "year": "2026",
+  "subcommittee": false,
+  "link_text": "1059800 - Contingency - FY2027 Operating Budget Request (pdf)",
+  "filename": "1059800-Contingency-FY2027-Operating-Budget-Request.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2026/03/1059800-Contingency-FY2027-Operating-Budget-Request.pdf",
+  "listing_page": "https://eltownhall.com/government/departments/finance/budget-information/budget-fiscal-year-2026-2027/budget-fiscal-year-2026-2027-board-of-selectmen/",
+  "upload_folder": "2026-03",
+  "first_seen_utc": "2026-12-13T22:47:37+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "4038fa85bb6d224075576a34192b506c6aaa1a30563ebd7ca2c381bff900c3ce",
+  "bytes": 125078,
+  "pages": 0,
+  "http_last_modified": "Wed, 11 Mar 2026 21:24:20 GMT",
+  "etag": "\"1700267-1e896-64cc64257603b\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/town-budget-2026/2026-03-00_1059800-Contingency-FY2027-Operating-Budget-Request--4038fa85bb6d.pdf",
+  "versions": [
+    {
+      "sha256": "4038fa85bb6d224075576a34192b506c6aaa1a30563ebd7ca2c381bff900c3ce",
+      "bytes": 125078,
+      "retrieved_utc": "2026-12-13T22:47:37+00:00",
+      "http_last_modified": "Wed, 11 Mar 2026 21:24:20 GMT"
+    }
+  ]
+}

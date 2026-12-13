@@ -1,0 +1,29 @@
+{
+  "board": "town-budget",
+  "kind": "other",
+  "year": "2013",
+  "subcommittee": false,
+  "link_text": "Letter of Transmittal to Board of Selectmen (pdf)",
+  "filename": "localhost_el_attachments_924_2-1-12 BOS Budget Overview.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2012/04/localhost_el_attachments_924_2-1-12 BOS Budget Overview.pdf",
+  "listing_page": "https://eltownhall.com/government/departments/finance/budget-information/budget-information-updated-fy-2013/",
+  "upload_folder": "2012-04",
+  "first_seen_utc": "2026-12-13T21:13:46+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "d4d79fb0894d5867e25ccad604fb01e0900bee67a552b661d5477652cf92cc4e",
+  "bytes": 490260,
+  "pages": 0,
+  "http_last_modified": "Fri, 13 Jun 2014 03:30:30 GMT",
+  "etag": "\"16c060e-77b14-4fbaf4c9c4180\"",
+  "text_method": "ocrmypdf (OCR)",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/town-budget-2013/2012-02-01_localhost_el_attachments_924_2-1-12-BOS-Budget-Overview--d4d79fb0894d.pdf",
+  "versions": [
+    {
+      "sha256": "d4d79fb0894d5867e25ccad604fb01e0900bee67a552b661d5477652cf92cc4e",
+      "bytes": 490260,
+      "retrieved_utc": "2026-12-13T21:13:46+00:00",
+      "http_last_modified": "Fri, 13 Jun 2014 03:30:30 GMT"
+    }
+  ]
+}

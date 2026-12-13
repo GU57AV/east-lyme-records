@@ -1,0 +1,29 @@
+{
+  "board": "town-budget",
+  "kind": "other",
+  "year": "2025",
+  "subcommittee": false,
+  "link_text": "D \u2013 BOARD OF EDUCATION ADOPTED Budget 2025-2026 (pdf)",
+  "filename": "D-BOARD-OF-EDUCATION-ADOPTED-Budget-2025-2026.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2025/03/D-BOARD-OF-EDUCATION-ADOPTED-Budget-2025-2026.pdf",
+  "listing_page": "https://eltownhall.com/government/departments/finance/budget-information/budget-fiscal-year-2025-2026/budget-fiscal-year-2025-2026-board-of-selectman-proposed-budget/",
+  "upload_folder": "2025-03",
+  "first_seen_utc": "2026-12-13T22:56:11+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "f8887b00beaf657e8cf77aa50b4fc2d8922eff73bfb0d58d18d40ea71407fd4a",
+  "bytes": 2469025,
+  "pages": 0,
+  "http_last_modified": "Wed, 12 Mar 2025 19:56:16 GMT",
+  "etag": "\"16a1564-25aca1-6302a991f7800\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/town-budget-2025/2025-03-00_D-BOARD-OF-EDUCATION-ADOPTED-Budget-2025-2026--f8887b00beaf.pdf",
+  "versions": [
+    {
+      "sha256": "f8887b00beaf657e8cf77aa50b4fc2d8922eff73bfb0d58d18d40ea71407fd4a",
+      "bytes": 2469025,
+      "retrieved_utc": "2026-12-13T22:56:11+00:00",
+      "http_last_modified": "Wed, 12 Mar 2025 19:56:16 GMT"
+    }
+  ]
+}

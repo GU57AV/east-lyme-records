@@ -1,0 +1,29 @@
+{
+  "board": "town-budget",
+  "kind": "other",
+  "year": "2009",
+  "subcommittee": false,
+  "link_text": "419-VNA of Southeastern CT-FY10.pdf (pdf)",
+  "filename": "localhost_el_attachments_027_419-VNA of Southeastern CT-FY10.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2009/06/localhost_el_attachments_027_419-VNA of Southeastern CT-FY10.pdf",
+  "listing_page": "https://eltownhall.com/government/departments/finance/budget-information/proposed-budget-summary-pdfs/",
+  "upload_folder": "2009-06",
+  "first_seen_utc": "2026-12-13T22:16:00+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "af38d5807a7bc4527577b2b14620fb55ef7a0f164c429568d0cbf1da08b341db",
+  "bytes": 6590,
+  "pages": 0,
+  "http_last_modified": "Fri, 13 Jun 2014 03:30:28 GMT",
+  "etag": "\"1661c46-19be-4fbaf4c7dbd00\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/town-budget-2009/2009-06-00_localhost_el_attachments_027_419-VNA-of-Southeastern-CT-FY10--af38d5807a7b.pdf",
+  "versions": [
+    {
+      "sha256": "af38d5807a7bc4527577b2b14620fb55ef7a0f164c429568d0cbf1da08b341db",
+      "bytes": 6590,
+      "retrieved_utc": "2026-12-13T22:16:00+00:00",
+      "http_last_modified": "Fri, 13 Jun 2014 03:30:28 GMT"
+    }
+  ]
+}

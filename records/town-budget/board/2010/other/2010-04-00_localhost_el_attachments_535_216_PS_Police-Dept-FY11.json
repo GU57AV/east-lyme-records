@@ -1,0 +1,29 @@
+{
+  "board": "town-budget",
+  "kind": "other",
+  "year": "2010",
+  "subcommittee": false,
+  "link_text": "216_PS_Police Dept-FY11.pdf (pdf)",
+  "filename": "localhost_el_attachments_535_216_PS_Police Dept-FY11.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2010/04/localhost_el_attachments_535_216_PS_Police Dept-FY11.pdf",
+  "listing_page": "https://eltownhall.com/government/departments/finance/budget-information/budget-information-fy-2010-2011/",
+  "upload_folder": "2010-04",
+  "first_seen_utc": "2026-12-13T21:46:19+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "d2d93ac833ca04d9cf78d86c3cc3b35a5ad1ff0df36fd8b4c779b75d84ce69a2",
+  "bytes": 69027,
+  "pages": 0,
+  "http_last_modified": "Fri, 13 Jun 2014 03:30:32 GMT",
+  "etag": "\"1661e67-10da3-4fbaf4cbac600\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/town-budget-2010/2010-04-00_localhost_el_attachments_535_216_PS_Police-Dept-FY11--d2d93ac833ca.pdf",
+  "versions": [
+    {
+      "sha256": "d2d93ac833ca04d9cf78d86c3cc3b35a5ad1ff0df36fd8b4c779b75d84ce69a2",
+      "bytes": 69027,
+      "retrieved_utc": "2026-12-13T21:46:19+00:00",
+      "http_last_modified": "Fri, 13 Jun 2014 03:30:32 GMT"
+    }
+  ]
+}

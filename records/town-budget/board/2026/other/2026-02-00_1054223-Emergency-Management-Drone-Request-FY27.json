@@ -1,0 +1,29 @@
+{
+  "board": "town-budget",
+  "kind": "other",
+  "year": "2026",
+  "subcommittee": false,
+  "link_text": "1054223 \u2013 Emergency Management Drone Request FY27 (pdf)",
+  "filename": "1054223-Emergency-Management-Drone-Request-FY27.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2026/02/1054223-Emergency-Management-Drone-Request-FY27.pdf",
+  "listing_page": "https://eltownhall.com/government/departments/finance/budget-information/budget-fiscal-year-2026-2027/fiscal-year-2026-2027-proposed-first-selectmen-budget/",
+  "upload_folder": "2026-02",
+  "first_seen_utc": "2026-12-13T22:30:55+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "cd244a2f8c6f7e437ef9b6f835bdc5e04672e205c53098751a7970133c080c82",
+  "bytes": 706984,
+  "pages": 0,
+  "http_last_modified": "Tue, 10 Feb 2026 22:33:14 GMT",
+  "etag": "\"170054d-ac9a8-64a7fd757b864\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/town-budget-2026/2026-02-00_1054223-Emergency-Management-Drone-Request-FY27--cd244a2f8c6f.pdf",
+  "versions": [
+    {
+      "sha256": "cd244a2f8c6f7e437ef9b6f835bdc5e04672e205c53098751a7970133c080c82",
+      "bytes": 706984,
+      "retrieved_utc": "2026-12-13T22:30:55+00:00",
+      "http_last_modified": "Tue, 10 Feb 2026 22:33:14 GMT"
+    }
+  ]
+}

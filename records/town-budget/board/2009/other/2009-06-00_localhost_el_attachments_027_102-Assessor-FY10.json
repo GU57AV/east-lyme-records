@@ -1,0 +1,29 @@
+{
+  "board": "town-budget",
+  "kind": "other",
+  "year": "2009",
+  "subcommittee": false,
+  "link_text": "102-Assessor-FY10.pdf (pdf)",
+  "filename": "localhost_el_attachments_027_102-Assessor-FY10.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2009/06/localhost_el_attachments_027_102-Assessor-FY10.pdf",
+  "listing_page": "https://eltownhall.com/government/departments/finance/budget-information/proposed-budget-summary-pdfs/",
+  "upload_folder": "2009-06",
+  "first_seen_utc": "2026-12-13T21:52:25+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "215571b619a6ba9347cb9fe450d2f363a64f60e6f38845851ece0ad707cdd21d",
+  "bytes": 7563,
+  "pages": 0,
+  "http_last_modified": "Thu, 24 Sep 2015 17:49:19 GMT",
+  "etag": "\"1661c31-1d8b-52081d9b5e5c0\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/town-budget-2009/2009-06-00_localhost_el_attachments_027_102-Assessor-FY10--215571b619a6.pdf",
+  "versions": [
+    {
+      "sha256": "215571b619a6ba9347cb9fe450d2f363a64f60e6f38845851ece0ad707cdd21d",
+      "bytes": 7563,
+      "retrieved_utc": "2026-12-13T21:52:25+00:00",
+      "http_last_modified": "Thu, 24 Sep 2015 17:49:19 GMT"
+    }
+  ]
+}

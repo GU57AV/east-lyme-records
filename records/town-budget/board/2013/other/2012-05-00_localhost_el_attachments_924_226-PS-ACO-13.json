@@ -1,0 +1,29 @@
+{
+  "board": "town-budget",
+  "kind": "other",
+  "year": "2013",
+  "subcommittee": false,
+  "link_text": "226-PS ACO 13.pdf (pdf)",
+  "filename": "localhost_el_attachments_924_226-PS ACO 13.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2012/05/localhost_el_attachments_924_226-PS ACO 13.pdf",
+  "listing_page": "https://eltownhall.com/government/departments/finance/budget-information/budget-information-updated-fy-2013/",
+  "upload_folder": "2012-05",
+  "first_seen_utc": "2026-12-13T21:09:01+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "f1a6acb53f696b1e14411a1cbc45f707bacd36e623780438e482de018819fd1b",
+  "bytes": 55599,
+  "pages": 0,
+  "http_last_modified": "Thu, 24 Sep 2015 18:03:11 GMT",
+  "etag": "\"16c0539-d92f-520820b4d35c0\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/town-budget-2013/2012-05-00_localhost_el_attachments_924_226-PS-ACO-13--f1a6acb53f69.pdf",
+  "versions": [
+    {
+      "sha256": "f1a6acb53f696b1e14411a1cbc45f707bacd36e623780438e482de018819fd1b",
+      "bytes": 55599,
+      "retrieved_utc": "2026-12-13T21:09:01+00:00",
+      "http_last_modified": "Thu, 24 Sep 2015 18:03:11 GMT"
+    }
+  ]
+}

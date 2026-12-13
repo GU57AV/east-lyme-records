@@ -1,0 +1,29 @@
+{
+  "board": "town-budget",
+  "kind": "other",
+  "year": "2009",
+  "subcommittee": false,
+  "link_text": "136-HMSC_DL-FY10.pdf (pdf)",
+  "filename": "localhost_el_attachments_027_136-HMSC_DL-FY10.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2009/06/localhost_el_attachments_027_136-HMSC_DL-FY10.pdf",
+  "listing_page": "https://eltownhall.com/government/departments/finance/budget-information/proposed-budget-summary-pdfs/",
+  "upload_folder": "2009-06",
+  "first_seen_utc": "2026-12-13T22:09:56+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "ba6863332f90b2998ae9e1f4e25f84b1d58e8ca073b6eef667e300b9235ad039",
+  "bytes": 7357,
+  "pages": 0,
+  "http_last_modified": "Thu, 24 Sep 2015 17:49:19 GMT",
+  "etag": "\"1661c09-1cbd-52081d9b5e5c0\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/town-budget-2009/2009-06-00_localhost_el_attachments_027_136-HMSC_DL-FY10--ba6863332f90.pdf",
+  "versions": [
+    {
+      "sha256": "ba6863332f90b2998ae9e1f4e25f84b1d58e8ca073b6eef667e300b9235ad039",
+      "bytes": 7357,
+      "retrieved_utc": "2026-12-13T22:09:56+00:00",
+      "http_last_modified": "Thu, 24 Sep 2015 17:49:19 GMT"
+    }
+  ]
+}

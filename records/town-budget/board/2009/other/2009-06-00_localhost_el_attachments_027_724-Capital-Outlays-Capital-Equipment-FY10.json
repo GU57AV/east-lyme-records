@@ -1,0 +1,29 @@
+{
+  "board": "town-budget",
+  "kind": "other",
+  "year": "2009",
+  "subcommittee": false,
+  "link_text": "724-Capital Outlays-Capital Equipment-FY10.pdf (pdf)",
+  "filename": "localhost_el_attachments_027_724-Capital Outlays-Capital Equipment-FY10.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2009/06/localhost_el_attachments_027_724-Capital Outlays-Capital Equipment-FY10.pdf",
+  "listing_page": "https://eltownhall.com/government/departments/finance/budget-information/proposed-budget-summary-pdfs/",
+  "upload_folder": "2009-06",
+  "first_seen_utc": "2026-12-13T22:20:03+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "70cf5d72bb0d037c9efabec2f337932fe8309127c3ceb55ca9e5b4e0c8e27d99",
+  "bytes": 7228,
+  "pages": 0,
+  "http_last_modified": "Fri, 13 Jun 2014 03:30:28 GMT",
+  "etag": "\"1661bfe-1c3c-4fbaf4c7dbd00\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/town-budget-2009/2009-06-00_localhost_el_attachments_027_724-Capital-Outlays-Capital-Equipment-FY10--70cf5d72bb0d.pdf",
+  "versions": [
+    {
+      "sha256": "70cf5d72bb0d037c9efabec2f337932fe8309127c3ceb55ca9e5b4e0c8e27d99",
+      "bytes": 7228,
+      "retrieved_utc": "2026-12-13T22:20:03+00:00",
+      "http_last_modified": "Fri, 13 Jun 2014 03:30:28 GMT"
+    }
+  ]
+}

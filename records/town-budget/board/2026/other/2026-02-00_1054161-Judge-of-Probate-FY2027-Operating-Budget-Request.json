@@ -1,0 +1,29 @@
+{
+  "board": "town-budget",
+  "kind": "other",
+  "year": "2026",
+  "subcommittee": false,
+  "link_text": "1054161 \u2013 Judge of Probate \u2013 FY2027 Operating Budget Request (pdf)",
+  "filename": "1054161-Judge-of-Probate-FY2027-Operating-Budget-Request.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2026/02/1054161-Judge-of-Probate-FY2027-Operating-Budget-Request.pdf",
+  "listing_page": "https://eltownhall.com/government/departments/finance/budget-information/budget-fiscal-year-2026-2027/fiscal-year-2026-2027-proposed-first-selectmen-budget/",
+  "upload_folder": "2026-02",
+  "first_seen_utc": "2026-12-13T22:28:53+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "5c71490d16e105b42327862334ef3c3bb8a41cb0a2f8800763d92205b7dd33bf",
+  "bytes": 339808,
+  "pages": 0,
+  "http_last_modified": "Tue, 10 Feb 2026 22:32:11 GMT",
+  "etag": "\"1700503-52f60-64a7fd392363e\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/town-budget-2026/2026-02-00_1054161-Judge-of-Probate-FY2027-Operating-Budget-Request--5c71490d16e1.pdf",
+  "versions": [
+    {
+      "sha256": "5c71490d16e105b42327862334ef3c3bb8a41cb0a2f8800763d92205b7dd33bf",
+      "bytes": 339808,
+      "retrieved_utc": "2026-12-13T22:28:53+00:00",
+      "http_last_modified": "Tue, 10 Feb 2026 22:32:11 GMT"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "board": "town-budget",
+  "kind": "other",
+  "year": "2025",
+  "subcommittee": false,
+  "link_text": "2025 Budget Letter -First Selectman (pdf)",
+  "filename": "2025-Budget-Letter-First-Selectman.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2025/02/2025-Budget-Letter-First-Selectman.pdf",
+  "listing_page": "https://eltownhall.com/government/departments/finance/budget-information/budget-fiscal-year-2025-2026/budget-fiscal-year-2025-2026-first-selectman-budget/",
+  "upload_folder": "2025-02",
+  "first_seen_utc": "2026-12-13T22:53:27+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "c8fb570463618008b6fe64314967497f2a3e20af6a8dca58ed2fa029164fbb2b",
+  "bytes": 1175323,
+  "pages": 0,
+  "http_last_modified": "Wed, 05 Feb 2025 15:46:19 GMT",
+  "etag": "\"16c01b4-11ef1b-62d6706c948c0\"",
+  "text_method": "ocrmypdf (OCR)",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/town-budget-2025/2025-02-00_2025-Budget-Letter-First-Selectman--c8fb57046361.pdf",
+  "versions": [
+    {
+      "sha256": "c8fb570463618008b6fe64314967497f2a3e20af6a8dca58ed2fa029164fbb2b",
+      "bytes": 1175323,
+      "retrieved_utc": "2026-12-13T22:53:27+00:00",
+      "http_last_modified": "Wed, 05 Feb 2025 15:46:19 GMT"
+    }
+  ]
+}

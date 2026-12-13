@@ -1,0 +1,29 @@
+{
+  "board": "town-budget",
+  "kind": "other",
+  "year": "2009",
+  "subcommittee": false,
+  "link_text": "132-Inland Wetlands Agency-FY10.pdf (pdf)",
+  "filename": "localhost_el_attachments_027_132-Inland Wetlands Agency-FY10.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2009/06/localhost_el_attachments_027_132-Inland Wetlands Agency-FY10.pdf",
+  "listing_page": "https://eltownhall.com/government/departments/finance/budget-information/proposed-budget-summary-pdfs/",
+  "upload_folder": "2009-06",
+  "first_seen_utc": "2026-12-13T22:07:14+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "f1b6887d52ed6fc66e7bb738912afb5b93b359a734bbfd2bac238a4a418b5ea2",
+  "bytes": 7702,
+  "pages": 0,
+  "http_last_modified": "Fri, 13 Jun 2014 03:30:28 GMT",
+  "etag": "\"1661c16-1e16-4fbaf4c7dbd00\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/town-budget-2009/2009-06-00_localhost_el_attachments_027_132-Inland-Wetlands-Agency-FY10--f1b6887d52ed.pdf",
+  "versions": [
+    {
+      "sha256": "f1b6887d52ed6fc66e7bb738912afb5b93b359a734bbfd2bac238a4a418b5ea2",
+      "bytes": 7702,
+      "retrieved_utc": "2026-12-13T22:07:14+00:00",
+      "http_last_modified": "Fri, 13 Jun 2014 03:30:28 GMT"
+    }
+  ]
+}

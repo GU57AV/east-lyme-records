@@ -1,0 +1,29 @@
+{
+  "board": "town-budget",
+  "kind": "other",
+  "year": "2009",
+  "subcommittee": false,
+  "link_text": "127-Board of Assessment Appeals-FY10Narrative.pdf (pdf)",
+  "filename": "localhost_el_attachments_027_127-Board of Assessment Appeals-FY10Narrative.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2009/06/localhost_el_attachments_027_127-Board of Assessment Appeals-FY10Narrative.pdf",
+  "listing_page": "https://eltownhall.com/government/departments/finance/budget-information/proposed-budget-summary-pdfs/",
+  "upload_folder": "2009-06",
+  "first_seen_utc": "2026-12-13T22:04:53+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "7b4b392d3cc56a4d3ff9472dba43c8edaa520e4be21442717db673be3d1610ed",
+  "bytes": 7052,
+  "pages": 0,
+  "http_last_modified": "Fri, 13 Jun 2014 03:30:28 GMT",
+  "etag": "\"1661c36-1b8c-4fbaf4c7dbd00\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/town-budget-2009/2009-06-00_localhost_el_attachments_027_127-Board-of-Assessment-Appeals-FY10Narrative--7b4b392d3cc5.pdf",
+  "versions": [
+    {
+      "sha256": "7b4b392d3cc56a4d3ff9472dba43c8edaa520e4be21442717db673be3d1610ed",
+      "bytes": 7052,
+      "retrieved_utc": "2026-12-13T22:04:53+00:00",
+      "http_last_modified": "Fri, 13 Jun 2014 03:30:28 GMT"
+    }
+  ]
+}

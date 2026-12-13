@@ -1,0 +1,29 @@
+{
+  "board": "town-budget",
+  "kind": "other",
+  "year": "2026",
+  "subcommittee": false,
+  "link_text": "1054801 - FY2027 Debt Service (pdf)",
+  "filename": "1054801-FY2027-Debt-Service.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2026/03/1054801-FY2027-Debt-Service.pdf",
+  "listing_page": "https://eltownhall.com/government/departments/finance/budget-information/budget-fiscal-year-2026-2027/budget-fiscal-year-2026-2027-board-of-selectmen/",
+  "upload_folder": "2026-03",
+  "first_seen_utc": "2026-12-13T22:47:57+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "98cad456a383e602091525cc20015aff52d114939d2ea1963f0feca69cea713e",
+  "bytes": 106205,
+  "pages": 0,
+  "http_last_modified": "Wed, 11 Mar 2026 21:24:17 GMT",
+  "etag": "\"1700266-19edd-64cc6422c064c\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/town-budget-2026/2026-03-00_1054801-FY2027-Debt-Service--98cad456a383.pdf",
+  "versions": [
+    {
+      "sha256": "98cad456a383e602091525cc20015aff52d114939d2ea1963f0feca69cea713e",
+      "bytes": 106205,
+      "retrieved_utc": "2026-12-13T22:47:57+00:00",
+      "http_last_modified": "Wed, 11 Mar 2026 21:24:17 GMT"
+    }
+  ]
+}

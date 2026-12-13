@@ -1,0 +1,29 @@
+{
+  "board": "town-budget",
+  "kind": "other",
+  "year": "2026",
+  "subcommittee": false,
+  "link_text": "1054135 - Tax Collector - FY2027 Operating Budget Request (pdf)",
+  "filename": "1054135-Tax-Collector-FY2027-Operating-Budget-Request.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2026/03/1054135-Tax-Collector-FY2027-Operating-Budget-Request.pdf",
+  "listing_page": "https://eltownhall.com/government/departments/finance/budget-information/budget-fiscal-year-2026-2027/budget-fiscal-year-2026-2027-board-of-selectmen/",
+  "upload_folder": "2026-03",
+  "first_seen_utc": "2026-12-13T22:38:25+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "715c0325374510090a251be4d0deb5ed203724e16ad5c39fab2b8e259b53615f",
+  "bytes": 128430,
+  "pages": 0,
+  "http_last_modified": "Wed, 11 Mar 2026 21:22:51 GMT",
+  "etag": "\"170024a-1f5ae-64cc63d1096b4\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/town-budget-2026/2026-03-00_1054135-Tax-Collector-FY2027-Operating-Budget-Request--715c03253745.pdf",
+  "versions": [
+    {
+      "sha256": "715c0325374510090a251be4d0deb5ed203724e16ad5c39fab2b8e259b53615f",
+      "bytes": 128430,
+      "retrieved_utc": "2026-12-13T22:38:25+00:00",
+      "http_last_modified": "Wed, 11 Mar 2026 21:22:51 GMT"
+    }
+  ]
+}

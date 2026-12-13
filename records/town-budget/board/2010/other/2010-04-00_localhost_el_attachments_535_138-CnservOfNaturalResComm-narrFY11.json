@@ -1,0 +1,29 @@
+{
+  "board": "town-budget",
+  "kind": "other",
+  "year": "2010",
+  "subcommittee": false,
+  "link_text": "138-CnservOfNaturalResComm-narrFY11.pdf (pdf)",
+  "filename": "localhost_el_attachments_535_138-CnservOfNaturalResComm-narrFY11.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2010/04/localhost_el_attachments_535_138-CnservOfNaturalResComm-narrFY11.pdf",
+  "listing_page": "https://eltownhall.com/government/departments/finance/budget-information/budget-information-fy-2010-2011/",
+  "upload_folder": "2010-04",
+  "first_seen_utc": "2026-12-13T21:45:58+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "603dac3398af9a8d4d29bf1c449955a02eec7f6247c18b54d57ff676b97dbcb6",
+  "bytes": 45014,
+  "pages": 0,
+  "http_last_modified": "Fri, 13 Jun 2014 03:30:32 GMT",
+  "etag": "\"1661e7a-afd6-4fbaf4cbac600\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/town-budget-2010/2010-04-00_localhost_el_attachments_535_138-CnservOfNaturalResComm-narrFY11--603dac3398af.pdf",
+  "versions": [
+    {
+      "sha256": "603dac3398af9a8d4d29bf1c449955a02eec7f6247c18b54d57ff676b97dbcb6",
+      "bytes": 45014,
+      "retrieved_utc": "2026-12-13T21:45:58+00:00",
+      "http_last_modified": "Fri, 13 Jun 2014 03:30:32 GMT"
+    }
+  ]
+}

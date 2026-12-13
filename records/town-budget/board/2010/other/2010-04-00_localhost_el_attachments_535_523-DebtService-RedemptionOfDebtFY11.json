@@ -1,0 +1,29 @@
+{
+  "board": "town-budget",
+  "kind": "other",
+  "year": "2010",
+  "subcommittee": false,
+  "link_text": "523-DebtService-RedemptionOfDebtFY11.pdf (pdf)",
+  "filename": "localhost_el_attachments_535_523-DebtService-RedemptionOfDebtFY11.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2010/04/localhost_el_attachments_535_523-DebtService-RedemptionOfDebtFY11.pdf",
+  "listing_page": "https://eltownhall.com/government/departments/finance/budget-information/budget-information-fy-2010-2011/",
+  "upload_folder": "2010-04",
+  "first_seen_utc": "2026-12-13T21:50:23+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "15c5a4e2234feebd6a8a6e2738a2792f35abcc8e42fd0b0ec5dba946def7ae03",
+  "bytes": 56713,
+  "pages": 0,
+  "http_last_modified": "Fri, 13 Jun 2014 03:30:32 GMT",
+  "etag": "\"1661e59-dd89-4fbaf4cbac600\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/town-budget-2010/2010-04-00_localhost_el_attachments_535_523-DebtService-RedemptionOfDebtFY11--15c5a4e2234f.pdf",
+  "versions": [
+    {
+      "sha256": "15c5a4e2234feebd6a8a6e2738a2792f35abcc8e42fd0b0ec5dba946def7ae03",
+      "bytes": 56713,
+      "retrieved_utc": "2026-12-13T21:50:23+00:00",
+      "http_last_modified": "Fri, 13 Jun 2014 03:30:32 GMT"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "board": "town-budget",
+  "kind": "other",
+  "year": "2026",
+  "subcommittee": false,
+  "link_text": "1054417 \u2013 Commission on Aging \u2013 FY2027 Operating Budget Request (pdf)",
+  "filename": "1054417-Commission-on-Aging-FY2027-Operating-Budget-Request.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2026/02/1054417-Commission-on-Aging-FY2027-Operating-Budget-Request.pdf",
+  "listing_page": "https://eltownhall.com/government/departments/finance/budget-information/budget-fiscal-year-2026-2027/fiscal-year-2026-2027-proposed-first-selectmen-budget/",
+  "upload_folder": "2026-02",
+  "first_seen_utc": "2026-12-13T22:32:58+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "77797ff47d757573b5e7a7777640c9a1a83a0c8854ade5187886d3fb9c2643a1",
+  "bytes": 158505,
+  "pages": 0,
+  "http_last_modified": "Tue, 10 Feb 2026 22:32:31 GMT",
+  "etag": "\"170053d-26b29-64a7fd4ce1b6c\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/town-budget-2026/2026-02-00_1054417-Commission-on-Aging-FY2027-Operating-Budget-Request--77797ff47d75.pdf",
+  "versions": [
+    {
+      "sha256": "77797ff47d757573b5e7a7777640c9a1a83a0c8854ade5187886d3fb9c2643a1",
+      "bytes": 158505,
+      "retrieved_utc": "2026-12-13T22:32:58+00:00",
+      "http_last_modified": "Tue, 10 Feb 2026 22:32:31 GMT"
+    }
+  ]
+}

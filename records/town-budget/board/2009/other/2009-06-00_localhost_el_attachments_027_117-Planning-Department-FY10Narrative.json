@@ -1,0 +1,29 @@
+{
+  "board": "town-budget",
+  "kind": "other",
+  "year": "2009",
+  "subcommittee": false,
+  "link_text": "117-Planning Department-FY10Narrative.pdf (pdf)",
+  "filename": "localhost_el_attachments_027_117-Planning Department-FY10Narrative.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2009/06/localhost_el_attachments_027_117-Planning Department-FY10Narrative.pdf",
+  "listing_page": "https://eltownhall.com/government/departments/finance/budget-information/proposed-budget-summary-pdfs/",
+  "upload_folder": "2009-06",
+  "first_seen_utc": "2026-12-13T22:02:11+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "9dfc142ff7c886d7078241002bd31abf1239a2b964aca8019884ed141d419cd9",
+  "bytes": 6617,
+  "pages": 0,
+  "http_last_modified": "Fri, 13 Jun 2014 03:30:28 GMT",
+  "etag": "\"1661c41-19d9-4fbaf4c7dbd00\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/town-budget-2009/2009-06-00_localhost_el_attachments_027_117-Planning-Department-FY10Narrative--9dfc142ff7c8.pdf",
+  "versions": [
+    {
+      "sha256": "9dfc142ff7c886d7078241002bd31abf1239a2b964aca8019884ed141d419cd9",
+      "bytes": 6617,
+      "retrieved_utc": "2026-12-13T22:02:11+00:00",
+      "http_last_modified": "Fri, 13 Jun 2014 03:30:28 GMT"
+    }
+  ]
+}

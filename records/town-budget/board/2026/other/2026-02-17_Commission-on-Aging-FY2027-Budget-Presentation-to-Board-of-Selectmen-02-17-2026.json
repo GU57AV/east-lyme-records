@@ -1,0 +1,29 @@
+{
+  "board": "town-budget",
+  "kind": "other",
+  "year": "2026",
+  "subcommittee": false,
+  "link_text": "Commission on Aging FY2027 Budget Presentation to Board of Selectmen 02-17-2026 (pdf)",
+  "filename": "Commission-on-Aging-FY2027-Budget-Presentation-to-Board-of-Selectmen-02-17-2026.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2026/06/Commission-on-Aging-FY2027-Budget-Presentation-to-Board-of-Selectmen-02-17-2026.pdf",
+  "listing_page": "https://eltownhall.com/government/departments/finance/budget-information/budget-fiscal-year-2026-2027/fy2026-2027-budget-presentations-and-supplemental-information/",
+  "upload_folder": "2026-06",
+  "first_seen_utc": "2026-12-13T22:49:40+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "f511b477298d5c4cf4b2ddc1df51fb004376fab3936bcc069781eb5cd357cbd8",
+  "bytes": 321374,
+  "pages": 0,
+  "http_last_modified": "Tue, 02 Jun 2026 19:39:57 GMT",
+  "etag": "\"17006d8-4e75e-6534a79dc42bf\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/town-budget-2026/2026-02-17_Commission-on-Aging-FY2027-Budget-Presentation-to-Board-of-Selectmen-02-17-2026--f511b477298d.pdf",
+  "versions": [
+    {
+      "sha256": "f511b477298d5c4cf4b2ddc1df51fb004376fab3936bcc069781eb5cd357cbd8",
+      "bytes": 321374,
+      "retrieved_utc": "2026-12-13T22:49:40+00:00",
+      "http_last_modified": "Tue, 02 Jun 2026 19:39:57 GMT"
+    }
+  ]
+}

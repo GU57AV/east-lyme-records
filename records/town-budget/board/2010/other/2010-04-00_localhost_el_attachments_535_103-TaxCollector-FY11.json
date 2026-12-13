@@ -1,0 +1,29 @@
+{
+  "board": "town-budget",
+  "kind": "other",
+  "year": "2010",
+  "subcommittee": false,
+  "link_text": "103-TaxCollector-FY11-.pdf (pdf)",
+  "filename": "localhost_el_attachments_535_103-TaxCollector-FY11-.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2010/04/localhost_el_attachments_535_103-TaxCollector-FY11-.pdf",
+  "listing_page": "https://eltownhall.com/government/departments/finance/budget-information/budget-information-fy-2010-2011/",
+  "upload_folder": "2010-04",
+  "first_seen_utc": "2026-12-13T21:37:10+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "92ff35fc63be00e1474fba27a9910bf40216fb366a21dd81616cf5a9ea9fd967",
+  "bytes": 56730,
+  "pages": 0,
+  "http_last_modified": "Fri, 13 Jun 2014 03:30:32 GMT",
+  "etag": "\"1661e58-dd9a-4fbaf4cbac600\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/town-budget-2010/2010-04-00_localhost_el_attachments_535_103-TaxCollector-FY11--92ff35fc63be.pdf",
+  "versions": [
+    {
+      "sha256": "92ff35fc63be00e1474fba27a9910bf40216fb366a21dd81616cf5a9ea9fd967",
+      "bytes": 56730,
+      "retrieved_utc": "2026-12-13T21:37:10+00:00",
+      "http_last_modified": "Fri, 13 Jun 2014 03:30:32 GMT"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "board": "town-budget",
+  "kind": "other",
+  "year": "2011",
+  "subcommittee": false,
+  "link_text": "BOF Changes Trans 4-25-11 (pdf)",
+  "filename": "localhost_el_attachments_701_BoF_2011-12_Changes_Trans_4-25-11.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2011/05/localhost_el_attachments_701_BoF_2011-12_Changes_Trans_4-25-11.pdf",
+  "listing_page": "https://eltownhall.com/government/departments/finance/budget-information/proposed-budget-fy2011-12/",
+  "upload_folder": "2011-05",
+  "first_seen_utc": "2026-12-13T21:35:28+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "5ea0e478a95acdbc35e13577a114ed764684d4d55ee51c4ea08fadfa1c7a3689",
+  "bytes": 35668,
+  "pages": 0,
+  "http_last_modified": "Fri, 13 Jun 2014 03:30:26 GMT",
+  "etag": "\"16c03d7-8b54-4fbaf4c5f3880\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/town-budget-2011/2011-04-25_localhost_el_attachments_701_BoF_2011-12_Changes_Trans_4-25-11--5ea0e478a95a.pdf",
+  "versions": [
+    {
+      "sha256": "5ea0e478a95acdbc35e13577a114ed764684d4d55ee51c4ea08fadfa1c7a3689",
+      "bytes": 35668,
+      "retrieved_utc": "2026-12-13T21:35:28+00:00",
+      "http_last_modified": "Fri, 13 Jun 2014 03:30:26 GMT"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "board": "town-budget",
+  "kind": "other",
+  "year": "2026",
+  "subcommittee": false,
+  "link_text": "AA \u2013 First Selectman FY2027 Budget Presentation 02-10-2026 (pdf)",
+  "filename": "AA-First-Selectman-FY2027-Budget-Presentation-02-10-2026.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2026/02/AA-First-Selectman-FY2027-Budget-Presentation-02-10-2026.pdf",
+  "listing_page": "https://eltownhall.com/government/departments/finance/budget-information/budget-fiscal-year-2026-2027/fiscal-year-2026-2027-proposed-first-selectmen-budget/",
+  "upload_folder": "2026-02",
+  "first_seen_utc": "2026-12-13T22:21:44+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "65c1d02d3750709cfefdb6db26152de8b6511657e60e57cda52f3571f5794588",
+  "bytes": 371358,
+  "pages": 0,
+  "http_last_modified": "Wed, 11 Feb 2026 02:27:29 GMT",
+  "etag": "\"170054e-5aa9e-64a831d1743ff\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/town-budget-2026/2026-02-10_AA-First-Selectman-FY2027-Budget-Presentation-02-10-2026--65c1d02d3750.pdf",
+  "versions": [
+    {
+      "sha256": "65c1d02d3750709cfefdb6db26152de8b6511657e60e57cda52f3571f5794588",
+      "bytes": 371358,
+      "retrieved_utc": "2026-12-13T22:21:44+00:00",
+      "http_last_modified": "Wed, 11 Feb 2026 02:27:29 GMT"
+    }
+  ]
+}

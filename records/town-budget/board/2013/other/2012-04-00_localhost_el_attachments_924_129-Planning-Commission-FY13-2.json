@@ -1,0 +1,29 @@
+{
+  "board": "town-budget",
+  "kind": "other",
+  "year": "2013",
+  "subcommittee": false,
+  "link_text": "129-Planning Commission-FY13(2).pdf (pdf)",
+  "filename": "localhost_el_attachments_924_129-Planning Commission-FY13(2).pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2012/04/localhost_el_attachments_924_129-Planning Commission-FY13(2).pdf",
+  "listing_page": "https://eltownhall.com/government/departments/finance/budget-information/budget-information-updated-fy-2013/",
+  "upload_folder": "2012-04",
+  "first_seen_utc": "2026-12-13T21:04:36+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "c77c9cdd7e5926a70d7d842b17291dc94d85dd767c47682b0ab69141df09e870",
+  "bytes": 51436,
+  "pages": 0,
+  "http_last_modified": "Fri, 13 Jun 2014 03:30:30 GMT",
+  "etag": "\"16c0607-c8ec-4fbaf4c9c4180\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/town-budget-2013/2012-04-00_localhost_el_attachments_924_129-Planning-Commission-FY13-2--c77c9cdd7e59.pdf",
+  "versions": [
+    {
+      "sha256": "c77c9cdd7e5926a70d7d842b17291dc94d85dd767c47682b0ab69141df09e870",
+      "bytes": 51436,
+      "retrieved_utc": "2026-12-13T21:04:36+00:00",
+      "http_last_modified": "Fri, 13 Jun 2014 03:30:30 GMT"
+    }
+  ]
+}
