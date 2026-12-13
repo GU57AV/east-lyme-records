@@ -1,0 +1,66 @@
+name: Weekly recap draft
+
+# Drafts the weekly recap (archiver/recap.py) for the week that just ended and opens a pull request with it.
+# Nothing is published until the pull request is merged; merging triggers "Publish website".
+# Needs: repository secret ANTHROPIC_API_KEY, and Settings > Actions > General > "Allow GitHub Actions to
+# create and approve pull requests" (the workflow only creates them; it never approves or merges).
+# Re-running for a week replaces that week's draft branch and updates its pull request.
+
+on:
+  schedule:
+    - cron: "30 12 * * 1"   # Mondays 12:30 UTC (7:30 AM ET in winter), after the morning archive runs
+  workflow_dispatch:
+    inputs:
+      week:
+        description: "ISO week to recap, e.g. 2026-W49 (default: last full week)"
+        required: false
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: recap
+  cancel-in-progress: false
+
+jobs:
+  recap:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Draft the recap
+        id: draft
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          WEEK: ${{ inputs.week }}
+        run: |
+          if [ -z "$ANTHROPIC_API_KEY" ]; then echo "::error::Secret ANTHROPIC_API_KEY is not set"; exit 1; fi
+          pip install --quiet anthropic
+          python3 archiver/recap.py ${WEEK:+--week "$WEEK"} --pr-body /tmp/pr.md | tee /tmp/recap.log
+          week=$(ls -t reports/recap/20*-W*.md 2>/dev/null | head -1 | xargs -r basename | sed 's/\.md$//')
+          echo "week=$week" >> "$GITHUB_OUTPUT"
+
+      - name: Open or update the pull request
+        if: steps.draft.outputs.week != ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+          WEEK: ${{ steps.draft.outputs.week }}
+        run: |
+          git config user.name "east-lyme-records bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          branch="recap/$WEEK"
+          git switch -c "$branch"
+          git add reports/recap/
+          git diff --cached --quiet && { echo "No changes."; exit 0; }
+          git commit -q -m "Weekly recap draft $WEEK"
+          git push -f origin "$branch"
+          title="Weekly recap $WEEK (automatic draft, review before merging)"
+          if gh pr view "$branch" --json state -q .state 2>/dev/null | grep -q OPEN; then
+            gh pr edit "$branch" --title "$title" --body-file /tmp/pr.md
+          else
+            gh pr create --base main --head "$branch" --title "$title" --body-file /tmp/pr.md
+          fi

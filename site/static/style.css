@@ -101,6 +101,14 @@ button:hover { background: var(--rust-hi); }
 .card { position: relative; background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 1.25rem 1.35rem 1.1rem;
   box-shadow: var(--shadow); overflow: hidden; }
 .card::before { content: ""; position: absolute; inset: 0 0 auto; height: 3px; background: var(--teal); }
+.recap { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--teal); border-radius: 12px;
+  padding: 1.25rem 1.5rem 1rem; box-shadow: var(--shadow); margin: 0 0 1.1rem; }
+.recap h3 { margin: 0 0 .5rem; }
+.recap h3 a { color: var(--fg); text-decoration: none; }
+.recap h3 a:hover { color: var(--link); }
+.recap ul { margin: .4rem 0 .6rem; padding-left: 1.2rem; }
+.recap li { margin: .3rem 0; }
+.recap li a, .recap p a[href*="/records/"] { font-size: .8em; }
 .card:nth-child(2)::before { background: var(--rust-hi); }
 .card:nth-child(3)::before { background: var(--ok); }
 .card:nth-child(5)::before { background: var(--rust); }

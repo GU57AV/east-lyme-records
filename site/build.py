@@ -395,13 +395,20 @@ def build(out, base):
 
     # reports index
     items = "".join(f'<li><a href="{site_path(r)}">{esc(t)}</a></li>'
-                    for r, t in sorted(reports, key=lambda x: (x[0].count("/"), x[1])) if "/digest/" not in r)
+                    for r, t in sorted(reports, key=lambda x: (x[0].count("/"), x[1]))
+                    if "/digest/" not in r and "/recap/" not in r)
     digests = sorted((r for r in reports if "/digest/" in r[0]), reverse=True)
     dig = "".join(f'<li><a href="{site_path(r)}">{esc(t)}</a></li>' for r, t in digests)
+    recaps = sorted((r for r in reports if re.search(r"/recap/20\d\d-W", r[0])), reverse=True)
+    rec = "".join(f'<li><a href="{site_path(r)}">{esc(t)}</a></li>' for r, t in recaps)
     if not (out / "reports/index.html").exists():
         site.write("/reports/", "Reports",
                    "<h1>Reports</h1><p>Produced automatically from the archive and updated with every run.</p>"
-                   f"<ul>{items}</ul>" + (f"<h2>Weekly digests</h2><ul>{dig}</ul>" if dig else ""))
+                   f"<ul>{items}</ul>"
+                   + (f'<h2>Weekly recaps</h2><p class="small">Written automatically from the week\'s agendas and '
+                      f'minutes and checked before publishing. <a href="/reports/recap/">About the recaps</a></p>'
+                      f"<ul>{rec}</ul>" if rec else "")
+                   + (f"<h2>Weekly digests</h2><ul>{dig}</ul>" if dig else ""))
     if changes and not (out / "changes/index.html").exists():
         lst = "".join(f'<li><a href="{site_path(r)}">{esc(t)}</a></li>' for r, t in sorted(changes, reverse=True))
         site.write("/changes/", "Daily change logs",
@@ -488,7 +495,7 @@ def build(out, base):
     toggle = "".join(f'<button type="button" class="ptab" data-period="{i}" aria-pressed="{"true" if i == 0 else "false"}">'
                      f'{esc(label)}</button>' for i, (label, _) in enumerate(periods))
     bcards = "".join(bcard(b) for b in sorted(blist, key=lambda b: -counts[b]))
-    home = HOME_BODY.format(n=f"{len(docs):,}", nb=len(blist), added=f"{added30:,}", fy=first_year, ly=today.year,
+    home = HOME_BODY.format(recap=latest_recap(), n=f"{len(docs):,}", nb=len(blist), added=f"{added30:,}", fy=first_year, ly=today.year,
                             cards=cards, bcards=bcards, asof=esc(site.built), toggle=toggle)
     site.write("/", SITE_NAME, home)
 
@@ -509,6 +516,24 @@ def build(out, base):
         sys.exit(f"Too many files for Cloudflare Pages Free: {n:,} > {MAX_FILES:,}")
     if big:
         sys.exit(f"Files over 24 MB: {big}")
+
+
+def latest_recap():
+    """Home page block for the newest weekly recap (reports/recap/). Recaps reach main only when the editor
+    merges the pull request with the draft, so whatever is here has been approved."""
+    files = sorted((ROOT / "reports" / "recap").glob("20*-W*.md"), reverse=True)
+    if not files:
+        return ""
+    rel = files[0].relative_to(ROOT).as_posix()
+    text = files[0].read_text(encoding="utf-8")
+    title = first_heading(text, files[0].stem).replace("This week in East Lyme: ", "Week of ")
+    m = re.search(r"^## Highlights[ \t]*\n(.*?)(?=^## |\Z)", text, re.M | re.S)
+    hl = rewrite_links(rel, md_to_html(m.group(1).strip())) if m else ""
+    url = site_path(rel)
+    return (f'<div class="recap"><p class="kicker">Weekly recap · written automatically, checked before publishing</p>'
+            f'<h3><a href="{url}">{esc(title)}</a></h3>{hl}'
+            f'<p class="small"><a href="{url}">Read the recap</a> (numbers in brackets link to each source) · '
+            f'<a href="/reports/recap/">All recaps</a></p></div>')
 
 
 STATUS = {"pending": "Pending", "partial": "Partly answered", "complete": "Complete", "denied": "Denied",
@@ -613,7 +638,7 @@ saved the moment they're posted and kept even if they're later changed or taken 
 </section>
 <section class="band">
 <div class="band-head"><h2>This week</h2><span class="asof">Updated {asof}</span></div>
-<div class="cards">{cards}</div>
+{recap}<div class="cards">{cards}</div>
 </section>
 <section class="band">
 <div class="band-head"><h2>Boards and commissions</h2><a class="asof" href="/records/">Full list</a></div>

@@ -13,7 +13,7 @@ on:
     types: [completed]
   push:
     branches: [main]
-    paths: ["site/**", ".github/workflows/site.yml"]
+    paths: ["site/**", "reports/recap/**", ".github/workflows/site.yml"]   # a merged weekly recap publishes
   workflow_dispatch:
 
 permissions:
