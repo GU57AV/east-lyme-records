@@ -180,7 +180,11 @@ def discuss(url, title):
 def page(title, body, url, base, description="", built=""):
     nav = "".join(f'<a href="{h}">{t}</a>' for h, t in NAV)
     full_title = SITE_NAME if title == SITE_NAME else f"{title} · {SITE_NAME}"
-    desc = description or "Unofficial resident-run archive of East Lyme, CT public meeting records."
+    desc = description or ("Meetings, budgets and public records of East Lyme, CT, in one place: every board's "
+                           "agendas and minutes, the Town and school budget, grants and FOIA help. Independent, "
+                           "run by a resident.")
+    canon = base + url
+    og_image = base.rstrip("/") + "/og.png"
     return f"""<!doctype html>
 <html lang="en">
 <head>
@@ -188,7 +192,17 @@ def page(title, body, url, base, description="", built=""):
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{esc(full_title)}</title>
 <meta name="description" content="{esc(desc, quote=True)}">
-<link rel="canonical" href="{esc(base + url, quote=True)}">
+<link rel="canonical" href="{esc(canon, quote=True)}">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="{esc(SITE_NAME, quote=True)}">
+<meta property="og:title" content="{esc(full_title, quote=True)}">
+<meta property="og:description" content="{esc(desc, quote=True)}">
+<meta property="og:url" content="{esc(canon, quote=True)}">
+<meta property="og:image" content="{esc(og_image, quote=True)}">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="East Lyme Watch: meetings, budgets and public records of East Lyme, CT, in one place">
+<meta name="twitter:card" content="summary_large_image">
 <script src="{asset("theme.js")}"></script>
 <link rel="stylesheet" href="{asset("style.css")}">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
