@@ -154,6 +154,16 @@ def load_docs() -> list[dict]:
             when = dt.date.fromisoformat(m.group(1))
         except ValueError:  # a few file names carry impossible dates such as 2024-01-00
             continue
+        # The Town sometimes mistypes the year in a file name ("NRWC-December-4-2026-Minutes.pdf" listed on the
+        # 2025 page as "NRWC December 4 2025 Minutes"). When the file name's year disagrees with the listing year,
+        # use the date in the link text if it has one with that year.
+        if str(meta.get("year", "")).isdigit() and str(when.year) != str(meta["year"]):
+            lt = re.search(r"([A-Za-z]+)\.?\s+(\d{1,2})(?:st|nd|rd|th)?,?\s+(\d{4})", meta.get("link_text") or "")
+            if lt and lt.group(3) == str(meta["year"]) and lt.group(1).lower() in MONTHS:
+                try:
+                    when = dt.date(int(lt.group(3)), MONTHS[lt.group(1).lower()], int(lt.group(2)))
+                except ValueError:
+                    pass
         try:
             seen = dt.datetime.fromisoformat(meta.get("first_seen_utc", ""))
         except ValueError:
