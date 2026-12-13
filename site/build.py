@@ -943,33 +943,31 @@ def mill_projection():
     prior_re = pg["real_property_gross"] - pg["real_property_exemptions"]
     prior_re_tax = prior_re * pr["mill_rate"] / 1000
 
-    def grand_list(g):
-        if gl.get("actual"):
-            other = (pg["motor_vehicles"] + pg["personal_property"]) * (1 + gl["vehicles_and_personal_property_growth"])
-            return gl["actual"], gl["actual"] - other
-        market = pg["real_property_gross"] / gl["assessment_ratio"]["value"]  # at the ratio's date
-        years = int(gl["date"][:4]) - int(gl["assessment_ratio"]["as_of"][:4])
-        re_ = (market * (1 + g) ** years * (1 + gl["new_construction"]) * gl["legal_ratio"]
-               - pg["real_property_exemptions"])
+    def grand_list(cap):
         other = (pg["motor_vehicles"] + pg["personal_property"]) * (1 + gl["vehicles_and_personal_property_growth"])
+        if gl.get("actual"):
+            return gl["actual"], gl["actual"] - other
+        re_ = (gl["market_value_real_property"]["value"] * (1 + gl["price_growth"]["value"])
+               * (1 + gl["new_construction"]) * gl["legal_ratio"] * cap - gl["real_property_exemptions"])
         return re_ + other, re_
 
     fy0 = adopted_budgets().get(str(pr["fiscal_year"]), {})
-    def budget(r):
+    def budget(r, debt_up):
         if bd.get("total"):
             return bd["total"]
-        return ((fy0["board_of_education"] + fy0["town_operations"]) * (1 + r) + bd["debt_service"] + bd["capital"])
+        return ((fy0["board_of_education"] + fy0["town_operations"]) * (1 + r) + bd["debt_service"] + debt_up
+                + bd["capital"])
 
     cases = {}
-    for name, gk, bk in (("low", "high", "low"), ("mid", "mid", "mid"), ("high", "low", "high")):
-        total, re_ = grand_list(gl["market_growth_per_year"][gk])
-        b = budget(bd["operating_growth"][bk])
+    for name, gk, bk in (("low", "low", "low"), ("mid", "mid", "mid"), ("high", "high", "high")):
+        total, re_ = grand_list(gl["capture"][gk] if "capture" in gl else 1)
+        b = budget(bd["operating_growth"][bk], bd.get("debt_service_increase", {}).get(bk, 0))
         levy = (b - rv["non_tax"] - rv["fund_balance"] - rv["other_tax"]) / rv["collection_rate"]
         mill = 1000 * levy / total
         cases[name] = {"grand_list": total, "budget": b, "levy": levy, "mill": mill,
                        "re_tax_change": 100 * (re_ * mill / 1000 / prior_re_tax - 1),
                        "gl_change": 100 * (total / pg["net_total"] - 1)}
-    same_gl = 1000 * cases["mid"]["levy"] / (pg["net_total"] * (1 + gl["new_construction"]))
+    same_gl = 1000 * cases["mid"]["levy"] / (pg["net_total"] * 1.01)  # one more year of ordinary growth
     return {"p": p, "cases": cases, "same_gl": same_gl, "fy0_total": fy0.get("total")}
 
 
@@ -1028,12 +1026,16 @@ def mill_section(m):
     p, c = m["p"], m["cases"]
     fy, pr, gl, bd, rv = p["fiscal_year"], p["prior"], p["grand_list"], p["budget"], p["revenue"]
     mid = c["mid"]
+    gm, gp, gc = gl["market_value_real_property"], gl["price_growth"], gl["capture"]
     gl_txt = (f'the October 1, 2026 grand list, signed by the Assessor: {charts.money(gl["actual"])}' if gl.get("actual") else
-              f'the October 1, 2026 grand list is a <b>revaluation</b>, the first since 2021. By the state\'s sales '
-              f'figures, real property was assessed at about {100 * gl["assessment_ratio"]["value"]:.0f}% of market '
-              f'value on October 1, 2024; a revaluation resets it to the {100 * gl["legal_ratio"]:.0f}% the law '
-              f'requires. With home prices rising {100 * gl["market_growth_per_year"]["mid"]:.0f}% a year since then '
-              f'(we tried 0% to {100 * gl["market_growth_per_year"]["high"]:.0f}%), the grand list grows about '
+              f'the October 1, 2026 grand list is a <b>revaluation</b>, the first since 2021. The state estimates East '
+              f'Lyme\'s real property was worth about {charts.money(gm["value"])} around April 2024, yet it is '
+              f'assessed at {charts.money(pr["grand_list"]["real_property_gross"])}, well under the '
+              f'{100 * gl["legal_ratio"]:.0f}% of market value the law requires. Home prices in the Norwich–New London '
+              f'area rose about {100 * gp["value"]:.0f}% from then to October 2026 (federal house price index). '
+              f'Revaluations here have not caught all of a rise: the 2016 one picked up about 95% of the market '
+              f'change, the 2021 one, in a fast-rising market, about 77 to 87%. Taking {100 * gc["mid"]:.0f}% '
+              f'(we tried {100 * gc["high"]:.0f}% to {100 * gc["low"]:.0f}%), the grand list grows about '
               f'<b>{mid["gl_change"]:.0f}%</b>, to about {charts.money(mid["grand_list"])} '
               f'({c["high"]["gl_change"]:.0f}% to {c["low"]["gl_change"]:.0f}%). Vehicles and business '
               f'property are not revalued.')
@@ -1041,7 +1043,8 @@ def mill_section(m):
               f'the Board of Finance asked the Town and the Board of Education to keep their FY{fy} operating '
               f'budgets to <b>{100 * bd["operating_growth"]["mid"]:.2f}%</b> above FY{pr["fiscal_year"]} (we tried '
               f'{100 * bd["operating_growth"]["low"]:.0f}% to {100 * bd["operating_growth"]["high"]:.1f}%), with debt '
-              f'payments and capital held at FY{pr["fiscal_year"]} amounts: a budget of about '
+              f'payments up about {charts.money(bd.get("debt_service_increase", {}).get("mid", 0))} for new borrowing '
+              f'and cash capital held at FY{pr["fiscal_year"]}\'s amount: a budget of about '
               f'<b>{charts.money(mid["budget"])}</b> ({100 * (mid["budget"] / m["fy0_total"] - 1):+.1f}%).')
     rows = "".join(f'<tr><th>{lbl}</th><td class="nw">{charts.money(x["grand_list"])} ({x["gl_change"]:+.0f}%)</td>'
                    f'<td class="nw">{charts.money(x["budget"])}</td><td class="nw">{charts.money(x["levy"])}</td>'
@@ -1065,9 +1068,9 @@ def mill_section(m):
             '<div class="tbl"><table><tr><th>Case</th><th>Grand list</th><th>Budget</th><th>Taxes to bill</th>'
             f'<th>Mill rate</th><th>Real-property taxes</th></tr>{rows}</table></div>'
             f'<p class="small">Calculated by East Lyme Watch, not by the Town. The method reproduces the FY{pr["fiscal_year"]} '
-            f'rate exactly ({pr["mill_rate"]:.2f}) from that year\'s budget and grand list. "Lower" pairs fast home-price '
-            'growth with a lean budget; "Higher" pairs flat prices with a larger budget. Not included: a phase-in of '
-            'the revaluation, which the Town may vote; changes in state aid; new borrowing. This projection is '
+            f'rate exactly ({pr["mill_rate"]:.2f}) from that year\'s budget and grand list. "Lower" pairs a revaluation that '
+            'catches more of the price rise with a lean budget; "Higher" the reverse. Not included: a phase-in of '
+            'the revaluation, which the Town may vote; changes in state aid. This projection is '
             f'updated as figures come in: the grand list by January 31, 2027, then the proposed and adopted budgets. '
             f'{esc(rv.get("note", ""))}</p>'
             '<p class="small">Sources:</p>' + source_links(p))

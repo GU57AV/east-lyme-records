@@ -1,5 +1,5 @@
 {
- "_how_to_update": "Edit this file as new figures come out; the Budget page recalculates on the next build. When the October 1, 2026 grand list is signed (due by January 31, 2027), put its net total in grand_list.actual. When a proposed or adopted FY2028 budget total is known, put it in budget.total and say which in budget.status. When the Board of Finance sets the FY2028 mill rate, put it in adopted_mill_rate. Add each new source to sources. Change updated to the day you edit.",
+ "_how_to_update": "Edit this file as new figures come out; the Budget page recalculates on the next build. When the October 1, 2026 grand list is signed (due by January 31, 2027), put its net total in grand_list.actual (the revaluation estimate is then ignored). When a proposed or adopted FY2028 budget total is known, put it in budget.total and say which in budget.status. When the Board of Finance sets the FY2028 mill rate, put it in adopted_mill_rate. Add each new source to sources. Change updated to the day you edit.",
  "fiscal_year": 2028,
  "updated": "2026-12-13",
  "adopted_mill_rate": null,
@@ -7,26 +7,57 @@
   "fiscal_year": 2027,
   "mill_rate": 28.95,
   "levy": 82957173,
-  "grand_list": {"date": "2025-10-01", "real_property_gross": 2582896568, "real_property_exemptions": 16498930,
-                 "motor_vehicles": 209584500, "personal_property": 90800151, "net_total": 2866782289}
+  "grand_list": {
+   "date": "2025-10-01",
+   "real_property_gross": 2582896568,
+   "real_property_exemptions": 16498930,
+   "motor_vehicles": 209584500,
+   "personal_property": 90800151,
+   "net_total": 2866782289
+  }
  },
  "grand_list": {
   "date": "2026-10-01",
   "revaluation": true,
   "actual": null,
-  "assessment_ratio": {"value": 0.453, "as_of": "2024-10-01",
-                       "note": "real property assessments as a share of market value, from the state's sales-ratio figures (assessed 2,547,777,348; estimated market value 5,624,040,077)"},
-  "legal_ratio": 0.70,
-  "market_growth_per_year": {"low": 0.0, "mid": 0.04, "high": 0.08},
-  "new_construction": 0.01,
-  "vehicles_and_personal_property_growth": 0.02
+  "market_value_real_property": {
+   "value": 5624040077,
+   "grand_list_year": 2024,
+   "note": "the state's estimate of the market value of East Lyme real property for the October 1, 2024 grand list (sales-ratio study; sales centered on about April 2024)"
+  },
+  "price_growth": {
+   "value": 0.206,
+   "from": "2024-04",
+   "to": "2026-10",
+   "note": "FHFA house price index, Norwich-New London area: 310.55 in April 2024, 366.47 in July 2026, one more quarter at the latest rate"
+  },
+  "new_construction": 0.02,
+  "legal_ratio": 0.7,
+  "capture": {
+   "low": 0.95,
+   "mid": 0.88,
+   "high": 0.8,
+   "note": "how much of the market change a revaluation actually picks up, from East Lyme's last two: 2016 (flat market) 0.95-0.97; 2021 (fast-rising market) 0.77-0.87"
+  },
+  "vehicles_and_personal_property_growth": 0.02,
+  "real_property_exemptions": 16498930
  },
  "budget": {
   "status": "target",
   "total": null,
-  "operating_growth": {"low": 0.03, "mid": 0.0497, "high": 0.065},
+  "operating_growth": {
+   "low": 0.03,
+   "mid": 0.0497,
+   "high": 0.065
+  },
   "debt_service": 7266120,
-  "capital": 1000000
+  "capital": 1000000,
+  "debt_service_increase": {
+   "low": 0,
+   "mid": 400000,
+   "high": 800000,
+   "note": "debt payments rose about $0.5M a year FY2023-FY2026; about $4 million of new borrowing was authorized in June 2026"
+  }
  },
  "revenue": {
   "non_tax": 16500000,
@@ -36,12 +67,37 @@
   "note": "State aid, fees and interest are held at their FY2027 level, as the Board of Finance's model assumes flat state revenue; back taxes and interest at the FY2026 amount."
  },
  "sources": [
-  {"title": "Board of Finance, November 12, 2026: 4.97% spending target for FY2028 (passed 4-1)", "path": "records/board-of-finance/board/2026/minutes/2026-11-12_BOF-Cover-combined.md"},
-  {"title": "Board of Finance, October 14, 2026: the FY2028 projection model (Town about 4.1%, schools about 5.0%)", "path": "records/board-of-finance/board/2026/minutes/2026-10-14_BOF-October-14-2026-Minutes.md"},
-  {"title": "Board of Finance, June 11, 2026: FY2027 mill rate set at 28.95", "path": "records/board-of-finance/board/2026/minutes/2026-06-11_BOF-June-11-2026-Special-Meeting-Minutes.md"},
-  {"title": "Equalized Net Grand List by Town (state sales-ratio figures)", "url": "https://data.ct.gov/d/8rr8-a322"},
-  {"title": "Net Grand List by Town", "url": "https://data.ct.gov/d/webp-fgt3"},
-  {"title": "Tax Levy by Municipality, FY2019-2027", "url": "https://data.ct.gov/d/he33-brru"},
-  {"title": "Summary Financial Information from Adopted Municipal Budgets", "url": "https://data.ct.gov/d/pcg4-s5rc"}
+  {
+   "title": "Board of Finance, November 12, 2026: 4.97% spending target for FY2028 (passed 4-1)",
+   "path": "records/board-of-finance/board/2026/minutes/2026-11-12_BOF-Cover-combined.md"
+  },
+  {
+   "title": "Board of Finance, October 14, 2026: the FY2028 projection model (Town about 4.1%, schools about 5.0%)",
+   "path": "records/board-of-finance/board/2026/minutes/2026-10-14_BOF-October-14-2026-Minutes.md"
+  },
+  {
+   "title": "Board of Finance, June 11, 2026: FY2027 mill rate set at 28.95",
+   "path": "records/board-of-finance/board/2026/minutes/2026-06-11_BOF-June-11-2026-Special-Meeting-Minutes.md"
+  },
+  {
+   "title": "FHFA House Price Index, Norwich-New London (FRED ATNHPIUS35980Q)",
+   "url": "https://fred.stlouisfed.org/series/ATNHPIUS35980Q"
+  },
+  {
+   "title": "Equalized Net Grand List by Town (state sales-ratio figures)",
+   "url": "https://data.ct.gov/d/8rr8-a322"
+  },
+  {
+   "title": "Net Grand List by Town",
+   "url": "https://data.ct.gov/d/webp-fgt3"
+  },
+  {
+   "title": "Tax Levy by Municipality, FY2019-2027",
+   "url": "https://data.ct.gov/d/he33-brru"
+  },
+  {
+   "title": "Summary Financial Information from Adopted Municipal Budgets",
+   "url": "https://data.ct.gov/d/pcg4-s5rc"
+  }
  ]
 }
