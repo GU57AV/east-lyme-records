@@ -299,6 +299,8 @@ svg.chart { display: block; width: 100%; height: auto; overflow: visible; }
 .ntile:hover { border-color: var(--teal); transform: translateY(-2px); }
 .ntile .kicker { margin: 0; } .ncap { font-weight: 600; } .nmore { color: var(--link); font-size: .9rem; margin-top: auto; }
 .chartbox svg.chart { max-width: 820px; margin: 0 auto; }
+.cw-narrow { display: none; }
+@media (max-width: 640px) { .cw-wide { display: none; } .cw-narrow { display: block; } }
 .calc { display: flex; flex-wrap: wrap; gap: .75rem 1rem; align-items: end; margin: 1rem 0; }
 .calc label { display: flex; flex-direction: column; gap: .25rem; font-size: .9rem; color: var(--muted); }
 .calc input, .calc select { padding: .45rem .6rem; border-radius: 8px; border: 1px solid var(--line); background: var(--bg2); color: var(--fg); }

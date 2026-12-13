@@ -16,6 +16,7 @@ import datetime as dt
 import html
 import json
 import os
+import functools
 import re
 import shutil
 import sys
@@ -29,6 +30,14 @@ import charts  # noqa: E402  (inline SVG charts)
 
 ROOT = Path(__file__).resolve().parent.parent
 STATIC = Path(__file__).resolve().parent / "static"
+
+
+@functools.cache
+def asset(name: str) -> str:
+    """Link to a file in site/static with its content hash, so browsers that cached an older copy (Cloudflare tells
+    them to keep files 4 hours) fetch the new one as soon as it changes."""
+    import hashlib
+    return f"/{name}?v={hashlib.sha256((STATIC / name).read_bytes()).hexdigest()[:10]}"
 REPO = "https://github.com/GU57AV/east-lyme-records"
 BLOB = REPO + "/blob/main/"
 TREE = REPO + "/tree/main/"
@@ -180,8 +189,8 @@ def page(title, body, url, base, description="", built=""):
 <title>{esc(full_title)}</title>
 <meta name="description" content="{esc(desc, quote=True)}">
 <link rel="canonical" href="{esc(base + url, quote=True)}">
-<script src="/theme.js"></script>
-<link rel="stylesheet" href="/style.css">
+<script src="{asset("theme.js")}"></script>
+<link rel="stylesheet" href="{asset("style.css")}">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="alternate" type="application/rss+xml" title="New documents" href="https://raw.githubusercontent.com/GU57AV/east-lyme-records/main/feeds/documents.xml">
 <link rel="alternate" type="application/rss+xml" title="Weekly recap" href="/recap.xml">
@@ -223,7 +232,9 @@ class Site:
     def write(self, url, title, body, description="", sitemap=True):
         f = self.out / out_file(url)
         f.parent.mkdir(parents=True, exist_ok=True)
-        f.write_text(page(title, body, url, self.base, description, self.built), encoding="utf-8")
+        html = page(title, body, url, self.base, description, self.built)
+        html = re.sub(r'src="/(forum|home|search)\.js"', lambda m: f'src="{asset(m.group(1) + ".js")}"', html)
+        f.write_text(html, encoding="utf-8")
         if sitemap:
             self.urls.append(url)
 
@@ -779,7 +790,8 @@ def finance_section():
     return ('<h2 id="growth">Is the budget growing faster than property values?</h2>'
             '<p class="small">The grand list is the total value of taxable property in town; the budget is mostly '
             'paid for by taxing it. When the budget grows faster than the grand list, the tax rate goes up.</p>'
-            f'<div class="chartbox">{growth_chart(fin)}</div>{growth_summary(fin)}{finance_table(fin)}')
+            f'<div class="chartbox">{charts.responsive(growth_chart(fin), growth_chart(fin, w=380, h=300))}</div>'
+            f'{growth_summary(fin)}{finance_table(fin)}')
 
 
 def build_budget_page(site):
@@ -871,11 +883,14 @@ def build_grants_page(site):
     opts = "".join(f'<option value="{esc(k)}">{esc(v["name"])}</option>'
                    for k, v in sorted(orgs.items(), key=lambda kv: kv[1]["name"].lower()))
     yopts = lambda sel: "".join(f'<option{" selected" if y == sel else ""}>{y}</option>' for y in years)
-    chart = charts.bars(grants_by_year(gr), "Grants to organizations by year", fmt=charts.money)
+    chart = charts.responsive(*(charts.bars(grants_by_year(gr), "Grants to organizations by year", fmt=charts.money, w=w)
+                                for w in (640, 380)))
     top = sorted(orgs.items(), key=lambda kv: -kv[1]["total"])[:12]
-    topchart = charts.hbars([(v["name"], v["total"], "ch-s0") for _, v in top], "Largest recipients, all years",
-                            maxv=max(v["total"] for _, v in top), suffix="", w=640) if top else ""
-    topchart = re.sub(r">(\d+(?:\.\d+)?)</text>", lambda m: ">" + charts.money(float(m.group(1))) + "</text>", topchart)
+    def top_chart(w):
+        svg = charts.hbars([(v["name"], v["total"], "ch-s0") for _, v in top], "Largest recipients, all years",
+                           maxv=max(v["total"] for _, v in top), suffix="", w=w)
+        return re.sub(r">(\d+(?:\.\d+)?)</text>", lambda m: ">" + charts.money(float(m.group(1))) + "</text>", svg)
+    topchart = charts.responsive(top_chart(640), top_chart(380)) if top else ""
     org_html = []
     for k, v in sorted(orgs.items(), key=lambda kv: -kv[1]["total"]):
         a = aff.get(k, {})
@@ -938,18 +953,22 @@ GRANTS_JS = """<script>
 </script>"""
 
 
+# Home tiles are 340-600px wide; drawing their charts at about that size keeps the labels readable.
+TILE_W, TILE_H = 420, 270
+
+
 def numbers_band(docs, periods, site):
     """Home page: a grid of charts, each opening the page with its details."""
     tiles = []
     fin = town_finance()
     if fin.get("series"):
         tiles.append(("Budget and property values", "/budget/#growth", "Growth since fiscal year 2019 (2019 = 100)",
-                      growth_chart(fin, w=560, h=280), "Compare budget growth with the grand list"))
+                      growth_chart(fin, w=TILE_W, h=TILE_H), "Compare budget growth with the grand list"))
         bud = fin["series"].get("adopted_budget", {})
         if bud:
             tiles.append(("Adopted budget", "/budget/", "Town budget by fiscal year",
                           charts.bars([(f"FY{y[2:]}", v) for y, v in bud.items()], "Adopted budget by fiscal year",
-                                      fmt=charts.money, w=560, h=280, highlight={f"FY{max(bud)[2:]}"}),
+                                      fmt=charts.money, w=TILE_W, h=TILE_H, highlight={f"FY{max(bud)[2:]}"}),
                           "Budget documents, year by year"))
     this_year = dt.date.today().year
     per_year = {}
@@ -959,7 +978,7 @@ def numbers_band(docs, periods, site):
             per_year[y] = per_year.get(y, 0) + 1
     if per_year:
         tiles.append(("Meetings on the record", "/records/", f"Sets of minutes archived, by meeting year ({this_year} so far)",
-                      charts.bars(sorted(per_year.items()), "Minutes archived by meeting year", w=560, h=280,
+                      charts.bars(sorted(per_year.items()), "Minutes archived by meeting year", w=TILE_W, h=TILE_H,
                                   highlight={str(this_year)}), "Browse every board"))
     if periods:
         label, data = periods[0]
@@ -967,11 +986,11 @@ def numbers_band(docs, periods, site):
         rows = [(site.short_name(b), d["pct"], f"ch-g{d['grade'].lower()}") for b, d in top]
         tiles.append(("Posted on time", "/reports/scorecard.html",
                       f"Agendas and minutes posted on time, {label.lower()}, the 10 busiest boards",
-                      charts.hbars(rows, "Share posted on time by board", w=560), "See the transparency scorecard"))
+                      charts.hbars(rows, "Share posted on time by board", w=TILE_W), "See the transparency scorecard"))
     gr, _ = grant_data()
     if gr:
         tiles.append(("Grants", "/grants/", "Grants to organizations by year, from the minutes",
-                      charts.bars(grants_by_year(gr), "Grants to organizations by year", fmt=charts.money, w=560, h=280),
+                      charts.bars(grants_by_year(gr), "Grants to organizations by year", fmt=charts.money, w=TILE_W, h=TILE_H),
                       "Add up grants by organization"))
     if not tiles:
         return ""

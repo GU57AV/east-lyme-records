@@ -24,6 +24,44 @@ def nice_step(span: float, ticks: int = 4) -> float:
     return 10 * mag
 
 
+# Colors written into each chart as SVG attributes, used only if the stylesheet's .ch-* rules are missing (e.g. a
+# browser still holding an older style.css); the stylesheet overrides them, so light and dark themes still apply.
+# Without them SVG draws everything black, which vanishes on the dark theme.
+FALLBACK = {
+    "ch-s0": 'fill="#4fb3a3"', "ch-s1": 'fill="#e0664b"', "ch-s2": 'fill="#d9a441"', "ch-s3": 'fill="#8fa3ff"',
+    "ch-l0": 'fill="none" stroke="#4fb3a3" stroke-width="2.5"', "ch-l1": 'fill="none" stroke="#e0664b" stroke-width="2.5"',
+    "ch-l2": 'fill="none" stroke="#d9a441" stroke-width="2.5"', "ch-l3": 'fill="none" stroke="#8fa3ff" stroke-width="2.5"',
+    "ch-grid": 'stroke="#6b6d85" stroke-opacity=".5"', "ch-base": 'stroke="#8e90a6"',
+    "ch-mark": 'stroke="#8e90a6" stroke-dasharray="4 4"', "ch-track": 'fill="#8e90a6" fill-opacity=".25"',
+    "ch-ga": 'fill="#2f9e6b"', "ch-gb": 'fill="#4fb3a3"', "ch-gc": 'fill="#d9a441"', "ch-gd": 'fill="#e0823b"',
+    "ch-gf": 'fill="#d2503a"',
+}
+TEXT_FALLBACK = 'fill="#8e90a6" font-size="12" font-family="system-ui, sans-serif"'
+ANCHOR = {"ch-y": "end", "ch-lab": "end", "ch-x": "middle", "ch-v": "middle"}
+
+
+def _fallback(svg: str) -> str:
+    import re
+
+    def add(m):
+        tag, classes = m.group(1), m.group(2).split()
+        extra = [FALLBACK[c] for c in classes if c in FALLBACK]
+        if tag == "text":
+            extra.append(TEXT_FALLBACK)
+            extra += [f'text-anchor="{ANCHOR[c]}"' for c in classes if c in ANCHOR][:1]
+        return f'<{tag} class="{m.group(2)}" ' + " ".join(extra) + " " if extra else m.group(0)
+
+    return re.sub(r'<(\w+) class="([^"]+)" ', add, svg)
+
+
+def responsive(wide: str, narrow: str) -> str:
+    """Two drawings of one chart: SVG text scales with the chart, so a wide chart squeezed onto a phone has
+    unreadably small labels. Phones get the narrow drawing (CSS .cw-wide / .cw-narrow in style.css)."""
+    if not wide:
+        return ""
+    return f'<div class="cw-wide">{wide}</div><div class="cw-narrow">{narrow}</div>'
+
+
 def _frame(w, h, label):
     return [f'<svg class="chart" viewBox="0 0 {w} {h}" role="img" aria-label="{esc(label)}" '
             f'preserveAspectRatio="xMidYMid meet">']
@@ -78,7 +116,7 @@ def line(series: list[tuple[str, dict]], label: str, fmt=lambda v: f"{v:,.0f}", 
             o.append(f'<circle class="ch-s{i % PALETTE}" cx="{a:.1f}" cy="{b:.1f}" r="3">'
                      f'<title>{esc(name)}, {esc(x)}: {esc(fmt(val))}</title></circle>')
     o.append("</svg>")
-    return "".join(o)
+    return _fallback("".join(o))
 
 
 def bars(items: list[tuple[str, float]], label: str, fmt=lambda v: f"{v:,.0f}", w=640, h=260,
@@ -89,7 +127,7 @@ def bars(items: list[tuple[str, float]], label: str, fmt=lambda v: f"{v:,.0f}", 
     hi = max(v for _, v in items) or 1
     step = nice_step(hi)
     hi = -(-hi // step) * step
-    L, R, T, B = 54, 10, 16, 30
+    L, R, T, B = 54, 10, 24, 30  # T leaves room for the tallest bar's value label
     pw, ph = w - L - R, h - T - B
     Y = lambda v: T + ph - ph * v / hi
     o = _frame(w, h, label)
@@ -111,23 +149,25 @@ def bars(items: list[tuple[str, float]], label: str, fmt=lambda v: f"{v:,.0f}", 
         if i % every == 0 or i == len(items) - 1:
             o.append(f'<text class="ch-t ch-x" x="{x + bw / 2:.1f}" y="{h - 10}">{esc(lab)}</text>')
     o.append("</svg>")
-    return "".join(o)
+    return _fallback("".join(o))
 
 
 def hbars(rows: list[tuple[str, float, str]], label: str, maxv: float = 100, suffix: str = "%", w=640) -> str:
     """Horizontal bars: (label, value, css class) per row, e.g. on-time share by board with a grade color."""
     if not rows:
         return ""
-    rh, L, R = 26, 248, 48
+    rh, R = 26, 48
+    L = min(248, round(w * 0.4))  # label column; long names are shortened to fit it
+    room = int((L - 8) / 6.3)
     h = rh * len(rows) + 8
     o = _frame(w, h, label)
     for i, (lab, val, cls) in enumerate(rows):
         y = 4 + i * rh
         bw = (w - L - R) * max(0, min(val, maxv)) / maxv
-        o.append(f'<text class="ch-t ch-lab" x="{L - 8}" y="{y + 16}">{esc(lab if len(lab) <= 38 else lab[:36] + "…")}</text>'
+        o.append(f'<text class="ch-t ch-lab" x="{L - 8}" y="{y + 16}">{esc(lab if len(lab) <= room else lab[:room - 1].rstrip() + "…")}</text>'
                  f'<rect class="ch-track" x="{L}" y="{y + 5}" width="{w - L - R}" height="14" rx="7"/>'
                  f'<rect class="{cls}" x="{L}" y="{y + 5}" width="{bw:.1f}" height="14" rx="7">'
                  f'<title>{esc(lab)}: {val:.0f}{suffix}</title></rect>'
                  f'<text class="ch-t" x="{L + bw + 6:.1f}" y="{y + 16}">{val:.0f}{suffix}</text>')
     o.append("</svg>")
-    return "".join(o)
+    return _fallback("".join(o))
