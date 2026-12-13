@@ -774,7 +774,8 @@ def town_finance():
 
 
 FIN_NAMES = {"adopted_budget": "Adopted budget (total)", "school_budget": "Board of Education",
-             "town_budget": "Town (operations, debt, capital)", "total_spending": "Total spending (audited)",
+             "town_budget": "Town (operations, debt, capital)", "cpi_new_england": "Prices (New England CPI)",
+             "total_spending": "Total spending (audited)",
              "property_tax": "Property tax collected (audited)", "net_grand_list": "Grand list (assessed)",
              "equalized_grand_list": "Grand list (market value, state estimate)"}
 
@@ -783,7 +784,8 @@ def pct(a, b):
     return 100 * (b - a) / a
 
 
-def growth_chart(fin, base="2019", keys=("adopted_budget", "net_grand_list", "equalized_grand_list"), w=640, h=300):
+def growth_chart(fin, base="2019", keys=("adopted_budget", "net_grand_list", "equalized_grand_list", "cpi_new_england"),
+                 w=640, h=300):
     """Index chart: each series as a share of its value in fiscal year `base` (= 100)."""
     ser = fin.get("series", {})
     out = []
@@ -793,7 +795,7 @@ def growth_chart(fin, base="2019", keys=("adopted_budget", "net_grand_list", "eq
             out.append((FIN_NAMES[k], {f"FY{y[2:]}": 100 * v / s[base] for y, v in s.items() if y >= base}))
     marks = {"FY23": "Revaluation"} if any("FY23" in s for _, s in out) else None
     return charts.line(out, f"Growth since fiscal year {base}, {base} = 100", fmt=lambda v: f"{v:.0f}", w=w, h=h,
-                       marks=marks, baseline=100)
+                       marks=marks, baseline=100, reference=(FIN_NAMES["cpi_new_england"],))
 
 
 def budget_chart(bud, w=640, h=320):
@@ -807,35 +809,64 @@ ITEMS = (("total", "Total budget"), ("board_of_education", "Board of Education")
          ("town_operations", "Town operations"), ("debt_service", "Debt service"), ("capital", "Cash capital"))
 
 
-def item_growth_chart(bud, w=640, h=300):
-    """Each budget item as a share of its first year's amount (= 100), so their growth can be compared."""
+def item_growth_chart(bud, cpi=None, w=640, h=300):
+    """Each budget item as a share of its first year's amount (= 100), so their growth can be compared, with
+    prices (New England CPI) as a dashed line: a part above it grew faster than inflation."""
     ys = sorted(bud)
     # same colors as the stacked chart: schools, Town operations, debt; then the total
     out = [(name, {f"FY{y[2:]}": 100 * bud[y][k] / bud[ys[0]][k] for y in ys})
            for k, name in (ITEMS[1], ITEMS[2], ITEMS[3], ITEMS[0])]
+    if cpi and ys[0] in cpi:
+        out.append((FIN_NAMES["cpi_new_england"], {f"FY{y[2:]}": 100 * cpi[y] / cpi[ys[0]] for y in ys if y in cpi}))
     return charts.line(out, f"Growth of each part of the budget since fiscal year {ys[0]}, {ys[0]} = 100",
-                       fmt=lambda v: f"{v:.0f}", w=w, h=h, baseline=100)
+                       fmt=lambda v: f"{v:.0f}", w=w, h=h, baseline=100, reference=(FIN_NAMES["cpi_new_england"],))
 
 
-def item_growth_table(bud):
-    """Change from the year before for every item, plus the whole period and the average yearly rate."""
+def item_growth_table(bud, cpi=None, cpi_src=None):
+    """Change from the year before for every item, plus the whole period and the average yearly rate, with
+    prices (New England CPI) alongside when available."""
     ys = sorted(bud)
     first, last, n = ys[0], ys[-1], len(ys) - 1
-    head = "".join(f"<th>{esc(name)}</th>" for _, name in ITEMS)
+    cpi = cpi if cpi and first in cpi and last in cpi else None
+    head = "".join(f"<th>{esc(name)}</th>" for _, name in ITEMS) + (f"<th>{esc(FIN_NAMES['cpi_new_england'])}</th>" if cpi else "")
     rows = ""
     for y in reversed(ys):
         prev = str(int(y) - 1)
         cells = "".join(f'<td class="nw">{charts.money(bud[y][k])}'
                         + (f' <span class="small">({pct(bud[prev][k], bud[y][k]):+.1f}%)</span>' if prev in bud else "")
                         + "</td>" for k, _ in ITEMS)
+        if cpi:
+            cells += (f'<td class="nw">{pct(cpi[prev], cpi[y]):+.1f}%</td>' if y in cpi and prev in cpi
+                      else '<td class="nw">–</td>')
         rows += f"<tr><th>FY{y}</th>{cells}</tr>"
     tot = "".join(f'<td class="nw"><b>{pct(bud[first][k], bud[last][k]):+.0f}%</b></td>' for k, _ in ITEMS)
     avg = "".join(f'<td class="nw">{100 * ((bud[last][k] / bud[first][k]) ** (1 / n) - 1):+.1f}%</td>' for k, _ in ITEMS)
-    return (f'<div class="tbl"><table><tr><th>Fiscal year</th>{head}</tr>'
+    lead = ""
+    if cpi:
+        c = pct(cpi[first], cpi[last])
+        tot += f'<td class="nw"><b>{c:+.0f}%</b></td>'
+        avg += f'<td class="nw">{100 * ((cpi[last] / cpi[first]) ** (1 / n) - 1):+.1f}%</td>'
+        above = [name for k, name in ITEMS[1:4] if pct(bud[first][k], bud[last][k]) > c + 0.5]
+        below = [name for k, name in ITEMS[1:4] if pct(bud[first][k], bud[last][k]) < c - 0.5]
+        t = pct(bud[first]["total"], bud[last]["total"])
+        real = bud[last]["total"] * cpi[first] / cpi[last]
+        lead = (f'<p>From fiscal year {first} to {last}, prices in New England rose <b>{c:.0f}%</b> and the budget '
+                f'grew <b>{t:.0f}%</b>, so it grew {"faster than" if t > c + 0.5 else "slower than" if t < c - 0.5 else "about as fast as"} '
+                f'inflation. In fiscal year {first} dollars, the fiscal year {last} budget is about '
+                f'<b>{charts.money(real)}</b> (calculated), against {charts.money(bud[first]["total"])} in {first}. '
+                + (f'Faster than inflation: {", ".join(above)}. ' if above else "")
+                + (f'Slower than inflation: {", ".join(below)}.' if below else "") + '</p>')
+    note = ""
+    if cpi:
+        src = cpi_src or {}
+        note = (f' Prices: the Consumer Price Index for All Urban Consumers, New England (there is no Connecticut-only '
+                f'index), from the <a href="{esc(src.get("url", "https://data.bls.gov/timeseries/CUUR0110SA0"))}">'
+                f'Bureau of Labor Statistics</a>, averaged over each fiscal year\'s months. {esc(src.get("note", ""))}')
+    return (lead + f'<div class="tbl"><table><tr><th>Fiscal year</th>{head}</tr>'
             f'<tr><th>FY{first}–FY{last}</th>{tot}</tr><tr><th>Average per year</th>{avg}</tr>{rows}</table></div>'
             '<p class="small">Each amount is followed by its change from the year before. Cash capital is small and '
             'swings from year to year, so it is left out of the chart. "Average per year" is the steady yearly '
-            'rate that gives the same overall change.</p>')
+            'rate that gives the same overall change.' + note + '</p>')
 
 
 def growth_summary(fin, base="2019"):
@@ -856,6 +887,10 @@ def growth_summary(fin, base="2019"):
            f"grew <b>{n:.0f}%</b>, so the budget grew {'faster' if b > n else 'slower' if b < n else 'at the same rate'}. "
            "The assessed figure includes the jump from the town-wide revaluation of October 2021, first taxed in "
            "fiscal year 2023." + split)
+    cpi = ser.get("cpi_new_england", {})
+    if base in cpi and end in cpi:
+        txt += (f" Prices in New England (the dashed line) rose {pct(cpi[base], cpi[end]):.0f}% over the same "
+                "years.")
     if base in eq:
         e_end = max(eq)
         e = pct(eq[base], eq[e_end])
@@ -900,6 +935,7 @@ def finance_section():
     if not fin.get("series"):
         return ""
     bud = fin.get("budgets", {})
+    cpi = fin.get("series", {}).get("cpi_new_england")
     latest = max(bud) if bud else None
     lead = ""
     if latest:
@@ -912,9 +948,10 @@ def finance_section():
                 f'<div class="chartbox">{charts.responsive(budget_chart(bud), budget_chart(bud, w=380, h=320))}</div>'
                 '<h2 id="items">How fast each part is growing</h2>'
                 '<p class="small">Each line starts at 100 in the first year; a line at 140 means that part is 40% '
-                'bigger than it was then.</p>'
-                f'<div class="chartbox">{charts.responsive(item_growth_chart(bud), item_growth_chart(bud, w=380, h=300))}</div>'
-                + item_growth_table(bud))
+                'bigger than it was then. The dashed line is prices (inflation): a part above it grew faster than '
+                'prices, a part below it slower.</p>'
+                f'<div class="chartbox">{charts.responsive(item_growth_chart(bud, cpi), item_growth_chart(bud, cpi, w=380, h=300))}</div>'
+                + item_growth_table(bud, cpi, fin.get("sources", {}).get("cpi_new_england")))
     return (lead + '<h2 id="growth">Is the budget growing faster than property values?</h2>'
             '<p class="small">The grand list is the total value of taxable property in town; the budget is mostly '
             'paid for by taxing it. When the budget grows faster than the grand list, the tax rate goes up.</p>'

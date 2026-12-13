@@ -315,3 +315,7 @@ svg.chart { display: block; width: 100%; height: auto; overflow: visible; }
 .feed p{margin:4px 0}
 .feed .addr{display:flex;flex-wrap:wrap;align-items:center;gap:8px}
 .feed code{overflow-wrap:anywhere;user-select:all}
+
+/* dashed reference line in charts (prices / inflation) */
+.ch-ref { fill: none; stroke: var(--fg); stroke-opacity: .75; stroke-width: 2; stroke-dasharray: 7 5; stroke-linecap: round; }
+.ch-refdot { fill: var(--fg); fill-opacity: .75; }

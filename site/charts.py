@@ -32,7 +32,8 @@ FALLBACK = {
     "ch-l0": 'fill="none" stroke="#4fb3a3" stroke-width="2.5"', "ch-l1": 'fill="none" stroke="#e0664b" stroke-width="2.5"',
     "ch-l2": 'fill="none" stroke="#d9a441" stroke-width="2.5"', "ch-l3": 'fill="none" stroke="#8fa3ff" stroke-width="2.5"',
     "ch-grid": 'stroke="#6b6d85" stroke-opacity=".5"', "ch-base": 'stroke="#8e90a6"',
-    "ch-mark": 'stroke="#8e90a6" stroke-dasharray="4 4"', "ch-track": 'fill="#8e90a6" fill-opacity=".25"',
+    "ch-mark": 'stroke="#8e90a6" stroke-dasharray="4 4"',
+    "ch-ref": 'fill="none" stroke="#aeb0c2" stroke-width="2.5" stroke-dasharray="7 5"', "ch-refdot": 'fill="#aeb0c2"', "ch-track": 'fill="#8e90a6" fill-opacity=".25"',
     "ch-ga": 'fill="#2f9e6b"', "ch-gb": 'fill="#4fb3a3"', "ch-gc": 'fill="#d9a441"', "ch-gd": 'fill="#e0823b"',
     "ch-gf": 'fill="#d2503a"',
 }
@@ -68,9 +69,17 @@ def _frame(w, h, label):
 
 
 def line(series: list[tuple[str, dict]], label: str, fmt=lambda v: f"{v:,.0f}", w=640, h=300,
-         marks: dict | None = None, baseline: float | None = None) -> str:
+         marks: dict | None = None, baseline: float | None = None, reference: tuple = ()) -> str:
     """series: [(name, {x label: value})], x labels sorted as strings. marks: {x label: note} draws a dashed
-    vertical line with the note. baseline draws a stronger grid line at that value (e.g. 100 for an index)."""
+    vertical line with the note. baseline draws a stronger grid line at that value (e.g. 100 for an index).
+    reference: names of series drawn as a dashed neutral line (e.g. inflation) that use no palette color."""
+    cls_of, k = {}, 0
+    for name, _ in series:
+        if name in reference:
+            cls_of[name] = ("ch-ref", "ch-refdot")
+        else:
+            cls_of[name] = (f"ch-l{k % PALETTE}", f"ch-s{k % PALETTE}")
+            k += 1
     xs = sorted({x for _, s in series for x in s})
     vals = [v for _, s in series for v in s.values()]
     if not xs or not vals:
@@ -92,8 +101,9 @@ def line(series: list[tuple[str, dict]], label: str, fmt=lambda v: f"{v:,.0f}", 
     Y = lambda v: T + ph - ph * (v - lo) / ((hi - lo) or 1)
     o = _frame(w, h, label)
     for i, name, lx, ly in legend:
-        o.append(f'<rect class="ch-s{i % PALETTE}" x="{lx}" y="{ly - 9}" width="14" height="4" rx="2"/>'
-                 f'<text class="ch-t" x="{lx + 20}" y="{ly - 3}">{esc(name)}</text>')
+        key = (f'<line class="ch-ref" x1="{lx}" x2="{lx + 16}" y1="{ly - 7}" y2="{ly - 7}"/>' if name in reference
+               else f'<rect class="{cls_of[name][1]}" x="{lx}" y="{ly - 9}" width="14" height="4" rx="2"/>')
+        o.append(key + f'<text class="ch-t" x="{lx + 20}" y="{ly - 3}">{esc(name)}</text>')
     v = lo
     while v <= hi + step / 2:
         cls = "ch-base" if baseline is not None and abs(v - baseline) < step / 100 else "ch-grid"
@@ -111,9 +121,10 @@ def line(series: list[tuple[str, dict]], label: str, fmt=lambda v: f"{v:,.0f}", 
                      f'<text class="ch-t ch-note" x="{X(i) + 4:.1f}" y="{T + 12}">{esc(note)}</text>')
     for i, (name, s) in enumerate(series):
         pts = [(X(xs.index(x)), Y(val), x, val) for x, val in sorted(s.items())]
-        o.append(f'<polyline class="ch-l{i % PALETTE}" points="' + " ".join(f"{a:.1f},{b:.1f}" for a, b, _, _ in pts) + '"/>')
+        lc, dc = cls_of[name]
+        o.append(f'<polyline class="{lc}" points="' + " ".join(f"{a:.1f},{b:.1f}" for a, b, _, _ in pts) + '"/>')
         for a, b, x, val in pts:
-            o.append(f'<circle class="ch-s{i % PALETTE}" cx="{a:.1f}" cy="{b:.1f}" r="3">'
+            o.append(f'<circle class="{dc}" cx="{a:.1f}" cy="{b:.1f}" r="{2.5 if name in reference else 3}">'
                      f'<title>{esc(name)}, {esc(x)}: {esc(fmt(val))}</title></circle>')
     o.append("</svg>")
     return _fallback("".join(o))
