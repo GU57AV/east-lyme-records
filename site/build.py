@@ -151,7 +151,7 @@ def front_matter(text):
 
 # ---------------------------------------------------------------- page template
 
-NAV = [("/records/", "Boards"), ("/search/", "Search"), ("/foia/", "FOIA"), ("/forum/", "Forum"), ("/reports/", "Reports"),
+NAV = [("/records/", "Boards"), ("/budget/", "Budget"), ("/search/", "Search"), ("/foia/", "FOIA"), ("/forum/", "Forum"), ("/reports/", "Reports"),
        ("/charter_code/", "Charter & Code"), ("/downloads/", "Downloads"), ("/about/", "About"),
        (SUBSTACK, "Newsletter")]
 
@@ -430,6 +430,7 @@ def build(out, base):
     foia_count = build_foia(site)
     build_recap_feed(site)
     build_budget(site)
+    build_budget_page(site)
 
     # search data
     blist = sorted({d["b"] for d in docs})
@@ -509,7 +510,7 @@ def build(out, base):
     toggle = "".join(f'<button type="button" class="ptab" data-period="{i}" aria-pressed="{"true" if i == 0 else "false"}">'
                      f'{esc(label)}</button>' for i, (label, _) in enumerate(periods))
     bcards = "".join(bcard(b) for b in sorted(blist, key=lambda b: -counts[b]))
-    home = HOME_BODY.format(recap=latest_budget() + latest_recap(), n=f"{len(docs):,}", nb=len(blist), added=f"{added30:,}", fy=first_year, ly=today.year,
+    home = HOME_BODY.format(recap=latest_budget() + latest_recap(), budget_banner=budget_banner(), n=f"{len(docs):,}", nb=len(blist), added=f"{added30:,}", fy=first_year, ly=today.year,
                             cards=cards, bcards=bcards, asof=esc(site.built), toggle=toggle)
     site.write("/", SITE_NAME, home)
 
@@ -600,6 +601,132 @@ def build_budget(site):
            "</description><language>en-us</language>" + "".join(items) + "</channel></rss>\n")
     (site.out / "budget.xml").write_text(xml, encoding="utf-8")
     return len(items)
+
+
+FY_RE = re.compile(r"(20\d\d)\s*[-/–]\s*(?:20)?(\d\d)(?!\d)")
+
+
+def fy_of(*texts):
+    """'2027-28' from the first 'YYYY-YYYY' / 'YYYY-YY' pair (consecutive years) in the texts, else ''."""
+    for t in texts:
+        m = re.search(r"\bfy\s?(\d\d)\s*[-–]\s*(\d\d)(?!\d)", t or "", re.I)  # "fy14-15"
+        if m and int(m.group(2)) == (int(m.group(1)) + 1) % 100:
+            return f"20{m.group(1)}-{m.group(2)}"
+        for a, b in FY_RE.findall(t or ""):
+            if int(b) == (int(a) + 1) % 100:
+                return f"{a}-{b}"
+        m = re.search(r"\bFY\s?(?:20)?(\d\d)\b", t or "", re.I)
+        if m:
+            end = 2000 + int(m.group(1))
+            return f"{end - 1}-{str(end)[2:]}"
+    return ""
+
+
+def budget_documents():
+    """Archived budget documents: [(scope, fiscal year, stage, title, record page URL, first seen)], newest
+    first. Town: the Finance department's budget pages (board town-budget). Schools: Board of Education
+    budget packets. The fiscal year comes from the Town page a document was listed on, else its name, else
+    (school packets, named only by meeting date) the latest fiscal year in its first page."""
+    out = []
+    for side in (ROOT / "records").glob("*/*/*/*/*.json"):
+        board = side.parts[-5]
+        if board not in ("town-budget", "board-of-education"):
+            continue
+        try:
+            m = json.loads(side.read_text(encoding="utf-8"))
+        except ValueError:
+            continue
+        title = re.sub(r"\s*\((?:pdf|docx?|xlsx?)\)\s*$", "", m.get("link_text") or m.get("filename") or side.stem, flags=re.I)
+        md = side.with_suffix(".md")
+        url = site_path(md.relative_to(ROOT).as_posix()) if md.exists() else None
+        if not url or m.get("removed_from_listing_utc"):
+            continue
+        if board == "town-budget":
+            parts = [p for p in urllib.parse.urlparse(m.get("listing_page", "")).path.split("/") if p]
+            sub = parts[parts.index("budget-information") + 1:] if "budget-information" in parts else []
+            fy = fy_of(" ".join(sub), title, m.get("filename", ""))
+            stage = sub[1].replace("-", " ") if len(sub) > 1 else ""
+            stage = re.sub(r"(?i)\b(fiscal year|fy)\s*\d{4}\s*\d{4}|\bbudget fiscal year \d{4} \d{4}|\bfy\d{4} \d{4}", "", stage)
+            stage = " ".join(stage.split()).strip(" -")
+            stage = re.sub(r"(?i)\b(first|board|selectm[ae]n|finance|town|meeting|proposed|approved|adopted|budget)\b",
+                           lambda w: w.group(0).capitalize() if w.group(0).lower() not in ("proposed", "approved",
+                                                                "adopted", "budget") else w.group(0).lower(), stage)
+            stage = stage[:1].upper() + stage[1:]
+            out.append(("town", fy, stage, title, url, m.get("first_seen_utc", "")))
+        elif m.get("kind") == "other" and re.search(r"budget", title, re.I):
+            fy = fy_of(title, m.get("filename", ""))
+            if not fy:
+                head = md.read_text(encoding="utf-8", errors="replace")[:8000]
+                pairs = [int(a) for a, b in FY_RE.findall(head) if int(b) == (int(a) + 1) % 100]
+                fy = f"{max(pairs)}-{str(max(pairs) + 1)[2:]}" if pairs else ""
+            out.append(("school", fy, "", title, url, m.get("first_seen_utc", "")))
+    return sorted(out, key=lambda r: (r[1], r[5]), reverse=True)
+
+
+def budget_banner():
+    """Prominent home-page box, near the top, pointing to /budget/: the newest budget document and update."""
+    docs = budget_documents()
+    if not docs:
+        return ""
+    newest = max(docs, key=lambda r: r[5])
+    upd = budget_files()
+    latest = ""
+    if upd:
+        t = first_heading(upd[0].read_text(encoding="utf-8"), upd[0].stem)
+        latest = (f'<li>Latest analysis: <a href="{site_path(upd[0].relative_to(ROOT).as_posix())}">{esc(t)}</a> '
+                  f'<span class="small">({esc(pretty_date(budget_date(upd[0].name)))})</span></li>')
+    who = "Town" if newest[0] == "town" else "Schools"
+    posted = pretty_date(newest[5][:10]) if newest[5] else ""
+    return (f'<section class="budget-banner"><div><p class="kicker">Budget{" " + esc(newest[1]) if newest[1] else ""}'
+            f' · review the numbers</p><h2><a href="/budget/">Where is the money going?</a></h2>'
+            f'<p>The Town and school budget documents, every year since 2010, with plain-language updates on what '
+            f'changed and what reasons the documents give.</p><ul>'
+            f'<li>Newest document: <a href="{newest[4]}">{esc(newest[3])}</a> <span class="small">({who}'
+            f'{", posted " + esc(posted) if posted else ""})</span></li>{latest}</ul></div>'
+            f'<a class="cta" href="/budget/">Review the budget &rarr;</a></section>')
+
+
+def build_budget_page(site):
+    docs = budget_documents()
+    upd = budget_files()
+    ups = "".join(f'<li><a href="{site_path(f.relative_to(ROOT).as_posix())}">'
+                  f'{esc(first_heading(f.read_text(encoding="utf-8"), f.stem))}</a> '
+                  f'<span class="small">{esc(pretty_date(budget_date(f.name)))}</span></li>' for f in upd[:12])
+    parts = ['<p class="kicker">Town of East Lyme and East Lyme Public Schools</p><h1>Budget</h1>',
+             '<p class="lede">Where the money goes, year by year: the budget documents the Town and the Board of '
+             'Education post, saved here as they are posted, and short updates on what changed each time new ones '
+             'appear. Every document links to the Town\'s original file. The fiscal year runs July 1 to June 30.</p>',
+             '<h2>Budget updates</h2>',
+             '<p class="small">Written automatically when new budget documents are posted: what changed, and what '
+             'explanation, if any, the documents give, with charts over the years. Every statement and number links '
+             'to its source, and each update is checked before it is published. '
+             '<a href="/reports/budget/">About the updates</a> · <a href="/budget.xml">RSS feed</a></p>',
+             f'<ul>{ups}</ul>' if ups else '<p>The first update will appear here when the next budget documents are '
+             'posted.</p>']
+    for scope, head, note in (("school", "School budget", "Budget workshop packets presented to the Board of Education."),
+                              ("town", "Town budget", "From the Finance department's budget pages: department "
+                               "requests, the First Selectman's proposed budget, the Board of Selectmen's and Board of "
+                               "Finance's versions, and supporting documents.")):
+        rows = [d for d in docs if d[0] == scope]
+        parts.append(f'<h2>{head}</h2><p class="small">{note}</p>')
+        if not rows:
+            parts.append('<p>Being added to the archive; check back in a day.</p>')
+            continue
+        years = sorted({d[1] for d in rows}, reverse=True)
+        for i, fy in enumerate(years):
+            yd = [d for d in rows if d[1] == fy]
+            stages = {}
+            for d in sorted(yd, key=lambda d: (d[2], d[3])):
+                stages.setdefault(d[2], []).append(d)
+            inner = "".join((f'<h4>{esc(st)}</h4>' if st else "")
+                            + "<ul>" + "".join(f'<li><a href="{d[4]}">{esc(d[3])}</a></li>' for d in ds) + "</ul>"
+                            for st, ds in stages.items())
+            label = f"Fiscal year {fy}" if fy else "Year not stated"
+            parts.append(f'<details{" open" if i == 0 else ""}><summary><b>{esc(label)}</b> '
+                         f'<span class="small">({len(yd)} document{"" if len(yd) == 1 else "s"})</span></summary>'
+                         f'{inner}</details>')
+    site.write("/budget/", "Budget", "".join(parts),
+               description="East Lyme's Town and school budget documents by fiscal year, with updates on what changed.")
 
 
 def latest_budget():
@@ -736,7 +863,7 @@ saved the moment they're posted and kept even if they're later changed or taken 
 <div class="stat"><b>{fy}–{ly}</b><span>years of meetings covered</span></div>
 </div>
 </section>
-<section class="band">
+{budget_banner}<section class="band">
 <div class="band-head"><h2>This week</h2><span class="asof">Updated {asof}</span></div>
 {recap}<div class="cards">{cards}</div>
 </section>
