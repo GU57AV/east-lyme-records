@@ -1,0 +1,29 @@
+{
+  "board": "town-budget",
+  "kind": "other",
+  "year": "2018",
+  "subcommittee": false,
+  "link_text": "522-Debt Service - Interest on Debt FY19 (pdf)",
+  "filename": "522-Debt-Service-Interest-on-Debt-FY19.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2018/05/522-Debt-Service-Interest-on-Debt-FY19.pdf",
+  "listing_page": "https://eltownhall.com/government/departments/finance/budget-information/budget-fiscal-year-2018-2019/",
+  "upload_folder": "2018-05",
+  "first_seen_utc": "2026-12-13T17:45:13+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "e88d2411bc2053181dcf9bdd70d6d2830427a29d07335923b6ab095a9219d44d",
+  "bytes": 61657,
+  "pages": 0,
+  "http_last_modified": "Fri, 18 May 2018 17:31:44 GMT",
+  "etag": "\"16c0d40-f0d9-56c7e535f8000\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/town-budget-2018/2018-05-00_522-Debt-Service-Interest-on-Debt-FY19--e88d2411bc20.pdf",
+  "versions": [
+    {
+      "sha256": "e88d2411bc2053181dcf9bdd70d6d2830427a29d07335923b6ab095a9219d44d",
+      "bytes": 61657,
+      "retrieved_utc": "2026-12-13T17:45:13+00:00",
+      "http_last_modified": "Fri, 18 May 2018 17:31:44 GMT"
+    }
+  ]
+}

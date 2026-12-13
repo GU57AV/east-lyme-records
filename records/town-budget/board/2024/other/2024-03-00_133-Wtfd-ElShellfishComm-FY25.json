@@ -1,0 +1,29 @@
+{
+  "board": "town-budget",
+  "kind": "other",
+  "year": "2024",
+  "subcommittee": false,
+  "link_text": "133-Wtfd-ElShellfishComm-FY25 (pdf)",
+  "filename": "133-Wtfd-ElShellfishComm-FY25.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2024/03/133-Wtfd-ElShellfishComm-FY25.pdf",
+  "listing_page": "https://eltownhall.com/government/departments/finance/budget-information/budget-fiscal-year-2024-2025/",
+  "upload_folder": "2024-03",
+  "first_seen_utc": "2026-12-13T16:18:50+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "49310c4b0df4b0e2af8afc2b90b9ffcd656d661def793ba933b9db3d2ae9bf5e",
+  "bytes": 38479,
+  "pages": 0,
+  "http_last_modified": "Wed, 13 Mar 2024 16:49:15 GMT",
+  "etag": "\"168061c-964f-6138d8e1018c0\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/town-budget-2024/2024-03-00_133-Wtfd-ElShellfishComm-FY25--49310c4b0df4.pdf",
+  "versions": [
+    {
+      "sha256": "49310c4b0df4b0e2af8afc2b90b9ffcd656d661def793ba933b9db3d2ae9bf5e",
+      "bytes": 38479,
+      "retrieved_utc": "2026-12-13T16:18:50+00:00",
+      "http_last_modified": "Wed, 13 Mar 2024 16:49:15 GMT"
+    }
+  ]
+}

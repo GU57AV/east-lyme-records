@@ -1,0 +1,29 @@
+{
+  "board": "town-budget",
+  "kind": "other",
+  "year": "2014",
+  "subcommittee": false,
+  "link_text": "103-TaxCollector-FY14",
+  "filename": "A Budget2013-14 BOF_BOFrequested_103-TaxCollector-FY14 (2).pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2014/03/A%20Budget2013-14%20BOF_BOFrequested_103-TaxCollector-FY14%20(2).pdf",
+  "listing_page": "https://eltownhall.com/government/departments/finance/budget-information/budget-infromation-fy13-14/",
+  "upload_folder": "2014-03",
+  "first_seen_utc": "2026-12-13T19:13:27+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "efaba6889367f1fb1091492b03777418fbfd5817a66f16df1a7d7b31c32a333f",
+  "bytes": 59109,
+  "pages": 0,
+  "http_last_modified": "Fri, 13 Jun 2014 03:30:26 GMT",
+  "etag": "\"166314f-e6e5-4fbaf4c5f3880\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/town-budget-2014/2014-03-00_A-Budget2013-14-BOF_BOFrequested_103-TaxCollector-FY14-2--efaba6889367.pdf",
+  "versions": [
+    {
+      "sha256": "efaba6889367f1fb1091492b03777418fbfd5817a66f16df1a7d7b31c32a333f",
+      "bytes": 59109,
+      "retrieved_utc": "2026-12-13T19:13:27+00:00",
+      "http_last_modified": "Fri, 13 Jun 2014 03:30:26 GMT"
+    }
+  ]
+}

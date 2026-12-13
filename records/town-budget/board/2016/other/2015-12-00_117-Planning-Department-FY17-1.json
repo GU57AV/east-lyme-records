@@ -1,0 +1,29 @@
+{
+  "board": "town-budget",
+  "kind": "other",
+  "year": "2016",
+  "subcommittee": false,
+  "link_text": "117-Planning Department-FY17 (pdf)",
+  "filename": "117-Planning-Department-FY17-1.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2015/12/117-Planning-Department-FY17-1.pdf",
+  "listing_page": "https://eltownhall.com/government/departments/finance/budget-information/fiscal-year-2016-2017/",
+  "upload_folder": "2015-12",
+  "first_seen_utc": "2026-12-13T18:18:54+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "7653ef18e37723c7ee178921faf699f748f65b0437d7c5f551c8d42d6aaf3d5e",
+  "bytes": 92348,
+  "pages": 0,
+  "http_last_modified": "Mon, 25 Apr 2016 19:13:09 GMT",
+  "etag": "\"16e062c-168bc-53153f78fdb40\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/town-budget-2016/2015-12-00_117-Planning-Department-FY17-1--7653ef18e377.pdf",
+  "versions": [
+    {
+      "sha256": "7653ef18e37723c7ee178921faf699f748f65b0437d7c5f551c8d42d6aaf3d5e",
+      "bytes": 92348,
+      "retrieved_utc": "2026-12-13T18:18:54+00:00",
+      "http_last_modified": "Mon, 25 Apr 2016 19:13:09 GMT"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "board": "town-budget",
+  "kind": "other",
+  "year": "2018",
+  "subcommittee": false,
+  "link_text": "First Selectman Letter to Board of Selectmen",
+  "filename": "2018-02-07-First-Selectman-Budget-Address.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2018/02/2018-02-07-First-Selectman-Budget-Address.pdf",
+  "listing_page": "https://eltownhall.com/government/departments/finance/budget-information/budget-fiscal-year-2018-2019/",
+  "upload_folder": "2018-02",
+  "first_seen_utc": "2026-12-13T17:43:04+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "bab629f520cba51d487aaebd9dc2d60545cbe99318fb201bee7a36e63c3cceb2",
+  "bytes": 444425,
+  "pages": 0,
+  "http_last_modified": "Mon, 12 Feb 2018 20:09:39 GMT",
+  "etag": "\"16c10b3-6c809-565097533e6c0\"",
+  "text_method": "tesseract (OCR)",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/town-budget-2018/2018-02-07_2018-02-07-First-Selectman-Budget-Address--bab629f520cb.pdf",
+  "versions": [
+    {
+      "sha256": "bab629f520cba51d487aaebd9dc2d60545cbe99318fb201bee7a36e63c3cceb2",
+      "bytes": 444425,
+      "retrieved_utc": "2026-12-13T17:43:04+00:00",
+      "http_last_modified": "Mon, 12 Feb 2018 20:09:39 GMT"
+    }
+  ]
+}

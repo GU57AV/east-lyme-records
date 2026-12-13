@@ -1,0 +1,29 @@
+{
+  "board": "town-budget",
+  "kind": "other",
+  "year": "2016",
+  "subcommittee": false,
+  "link_text": "102-Assessor-FY17 (pdf)",
+  "filename": "102-Assessor-FY17-1.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2015/12/102-Assessor-FY17-1.pdf",
+  "listing_page": "https://eltownhall.com/government/departments/finance/budget-information/fiscal-year-2016-2017/",
+  "upload_folder": "2015-12",
+  "first_seen_utc": "2026-12-13T18:14:32+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "8020c0af9daf9a8d883310f8d5c93aa181d4f82d1fa6dca1a3f350e836a7e578",
+  "bytes": 67376,
+  "pages": 0,
+  "http_last_modified": "Mon, 25 Apr 2016 18:28:55 GMT",
+  "etag": "\"16e0533-10730-53153595f07c0\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/town-budget-2016/2015-12-00_102-Assessor-FY17-1--8020c0af9daf.pdf",
+  "versions": [
+    {
+      "sha256": "8020c0af9daf9a8d883310f8d5c93aa181d4f82d1fa6dca1a3f350e836a7e578",
+      "bytes": 67376,
+      "retrieved_utc": "2026-12-13T18:14:32+00:00",
+      "http_last_modified": "Mon, 25 Apr 2016 18:28:55 GMT"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "board": "town-budget",
+  "kind": "other",
+  "year": "2024",
+  "subcommittee": false,
+  "link_text": "419-VNA of Southeastern CT-FY25 (pdf)",
+  "filename": "419-VNA-of-Southeastern-CT-FY25.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2024/03/419-VNA-of-Southeastern-CT-FY25.pdf",
+  "listing_page": "https://eltownhall.com/government/departments/finance/budget-information/budget-fiscal-year-2024-2025/",
+  "upload_folder": "2024-03",
+  "first_seen_utc": "2026-12-13T16:13:48+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "08e733d8ed425786fd53ad212b98e260aabc0d9f0457fdfad62d0e400002032e",
+  "bytes": 33426,
+  "pages": 0,
+  "http_last_modified": "Wed, 13 Mar 2024 16:49:05 GMT",
+  "etag": "\"16805dd-8292-6138d8d778240\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/town-budget-2024/2024-03-00_419-VNA-of-Southeastern-CT-FY25--08e733d8ed42.pdf",
+  "versions": [
+    {
+      "sha256": "08e733d8ed425786fd53ad212b98e260aabc0d9f0457fdfad62d0e400002032e",
+      "bytes": 33426,
+      "retrieved_utc": "2026-12-13T16:13:48+00:00",
+      "http_last_modified": "Wed, 13 Mar 2024 16:49:05 GMT"
+    }
+  ]
+}

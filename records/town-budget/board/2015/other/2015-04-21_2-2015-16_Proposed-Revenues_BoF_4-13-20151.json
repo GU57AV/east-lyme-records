@@ -1,0 +1,29 @@
+{
+  "board": "town-budget",
+  "kind": "other",
+  "year": "2015",
+  "subcommittee": false,
+  "link_text": "Revenues(updated 4/21/2015)",
+  "filename": "2-2015-16_Proposed-Revenues_BoF_4-13-20151.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2-2015-16_Proposed-Revenues_BoF_4-13-20151.pdf",
+  "listing_page": "https://eltownhall.com/government/departments/finance/budget-information/fiscal-year-2015-2016/",
+  "upload_folder": null,
+  "first_seen_utc": "2026-12-13T18:28:17+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "6d1867ad0951fd5bf5f0cbd426a81570d6a9c3df67f83d524f623c912ae4d09b",
+  "bytes": 81477,
+  "pages": 0,
+  "http_last_modified": "Thu, 24 Sep 2015 18:27:00 GMT",
+  "etag": "\"16638ce-13e45-52082607a0500\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/town-budget-2015/2015-04-21_2-2015-16_Proposed-Revenues_BoF_4-13-20151--6d1867ad0951.pdf",
+  "versions": [
+    {
+      "sha256": "6d1867ad0951fd5bf5f0cbd426a81570d6a9c3df67f83d524f623c912ae4d09b",
+      "bytes": 81477,
+      "retrieved_utc": "2026-12-13T18:28:17+00:00",
+      "http_last_modified": "Thu, 24 Sep 2015 18:27:00 GMT"
+    }
+  ]
+}

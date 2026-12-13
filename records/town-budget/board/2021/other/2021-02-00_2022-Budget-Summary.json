@@ -1,0 +1,29 @@
+{
+  "board": "town-budget",
+  "kind": "other",
+  "year": "2021",
+  "subcommittee": false,
+  "link_text": "2022 Budget Summary",
+  "filename": "2022-Budget-Summary.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2021/02/2022-Budget-Summary.pdf",
+  "listing_page": "https://eltownhall.com/government/departments/finance/budget-information/budget-fiscal-year-2021-2022/",
+  "upload_folder": "2021-02",
+  "first_seen_utc": "2026-12-13T16:55:46+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "c721c70e078c8b286cb8fab05094f711493453d33a97eecb72e34729e84cca5d",
+  "bytes": 116889,
+  "pages": 0,
+  "http_last_modified": "Thu, 04 Feb 2021 15:48:46 GMT",
+  "etag": "\"168008e-1c899-5ba84a38e1380\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/town-budget-2021/2021-02-00_2022-Budget-Summary--c721c70e078c.pdf",
+  "versions": [
+    {
+      "sha256": "c721c70e078c8b286cb8fab05094f711493453d33a97eecb72e34729e84cca5d",
+      "bytes": 116889,
+      "retrieved_utc": "2026-12-13T16:55:46+00:00",
+      "http_last_modified": "Thu, 04 Feb 2021 15:48:46 GMT"
+    }
+  ]
+}

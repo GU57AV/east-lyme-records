@@ -1,0 +1,29 @@
+{
+  "board": "town-budget",
+  "kind": "other",
+  "year": "2016",
+  "subcommittee": false,
+  "link_text": "418-Comm on Aging-FY17 (pdf)",
+  "filename": "418-Comm-on-Aging-FY17-1.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2015/12/418-Comm-on-Aging-FY17-1.pdf",
+  "listing_page": "https://eltownhall.com/government/departments/finance/budget-information/fiscal-year-2016-2017/",
+  "upload_folder": "2015-12",
+  "first_seen_utc": "2026-12-13T18:24:56+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "08f42f317d68e6a5abcaf82bb808b2e9f9de749683a985174eeb0dabeb928bbc",
+  "bytes": 63092,
+  "pages": 0,
+  "http_last_modified": "Mon, 25 Apr 2016 19:19:25 GMT",
+  "etag": "\"16e0480-f674-531540df92940\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/town-budget-2016/2015-12-00_418-Comm-on-Aging-FY17-1--08f42f317d68.pdf",
+  "versions": [
+    {
+      "sha256": "08f42f317d68e6a5abcaf82bb808b2e9f9de749683a985174eeb0dabeb928bbc",
+      "bytes": 63092,
+      "retrieved_utc": "2026-12-13T18:24:56+00:00",
+      "http_last_modified": "Mon, 25 Apr 2016 19:19:25 GMT"
+    }
+  ]
+}

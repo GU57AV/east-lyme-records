@@ -1,0 +1,29 @@
+{
+  "board": "town-budget",
+  "kind": "other",
+  "year": "2021",
+  "subcommittee": false,
+  "link_text": "127-Board of Assessment Appeals-FY22 (pdf)",
+  "filename": "127-Board-of-Assessment-Appeals-FY22.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2021/04/127-Board-of-Assessment-Appeals-FY22.pdf",
+  "listing_page": "https://eltownhall.com/government/departments/finance/budget-information/budget-fiscal-year-2021-2022/",
+  "upload_folder": "2021-04",
+  "first_seen_utc": "2026-12-13T17:04:49+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "f16f3f31a052370fc032b550341a0e5409ef588017eaeb430979e146d23d94a6",
+  "bytes": 58057,
+  "pages": 0,
+  "http_last_modified": "Wed, 28 Apr 2021 16:12:46 GMT",
+  "etag": "\"168042b-e2c9-5c10aa636db80\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/town-budget-2021/2021-04-00_127-Board-of-Assessment-Appeals-FY22--f16f3f31a052.pdf",
+  "versions": [
+    {
+      "sha256": "f16f3f31a052370fc032b550341a0e5409ef588017eaeb430979e146d23d94a6",
+      "bytes": 58057,
+      "retrieved_utc": "2026-12-13T17:04:49+00:00",
+      "http_last_modified": "Wed, 28 Apr 2021 16:12:46 GMT"
+    }
+  ]
+}

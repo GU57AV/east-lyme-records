@@ -1,0 +1,29 @@
+{
+  "board": "town-budget",
+  "kind": "other",
+  "year": "2019",
+  "subcommittee": false,
+  "link_text": "216-PS_Police Dept -FY20 (pdf)",
+  "filename": "216-PS_Police-Dept-FY20.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2019/05/216-PS_Police-Dept-FY20.pdf",
+  "listing_page": "https://eltownhall.com/government/departments/finance/budget-information/budget-fiscal-year-2019-2020/",
+  "upload_folder": "2019-05",
+  "first_seen_utc": "2026-12-13T17:33:40+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "8c16cb001d37c495512fbad5f3b99b7f2107e02eab704d8e1e149131d1e82bd5",
+  "bytes": 76708,
+  "pages": 0,
+  "http_last_modified": "Mon, 13 May 2019 15:19:19 GMT",
+  "etag": "\"16c1aae-12ba4-588c670af6bc0\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/town-budget-2019/2019-05-00_216-PS_Police-Dept-FY20--8c16cb001d37.pdf",
+  "versions": [
+    {
+      "sha256": "8c16cb001d37c495512fbad5f3b99b7f2107e02eab704d8e1e149131d1e82bd5",
+      "bytes": 76708,
+      "retrieved_utc": "2026-12-13T17:33:40+00:00",
+      "http_last_modified": "Mon, 13 May 2019 15:19:19 GMT"
+    }
+  ]
+}

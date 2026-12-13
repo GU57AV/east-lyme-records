@@ -1,0 +1,29 @@
+{
+  "board": "town-budget",
+  "kind": "other",
+  "year": "2025",
+  "subcommittee": false,
+  "link_text": "D - FY2026 Capital Projects Request - BOF Approved 04-09-2025 (pdf)",
+  "filename": "D-FY2026-Capital-Projects-Request-BOF-Approved-04-09-2025.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2025/04/D-FY2026-Capital-Projects-Request-BOF-Approved-04-09-2025.pdf",
+  "listing_page": "https://eltownhall.com/government/departments/finance/budget-information/budget-fiscal-year-2025-2026/",
+  "upload_folder": "2025-04",
+  "first_seen_utc": "2026-12-13T16:10:26+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "d78c65fe14ce8774209d1eacafccd3d5a7a59faf20b4c8e8d688927e2eee9f62",
+  "bytes": 295102,
+  "pages": 0,
+  "http_last_modified": "Fri, 11 Apr 2025 10:12:06 GMT",
+  "etag": "\"16c01f4-480be-6327def382980\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/town-budget-2025/2025-04-09_D-FY2026-Capital-Projects-Request-BOF-Approved-04-09-2025--d78c65fe14ce.pdf",
+  "versions": [
+    {
+      "sha256": "d78c65fe14ce8774209d1eacafccd3d5a7a59faf20b4c8e8d688927e2eee9f62",
+      "bytes": 295102,
+      "retrieved_utc": "2026-12-13T16:10:26+00:00",
+      "http_last_modified": "Fri, 11 Apr 2025 10:12:06 GMT"
+    }
+  ]
+}

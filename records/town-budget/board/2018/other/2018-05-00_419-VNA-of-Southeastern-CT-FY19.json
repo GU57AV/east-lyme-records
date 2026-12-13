@@ -1,0 +1,29 @@
+{
+  "board": "town-budget",
+  "kind": "other",
+  "year": "2018",
+  "subcommittee": false,
+  "link_text": "419-VNA of Southeastern CT-FY19 (pdf)",
+  "filename": "419-VNA-of-Southeastern-CT-FY19.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2018/05/419-VNA-of-Southeastern-CT-FY19.pdf",
+  "listing_page": "https://eltownhall.com/government/departments/finance/budget-information/budget-fiscal-year-2018-2019/",
+  "upload_folder": "2018-05",
+  "first_seen_utc": "2026-12-13T17:46:13+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "dc4fe623207e904084693cbb91342b465775386e5cdf87de651eccd01cffd0a1",
+  "bytes": 53806,
+  "pages": 0,
+  "http_last_modified": "Fri, 18 May 2018 17:31:31 GMT",
+  "etag": "\"16c0d09-d22e-56c7e529922c0\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/town-budget-2018/2018-05-00_419-VNA-of-Southeastern-CT-FY19--dc4fe623207e.pdf",
+  "versions": [
+    {
+      "sha256": "dc4fe623207e904084693cbb91342b465775386e5cdf87de651eccd01cffd0a1",
+      "bytes": 53806,
+      "retrieved_utc": "2026-12-13T17:46:13+00:00",
+      "http_last_modified": "Fri, 18 May 2018 17:31:31 GMT"
+    }
+  ]
+}

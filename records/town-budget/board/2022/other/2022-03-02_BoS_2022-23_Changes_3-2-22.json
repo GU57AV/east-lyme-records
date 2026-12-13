@@ -1,0 +1,29 @@
+{
+  "board": "town-budget",
+  "kind": "other",
+  "year": "2022",
+  "subcommittee": false,
+  "link_text": "Board of Selectmen Changes_FY 2022-23 (03-02-22)",
+  "filename": "BoS_2022-23_Changes_3-2-22.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2022/03/BoS_2022-23_Changes_3-2-22.pdf",
+  "listing_page": "https://eltownhall.com/government/departments/finance/budget-information/budget-fiscal-year-2022-2023/",
+  "upload_folder": "2022-03",
+  "first_seen_utc": "2026-12-13T16:39:40+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "2710cd12935d4b8a4c144c83dd822cce578977702958a0b74a0fbeea16820b31",
+  "bytes": 43370,
+  "pages": 0,
+  "http_last_modified": "Tue, 08 Mar 2022 20:46:52 GMT",
+  "etag": "\"16a0a45-a96a-5d9bb14a4a700\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/town-budget-2022/2022-03-02_BoS_2022-23_Changes_3-2-22--2710cd12935d.pdf",
+  "versions": [
+    {
+      "sha256": "2710cd12935d4b8a4c144c83dd822cce578977702958a0b74a0fbeea16820b31",
+      "bytes": 43370,
+      "retrieved_utc": "2026-12-13T16:39:40+00:00",
+      "http_last_modified": "Tue, 08 Mar 2022 20:46:52 GMT"
+    }
+  ]
+}

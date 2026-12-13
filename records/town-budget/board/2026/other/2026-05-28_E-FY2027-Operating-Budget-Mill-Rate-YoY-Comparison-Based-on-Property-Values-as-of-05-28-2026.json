@@ -1,0 +1,29 @@
+{
+  "board": "town-budget",
+  "kind": "other",
+  "year": "2026",
+  "subcommittee": false,
+  "link_text": "E - FY2027 Operating Budget - Mill Rate YoY Comparison Based on Property Values as of 05-28-2026 (pdf)",
+  "filename": "E-FY2027-Operating-Budget-Mill-Rate-YoY-Comparison-Based-on-Property-Values-as-of-05-28-2026.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2026/05/E-FY2027-Operating-Budget-Mill-Rate-YoY-Comparison-Based-on-Property-Values-as-of-05-28-2026.pdf",
+  "listing_page": "https://eltownhall.com/government/departments/finance/budget-information/budget-fiscal-year-2026-2027/",
+  "upload_folder": "2026-05",
+  "first_seen_utc": "2026-12-13T16:07:25+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "a0ba1a715849eea2dac8d7745be2e1b83bdce885288733436c237f4aaf635ee0",
+  "bytes": 75570,
+  "pages": 0,
+  "http_last_modified": "Fri, 29 May 2026 16:21:24 GMT",
+  "etag": "\"1700658-12732-652f73c695861\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/town-budget-2026/2026-05-28_E-FY2027-Operating-Budget-Mill-Rate-YoY-Comparison-Based-on-Property-Values-as-of-05-28-2026--a0ba1a715849.pdf",
+  "versions": [
+    {
+      "sha256": "a0ba1a715849eea2dac8d7745be2e1b83bdce885288733436c237f4aaf635ee0",
+      "bytes": 75570,
+      "retrieved_utc": "2026-12-13T16:07:25+00:00",
+      "http_last_modified": "Fri, 29 May 2026 16:21:24 GMT"
+    }
+  ]
+}

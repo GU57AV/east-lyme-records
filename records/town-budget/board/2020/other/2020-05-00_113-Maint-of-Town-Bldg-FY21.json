@@ -1,0 +1,29 @@
+{
+  "board": "town-budget",
+  "kind": "other",
+  "year": "2020",
+  "subcommittee": false,
+  "link_text": "113 - Maint of Town Bldg-FY21 (pdf)",
+  "filename": "113-Maint-of-Town-Bldg-FY21.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2020/05/113-Maint-of-Town-Bldg-FY21.pdf",
+  "listing_page": "https://eltownhall.com/government/departments/finance/budget-information/budget-fiscal-year-2020-2021/",
+  "upload_folder": "2020-05",
+  "first_seen_utc": "2026-12-13T17:16:54+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "5e53dc391c3ae9a706763c3a5f8c1909a08378cea8b7e5516c802b8b7b93700a",
+  "bytes": 152112,
+  "pages": 0,
+  "http_last_modified": "Fri, 15 May 2020 18:12:54 GMT",
+  "etag": "\"166169b-25230-5a5b3c311b580\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/town-budget-2020/2020-05-00_113-Maint-of-Town-Bldg-FY21--5e53dc391c3a.pdf",
+  "versions": [
+    {
+      "sha256": "5e53dc391c3ae9a706763c3a5f8c1909a08378cea8b7e5516c802b8b7b93700a",
+      "bytes": 152112,
+      "retrieved_utc": "2026-12-13T17:16:54+00:00",
+      "http_last_modified": "Fri, 15 May 2020 18:12:54 GMT"
+    }
+  ]
+}

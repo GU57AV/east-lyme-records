@@ -1,0 +1,29 @@
+{
+  "board": "town-budget",
+  "kind": "other",
+  "year": "2014",
+  "subcommittee": false,
+  "link_text": "111_JudgeOfProbateFY15 (pdf)",
+  "filename": "111_JudgeOfProbateFY15.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2014/04/111_JudgeOfProbateFY15.pdf",
+  "listing_page": "https://eltownhall.com/government/departments/finance/budget-information/budget-information-fy14-15/",
+  "upload_folder": "2014-04",
+  "first_seen_utc": "2026-12-13T18:47:37+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "7caa85e3cf647b859bbabc66a625dc636ad1151dce079161d7acf9ddfeb20a0d",
+  "bytes": 51803,
+  "pages": 0,
+  "http_last_modified": "Thu, 24 Sep 2015 18:10:17 GMT",
+  "etag": "\"166340b-ca5b-5208224b17440\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/town-budget-2014/2014-04-00_111_JudgeOfProbateFY15--7caa85e3cf64.pdf",
+  "versions": [
+    {
+      "sha256": "7caa85e3cf647b859bbabc66a625dc636ad1151dce079161d7acf9ddfeb20a0d",
+      "bytes": 51803,
+      "retrieved_utc": "2026-12-13T18:47:37+00:00",
+      "http_last_modified": "Thu, 24 Sep 2015 18:10:17 GMT"
+    }
+  ]
+}

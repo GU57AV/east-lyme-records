@@ -1,0 +1,29 @@
+{
+  "board": "town-budget",
+  "kind": "other",
+  "year": "2019",
+  "subcommittee": false,
+  "link_text": "Proposed 2019-20 Revenues",
+  "filename": "2019-20_Proposed-Revenues-2019-05-10.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2019/05/2019-20_Proposed-Revenues-2019-05-10.pdf",
+  "listing_page": "https://eltownhall.com/government/departments/finance/budget-information/budget-fiscal-year-2019-2020/",
+  "upload_folder": "2019-05",
+  "first_seen_utc": "2026-12-13T17:28:18+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "b61a81df80b8bb369a310d0b66eeb4fbbdb38115228b2fd9b89e938fa118c802",
+  "bytes": 70035,
+  "pages": 0,
+  "http_last_modified": "Mon, 13 May 2019 15:21:40 GMT",
+  "etag": "\"16c1a43-11193-588c67916e900\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/town-budget-2019/2019-05-10_2019-20_Proposed-Revenues-2019-05-10--b61a81df80b8.pdf",
+  "versions": [
+    {
+      "sha256": "b61a81df80b8bb369a310d0b66eeb4fbbdb38115228b2fd9b89e938fa118c802",
+      "bytes": 70035,
+      "retrieved_utc": "2026-12-13T17:28:18+00:00",
+      "http_last_modified": "Mon, 13 May 2019 15:21:40 GMT"
+    }
+  ]
+}

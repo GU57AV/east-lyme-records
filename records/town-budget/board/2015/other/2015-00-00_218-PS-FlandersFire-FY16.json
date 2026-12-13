@@ -1,0 +1,29 @@
+{
+  "board": "town-budget",
+  "kind": "other",
+  "year": "2015",
+  "subcommittee": false,
+  "link_text": "218-PS-FlandersFire-FY16 (pdf)",
+  "filename": "218-PS-FlandersFire-FY16.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/218-PS-FlandersFire-FY16.pdf",
+  "listing_page": "https://eltownhall.com/government/departments/finance/budget-information/fiscal-year-2015-2016/",
+  "upload_folder": null,
+  "first_seen_utc": "2026-12-13T18:39:22+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "a7a9da0e88a6c20ddd43b0c2e1d594bd8c73d0e0ec9b82d230f46d22a48b03f9",
+  "bytes": 109735,
+  "pages": 0,
+  "http_last_modified": "Thu, 24 Sep 2015 18:27:23 GMT",
+  "etag": "\"16638dc-1aca7-5208261d8f8c0\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/town-budget-2015/2015-00-00_218-PS-FlandersFire-FY16--a7a9da0e88a6.pdf",
+  "versions": [
+    {
+      "sha256": "a7a9da0e88a6c20ddd43b0c2e1d594bd8c73d0e0ec9b82d230f46d22a48b03f9",
+      "bytes": 109735,
+      "retrieved_utc": "2026-12-13T18:39:22+00:00",
+      "http_last_modified": "Thu, 24 Sep 2015 18:27:23 GMT"
+    }
+  ]
+}

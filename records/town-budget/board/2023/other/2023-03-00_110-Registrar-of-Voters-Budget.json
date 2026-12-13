@@ -1,0 +1,29 @@
+{
+  "board": "town-budget",
+  "kind": "other",
+  "year": "2023",
+  "subcommittee": false,
+  "link_text": "110 - Registrar of Voters Budget (pdf)",
+  "filename": "110-Registrar-of-Voters-Budget.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2023/03/110-Registrar-of-Voters-Budget.pdf",
+  "listing_page": "https://eltownhall.com/government/departments/finance/budget-information/budget-fiscal-year-2023-2024/",
+  "upload_folder": "2023-03",
+  "first_seen_utc": "2026-12-13T16:36:18+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "51f4ca0b83559e3d90217824dbeaaab45b7b623cff85c91f4e170f8b8caf0250",
+  "bytes": 203838,
+  "pages": 0,
+  "http_last_modified": "Tue, 28 Mar 2023 18:37:09 GMT",
+  "etag": "\"16c22f7-31c3e-5f7fa25a4df40\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/town-budget-2023/2023-03-00_110-Registrar-of-Voters-Budget--51f4ca0b8355.pdf",
+  "versions": [
+    {
+      "sha256": "51f4ca0b83559e3d90217824dbeaaab45b7b623cff85c91f4e170f8b8caf0250",
+      "bytes": 203838,
+      "retrieved_utc": "2026-12-13T16:36:18+00:00",
+      "http_last_modified": "Tue, 28 Mar 2023 18:37:09 GMT"
+    }
+  ]
+}

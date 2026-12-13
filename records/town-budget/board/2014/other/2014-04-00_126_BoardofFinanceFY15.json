@@ -1,0 +1,29 @@
+{
+  "board": "town-budget",
+  "kind": "other",
+  "year": "2014",
+  "subcommittee": false,
+  "link_text": "126_BoardofFinanceFY15 (pdf)",
+  "filename": "126_BoardofFinanceFY15.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2014/04/126_BoardofFinanceFY15.pdf",
+  "listing_page": "https://eltownhall.com/government/departments/finance/budget-information/budget-information-fy14-15/",
+  "upload_folder": "2014-04",
+  "first_seen_utc": "2026-12-13T18:50:18+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "93d01df89ca7e0eacd79c333898ded3b2802ece36a7834552d5ca909f84da4e7",
+  "bytes": 51848,
+  "pages": 0,
+  "http_last_modified": "Thu, 24 Sep 2015 18:10:19 GMT",
+  "etag": "\"166345f-ca88-5208224cff8c0\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/town-budget-2014/2014-04-00_126_BoardofFinanceFY15--93d01df89ca7.pdf",
+  "versions": [
+    {
+      "sha256": "93d01df89ca7e0eacd79c333898ded3b2802ece36a7834552d5ca909f84da4e7",
+      "bytes": 51848,
+      "retrieved_utc": "2026-12-13T18:50:18+00:00",
+      "http_last_modified": "Thu, 24 Sep 2015 18:10:19 GMT"
+    }
+  ]
+}

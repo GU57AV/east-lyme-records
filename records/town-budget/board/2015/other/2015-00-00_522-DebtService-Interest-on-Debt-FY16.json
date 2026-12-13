@@ -1,0 +1,29 @@
+{
+  "board": "town-budget",
+  "kind": "other",
+  "year": "2015",
+  "subcommittee": false,
+  "link_text": "522-DebtService-Interest-on-Debt-FY16 (pdf)",
+  "filename": "522-DebtService-Interest-on-Debt-FY16.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/522-DebtService-Interest-on-Debt-FY16.pdf",
+  "listing_page": "https://eltownhall.com/government/departments/finance/budget-information/fiscal-year-2015-2016/",
+  "upload_folder": null,
+  "first_seen_utc": "2026-12-13T18:42:15+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "9eaf200d32018168c30b64b536a328a084d6bc518903902254ff128a09f802be",
+  "bytes": 59957,
+  "pages": 0,
+  "http_last_modified": "Thu, 24 Sep 2015 18:27:50 GMT",
+  "etag": "\"1661d63-ea35-520826374f580\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/town-budget-2015/2015-00-00_522-DebtService-Interest-on-Debt-FY16--9eaf200d3201.pdf",
+  "versions": [
+    {
+      "sha256": "9eaf200d32018168c30b64b536a328a084d6bc518903902254ff128a09f802be",
+      "bytes": 59957,
+      "retrieved_utc": "2026-12-13T18:42:15+00:00",
+      "http_last_modified": "Thu, 24 Sep 2015 18:27:50 GMT"
+    }
+  ]
+}

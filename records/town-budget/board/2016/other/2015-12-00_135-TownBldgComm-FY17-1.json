@@ -1,0 +1,29 @@
+{
+  "board": "town-budget",
+  "kind": "other",
+  "year": "2016",
+  "subcommittee": false,
+  "link_text": "135-TownBldgComm-FY17 (pdf)",
+  "filename": "135-TownBldgComm-FY17-1.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2015/12/135-TownBldgComm-FY17-1.pdf",
+  "listing_page": "https://eltownhall.com/government/departments/finance/budget-information/fiscal-year-2016-2017/",
+  "upload_folder": "2015-12",
+  "first_seen_utc": "2026-12-13T18:21:55+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "0b77191b6e177ce7436001cd9977a8cbbe339f737f4b8fb55e573ac7761bb29f",
+  "bytes": 53008,
+  "pages": 0,
+  "http_last_modified": "Mon, 25 Apr 2016 19:16:45 GMT",
+  "etag": "\"16e03b0-cf10-53154046fc140\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/town-budget-2016/2015-12-00_135-TownBldgComm-FY17-1--0b77191b6e17.pdf",
+  "versions": [
+    {
+      "sha256": "0b77191b6e177ce7436001cd9977a8cbbe339f737f4b8fb55e573ac7761bb29f",
+      "bytes": 53008,
+      "retrieved_utc": "2026-12-13T18:21:55+00:00",
+      "http_last_modified": "Mon, 25 Apr 2016 19:16:45 GMT"
+    }
+  ]
+}

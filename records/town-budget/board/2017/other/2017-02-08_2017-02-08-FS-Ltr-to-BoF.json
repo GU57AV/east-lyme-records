@@ -1,0 +1,29 @@
+{
+  "board": "town-budget",
+  "kind": "other",
+  "year": "2017",
+  "subcommittee": false,
+  "link_text": "First Selectman Budget Letter to Board of Finance",
+  "filename": "2017-02-08-FS-Ltr-to-BoF.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2017/02/2017-02-08-FS-Ltr-to-BoF.pdf",
+  "listing_page": "https://eltownhall.com/government/departments/finance/budget-information/fiscal-year-2017-2018/",
+  "upload_folder": "2017-02",
+  "first_seen_utc": "2026-12-13T17:57:58+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "a97cfa01bf3e42610b571475f38df9fcf75dd34ee094dd3bc18ad656746b852f",
+  "bytes": 521522,
+  "pages": 0,
+  "http_last_modified": "Fri, 17 Mar 2017 12:33:24 GMT",
+  "etag": "\"16a0321-7f532-54aec62360d00\"",
+  "text_method": "ocrmypdf (OCR)",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/town-budget-2017/2017-02-08_2017-02-08-FS-Ltr-to-BoF--a97cfa01bf3e.pdf",
+  "versions": [
+    {
+      "sha256": "a97cfa01bf3e42610b571475f38df9fcf75dd34ee094dd3bc18ad656746b852f",
+      "bytes": 521522,
+      "retrieved_utc": "2026-12-13T17:57:58+00:00",
+      "http_last_modified": "Fri, 17 Mar 2017 12:33:24 GMT"
+    }
+  ]
+}

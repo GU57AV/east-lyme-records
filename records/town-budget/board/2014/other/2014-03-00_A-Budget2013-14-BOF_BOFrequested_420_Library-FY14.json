@@ -1,0 +1,29 @@
+{
+  "board": "town-budget",
+  "kind": "other",
+  "year": "2014",
+  "subcommittee": false,
+  "link_text": "420_Library-FY14",
+  "filename": "A Budget2013-14 BOF_BOFrequested_420_Library-FY14.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2014/03/A%20Budget2013-14%20BOF_BOFrequested_420_Library-FY14.pdf",
+  "listing_page": "https://eltownhall.com/government/departments/finance/budget-information/budget-infromation-fy13-14/",
+  "upload_folder": "2014-03",
+  "first_seen_utc": "2026-12-13T19:01:42+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "962172af9460a1fa1eeb5e9386255ff22e2721febf833daf93191b9e294255a1",
+  "bytes": 48265,
+  "pages": 0,
+  "http_last_modified": "Thu, 24 Sep 2015 18:06:23 GMT",
+  "etag": "\"1663117-bc89-5208216bee5c0\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/town-budget-2014/2014-03-00_A-Budget2013-14-BOF_BOFrequested_420_Library-FY14--962172af9460.pdf",
+  "versions": [
+    {
+      "sha256": "962172af9460a1fa1eeb5e9386255ff22e2721febf833daf93191b9e294255a1",
+      "bytes": 48265,
+      "retrieved_utc": "2026-12-13T19:01:42+00:00",
+      "http_last_modified": "Thu, 24 Sep 2015 18:06:23 GMT"
+    }
+  ]
+}

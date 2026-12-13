@@ -1,0 +1,29 @@
+{
+  "board": "town-budget",
+  "kind": "other",
+  "year": "2014",
+  "subcommittee": false,
+  "link_text": "Capital Project List FY 14-15 (pdf)",
+  "filename": "4_21_14_CapitalProjList2014_15.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2014/04/4_21_14_CapitalProjList2014_15.pdf",
+  "listing_page": "https://eltownhall.com/government/departments/finance/budget-information/budget-information-fy14-15/",
+  "upload_folder": "2014-04",
+  "first_seen_utc": "2026-12-13T18:43:35+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "2a2633f79d4aa69d3df7332587e06fa52151db1b3dcf056979a3b85d690a1f78",
+  "bytes": 55467,
+  "pages": 0,
+  "http_last_modified": "Thu, 24 Sep 2015 18:10:27 GMT",
+  "etag": "\"1663425-d8ab-52082254a0ac0\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/town-budget-2014/2014-04-21_4_21_14_CapitalProjList2014_15--2a2633f79d4a.pdf",
+  "versions": [
+    {
+      "sha256": "2a2633f79d4aa69d3df7332587e06fa52151db1b3dcf056979a3b85d690a1f78",
+      "bytes": 55467,
+      "retrieved_utc": "2026-12-13T18:43:35+00:00",
+      "http_last_modified": "Thu, 24 Sep 2015 18:10:27 GMT"
+    }
+  ]
+}

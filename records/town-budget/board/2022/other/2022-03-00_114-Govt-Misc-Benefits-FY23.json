@@ -1,0 +1,29 @@
+{
+  "board": "town-budget",
+  "kind": "other",
+  "year": "2022",
+  "subcommittee": false,
+  "link_text": "114-Govt Misc Benefits-FY23 (pdf)",
+  "filename": "114-Govt-Misc-Benefits-FY23.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2022/03/114-Govt-Misc-Benefits-FY23.pdf",
+  "listing_page": "https://eltownhall.com/government/departments/finance/budget-information/budget-fiscal-year-2022-2023/",
+  "upload_folder": "2022-03",
+  "first_seen_utc": "2026-12-13T16:51:24+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "bf2be528584d6330a55fafb3f700cea918a7aab03f210d6ba887f545966cd140",
+  "bytes": 77529,
+  "pages": 0,
+  "http_last_modified": "Tue, 08 Mar 2022 20:44:23 GMT",
+  "etag": "\"16a0ac8-12ed9-5d9bb0bc317c0\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/town-budget-2022/2022-03-00_114-Govt-Misc-Benefits-FY23--bf2be528584d.pdf",
+  "versions": [
+    {
+      "sha256": "bf2be528584d6330a55fafb3f700cea918a7aab03f210d6ba887f545966cd140",
+      "bytes": 77529,
+      "retrieved_utc": "2026-12-13T16:51:24+00:00",
+      "http_last_modified": "Tue, 08 Mar 2022 20:44:23 GMT"
+    }
+  ]
+}

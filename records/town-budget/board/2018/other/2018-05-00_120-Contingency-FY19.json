@@ -1,0 +1,29 @@
+{
+  "board": "town-budget",
+  "kind": "other",
+  "year": "2018",
+  "subcommittee": false,
+  "link_text": "120 -Contingency-FY19 (pdf)",
+  "filename": "120-Contingency-FY19.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2018/05/120-Contingency-FY19.pdf",
+  "listing_page": "https://eltownhall.com/government/departments/finance/budget-information/budget-fiscal-year-2018-2019/",
+  "upload_folder": "2018-05",
+  "first_seen_utc": "2026-12-13T17:52:36+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "79657fc56deb4f3f1ad79329f90faa9c94bd3f184446f7078dd6890c3a0dc3e4",
+  "bytes": 54946,
+  "pages": 0,
+  "http_last_modified": "Fri, 18 May 2018 17:29:54 GMT",
+  "etag": "\"16c0a1f-d6a2-56c7e4cd10880\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/town-budget-2018/2018-05-00_120-Contingency-FY19--79657fc56deb.pdf",
+  "versions": [
+    {
+      "sha256": "79657fc56deb4f3f1ad79329f90faa9c94bd3f184446f7078dd6890c3a0dc3e4",
+      "bytes": 54946,
+      "retrieved_utc": "2026-12-13T17:52:36+00:00",
+      "http_last_modified": "Fri, 18 May 2018 17:29:54 GMT"
+    }
+  ]
+}

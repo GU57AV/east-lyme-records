@@ -1,0 +1,29 @@
+{
+  "board": "town-budget",
+  "kind": "other",
+  "year": "2020",
+  "subcommittee": false,
+  "link_text": "107 T Clerk_Budget 2020-2021 (pdf)",
+  "filename": "107-T-Clerk_Budget-2020-2021.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2020/05/107-T-Clerk_Budget-2020-2021.pdf",
+  "listing_page": "https://eltownhall.com/government/departments/finance/budget-information/budget-fiscal-year-2020-2021/",
+  "upload_folder": "2020-05",
+  "first_seen_utc": "2026-12-13T17:15:13+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "9c50d18b248af839ddd5df2c01341f6d8993bc5b5d62f55f6ddbcfbd8960a1e4",
+  "bytes": 68617,
+  "pages": 0,
+  "http_last_modified": "Fri, 15 May 2020 18:12:59 GMT",
+  "etag": "\"1661697-10c09-5a5b3c35e00c0\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/town-budget-2020/2020-05-00_107-T-Clerk_Budget-2020-2021--9c50d18b248a.pdf",
+  "versions": [
+    {
+      "sha256": "9c50d18b248af839ddd5df2c01341f6d8993bc5b5d62f55f6ddbcfbd8960a1e4",
+      "bytes": 68617,
+      "retrieved_utc": "2026-12-13T17:15:13+00:00",
+      "http_last_modified": "Fri, 15 May 2020 18:12:59 GMT"
+    }
+  ]
+}

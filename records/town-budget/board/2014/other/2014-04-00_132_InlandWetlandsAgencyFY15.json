@@ -1,0 +1,29 @@
+{
+  "board": "town-budget",
+  "kind": "other",
+  "year": "2014",
+  "subcommittee": false,
+  "link_text": "132_InlandWetlandsAgencyFY15 (pdf)",
+  "filename": "132_InlandWetlandsAgencyFY15.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2014/04/132_InlandWetlandsAgencyFY15.pdf",
+  "listing_page": "https://eltownhall.com/government/departments/finance/budget-information/budget-information-fy14-15/",
+  "upload_folder": "2014-04",
+  "first_seen_utc": "2026-12-13T18:51:38+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "232c2f61f5b1fad0b407b0c1d2559754d3fc74a29c0a1a49f254d10af2d07c11",
+  "bytes": 106881,
+  "pages": 0,
+  "http_last_modified": "Thu, 24 Sep 2015 18:10:20 GMT",
+  "etag": "\"1663480-1a181-5208224df3b00\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/town-budget-2014/2014-04-00_132_InlandWetlandsAgencyFY15--232c2f61f5b1.pdf",
+  "versions": [
+    {
+      "sha256": "232c2f61f5b1fad0b407b0c1d2559754d3fc74a29c0a1a49f254d10af2d07c11",
+      "bytes": 106881,
+      "retrieved_utc": "2026-12-13T18:51:38+00:00",
+      "http_last_modified": "Thu, 24 Sep 2015 18:10:20 GMT"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "board": "town-budget",
+  "kind": "other",
+  "year": "2023",
+  "subcommittee": false,
+  "link_text": "224 Fire Marshal budget (pdf)",
+  "filename": "224-Fire-Marshal-budget.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2023/03/224-Fire-Marshal-budget.pdf",
+  "listing_page": "https://eltownhall.com/government/departments/finance/budget-information/budget-fiscal-year-2023-2024/",
+  "upload_folder": "2023-03",
+  "first_seen_utc": "2026-12-13T16:29:55+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "021ecd0217af1ed39f94751c1501f140e0072a9ee5a1f9672b536a433110856d",
+  "bytes": 245616,
+  "pages": 0,
+  "http_last_modified": "Tue, 28 Mar 2023 18:37:22 GMT",
+  "etag": "\"16c228c-3bf70-5f7fa266b3c80\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/town-budget-2023/2023-03-00_224-Fire-Marshal-budget--021ecd0217af.pdf",
+  "versions": [
+    {
+      "sha256": "021ecd0217af1ed39f94751c1501f140e0072a9ee5a1f9672b536a433110856d",
+      "bytes": 245616,
+      "retrieved_utc": "2026-12-13T16:29:55+00:00",
+      "http_last_modified": "Tue, 28 Mar 2023 18:37:22 GMT"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "board": "town-budget",
+  "kind": "other",
+  "year": "2018",
+  "subcommittee": false,
+  "link_text": "139-Historic Properties Commission-FY19 (pdf)",
+  "filename": "139-Historic-Properties-Commission-FY19.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2018/05/139-Historic-Properties-Commission-FY19.pdf",
+  "listing_page": "https://eltownhall.com/government/departments/finance/budget-information/budget-fiscal-year-2018-2019/",
+  "upload_folder": "2018-05",
+  "first_seen_utc": "2026-12-13T17:49:15+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "c78bf977a81103cee62acfef91fa2b3780e9c740367f6d10d97494b9fe013297",
+  "bytes": 56946,
+  "pages": 0,
+  "http_last_modified": "Fri, 18 May 2018 17:30:48 GMT",
+  "etag": "\"16c0a09-de72-56c7e50090200\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/town-budget-2018/2018-05-00_139-Historic-Properties-Commission-FY19--c78bf977a811.pdf",
+  "versions": [
+    {
+      "sha256": "c78bf977a81103cee62acfef91fa2b3780e9c740367f6d10d97494b9fe013297",
+      "bytes": 56946,
+      "retrieved_utc": "2026-12-13T17:49:15+00:00",
+      "http_last_modified": "Fri, 18 May 2018 17:30:48 GMT"
+    }
+  ]
+}

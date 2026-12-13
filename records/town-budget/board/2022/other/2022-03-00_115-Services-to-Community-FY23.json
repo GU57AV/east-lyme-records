@@ -1,0 +1,29 @@
+{
+  "board": "town-budget",
+  "kind": "other",
+  "year": "2022",
+  "subcommittee": false,
+  "link_text": "115-Services to Community-FY23 (pdf)",
+  "filename": "115-Services-to-Community-FY23.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2022/03/115-Services-to-Community-FY23.pdf",
+  "listing_page": "https://eltownhall.com/government/departments/finance/budget-information/budget-fiscal-year-2022-2023/",
+  "upload_folder": "2022-03",
+  "first_seen_utc": "2026-12-13T16:51:04+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "59445ad4841797e972f7a823da3e979e3dd1358fbe9b2cc1fbd32725721431cd",
+  "bytes": 65299,
+  "pages": 0,
+  "http_last_modified": "Tue, 08 Mar 2022 20:44:23 GMT",
+  "etag": "\"16a0a1f-ff13-5d9bb0bc317c0\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/town-budget-2022/2022-03-00_115-Services-to-Community-FY23--59445ad48417.pdf",
+  "versions": [
+    {
+      "sha256": "59445ad4841797e972f7a823da3e979e3dd1358fbe9b2cc1fbd32725721431cd",
+      "bytes": 65299,
+      "retrieved_utc": "2026-12-13T16:51:04+00:00",
+      "http_last_modified": "Tue, 08 Mar 2022 20:44:23 GMT"
+    }
+  ]
+}

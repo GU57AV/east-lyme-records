@@ -1,0 +1,29 @@
+{
+  "board": "town-budget",
+  "kind": "other",
+  "year": "2023",
+  "subcommittee": false,
+  "link_text": "FY2024 Capital Projects Listing (pdf)",
+  "filename": "FY2024-Capital-Projects-Listing.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2023/05/FY2024-Capital-Projects-Listing.pdf",
+  "listing_page": "https://eltownhall.com/government/departments/finance/budget-information/budget-fiscal-year-2023-2024/",
+  "upload_folder": "2023-05",
+  "first_seen_utc": "2026-12-13T16:27:34+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "37961007bfc118bbbf1644140a69c549f3725c866478174d4ebc4f11bbe9b0ec",
+  "bytes": 654583,
+  "pages": 0,
+  "http_last_modified": "Mon, 08 May 2023 19:48:21 GMT",
+  "etag": "\"16c23a6-9fcf7-5fb33ebc4cb40\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/town-budget-2023/2023-05-00_FY2024-Capital-Projects-Listing--37961007bfc1.pdf",
+  "versions": [
+    {
+      "sha256": "37961007bfc118bbbf1644140a69c549f3725c866478174d4ebc4f11bbe9b0ec",
+      "bytes": 654583,
+      "retrieved_utc": "2026-12-13T16:27:34+00:00",
+      "http_last_modified": "Mon, 08 May 2023 19:48:21 GMT"
+    }
+  ]
+}

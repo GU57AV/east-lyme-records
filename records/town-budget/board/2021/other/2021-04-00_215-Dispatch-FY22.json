@@ -1,0 +1,29 @@
+{
+  "board": "town-budget",
+  "kind": "other",
+  "year": "2021",
+  "subcommittee": false,
+  "link_text": "215-Dispatch-FY22 (pdf)",
+  "filename": "215-Dispatch-FY22.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2021/04/215-Dispatch-FY22.pdf",
+  "listing_page": "https://eltownhall.com/government/departments/finance/budget-information/budget-fiscal-year-2021-2022/",
+  "upload_folder": "2021-04",
+  "first_seen_utc": "2026-12-13T17:01:28+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "df1c44fc901b2c5de5e71771fc6b811f96b99b73b585bfbcd597e64249316129",
+  "bytes": 61025,
+  "pages": 0,
+  "http_last_modified": "Wed, 28 Apr 2021 16:12:55 GMT",
+  "etag": "\"1680421-ee61-5c10aa6c02fc0\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/town-budget-2021/2021-04-00_215-Dispatch-FY22--df1c44fc901b.pdf",
+  "versions": [
+    {
+      "sha256": "df1c44fc901b2c5de5e71771fc6b811f96b99b73b585bfbcd597e64249316129",
+      "bytes": 61025,
+      "retrieved_utc": "2026-12-13T17:01:28+00:00",
+      "http_last_modified": "Wed, 28 Apr 2021 16:12:55 GMT"
+    }
+  ]
+}

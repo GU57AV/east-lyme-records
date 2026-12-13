@@ -1,0 +1,29 @@
+{
+  "board": "town-budget",
+  "kind": "other",
+  "year": "2021",
+  "subcommittee": false,
+  "link_text": "105-TownEngineer-FY22 (pdf)",
+  "filename": "105-TownEngineer-FY22.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2021/04/105-TownEngineer-FY22.pdf",
+  "listing_page": "https://eltownhall.com/government/departments/finance/budget-information/budget-fiscal-year-2021-2022/",
+  "upload_folder": "2021-04",
+  "first_seen_utc": "2026-12-13T17:09:51+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "4c0c62b4339ff505420155a3655f4f3bcae2263479a124e174b83fc9f3b7d26a",
+  "bytes": 64224,
+  "pages": 0,
+  "http_last_modified": "Wed, 28 Apr 2021 16:12:31 GMT",
+  "etag": "\"1680443-fae0-5c10aa551f9c0\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/town-budget-2021/2021-04-00_105-TownEngineer-FY22--4c0c62b4339f.pdf",
+  "versions": [
+    {
+      "sha256": "4c0c62b4339ff505420155a3655f4f3bcae2263479a124e174b83fc9f3b7d26a",
+      "bytes": 64224,
+      "retrieved_utc": "2026-12-13T17:09:51+00:00",
+      "http_last_modified": "Wed, 28 Apr 2021 16:12:31 GMT"
+    }
+  ]
+}

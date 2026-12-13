@@ -1,0 +1,29 @@
+{
+  "board": "town-budget",
+  "kind": "other",
+  "year": "2017",
+  "subcommittee": false,
+  "link_text": "127-Board of Assessment Appeals-FY18(updated 04/20/2017) (pdf)",
+  "filename": "127-Board-of-Assessment-Appeals-FY18-2.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2017/02/127-Board-of-Assessment-Appeals-FY18-2.pdf",
+  "listing_page": "https://eltownhall.com/government/departments/finance/budget-information/fiscal-year-2017-2018/",
+  "upload_folder": "2017-02",
+  "first_seen_utc": "2026-12-13T18:05:49+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "ee225c0691de3b14fe0feef7d3ede5d8a21e9fe0379f69f6ff05f86cc6df171d",
+  "bytes": 56332,
+  "pages": 0,
+  "http_last_modified": "Thu, 20 Apr 2017 18:54:57 GMT",
+  "etag": "\"16a02f3-dc0c-54d9dad584240\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/town-budget-2017/2017-04-20_127-Board-of-Assessment-Appeals-FY18-2--ee225c0691de.pdf",
+  "versions": [
+    {
+      "sha256": "ee225c0691de3b14fe0feef7d3ede5d8a21e9fe0379f69f6ff05f86cc6df171d",
+      "bytes": 56332,
+      "retrieved_utc": "2026-12-13T18:05:49+00:00",
+      "http_last_modified": "Thu, 20 Apr 2017 18:54:57 GMT"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "board": "town-budget",
+  "kind": "other",
+  "year": "2015",
+  "subcommittee": false,
+  "link_text": "133-Wtfd-ElShellfishCommAttachment-FY16 (pdf)",
+  "filename": "133-Wtfd-ElShellfishCommAttachment-FY16.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/133-Wtfd-ElShellfishCommAttachment-FY16.pdf",
+  "listing_page": "https://eltownhall.com/government/departments/finance/budget-information/fiscal-year-2015-2016/",
+  "upload_folder": null,
+  "first_seen_utc": "2026-12-13T18:37:01+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "a4e4c813e49d92c839fefedc640c9d209b8972e316579769f51ea153b9e722eb",
+  "bytes": 449820,
+  "pages": 0,
+  "http_last_modified": "Thu, 24 Sep 2015 18:26:57 GMT",
+  "etag": "\"1663aee-6dd1c-52082604c3e40\"",
+  "text_method": "ocrmypdf (OCR)",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/town-budget-2015/2015-00-00_133-Wtfd-ElShellfishCommAttachment-FY16--a4e4c813e49d.pdf",
+  "versions": [
+    {
+      "sha256": "a4e4c813e49d92c839fefedc640c9d209b8972e316579769f51ea153b9e722eb",
+      "bytes": 449820,
+      "retrieved_utc": "2026-12-13T18:37:01+00:00",
+      "http_last_modified": "Thu, 24 Sep 2015 18:26:57 GMT"
+    }
+  ]
+}

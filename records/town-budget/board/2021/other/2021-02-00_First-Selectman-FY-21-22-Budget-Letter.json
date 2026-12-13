@@ -1,0 +1,29 @@
+{
+  "board": "town-budget",
+  "kind": "other",
+  "year": "2021",
+  "subcommittee": false,
+  "link_text": "First Selectman FY 21-22 Budget Letter (pdf)",
+  "filename": "First-Selectman-FY-21-22-Budget-Letter.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2021/02/First-Selectman-FY-21-22-Budget-Letter.pdf",
+  "listing_page": "https://eltownhall.com/government/departments/finance/budget-information/budget-fiscal-year-2021-2022/",
+  "upload_folder": "2021-02",
+  "first_seen_utc": "2026-12-13T17:11:32+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "8b220c3c684bfb859309369ab38502e6bc8ded3064e32871a4ecad27460b8b35",
+  "bytes": 1444570,
+  "pages": 0,
+  "http_last_modified": "Thu, 04 Feb 2021 15:48:50 GMT",
+  "etag": "\"16800e1-160ada-5ba84a3cb1c80\"",
+  "text_method": "ocrmypdf (OCR)",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/town-budget-2021/2021-02-00_First-Selectman-FY-21-22-Budget-Letter--8b220c3c684b.pdf",
+  "versions": [
+    {
+      "sha256": "8b220c3c684bfb859309369ab38502e6bc8ded3064e32871a4ecad27460b8b35",
+      "bytes": 1444570,
+      "retrieved_utc": "2026-12-13T17:11:32+00:00",
+      "http_last_modified": "Thu, 04 Feb 2021 15:48:50 GMT"
+    }
+  ]
+}

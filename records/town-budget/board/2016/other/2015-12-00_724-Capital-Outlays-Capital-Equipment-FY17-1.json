@@ -1,0 +1,29 @@
+{
+  "board": "town-budget",
+  "kind": "other",
+  "year": "2016",
+  "subcommittee": false,
+  "link_text": "724-Capital Outlays-Capital Equipment FY17 (pdf)",
+  "filename": "724-Capital-Outlays-Capital-Equipment-FY17-1.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2015/12/724-Capital-Outlays-Capital-Equipment-FY17-1.pdf",
+  "listing_page": "https://eltownhall.com/government/departments/finance/budget-information/fiscal-year-2016-2017/",
+  "upload_folder": "2015-12",
+  "first_seen_utc": "2026-12-13T18:26:57+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "612ba23d1e879c816269badf120933d64c5bf5bfdecfab1ef8e77a02a141da97",
+  "bytes": 109249,
+  "pages": 0,
+  "http_last_modified": "Mon, 25 Apr 2016 19:21:16 GMT",
+  "etag": "\"16e0520-1aac1-531541496e300\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/town-budget-2016/2015-12-00_724-Capital-Outlays-Capital-Equipment-FY17-1--612ba23d1e87.pdf",
+  "versions": [
+    {
+      "sha256": "612ba23d1e879c816269badf120933d64c5bf5bfdecfab1ef8e77a02a141da97",
+      "bytes": 109249,
+      "retrieved_utc": "2026-12-13T18:26:57+00:00",
+      "http_last_modified": "Mon, 25 Apr 2016 19:21:16 GMT"
+    }
+  ]
+}

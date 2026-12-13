@@ -1,0 +1,29 @@
+{
+  "board": "town-budget",
+  "kind": "other",
+  "year": "2025",
+  "subcommittee": false,
+  "link_text": "C - Fiscal Year 2026 Operating Budget - Expenditures (pdf)",
+  "filename": "C-Fiscal-Year-2026-Operating-Budget-Expenditures.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2025/07/C-Fiscal-Year-2026-Operating-Budget-Expenditures.pdf",
+  "listing_page": "https://eltownhall.com/government/departments/finance/budget-information/budget-fiscal-year-2025-2026/",
+  "upload_folder": "2025-07",
+  "first_seen_utc": "2026-12-13T16:10:06+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "e9dcca1d4dde603a6c4aa095bc9c285c9e89ba92bdf9d364b8a4fc976e0bb44c",
+  "bytes": 2583031,
+  "pages": 0,
+  "http_last_modified": "Tue, 22 Jul 2025 12:32:34 GMT",
+  "etag": "\"16c0358-2769f7-63a83c9617c80\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/town-budget-2025/2025-07-00_C-Fiscal-Year-2026-Operating-Budget-Expenditures--e9dcca1d4dde.pdf",
+  "versions": [
+    {
+      "sha256": "e9dcca1d4dde603a6c4aa095bc9c285c9e89ba92bdf9d364b8a4fc976e0bb44c",
+      "bytes": 2583031,
+      "retrieved_utc": "2026-12-13T16:10:06+00:00",
+      "http_last_modified": "Tue, 22 Jul 2025 12:32:34 GMT"
+    }
+  ]
+}

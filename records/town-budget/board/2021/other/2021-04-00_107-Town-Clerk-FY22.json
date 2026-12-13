@@ -1,0 +1,29 @@
+{
+  "board": "town-budget",
+  "kind": "other",
+  "year": "2021",
+  "subcommittee": false,
+  "link_text": "107-Town Clerk-FY22 (pdf)",
+  "filename": "107-Town-Clerk-FY22.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2021/04/107-Town-Clerk-FY22.pdf",
+  "listing_page": "https://eltownhall.com/government/departments/finance/budget-information/budget-fiscal-year-2021-2022/",
+  "upload_folder": "2021-04",
+  "first_seen_utc": "2026-12-13T17:09:11+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "5bc22f9962f66ef4f40453e7824339c72976eb348f7205bdf108ee19d2d1356a",
+  "bytes": 66456,
+  "pages": 0,
+  "http_last_modified": "Wed, 28 Apr 2021 16:12:33 GMT",
+  "etag": "\"16803f9-10398-5c10aa5707e40\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/town-budget-2021/2021-04-00_107-Town-Clerk-FY22--5bc22f9962f6.pdf",
+  "versions": [
+    {
+      "sha256": "5bc22f9962f66ef4f40453e7824339c72976eb348f7205bdf108ee19d2d1356a",
+      "bytes": 66456,
+      "retrieved_utc": "2026-12-13T17:09:11+00:00",
+      "http_last_modified": "Wed, 28 Apr 2021 16:12:33 GMT"
+    }
+  ]
+}

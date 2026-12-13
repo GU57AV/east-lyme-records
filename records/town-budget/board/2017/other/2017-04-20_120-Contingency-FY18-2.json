@@ -1,0 +1,29 @@
+{
+  "board": "town-budget",
+  "kind": "other",
+  "year": "2017",
+  "subcommittee": false,
+  "link_text": "120 -Contingency-FY18(updated 04/20/2017) (pdf)",
+  "filename": "120-Contingency-FY18-2.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2017/02/120-Contingency-FY18-2.pdf",
+  "listing_page": "https://eltownhall.com/government/departments/finance/budget-information/fiscal-year-2017-2018/",
+  "upload_folder": "2017-02",
+  "first_seen_utc": "2026-12-13T18:05:08+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "5c97dc07ca5dc66fd7a13a354b408796cbb9255df4e2548d216edf7182983207",
+  "bytes": 65614,
+  "pages": 0,
+  "http_last_modified": "Fri, 28 Apr 2017 18:21:51 GMT",
+  "etag": "\"16a03a9-1004e-54e3e25b34dc0\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/town-budget-2017/2017-04-20_120-Contingency-FY18-2--5c97dc07ca5d.pdf",
+  "versions": [
+    {
+      "sha256": "5c97dc07ca5dc66fd7a13a354b408796cbb9255df4e2548d216edf7182983207",
+      "bytes": 65614,
+      "retrieved_utc": "2026-12-13T18:05:08+00:00",
+      "http_last_modified": "Fri, 28 Apr 2017 18:21:51 GMT"
+    }
+  ]
+}

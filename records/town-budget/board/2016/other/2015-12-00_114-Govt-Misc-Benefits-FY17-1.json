@@ -1,0 +1,29 @@
+{
+  "board": "town-budget",
+  "kind": "other",
+  "year": "2016",
+  "subcommittee": false,
+  "link_text": "114-Govt Misc Benefits-FY17 (pdf)",
+  "filename": "114-Govt-Misc-Benefits-FY17-1.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2015/12/114-Govt-Misc-Benefits-FY17-1.pdf",
+  "listing_page": "https://eltownhall.com/government/departments/finance/budget-information/fiscal-year-2016-2017/",
+  "upload_folder": "2015-12",
+  "first_seen_utc": "2026-12-13T18:17:53+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "e0532b38b07c6abc929134668f88119b9fe1f02b0bf1b6117d9859ff2584f3c7",
+  "bytes": 72711,
+  "pages": 0,
+  "http_last_modified": "Mon, 25 Apr 2016 19:12:05 GMT",
+  "etag": "\"16e0446-11c07-53153f3bf4b40\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/town-budget-2016/2015-12-00_114-Govt-Misc-Benefits-FY17-1--e0532b38b07c.pdf",
+  "versions": [
+    {
+      "sha256": "e0532b38b07c6abc929134668f88119b9fe1f02b0bf1b6117d9859ff2584f3c7",
+      "bytes": 72711,
+      "retrieved_utc": "2026-12-13T18:17:53+00:00",
+      "http_last_modified": "Mon, 25 Apr 2016 19:12:05 GMT"
+    }
+  ]
+}

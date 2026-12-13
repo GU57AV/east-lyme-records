@@ -1,0 +1,29 @@
+{
+  "board": "town-budget",
+  "kind": "other",
+  "year": "2014",
+  "subcommittee": false,
+  "link_text": "522_DebtService_InterestOnDebtFY15 (pdf)",
+  "filename": "522_DebtService_InterestOnDebtFY15.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2014/04/522_DebtService_InterestOnDebtFY15.pdf",
+  "listing_page": "https://eltownhall.com/government/departments/finance/budget-information/budget-information-fy14-15/",
+  "upload_folder": "2014-04",
+  "first_seen_utc": "2026-12-13T18:57:21+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "24214e77903bc5313af153ef7f9dddbdc5d80d1a84b032dfc0ef163ab5f4c2e9",
+  "bytes": 59398,
+  "pages": 0,
+  "http_last_modified": "Thu, 24 Sep 2015 18:10:27 GMT",
+  "etag": "\"166345c-e806-52082254a0ac0\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/town-budget-2014/2014-04-00_522_DebtService_InterestOnDebtFY15--24214e77903b.pdf",
+  "versions": [
+    {
+      "sha256": "24214e77903bc5313af153ef7f9dddbdc5d80d1a84b032dfc0ef163ab5f4c2e9",
+      "bytes": 59398,
+      "retrieved_utc": "2026-12-13T18:57:21+00:00",
+      "http_last_modified": "Thu, 24 Sep 2015 18:10:27 GMT"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "board": "town-budget",
+  "kind": "other",
+  "year": "2021",
+  "subcommittee": false,
+  "link_text": "102-Assessor-FY22 (pdf)",
+  "filename": "102-Assessor-FY22.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2021/04/102-Assessor-FY22.pdf",
+  "listing_page": "https://eltownhall.com/government/departments/finance/budget-information/budget-fiscal-year-2021-2022/",
+  "upload_folder": "2021-04",
+  "first_seen_utc": "2026-12-13T17:10:51+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "70d9dbf6c39be714e1519863cc4ca4dc8e16ba324d999c6a476500c8229ca9f2",
+  "bytes": 72289,
+  "pages": 0,
+  "http_last_modified": "Wed, 28 Apr 2021 16:12:28 GMT",
+  "etag": "\"168041c-11a61-5c10aa5243300\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/town-budget-2021/2021-04-00_102-Assessor-FY22--70d9dbf6c39b.pdf",
+  "versions": [
+    {
+      "sha256": "70d9dbf6c39be714e1519863cc4ca4dc8e16ba324d999c6a476500c8229ca9f2",
+      "bytes": 72289,
+      "retrieved_utc": "2026-12-13T17:10:51+00:00",
+      "http_last_modified": "Wed, 28 Apr 2021 16:12:28 GMT"
+    }
+  ]
+}

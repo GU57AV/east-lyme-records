@@ -1,0 +1,29 @@
+{
+  "board": "town-budget",
+  "kind": "other",
+  "year": "2022",
+  "subcommittee": false,
+  "link_text": "132-Inland Wetlands Agency-FY23 (pdf)",
+  "filename": "132-Inland-Wetlands-Agency-FY23.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2022/03/132-Inland-Wetlands-Agency-FY23.pdf",
+  "listing_page": "https://eltownhall.com/government/departments/finance/budget-information/budget-fiscal-year-2022-2023/",
+  "upload_folder": "2022-03",
+  "first_seen_utc": "2026-12-13T16:48:23+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "425bb5cc2d85358f4c58ad072ce55e1c2d8769e7dfb44ffe4b40ef3695a78f45",
+  "bytes": 68995,
+  "pages": 0,
+  "http_last_modified": "Tue, 08 Mar 2022 20:44:26 GMT",
+  "etag": "\"16a0aad-10d83-5d9bb0bf0de80\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/town-budget-2022/2022-03-00_132-Inland-Wetlands-Agency-FY23--425bb5cc2d85.pdf",
+  "versions": [
+    {
+      "sha256": "425bb5cc2d85358f4c58ad072ce55e1c2d8769e7dfb44ffe4b40ef3695a78f45",
+      "bytes": 68995,
+      "retrieved_utc": "2026-12-13T16:48:23+00:00",
+      "http_last_modified": "Tue, 08 Mar 2022 20:44:26 GMT"
+    }
+  ]
+}

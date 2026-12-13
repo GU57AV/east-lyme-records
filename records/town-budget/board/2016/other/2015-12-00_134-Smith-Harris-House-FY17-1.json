@@ -1,0 +1,29 @@
+{
+  "board": "town-budget",
+  "kind": "other",
+  "year": "2016",
+  "subcommittee": false,
+  "link_text": "134-Smith Harris House-FY17 (pdf)",
+  "filename": "134-Smith-Harris-House-FY17-1.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2015/12/134-Smith-Harris-House-FY17-1.pdf",
+  "listing_page": "https://eltownhall.com/government/departments/finance/budget-information/fiscal-year-2016-2017/",
+  "upload_folder": "2015-12",
+  "first_seen_utc": "2026-12-13T18:21:35+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "505eab44b4fc8f2c76199d89593840a72b57462d69fe00127d24f0fae8bd5445",
+  "bytes": 100746,
+  "pages": 0,
+  "http_last_modified": "Mon, 25 Apr 2016 19:16:30 GMT",
+  "etag": "\"16e0498-1898a-53154038adf80\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/town-budget-2016/2015-12-00_134-Smith-Harris-House-FY17-1--505eab44b4fc.pdf",
+  "versions": [
+    {
+      "sha256": "505eab44b4fc8f2c76199d89593840a72b57462d69fe00127d24f0fae8bd5445",
+      "bytes": 100746,
+      "retrieved_utc": "2026-12-13T18:21:35+00:00",
+      "http_last_modified": "Mon, 25 Apr 2016 19:16:30 GMT"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "board": "town-budget",
+  "kind": "other",
+  "year": "2018",
+  "subcommittee": false,
+  "link_text": "421-Parks_and_Recreation-FY19 (pdf)",
+  "filename": "421-Parks_and_Recreation-FY19.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2018/05/421-Parks_and_Recreation-FY19.pdf",
+  "listing_page": "https://eltownhall.com/government/departments/finance/budget-information/budget-fiscal-year-2018-2019/",
+  "upload_folder": "2018-05",
+  "first_seen_utc": "2026-12-13T17:45:33+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "08d7ab30722b6d4228250934c44ef7166eb518a00602b0d2057058831c15ecb4",
+  "bytes": 69288,
+  "pages": 0,
+  "http_last_modified": "Fri, 18 May 2018 17:31:39 GMT",
+  "etag": "\"16c0d1e-10ea8-56c7e531334c0\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/town-budget-2018/2018-05-00_421-Parks_and_Recreation-FY19--08d7ab30722b.pdf",
+  "versions": [
+    {
+      "sha256": "08d7ab30722b6d4228250934c44ef7166eb518a00602b0d2057058831c15ecb4",
+      "bytes": 69288,
+      "retrieved_utc": "2026-12-13T17:45:33+00:00",
+      "http_last_modified": "Fri, 18 May 2018 17:31:39 GMT"
+    }
+  ]
+}

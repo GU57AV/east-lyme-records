@@ -1,0 +1,29 @@
+{
+  "board": "town-budget",
+  "kind": "other",
+  "year": "2020",
+  "subcommittee": false,
+  "link_text": "Capital Project List",
+  "filename": "2020-05-14_Capital-Proj-List-2020-21.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2020/05/2020-05-14_Capital-Proj-List-2020-21.pdf",
+  "listing_page": "https://eltownhall.com/government/departments/finance/budget-information/budget-fiscal-year-2020-2021/",
+  "upload_folder": "2020-05",
+  "first_seen_utc": "2026-12-13T17:12:32+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "d6e0e4fda5053462fd34b2fb0fa7f00cb0024cf16d3c8515d68c4067735c9ca9",
+  "bytes": 66922,
+  "pages": 0,
+  "http_last_modified": "Fri, 15 May 2020 18:19:58 GMT",
+  "etag": "\"16616bc-1056a-5a5b3dc576f80\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/town-budget-2020/2020-05-14_2020-05-14_Capital-Proj-List-2020-21--d6e0e4fda505.pdf",
+  "versions": [
+    {
+      "sha256": "d6e0e4fda5053462fd34b2fb0fa7f00cb0024cf16d3c8515d68c4067735c9ca9",
+      "bytes": 66922,
+      "retrieved_utc": "2026-12-13T17:12:32+00:00",
+      "http_last_modified": "Fri, 15 May 2020 18:19:58 GMT"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "board": "town-budget",
+  "kind": "other",
+  "year": "2018",
+  "subcommittee": false,
+  "link_text": "Proposed Long Range FY 2018-19 CIP (10 year)",
+  "filename": "2018-05-11-LongRange18-19CIP-10-year.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2019/01/2018-05-11-LongRange18-19CIP-10-year.pdf",
+  "listing_page": "https://eltownhall.com/government/departments/finance/budget-information/budget-fiscal-year-2018-2019/",
+  "upload_folder": "2019-01",
+  "first_seen_utc": "2026-12-13T17:43:53+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "ebd09649013f39da754a978139d166f3909c2882062adee2b46ff84c0e0a546a",
+  "bytes": 124852,
+  "pages": 0,
+  "http_last_modified": "Fri, 11 Jan 2019 15:02:48 GMT",
+  "etag": "\"16c1b25-1e7b4-57f2ffcfa3600\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/town-budget-2018/2018-05-11_2018-05-11-LongRange18-19CIP-10-year--ebd09649013f.pdf",
+  "versions": [
+    {
+      "sha256": "ebd09649013f39da754a978139d166f3909c2882062adee2b46ff84c0e0a546a",
+      "bytes": 124852,
+      "retrieved_utc": "2026-12-13T17:43:53+00:00",
+      "http_last_modified": "Fri, 11 Jan 2019 15:02:48 GMT"
+    }
+  ]
+}

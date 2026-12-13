@@ -1,0 +1,29 @@
+{
+  "board": "town-budget",
+  "kind": "other",
+  "year": "2019",
+  "subcommittee": false,
+  "link_text": "First Selectman Budget Message",
+  "filename": "2019-20-First-Selectman-Budget-Message.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2019/02/2019-20-First-Selectman-Budget-Message.pdf",
+  "listing_page": "https://eltownhall.com/government/departments/finance/budget-information/budget-fiscal-year-2019-2020/",
+  "upload_folder": "2019-02",
+  "first_seen_utc": "2026-12-13T17:27:58+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "9c6a083d9f359f5264e0e1a0a2488984101e01ba9b21b0bea64849e42c46dfd7",
+  "bytes": 596944,
+  "pages": 0,
+  "http_last_modified": "Fri, 08 Feb 2019 15:02:37 GMT",
+  "etag": "\"16c1dff-91bd0-581633fe0dd40\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/town-budget-2019/2019-02-00_2019-20-First-Selectman-Budget-Message--9c6a083d9f35.pdf",
+  "versions": [
+    {
+      "sha256": "9c6a083d9f359f5264e0e1a0a2488984101e01ba9b21b0bea64849e42c46dfd7",
+      "bytes": 596944,
+      "retrieved_utc": "2026-12-13T17:27:58+00:00",
+      "http_last_modified": "Fri, 08 Feb 2019 15:02:37 GMT"
+    }
+  ]
+}

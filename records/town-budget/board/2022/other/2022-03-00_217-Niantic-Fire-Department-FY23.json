@@ -1,0 +1,29 @@
+{
+  "board": "town-budget",
+  "kind": "other",
+  "year": "2022",
+  "subcommittee": false,
+  "link_text": "217-Niantic Fire Department-FY23 (pdf)",
+  "filename": "217-Niantic-Fire-Department-FY23.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2022/03/217-Niantic-Fire-Department-FY23.pdf",
+  "listing_page": "https://eltownhall.com/government/departments/finance/budget-information/budget-fiscal-year-2022-2023/",
+  "upload_folder": "2022-03",
+  "first_seen_utc": "2026-12-13T16:45:02+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "36c2c319d08696a0be1ad23ab3a6e42c96a9cb276038aea014639586806a2009",
+  "bytes": 69666,
+  "pages": 0,
+  "http_last_modified": "Tue, 08 Mar 2022 20:44:31 GMT",
+  "etag": "\"16a09df-11022-5d9bb0c3d29c0\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/town-budget-2022/2022-03-00_217-Niantic-Fire-Department-FY23--36c2c319d086.pdf",
+  "versions": [
+    {
+      "sha256": "36c2c319d08696a0be1ad23ab3a6e42c96a9cb276038aea014639586806a2009",
+      "bytes": 69666,
+      "retrieved_utc": "2026-12-13T16:45:02+00:00",
+      "http_last_modified": "Tue, 08 Mar 2022 20:44:31 GMT"
+    }
+  ]
+}

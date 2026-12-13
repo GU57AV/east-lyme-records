@@ -1,0 +1,29 @@
+{
+  "board": "town-budget",
+  "kind": "other",
+  "year": "2017",
+  "subcommittee": false,
+  "link_text": "420-Library-FY 18(updated 04/20/2017) (pdf)",
+  "filename": "420_Library-FY-18.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2017/02/420_Library-FY-18.pdf",
+  "listing_page": "https://eltownhall.com/government/departments/finance/budget-information/fiscal-year-2017-2018/",
+  "upload_folder": "2017-02",
+  "first_seen_utc": "2026-12-13T18:11:51+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "fbce0b10d3b98e824edd1f8c662dc11ccffde3b0185756c4732c73d14817ad94",
+  "bytes": 55237,
+  "pages": 0,
+  "http_last_modified": "Fri, 28 Apr 2017 18:22:13 GMT",
+  "etag": "\"16a02b5-d7c5-54e3e2702ff40\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/town-budget-2017/2017-04-20_420_Library-FY-18--fbce0b10d3b9.pdf",
+  "versions": [
+    {
+      "sha256": "fbce0b10d3b98e824edd1f8c662dc11ccffde3b0185756c4732c73d14817ad94",
+      "bytes": 55237,
+      "retrieved_utc": "2026-12-13T18:11:51+00:00",
+      "http_last_modified": "Fri, 28 Apr 2017 18:22:13 GMT"
+    }
+  ]
+}

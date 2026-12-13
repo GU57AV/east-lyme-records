@@ -1,0 +1,29 @@
+{
+  "board": "town-budget",
+  "kind": "other",
+  "year": "2015",
+  "subcommittee": false,
+  "link_text": "134-SmithHarrisHouse-FY16 (pdf)",
+  "filename": "134-SmithHarrisHouse-FY16.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/134-SmithHarrisHouse-FY16.pdf",
+  "listing_page": "https://eltownhall.com/government/departments/finance/budget-information/fiscal-year-2015-2016/",
+  "upload_folder": null,
+  "first_seen_utc": "2026-12-13T18:37:21+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "08f67bd478aaf63fca57aacd8ec4dcb1ab230637a3863079359af744683ff84c",
+  "bytes": 96396,
+  "pages": 0,
+  "http_last_modified": "Thu, 24 Sep 2015 18:26:56 GMT",
+  "etag": "\"1663baf-1788c-52082603cfc00\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/town-budget-2015/2015-00-00_134-SmithHarrisHouse-FY16--08f67bd478aa.pdf",
+  "versions": [
+    {
+      "sha256": "08f67bd478aaf63fca57aacd8ec4dcb1ab230637a3863079359af744683ff84c",
+      "bytes": 96396,
+      "retrieved_utc": "2026-12-13T18:37:21+00:00",
+      "http_last_modified": "Thu, 24 Sep 2015 18:26:56 GMT"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "board": "town-budget",
+  "kind": "other",
+  "year": "2023",
+  "subcommittee": false,
+  "link_text": "113 - BUilding Maintenance (pdf)",
+  "filename": "113-BUilding-Maintenance.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2023/03/113-BUilding-Maintenance.pdf",
+  "listing_page": "https://eltownhall.com/government/departments/finance/budget-information/budget-fiscal-year-2023-2024/",
+  "upload_folder": "2023-03",
+  "first_seen_utc": "2026-12-13T16:35:58+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "727ba5ea5ebb0ec3c23a1fa765790352968e7d8668776f50e0e3f1e34b7bb361",
+  "bytes": 250765,
+  "pages": 0,
+  "http_last_modified": "Tue, 28 Mar 2023 18:37:10 GMT",
+  "etag": "\"16c22d0-3d38d-5f7fa25b42180\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/town-budget-2023/2023-03-00_113-BUilding-Maintenance--727ba5ea5ebb.pdf",
+  "versions": [
+    {
+      "sha256": "727ba5ea5ebb0ec3c23a1fa765790352968e7d8668776f50e0e3f1e34b7bb361",
+      "bytes": 250765,
+      "retrieved_utc": "2026-12-13T16:35:58+00:00",
+      "http_last_modified": "Tue, 28 Mar 2023 18:37:10 GMT"
+    }
+  ]
+}

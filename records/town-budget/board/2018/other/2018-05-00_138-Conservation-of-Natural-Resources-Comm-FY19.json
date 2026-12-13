@@ -1,0 +1,29 @@
+{
+  "board": "town-budget",
+  "kind": "other",
+  "year": "2018",
+  "subcommittee": false,
+  "link_text": "138-Conservation of Natural Resources Comm-FY19 (pdf)",
+  "filename": "138-Conservation-of-Natural-Resources-Comm-FY19.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2018/05/138-Conservation-of-Natural-Resources-Comm-FY19.pdf",
+  "listing_page": "https://eltownhall.com/government/departments/finance/budget-information/budget-fiscal-year-2018-2019/",
+  "upload_folder": "2018-05",
+  "first_seen_utc": "2026-12-13T17:49:35+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "f73f9b1120497aabaa05f68dbf6a3a2bddb615a36b8a202ae5011ff3d73ac209",
+  "bytes": 99890,
+  "pages": 0,
+  "http_last_modified": "Fri, 18 May 2018 17:30:41 GMT",
+  "etag": "\"16c0996-18632-56c7e4f9e3240\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/town-budget-2018/2018-05-00_138-Conservation-of-Natural-Resources-Comm-FY19--f73f9b112049.pdf",
+  "versions": [
+    {
+      "sha256": "f73f9b1120497aabaa05f68dbf6a3a2bddb615a36b8a202ae5011ff3d73ac209",
+      "bytes": 99890,
+      "retrieved_utc": "2026-12-13T17:49:35+00:00",
+      "http_last_modified": "Fri, 18 May 2018 17:30:41 GMT"
+    }
+  ]
+}

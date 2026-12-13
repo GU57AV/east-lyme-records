@@ -1,0 +1,29 @@
+{
+  "board": "town-budget",
+  "kind": "other",
+  "year": "2023",
+  "subcommittee": false,
+  "link_text": "216 Police Budget (pdf)",
+  "filename": "216-Police-Budget-FY24.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2023/09/216-Police-Budget-FY24.pdf",
+  "listing_page": "https://eltownhall.com/government/departments/finance/budget-information/budget-fiscal-year-2023-2024/",
+  "upload_folder": "2023-09",
+  "first_seen_utc": "2026-12-13T16:30:35+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "839520b21e701dccf9f1e02341777c2c02931231259d56e342ce33f2bc45081d",
+  "bytes": 269130,
+  "pages": 0,
+  "http_last_modified": "Wed, 20 Sep 2023 18:33:02 GMT",
+  "etag": "\"16e01aa-41b4a-605ce9afdf380\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/town-budget-2023/2023-09-00_216-Police-Budget-FY24--839520b21e70.pdf",
+  "versions": [
+    {
+      "sha256": "839520b21e701dccf9f1e02341777c2c02931231259d56e342ce33f2bc45081d",
+      "bytes": 269130,
+      "retrieved_utc": "2026-12-13T16:30:35+00:00",
+      "http_last_modified": "Wed, 20 Sep 2023 18:33:02 GMT"
+    }
+  ]
+}

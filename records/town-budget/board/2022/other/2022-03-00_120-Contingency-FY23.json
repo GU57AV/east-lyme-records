@@ -1,0 +1,29 @@
+{
+  "board": "town-budget",
+  "kind": "other",
+  "year": "2022",
+  "subcommittee": false,
+  "link_text": "120 -Contingency-FY23 (pdf)",
+  "filename": "120-Contingency-FY23.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2022/03/120-Contingency-FY23.pdf",
+  "listing_page": "https://eltownhall.com/government/departments/finance/budget-information/budget-fiscal-year-2022-2023/",
+  "upload_folder": "2022-03",
+  "first_seen_utc": "2026-12-13T16:49:43+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "735a93de73f95d499dea039dbe0d6433d8d242e9e2e158c63b9b47fb0e74b0fe",
+  "bytes": 60824,
+  "pages": 0,
+  "http_last_modified": "Tue, 08 Mar 2022 20:44:25 GMT",
+  "etag": "\"16a0a12-ed98-5d9bb0be19c40\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/town-budget-2022/2022-03-00_120-Contingency-FY23--735a93de73f9.pdf",
+  "versions": [
+    {
+      "sha256": "735a93de73f95d499dea039dbe0d6433d8d242e9e2e158c63b9b47fb0e74b0fe",
+      "bytes": 60824,
+      "retrieved_utc": "2026-12-13T16:49:43+00:00",
+      "http_last_modified": "Tue, 08 Mar 2022 20:44:25 GMT"
+    }
+  ]
+}

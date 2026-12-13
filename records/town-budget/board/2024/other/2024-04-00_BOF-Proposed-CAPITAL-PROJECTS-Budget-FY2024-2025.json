@@ -1,0 +1,29 @@
+{
+  "board": "town-budget",
+  "kind": "other",
+  "year": "2024",
+  "subcommittee": false,
+  "link_text": "Capital Projects \u2013 Budget",
+  "filename": "BOF-Proposed-CAPITAL-PROJECTS-Budget-FY2024-2025.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2024/04/BOF-Proposed-CAPITAL-PROJECTS-Budget-FY2024-2025.pdf",
+  "listing_page": "https://eltownhall.com/government/departments/finance/budget-information/budget-fiscal-year-2024-2025/",
+  "upload_folder": "2024-04",
+  "first_seen_utc": "2026-12-13T16:12:28+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "d11b7e79021196de071a0267448983e2d1613f80a21df5513aaeeac290e6f147",
+  "bytes": 216799,
+  "pages": 0,
+  "http_last_modified": "Fri, 26 Apr 2024 19:35:29 GMT",
+  "etag": "\"16809fe-34edf-617050193c240\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/town-budget-2024/2024-04-00_BOF-Proposed-CAPITAL-PROJECTS-Budget-FY2024-2025--d11b7e790211.pdf",
+  "versions": [
+    {
+      "sha256": "d11b7e79021196de071a0267448983e2d1613f80a21df5513aaeeac290e6f147",
+      "bytes": 216799,
+      "retrieved_utc": "2026-12-13T16:12:28+00:00",
+      "http_last_modified": "Fri, 26 Apr 2024 19:35:29 GMT"
+    }
+  ]
+}

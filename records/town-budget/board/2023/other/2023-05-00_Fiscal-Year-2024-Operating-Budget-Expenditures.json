@@ -1,0 +1,29 @@
+{
+  "board": "town-budget",
+  "kind": "other",
+  "year": "2023",
+  "subcommittee": false,
+  "link_text": "Fiscal Year 2024 Operating Budget- Expenditures (pdf)",
+  "filename": "Fiscal-Year-2024-Operating-Budget-Expenditures.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2023/05/Fiscal-Year-2024-Operating-Budget-Expenditures.pdf",
+  "listing_page": "https://eltownhall.com/government/departments/finance/budget-information/budget-fiscal-year-2023-2024/",
+  "upload_folder": "2023-05",
+  "first_seen_utc": "2026-12-13T16:27:13+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "d4486e6ed7f40d094535c2f328e188043dbeb1ada166509fc26a28753c5d5555",
+  "bytes": 973075,
+  "pages": 0,
+  "http_last_modified": "Mon, 08 May 2023 15:56:49 GMT",
+  "etag": "\"16c235e-ed913-5fb30afbdb240\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/town-budget-2023/2023-05-00_Fiscal-Year-2024-Operating-Budget-Expenditures--d4486e6ed7f4.pdf",
+  "versions": [
+    {
+      "sha256": "d4486e6ed7f40d094535c2f328e188043dbeb1ada166509fc26a28753c5d5555",
+      "bytes": 973075,
+      "retrieved_utc": "2026-12-13T16:27:13+00:00",
+      "http_last_modified": "Mon, 08 May 2023 15:56:49 GMT"
+    }
+  ]
+}

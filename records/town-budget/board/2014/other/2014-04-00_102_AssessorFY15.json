@@ -1,0 +1,29 @@
+{
+  "board": "town-budget",
+  "kind": "other",
+  "year": "2014",
+  "subcommittee": false,
+  "link_text": "102_AssessorFY15 (pdf)",
+  "filename": "102_AssessorFY15.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2014/04/102_AssessorFY15.pdf",
+  "listing_page": "https://eltownhall.com/government/departments/finance/budget-information/budget-information-fy14-15/",
+  "upload_folder": "2014-04",
+  "first_seen_utc": "2026-12-13T18:44:36+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "641ecffdc121971636ca0711eeb24c01d4b023b105ca7038d92103fba54b5b95",
+  "bytes": 65625,
+  "pages": 0,
+  "http_last_modified": "Thu, 24 Sep 2015 18:10:16 GMT",
+  "etag": "\"166346c-10059-5208224a23200\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/town-budget-2014/2014-04-00_102_AssessorFY15--641ecffdc121.pdf",
+  "versions": [
+    {
+      "sha256": "641ecffdc121971636ca0711eeb24c01d4b023b105ca7038d92103fba54b5b95",
+      "bytes": 65625,
+      "retrieved_utc": "2026-12-13T18:44:36+00:00",
+      "http_last_modified": "Thu, 24 Sep 2015 18:10:16 GMT"
+    }
+  ]
+}

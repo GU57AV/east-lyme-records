@@ -1,0 +1,29 @@
+{
+  "board": "town-budget",
+  "kind": "other",
+  "year": "2017",
+  "subcommittee": false,
+  "link_text": "103-TaxCollector-FY18(updated 04/20/2017) (pdf)",
+  "filename": "103-TaxCollector-FY18-1.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2017/02/103-TaxCollector-FY18-1.pdf",
+  "listing_page": "https://eltownhall.com/government/departments/finance/budget-information/fiscal-year-2017-2018/",
+  "upload_folder": "2017-02",
+  "first_seen_utc": "2026-12-13T18:00:27+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "80e2bd40dfddacae9a5b846f4628990f7f1304fe111d67bfd4fc569711c63fac",
+  "bytes": 62455,
+  "pages": 0,
+  "http_last_modified": "Thu, 20 Apr 2017 18:55:36 GMT",
+  "etag": "\"16a02b3-f3f7-54d9dafab5a00\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/town-budget-2017/2017-04-20_103-TaxCollector-FY18-1--80e2bd40dfdd.pdf",
+  "versions": [
+    {
+      "sha256": "80e2bd40dfddacae9a5b846f4628990f7f1304fe111d67bfd4fc569711c63fac",
+      "bytes": 62455,
+      "retrieved_utc": "2026-12-13T18:00:27+00:00",
+      "http_last_modified": "Thu, 20 Apr 2017 18:55:36 GMT"
+    }
+  ]
+}

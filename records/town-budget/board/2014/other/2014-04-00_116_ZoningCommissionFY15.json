@@ -1,0 +1,29 @@
+{
+  "board": "town-budget",
+  "kind": "other",
+  "year": "2014",
+  "subcommittee": false,
+  "link_text": "116_ZoningCommissionFY15 (pdf)",
+  "filename": "116_ZoningCommissionFY15.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2014/04/116_ZoningCommissionFY15.pdf",
+  "listing_page": "https://eltownhall.com/government/departments/finance/budget-information/budget-information-fy14-15/",
+  "upload_folder": "2014-04",
+  "first_seen_utc": "2026-12-13T18:48:57+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "9da40f59cd881f264e0c3468175012d45bfee2a0befbf8d60a24380e0dee6e55",
+  "bytes": 57501,
+  "pages": 0,
+  "http_last_modified": "Thu, 24 Sep 2015 18:10:18 GMT",
+  "etag": "\"16634bf-e09d-5208224c0b680\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/town-budget-2014/2014-04-00_116_ZoningCommissionFY15--9da40f59cd88.pdf",
+  "versions": [
+    {
+      "sha256": "9da40f59cd881f264e0c3468175012d45bfee2a0befbf8d60a24380e0dee6e55",
+      "bytes": 57501,
+      "retrieved_utc": "2026-12-13T18:48:57+00:00",
+      "http_last_modified": "Thu, 24 Sep 2015 18:10:18 GMT"
+    }
+  ]
+}

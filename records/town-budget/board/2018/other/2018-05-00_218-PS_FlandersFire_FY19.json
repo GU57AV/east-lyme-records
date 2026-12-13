@@ -1,0 +1,29 @@
+{
+  "board": "town-budget",
+  "kind": "other",
+  "year": "2018",
+  "subcommittee": false,
+  "link_text": "218-PS_FlandersFire_FY19 (pdf)",
+  "filename": "218-PS_FlandersFire_FY19.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2018/05/218-PS_FlandersFire_FY19.pdf",
+  "listing_page": "https://eltownhall.com/government/departments/finance/budget-information/budget-fiscal-year-2018-2019/",
+  "upload_folder": "2018-05",
+  "first_seen_utc": "2026-12-13T17:47:54+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "bc682e68948a27809ce21e1d25e97b4182308dd1f2ea0345152561f9aefc1ee4",
+  "bytes": 110898,
+  "pages": 0,
+  "http_last_modified": "Fri, 18 May 2018 17:31:08 GMT",
+  "etag": "\"16c09e0-1b132-56c7e513a2f00\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/town-budget-2018/2018-05-00_218-PS_FlandersFire_FY19--bc682e68948a.pdf",
+  "versions": [
+    {
+      "sha256": "bc682e68948a27809ce21e1d25e97b4182308dd1f2ea0345152561f9aefc1ee4",
+      "bytes": 110898,
+      "retrieved_utc": "2026-12-13T17:47:54+00:00",
+      "http_last_modified": "Fri, 18 May 2018 17:31:08 GMT"
+    }
+  ]
+}

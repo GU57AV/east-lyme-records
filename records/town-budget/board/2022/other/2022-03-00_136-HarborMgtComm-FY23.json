@@ -1,0 +1,29 @@
+{
+  "board": "town-budget",
+  "kind": "other",
+  "year": "2022",
+  "subcommittee": false,
+  "link_text": "136-HarborMgtComm-FY23 (pdf)",
+  "filename": "136-HarborMgtComm-FY23.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2022/03/136-HarborMgtComm-FY23.pdf",
+  "listing_page": "https://eltownhall.com/government/departments/finance/budget-information/budget-fiscal-year-2022-2023/",
+  "upload_folder": "2022-03",
+  "first_seen_utc": "2026-12-13T16:47:02+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "383d88a37bb075d8bf85066fd9406a7a0396901f5517a94f927c839dff89ab61",
+  "bytes": 62699,
+  "pages": 0,
+  "http_last_modified": "Tue, 08 Mar 2022 20:44:28 GMT",
+  "etag": "\"16a0a01-f4eb-5d9bb0c0f6300\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/town-budget-2022/2022-03-00_136-HarborMgtComm-FY23--383d88a37bb0.pdf",
+  "versions": [
+    {
+      "sha256": "383d88a37bb075d8bf85066fd9406a7a0396901f5517a94f927c839dff89ab61",
+      "bytes": 62699,
+      "retrieved_utc": "2026-12-13T16:47:02+00:00",
+      "http_last_modified": "Tue, 08 Mar 2022 20:44:28 GMT"
+    }
+  ]
+}

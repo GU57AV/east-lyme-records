@@ -1,0 +1,29 @@
+{
+  "board": "town-budget",
+  "kind": "other",
+  "year": "2015",
+  "subcommittee": false,
+  "link_text": "114-GovtMiscBenefits-FY16 (pdf)",
+  "filename": "114-GovtMiscBenefits-FY16.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/114-GovtMiscBenefits-FY16.pdf",
+  "listing_page": "https://eltownhall.com/government/departments/finance/budget-information/fiscal-year-2015-2016/",
+  "upload_folder": null,
+  "first_seen_utc": "2026-12-13T18:33:19+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "e8db7dc702417aed35b358e6cfcf9d5ae61acd1e3ff52c78001bf1ae2f46647e",
+  "bytes": 72094,
+  "pages": 0,
+  "http_last_modified": "Thu, 24 Sep 2015 18:26:52 GMT",
+  "etag": "\"1663dad-1199e-520825ffff300\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/town-budget-2015/2015-00-00_114-GovtMiscBenefits-FY16--e8db7dc70241.pdf",
+  "versions": [
+    {
+      "sha256": "e8db7dc702417aed35b358e6cfcf9d5ae61acd1e3ff52c78001bf1ae2f46647e",
+      "bytes": 72094,
+      "retrieved_utc": "2026-12-13T18:33:19+00:00",
+      "http_last_modified": "Thu, 24 Sep 2015 18:26:52 GMT"
+    }
+  ]
+}

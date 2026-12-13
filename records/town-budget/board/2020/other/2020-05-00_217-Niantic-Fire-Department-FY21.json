@@ -1,0 +1,29 @@
+{
+  "board": "town-budget",
+  "kind": "other",
+  "year": "2020",
+  "subcommittee": false,
+  "link_text": "217-Niantic Fire Department-FY21 (pdf)",
+  "filename": "217-Niantic-Fire-Department-FY21.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2020/05/217-Niantic-Fire-Department-FY21.pdf",
+  "listing_page": "https://eltownhall.com/government/departments/finance/budget-information/budget-fiscal-year-2020-2021/",
+  "upload_folder": "2020-05",
+  "first_seen_utc": "2026-12-13T17:23:36+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "5f8d8633163da11d3bb8b995b8efdac6973a24f05dbf3354663c746f0c7c0125",
+  "bytes": 69784,
+  "pages": 0,
+  "http_last_modified": "Fri, 15 May 2020 18:12:35 GMT",
+  "etag": "\"1661688-11098-5a5b3c1efcac0\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/town-budget-2020/2020-05-00_217-Niantic-Fire-Department-FY21--5f8d8633163d.pdf",
+  "versions": [
+    {
+      "sha256": "5f8d8633163da11d3bb8b995b8efdac6973a24f05dbf3354663c746f0c7c0125",
+      "bytes": 69784,
+      "retrieved_utc": "2026-12-13T17:23:36+00:00",
+      "http_last_modified": "Fri, 15 May 2020 18:12:35 GMT"
+    }
+  ]
+}

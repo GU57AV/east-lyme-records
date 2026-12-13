@@ -1,0 +1,29 @@
+{
+  "board": "town-budget",
+  "kind": "other",
+  "year": "2015",
+  "subcommittee": false,
+  "link_text": "136-HarborMgtComm-FY16 (pdf)",
+  "filename": "136-HarborMgtComm-FY16.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/136-HarborMgtComm-FY16.pdf",
+  "listing_page": "https://eltownhall.com/government/departments/finance/budget-information/fiscal-year-2015-2016/",
+  "upload_folder": null,
+  "first_seen_utc": "2026-12-13T18:38:01+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "b0087d464fd923075cf2d367490a48c08b311897f54f0b8dbaf3f0e731a74665",
+  "bytes": 100557,
+  "pages": 0,
+  "http_last_modified": "Thu, 16 Apr 2015 17:55:24 GMT",
+  "etag": "\"1663f47-188cd-513db2b03fb00\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/town-budget-2015/2015-00-00_136-HarborMgtComm-FY16--b0087d464fd9.pdf",
+  "versions": [
+    {
+      "sha256": "b0087d464fd923075cf2d367490a48c08b311897f54f0b8dbaf3f0e731a74665",
+      "bytes": 100557,
+      "retrieved_utc": "2026-12-13T18:38:01+00:00",
+      "http_last_modified": "Thu, 16 Apr 2015 17:55:24 GMT"
+    }
+  ]
+}

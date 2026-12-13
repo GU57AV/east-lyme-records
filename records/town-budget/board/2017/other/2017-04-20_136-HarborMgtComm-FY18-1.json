@@ -1,0 +1,29 @@
+{
+  "board": "town-budget",
+  "kind": "other",
+  "year": "2017",
+  "subcommittee": false,
+  "link_text": "136-HarborMgtComm-FY18(updated 04/20/2017) (pdf)",
+  "filename": "136-HarborMgtComm-FY18-1.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2017/02/136-HarborMgtComm-FY18-1.pdf",
+  "listing_page": "https://eltownhall.com/government/departments/finance/budget-information/fiscal-year-2017-2018/",
+  "upload_folder": "2017-02",
+  "first_seen_utc": "2026-12-13T18:07:49+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "7e5c51cf719198a8633d94166e4650a60ce85e6e3d4eea742ebe2d057af974aa",
+  "bytes": 97576,
+  "pages": 0,
+  "http_last_modified": "Thu, 20 Apr 2017 18:54:43 GMT",
+  "etag": "\"16a0364-17d28-54d9dac82a2c0\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/town-budget-2017/2017-04-20_136-HarborMgtComm-FY18-1--7e5c51cf7191.pdf",
+  "versions": [
+    {
+      "sha256": "7e5c51cf719198a8633d94166e4650a60ce85e6e3d4eea742ebe2d057af974aa",
+      "bytes": 97576,
+      "retrieved_utc": "2026-12-13T18:07:49+00:00",
+      "http_last_modified": "Thu, 20 Apr 2017 18:54:43 GMT"
+    }
+  ]
+}

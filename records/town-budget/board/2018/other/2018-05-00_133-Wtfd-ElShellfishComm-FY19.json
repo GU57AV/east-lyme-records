@@ -1,0 +1,29 @@
+{
+  "board": "town-budget",
+  "kind": "other",
+  "year": "2018",
+  "subcommittee": false,
+  "link_text": "133-Wtfd-ElShellfishComm-FY19 (pdf)",
+  "filename": "133-Wtfd-ElShellfishComm-FY19.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2018/05/133-Wtfd-ElShellfishComm-FY19.pdf",
+  "listing_page": "https://eltownhall.com/government/departments/finance/budget-information/budget-fiscal-year-2018-2019/",
+  "upload_folder": "2018-05",
+  "first_seen_utc": "2026-12-13T17:50:55+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "fa9ae6065fe66a2590d4e2113cec5ca5a453e3e42d5e250334f8f160e3556a6c",
+  "bytes": 52590,
+  "pages": 0,
+  "http_last_modified": "Fri, 18 May 2018 17:30:16 GMT",
+  "etag": "\"16c0aed-cd6e-56c7e4e20ba00\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/town-budget-2018/2018-05-00_133-Wtfd-ElShellfishComm-FY19--fa9ae6065fe6.pdf",
+  "versions": [
+    {
+      "sha256": "fa9ae6065fe66a2590d4e2113cec5ca5a453e3e42d5e250334f8f160e3556a6c",
+      "bytes": 52590,
+      "retrieved_utc": "2026-12-13T17:50:55+00:00",
+      "http_last_modified": "Fri, 18 May 2018 17:30:16 GMT"
+    }
+  ]
+}

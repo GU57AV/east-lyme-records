@@ -1,0 +1,29 @@
+{
+  "board": "town-budget",
+  "kind": "other",
+  "year": "2020",
+  "subcommittee": false,
+  "link_text": "218-PS_FlandersFire_FY21 (pdf)",
+  "filename": "218-PS_FlandersFire_FY21.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2020/05/218-PS_FlandersFire_FY21.pdf",
+  "listing_page": "https://eltownhall.com/government/departments/finance/budget-information/budget-fiscal-year-2020-2021/",
+  "upload_folder": "2020-05",
+  "first_seen_utc": "2026-12-13T17:23:57+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "5c36ed2e0e800d07ec736669052e3558af93d4c50c55500ac8b2a8ada6862b47",
+  "bytes": 74951,
+  "pages": 0,
+  "http_last_modified": "Fri, 15 May 2020 18:12:33 GMT",
+  "etag": "\"16616c1-124c7-5a5b3c1d14640\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/town-budget-2020/2020-05-00_218-PS_FlandersFire_FY21--5c36ed2e0e80.pdf",
+  "versions": [
+    {
+      "sha256": "5c36ed2e0e800d07ec736669052e3558af93d4c50c55500ac8b2a8ada6862b47",
+      "bytes": 74951,
+      "retrieved_utc": "2026-12-13T17:23:57+00:00",
+      "http_last_modified": "Fri, 15 May 2020 18:12:33 GMT"
+    }
+  ]
+}

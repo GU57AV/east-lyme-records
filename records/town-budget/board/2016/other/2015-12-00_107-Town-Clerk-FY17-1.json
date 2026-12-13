@@ -1,0 +1,29 @@
+{
+  "board": "town-budget",
+  "kind": "other",
+  "year": "2016",
+  "subcommittee": false,
+  "link_text": "107-Town Clerk-FY17 (pdf)",
+  "filename": "107-Town-Clerk-FY17-1.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2015/12/107-Town-Clerk-FY17-1.pdf",
+  "listing_page": "https://eltownhall.com/government/departments/finance/budget-information/fiscal-year-2016-2017/",
+  "upload_folder": "2015-12",
+  "first_seen_utc": "2026-12-13T18:15:52+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "7c09799bb68b59fc55060976057331d85811f9f2a4151239f0ba615424f08971",
+  "bytes": 60579,
+  "pages": 0,
+  "http_last_modified": "Mon, 25 Apr 2016 19:00:24 GMT",
+  "etag": "\"16e0711-eca3-53153c9f6e200\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/town-budget-2016/2015-12-00_107-Town-Clerk-FY17-1--7c09799bb68b.pdf",
+  "versions": [
+    {
+      "sha256": "7c09799bb68b59fc55060976057331d85811f9f2a4151239f0ba615424f08971",
+      "bytes": 60579,
+      "retrieved_utc": "2026-12-13T18:15:52+00:00",
+      "http_last_modified": "Mon, 25 Apr 2016 19:00:24 GMT"
+    }
+  ]
+}

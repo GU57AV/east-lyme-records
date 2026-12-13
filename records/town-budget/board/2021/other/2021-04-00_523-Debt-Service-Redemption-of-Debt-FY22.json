@@ -1,0 +1,29 @@
+{
+  "board": "town-budget",
+  "kind": "other",
+  "year": "2021",
+  "subcommittee": false,
+  "link_text": "523-Debt Service - Redemption of Debt FY22 (pdf)",
+  "filename": "523-Debt-Service-Redemption-of-Debt-FY22.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2021/04/523-Debt-Service-Redemption-of-Debt-FY22.pdf",
+  "listing_page": "https://eltownhall.com/government/departments/finance/budget-information/budget-fiscal-year-2021-2022/",
+  "upload_folder": "2021-04",
+  "first_seen_utc": "2026-12-13T16:57:46+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "c69394c9069e338c951ecb5fd3608726469acd46dd8adc3be870eb73193868b3",
+  "bytes": 66030,
+  "pages": 0,
+  "http_last_modified": "Wed, 28 Apr 2021 16:13:06 GMT",
+  "etag": "\"16803f6-101ee-5c10aa7680880\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/town-budget-2021/2021-04-00_523-Debt-Service-Redemption-of-Debt-FY22--c69394c9069e.pdf",
+  "versions": [
+    {
+      "sha256": "c69394c9069e338c951ecb5fd3608726469acd46dd8adc3be870eb73193868b3",
+      "bytes": 66030,
+      "retrieved_utc": "2026-12-13T16:57:46+00:00",
+      "http_last_modified": "Wed, 28 Apr 2021 16:13:06 GMT"
+    }
+  ]
+}

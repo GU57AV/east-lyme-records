@@ -1,0 +1,29 @@
+{
+  "board": "town-budget",
+  "kind": "other",
+  "year": "2023",
+  "subcommittee": false,
+  "link_text": "107 - Town Clerk (pdf)",
+  "filename": "107-Town-Clerk-1.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2023/03/107-Town-Clerk-1.pdf",
+  "listing_page": "https://eltownhall.com/government/departments/finance/budget-information/budget-fiscal-year-2023-2024/",
+  "upload_folder": "2023-03",
+  "first_seen_utc": "2026-12-13T16:37:18+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "93d5f57c6702e646b34835efb8dbc92301f4bb927f21a8063b9f39d5ea4c3179",
+  "bytes": 243527,
+  "pages": 0,
+  "http_last_modified": "Tue, 28 Mar 2023 18:37:07 GMT",
+  "etag": "\"16c231a-3b747-5f7fa25865ac0\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/town-budget-2023/2023-03-00_107-Town-Clerk-1--93d5f57c6702.pdf",
+  "versions": [
+    {
+      "sha256": "93d5f57c6702e646b34835efb8dbc92301f4bb927f21a8063b9f39d5ea4c3179",
+      "bytes": 243527,
+      "retrieved_utc": "2026-12-13T16:37:18+00:00",
+      "http_last_modified": "Tue, 28 Mar 2023 18:37:07 GMT"
+    }
+  ]
+}

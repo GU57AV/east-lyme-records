@@ -1,0 +1,29 @@
+{
+  "board": "town-budget",
+  "kind": "other",
+  "year": "2015",
+  "subcommittee": false,
+  "link_text": "224-FireMarshal-FY16 (pdf)",
+  "filename": "224-FireMarshal-FY16.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/224-FireMarshal-FY16.pdf",
+  "listing_page": "https://eltownhall.com/government/departments/finance/budget-information/fiscal-year-2015-2016/",
+  "upload_folder": null,
+  "first_seen_utc": "2026-12-13T18:39:42+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "fe8ec89be54e3a552b4c6fa641ae48a545d02a3dba2515381f24cf6e0d114725",
+  "bytes": 104844,
+  "pages": 0,
+  "http_last_modified": "Thu, 16 Apr 2015 17:55:36 GMT",
+  "etag": "\"1661bb1-1998c-513db2bbb1600\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/town-budget-2015/2015-00-00_224-FireMarshal-FY16--fe8ec89be54e.pdf",
+  "versions": [
+    {
+      "sha256": "fe8ec89be54e3a552b4c6fa641ae48a545d02a3dba2515381f24cf6e0d114725",
+      "bytes": 104844,
+      "retrieved_utc": "2026-12-13T18:39:42+00:00",
+      "http_last_modified": "Thu, 16 Apr 2015 17:55:36 GMT"
+    }
+  ]
+}

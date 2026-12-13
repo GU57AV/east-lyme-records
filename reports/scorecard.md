@@ -1,12 +1,12 @@
 # Transparency scorecard
 
-_Updated Dec 12, 2026 4:13 AM ET. Unofficial and automatic._
+_Updated Dec 13, 2026 2:16 PM ET. Unofficial and automatic._
 
 How reliably and how promptly each board posts agendas and minutes, for boards whose records this archive has fully imported. Connecticut's Freedom of Information Act (CGS § 1-225) requires agendas at least 24 hours before a meeting and minutes within seven days after it.
 
 ## Last 12 months
 
-Meetings from Dec 12, 2025 through yesterday.
+Meetings from Dec 13, 2025 through yesterday.
 
 | Board | Meeting days | Agenda found | Agenda 24 h ahead | Minutes found | Minutes within 7 days | Median days to minutes | Open flags |
 |---|---|---|---|---|---|---|---|
@@ -20,13 +20,13 @@ Meetings from Dec 12, 2025 through yesterday.
 | Cable TV Advisory Council | 6 | 100% (6/6) | 100% (6/6) | 100% (6/6) | 100% (6/6) | 0.5 | 0 |
 | Commission On Aging | 9 | 100% (9/9) | 100% (9/9) | 100% (9/9) | 100% (9/9) | 3 | 0 |
 | Conservation of Natural Resources Commission | 24 | 100% (24/24) | 96% (23/24) | 78% (18/23) | 56% (10/18) | 7 | 9 |
-| Fair Rent Commission | 2 | 0% (0/2) | — | 50% (1/2) | 100% (1/1) | 0 | 4 |
+| Fair Rent Commission | 1 | 0% (0/1) | — | 0% (0/1) | — | — | 4 |
 | Harbor Management/Shellfish Commission | 10 | 100% (10/10) | 100% (10/10) | 80% (8/10) | 12% (1/8) | 14.5 | 3 |
 | Hazard Mitigation Plan Committee | 2 | 100% (2/2) | 100% (2/2) | 0% (0/2) | — | — | 2 |
 | Health & Safety Committee | 8 | 100% (8/8) | 62% (5/8) | 100% (8/8) | 62% (5/8) | 4.5 | 5 |
 | Historic Properties Commission | 12 | 100% (12/12) | 82% (9/11) | 42% (5/12) | 0% (0/5) | 27 | 8 |
 | Inland Wetlands Agency | 16 | 81% (13/16) | 100% (13/13) | 62% (10/16) | 60% (6/10) | 6.5 | 20 |
-| Niantic River Watershed Committee | 13 | 92% (12/13) | 82% (9/11) | 83% (10/12) | 0% (0/10) | 62.5 | 4 |
+| Niantic River Watershed Committee | 13 | 92% (12/13) | 82% (9/11) | 85% (11/13) | 9% (1/11) | 62 | 4 |
 | Parks & Recreation Commission | 36 | 86% (31/36) | 100% (31/31) | 94% (32/34) | 100% (32/32) | 1 | 3 |
 | Pension Board | 6 | 100% (6/6) | 100% (6/6) | 100% (6/6) | 100% (6/6) | 6 | 1 |
 | Planning Commission | 15 | 100% (15/15) | 100% (15/15) | 93% (13/14) | 46% (6/13) | 8 | 0 |
@@ -59,7 +59,7 @@ Meetings from Dec 12, 2025 through yesterday.
 | Health & Safety Committee | 32 | 91% (29/32) | 86% (25/29) | 88% (28/32) | 57% (16/28) | 6 | 5 |
 | Historic Properties Commission | 35 | 100% (35/35) | 88% (30/34) | 77% (27/35) | 0% (0/27) | 27 | 8 |
 | Inland Wetlands Agency | 46 | 89% (41/46) | 98% (40/41) | 67% (31/46) | 65% (20/31) | 7 | 20 |
-| Niantic River Watershed Committee | 37 | 97% (36/37) | 80% (28/35) | 92% (33/36) | 0% (0/33) | 62 | 4 |
+| Niantic River Watershed Committee | 37 | 97% (36/37) | 80% (28/35) | 92% (34/37) | 3% (1/34) | 62 | 4 |
 | Parks & Recreation Commission | 71 | 92% (65/71) | 100% (65/65) | 93% (64/69) | 92% (59/64) | 2 | 3 |
 | Pension Board | 17 | 94% (16/17) | 100% (16/16) | 94% (16/17) | 62% (10/16) | 6.5 | 1 |
 | Planning Commission | 37 | 100% (37/37) | 100% (37/37) | 97% (35/36) | 69% (24/35) | 7 | 0 |
@@ -160,9 +160,8 @@ Meetings from Dec 12, 2025 through yesterday.
 
 </details>
 
-<details><summary>Fair Rent Commission (2)</summary>
+<details><summary>Fair Rent Commission (1)</summary>
 
-- Fri Dec 12, 2025: no agenda found ([document](../records/fair-rent-commission/board/2025/minutes/2025-12-12_Fair-Rent-Commission-December-12-2025-Special-Meeting-Minutes.md))
 - Wed Nov 25, 2026 — Fair Rent Commission: no agenda found; no minutes found
 
 </details>

@@ -1,0 +1,29 @@
+{
+  "board": "town-budget",
+  "kind": "other",
+  "year": "2021",
+  "subcommittee": false,
+  "link_text": "724-Capital Outlays-Capital Equipment FY22 (pdf)",
+  "filename": "724-Capital-Outlays-Capital-Equipment-FY22.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2021/04/724-Capital-Outlays-Capital-Equipment-FY22.pdf",
+  "listing_page": "https://eltownhall.com/government/departments/finance/budget-information/budget-fiscal-year-2021-2022/",
+  "upload_folder": "2021-04",
+  "first_seen_utc": "2026-12-13T16:57:26+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "0daa99bdce2fd2bbac66fbe7aa7e21b7c6c9039535babf8e0a4ba607353bb4e1",
+  "bytes": 66588,
+  "pages": 0,
+  "http_last_modified": "Wed, 28 Apr 2021 16:13:07 GMT",
+  "etag": "\"16803d3-1041c-5c10aa7774ac0\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/town-budget-2021/2021-04-00_724-Capital-Outlays-Capital-Equipment-FY22--0daa99bdce2f.pdf",
+  "versions": [
+    {
+      "sha256": "0daa99bdce2fd2bbac66fbe7aa7e21b7c6c9039535babf8e0a4ba607353bb4e1",
+      "bytes": 66588,
+      "retrieved_utc": "2026-12-13T16:57:26+00:00",
+      "http_last_modified": "Wed, 28 Apr 2021 16:13:07 GMT"
+    }
+  ]
+}

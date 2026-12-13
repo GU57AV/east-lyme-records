@@ -1,0 +1,29 @@
+{
+  "board": "town-budget",
+  "kind": "other",
+  "year": "2017",
+  "subcommittee": false,
+  "link_text": "215-Dispatch-FY18(updated 04/20/2017) (pdf)",
+  "filename": "215-Dispatch-FY18.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2017/02/215-Dispatch-FY18.pdf",
+  "listing_page": "https://eltownhall.com/government/departments/finance/budget-information/fiscal-year-2017-2018/",
+  "upload_folder": "2017-02",
+  "first_seen_utc": "2026-12-13T18:09:30+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "d959c148d8dbe26347554dbc2df4614ce2440c5eee2fb240ae7efeb4c4ba95cd",
+  "bytes": 78896,
+  "pages": 0,
+  "http_last_modified": "Thu, 20 Apr 2017 18:54:30 GMT",
+  "etag": "\"16a0311-13430-54d9dabbc4580\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/town-budget-2017/2017-04-20_215-Dispatch-FY18--d959c148d8db.pdf",
+  "versions": [
+    {
+      "sha256": "d959c148d8dbe26347554dbc2df4614ce2440c5eee2fb240ae7efeb4c4ba95cd",
+      "bytes": 78896,
+      "retrieved_utc": "2026-12-13T18:09:30+00:00",
+      "http_last_modified": "Thu, 20 Apr 2017 18:54:30 GMT"
+    }
+  ]
+}

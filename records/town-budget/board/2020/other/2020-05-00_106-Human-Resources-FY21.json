@@ -1,0 +1,29 @@
+{
+  "board": "town-budget",
+  "kind": "other",
+  "year": "2020",
+  "subcommittee": false,
+  "link_text": "106-Human Resources-FY21 (pdf)",
+  "filename": "106-Human-Resources-FY21.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2020/05/106-Human-Resources-FY21.pdf",
+  "listing_page": "https://eltownhall.com/government/departments/finance/budget-information/budget-fiscal-year-2020-2021/",
+  "upload_folder": "2020-05",
+  "first_seen_utc": "2026-12-13T17:14:53+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "f9874923f91116ee90a2387a5c35b72a09829e65b4389f8c10d350c667426361",
+  "bytes": 62616,
+  "pages": 0,
+  "http_last_modified": "Fri, 15 May 2020 18:13:00 GMT",
+  "etag": "\"1661666-f498-5a5b3c36d4300\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/town-budget-2020/2020-05-00_106-Human-Resources-FY21--f9874923f911.pdf",
+  "versions": [
+    {
+      "sha256": "f9874923f91116ee90a2387a5c35b72a09829e65b4389f8c10d350c667426361",
+      "bytes": 62616,
+      "retrieved_utc": "2026-12-13T17:14:53+00:00",
+      "http_last_modified": "Fri, 15 May 2020 18:13:00 GMT"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "board": "town-budget",
+  "kind": "other",
+  "year": "2026",
+  "subcommittee": false,
+  "link_text": "AA - FY2027 OPERATING BUDGET SUMMARY TIMELINE OF ADJUSTMENTS AS OF 5-28-2026 (pdf)",
+  "filename": "AA-FY2027-OPERATING-BUDGET-SUMMARY-TIMELINE-OF-ADJUSTMENTS-AS-OF-5-28-2026-1.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2026/06/AA-FY2027-OPERATING-BUDGET-SUMMARY-TIMELINE-OF-ADJUSTMENTS-AS-OF-5-28-2026-1.pdf",
+  "listing_page": "https://eltownhall.com/government/departments/finance/budget-information/budget-fiscal-year-2026-2027/",
+  "upload_folder": "2026-06",
+  "first_seen_utc": "2026-12-13T16:05:24+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "d27b6d3347f7d12eb6214ce6c3add8cafe166e9973411a086f2e678b8feaf09b",
+  "bytes": 144337,
+  "pages": 0,
+  "http_last_modified": "Tue, 02 Jun 2026 15:49:52 GMT",
+  "etag": "\"17006cb-233d1-6534743075590\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/town-budget-2026/2026-05-28_AA-FY2027-OPERATING-BUDGET-SUMMARY-TIMELINE-OF-ADJUSTMENTS-AS-OF-5-28-2026-1--d27b6d3347f7.pdf",
+  "versions": [
+    {
+      "sha256": "d27b6d3347f7d12eb6214ce6c3add8cafe166e9973411a086f2e678b8feaf09b",
+      "bytes": 144337,
+      "retrieved_utc": "2026-12-13T16:05:24+00:00",
+      "http_last_modified": "Tue, 02 Jun 2026 15:49:52 GMT"
+    }
+  ]
+}

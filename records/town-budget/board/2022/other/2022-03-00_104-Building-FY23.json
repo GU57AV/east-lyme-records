@@ -1,0 +1,29 @@
+{
+  "board": "town-budget",
+  "kind": "other",
+  "year": "2022",
+  "subcommittee": false,
+  "link_text": "104-Building-FY23 (pdf)",
+  "filename": "104-Building-FY23.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2022/03/104-Building-FY23.pdf",
+  "listing_page": "https://eltownhall.com/government/departments/finance/budget-information/budget-fiscal-year-2022-2023/",
+  "upload_folder": "2022-03",
+  "first_seen_utc": "2026-12-13T16:54:25+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "4ba01d0f450a1a53ae57ecb23d8bbb532bc4b58ab43a589e1de6c93d293b41c1",
+  "bytes": 70446,
+  "pages": 0,
+  "http_last_modified": "Tue, 08 Mar 2022 20:44:19 GMT",
+  "etag": "\"16a0a8d-1132e-5d9bb0b860ec0\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/town-budget-2022/2022-03-00_104-Building-FY23--4ba01d0f450a.pdf",
+  "versions": [
+    {
+      "sha256": "4ba01d0f450a1a53ae57ecb23d8bbb532bc4b58ab43a589e1de6c93d293b41c1",
+      "bytes": 70446,
+      "retrieved_utc": "2026-12-13T16:54:25+00:00",
+      "http_last_modified": "Tue, 08 Mar 2022 20:44:19 GMT"
+    }
+  ]
+}

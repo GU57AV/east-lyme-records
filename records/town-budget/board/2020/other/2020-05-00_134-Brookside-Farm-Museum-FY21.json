@@ -1,0 +1,29 @@
+{
+  "board": "town-budget",
+  "kind": "other",
+  "year": "2020",
+  "subcommittee": false,
+  "link_text": "134-Brookside Farm Museum-FY21 (pdf)",
+  "filename": "134-Brookside-Farm-Museum-FY21.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2020/05/134-Brookside-Farm-Museum-FY21.pdf",
+  "listing_page": "https://eltownhall.com/government/departments/finance/budget-information/budget-fiscal-year-2020-2021/",
+  "upload_folder": "2020-05",
+  "first_seen_utc": "2026-12-13T17:20:55+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "ed4529dbed4bd4988d06fdd85e9b1a851f1b2eb924cb3d00997a853370b73f84",
+  "bytes": 62259,
+  "pages": 0,
+  "http_last_modified": "Fri, 15 May 2020 18:12:42 GMT",
+  "etag": "\"166167f-f333-5a5b3c25a9a80\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/town-budget-2020/2020-05-00_134-Brookside-Farm-Museum-FY21--ed4529dbed4b.pdf",
+  "versions": [
+    {
+      "sha256": "ed4529dbed4bd4988d06fdd85e9b1a851f1b2eb924cb3d00997a853370b73f84",
+      "bytes": 62259,
+      "retrieved_utc": "2026-12-13T17:20:55+00:00",
+      "http_last_modified": "Fri, 15 May 2020 18:12:42 GMT"
+    }
+  ]
+}

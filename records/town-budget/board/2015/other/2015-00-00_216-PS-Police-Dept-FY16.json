@@ -1,0 +1,29 @@
+{
+  "board": "town-budget",
+  "kind": "other",
+  "year": "2015",
+  "subcommittee": false,
+  "link_text": "216-PS-Police-Dept-FY16 (pdf)",
+  "filename": "216-PS-Police-Dept-FY16.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/216-PS-Police-Dept-FY16.pdf",
+  "listing_page": "https://eltownhall.com/government/departments/finance/budget-information/fiscal-year-2015-2016/",
+  "upload_folder": null,
+  "first_seen_utc": "2026-12-13T18:38:41+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "79d84f995ae3fd8dde500d4eb752d5845283c048c6118093ff088cc3b3fb75e4",
+  "bytes": 72167,
+  "pages": 0,
+  "http_last_modified": "Thu, 24 Sep 2015 18:27:23 GMT",
+  "etag": "\"1661db7-119e7-5208261d8f8c0\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/town-budget-2015/2015-00-00_216-PS-Police-Dept-FY16--79d84f995ae3.pdf",
+  "versions": [
+    {
+      "sha256": "79d84f995ae3fd8dde500d4eb752d5845283c048c6118093ff088cc3b3fb75e4",
+      "bytes": 72167,
+      "retrieved_utc": "2026-12-13T18:38:41+00:00",
+      "http_last_modified": "Thu, 24 Sep 2015 18:27:23 GMT"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "board": "town-budget",
+  "kind": "other",
+  "year": "2019",
+  "subcommittee": false,
+  "link_text": "226-ACO-FY20 (pdf)",
+  "filename": "226-ACO-FY20.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2019/05/226-ACO-FY20.pdf",
+  "listing_page": "https://eltownhall.com/government/departments/finance/budget-information/budget-fiscal-year-2019-2020/",
+  "upload_folder": "2019-05",
+  "first_seen_utc": "2026-12-13T17:32:20+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "a079d342a9a5a883af1ef1a174dd5968b0fa3b1f048f9eac56df711399cf1bf0",
+  "bytes": 84561,
+  "pages": 0,
+  "http_last_modified": "Mon, 13 May 2019 15:19:22 GMT",
+  "etag": "\"16c1a80-14a51-588c670dd3280\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/town-budget-2019/2019-05-00_226-ACO-FY20--a079d342a9a5.pdf",
+  "versions": [
+    {
+      "sha256": "a079d342a9a5a883af1ef1a174dd5968b0fa3b1f048f9eac56df711399cf1bf0",
+      "bytes": 84561,
+      "retrieved_utc": "2026-12-13T17:32:20+00:00",
+      "http_last_modified": "Mon, 13 May 2019 15:19:22 GMT"
+    }
+  ]
+}

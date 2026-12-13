@@ -1,0 +1,29 @@
+{
+  "board": "town-budget",
+  "kind": "other",
+  "year": "2025",
+  "subcommittee": false,
+  "link_text": "E - ESTIMATED TAX CALCULATION AFTER BOF ADJUSTMENTS 04-09-2025 (pdf)",
+  "filename": "E-ESTIMATED-TAX-CALCULATION-AFTER-BOF-ADJUSTMENTS-04-09-2025.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2025/04/E-ESTIMATED-TAX-CALCULATION-AFTER-BOF-ADJUSTMENTS-04-09-2025.pdf",
+  "listing_page": "https://eltownhall.com/government/departments/finance/budget-information/budget-fiscal-year-2025-2026/",
+  "upload_folder": "2025-04",
+  "first_seen_utc": "2026-12-13T16:10:47+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "39da00b561bfda3b582c244c90500646d44ba04f3e20f6e0b8c5ef4c8db1d5c6",
+  "bytes": 126664,
+  "pages": 0,
+  "http_last_modified": "Fri, 11 Apr 2025 10:12:04 GMT",
+  "etag": "\"16c0231-1eec8-6327def19a500\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/town-budget-2025/2025-04-09_E-ESTIMATED-TAX-CALCULATION-AFTER-BOF-ADJUSTMENTS-04-09-2025--39da00b561bf.pdf",
+  "versions": [
+    {
+      "sha256": "39da00b561bfda3b582c244c90500646d44ba04f3e20f6e0b8c5ef4c8db1d5c6",
+      "bytes": 126664,
+      "retrieved_utc": "2026-12-13T16:10:47+00:00",
+      "http_last_modified": "Fri, 11 Apr 2025 10:12:04 GMT"
+    }
+  ]
+}

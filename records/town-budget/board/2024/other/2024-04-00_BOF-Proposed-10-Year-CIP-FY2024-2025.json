@@ -1,0 +1,29 @@
+{
+  "board": "town-budget",
+  "kind": "other",
+  "year": "2024",
+  "subcommittee": false,
+  "link_text": "Capital Projects \u2013 10 Year Plan",
+  "filename": "BOF-Proposed-10-Year-CIP-FY2024-2025.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2024/04/BOF-Proposed-10-Year-CIP-FY2024-2025.pdf",
+  "listing_page": "https://eltownhall.com/government/departments/finance/budget-information/budget-fiscal-year-2024-2025/",
+  "upload_folder": "2024-04",
+  "first_seen_utc": "2026-12-13T16:12:48+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "2acc57576180531217ab958aeb737580e30b349d72cf3ecafc69f47ab9618694",
+  "bytes": 387526,
+  "pages": 0,
+  "http_last_modified": "Fri, 26 Apr 2024 19:35:28 GMT",
+  "etag": "\"16809e4-5e9c6-6170501848000\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/town-budget-2024/2024-04-00_BOF-Proposed-10-Year-CIP-FY2024-2025--2acc57576180.pdf",
+  "versions": [
+    {
+      "sha256": "2acc57576180531217ab958aeb737580e30b349d72cf3ecafc69f47ab9618694",
+      "bytes": 387526,
+      "retrieved_utc": "2026-12-13T16:12:48+00:00",
+      "http_last_modified": "Fri, 26 Apr 2024 19:35:28 GMT"
+    }
+  ]
+}

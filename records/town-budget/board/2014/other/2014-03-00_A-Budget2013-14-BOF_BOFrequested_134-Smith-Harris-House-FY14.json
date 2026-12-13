@@ -1,0 +1,29 @@
+{
+  "board": "town-budget",
+  "kind": "other",
+  "year": "2014",
+  "subcommittee": false,
+  "link_text": "134-Smith Harris House-FY14",
+  "filename": "A Budget2013-14 BOF_BOFrequested_134-Smith Harris House-FY14.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2014/03/A%20Budget2013-14%20BOF_BOFrequested_134-Smith Harris House-FY14.pdf",
+  "listing_page": "https://eltownhall.com/government/departments/finance/budget-information/budget-infromation-fy13-14/",
+  "upload_folder": "2014-03",
+  "first_seen_utc": "2026-12-13T19:05:44+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "a803a45aa3a825456cafdd6f247e74118697069f80cd5c34a931fdba5593fef4",
+  "bytes": 96518,
+  "pages": 0,
+  "http_last_modified": "Fri, 13 Jun 2014 03:30:26 GMT",
+  "etag": "\"16630dd-17906-4fbaf4c5f3880\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/town-budget-2014/2014-03-00_A-Budget2013-14-BOF_BOFrequested_134-Smith-Harris-House-FY14--a803a45aa3a8.pdf",
+  "versions": [
+    {
+      "sha256": "a803a45aa3a825456cafdd6f247e74118697069f80cd5c34a931fdba5593fef4",
+      "bytes": 96518,
+      "retrieved_utc": "2026-12-13T19:05:44+00:00",
+      "http_last_modified": "Fri, 13 Jun 2014 03:30:26 GMT"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "board": "town-budget",
+  "kind": "other",
+  "year": "2021",
+  "subcommittee": false,
+  "link_text": "421-Parks_and_Recreation-FY22 (pdf)",
+  "filename": "421-Parks_and_Recreation-FY22.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2021/04/421-Parks_and_Recreation-FY22.pdf",
+  "listing_page": "https://eltownhall.com/government/departments/finance/budget-information/budget-fiscal-year-2021-2022/",
+  "upload_folder": "2021-04",
+  "first_seen_utc": "2026-12-13T16:58:07+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "843eb4a0bef9daa0e003df0d90f6a7b914bc0d135333adaa6be697e088eacc92",
+  "bytes": 72331,
+  "pages": 0,
+  "http_last_modified": "Wed, 28 Apr 2021 16:13:05 GMT",
+  "etag": "\"16803e5-11a8b-5c10aa758c640\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/town-budget-2021/2021-04-00_421-Parks_and_Recreation-FY22--843eb4a0bef9.pdf",
+  "versions": [
+    {
+      "sha256": "843eb4a0bef9daa0e003df0d90f6a7b914bc0d135333adaa6be697e088eacc92",
+      "bytes": 72331,
+      "retrieved_utc": "2026-12-13T16:58:07+00:00",
+      "http_last_modified": "Wed, 28 Apr 2021 16:13:05 GMT"
+    }
+  ]
+}

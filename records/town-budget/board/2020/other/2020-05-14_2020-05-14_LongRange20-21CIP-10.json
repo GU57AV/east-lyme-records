@@ -1,0 +1,29 @@
+{
+  "board": "town-budget",
+  "kind": "other",
+  "year": "2020",
+  "subcommittee": false,
+  "link_text": "Long Range CIP",
+  "filename": "2020-05-14_LongRange20-21CIP-10.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2020/05/2020-05-14_LongRange20-21CIP-10.pdf",
+  "listing_page": "https://eltownhall.com/government/departments/finance/budget-information/budget-fiscal-year-2020-2021/",
+  "upload_folder": "2020-05",
+  "first_seen_utc": "2026-12-13T17:12:52+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "7e412385695d7b47cdb22b368e6e3672e883759c8d7c4d5dcdfcdfa2ebca1cfe",
+  "bytes": 136858,
+  "pages": 0,
+  "http_last_modified": "Fri, 15 May 2020 18:19:56 GMT",
+  "etag": "\"16616c0-2169a-5a5b3dc38eb00\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/town-budget-2020/2020-05-14_2020-05-14_LongRange20-21CIP-10--7e412385695d.pdf",
+  "versions": [
+    {
+      "sha256": "7e412385695d7b47cdb22b368e6e3672e883759c8d7c4d5dcdfcdfa2ebca1cfe",
+      "bytes": 136858,
+      "retrieved_utc": "2026-12-13T17:12:52+00:00",
+      "http_last_modified": "Fri, 15 May 2020 18:19:56 GMT"
+    }
+  ]
+}

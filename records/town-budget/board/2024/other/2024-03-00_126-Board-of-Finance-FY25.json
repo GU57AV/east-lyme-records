@@ -1,0 +1,29 @@
+{
+  "board": "town-budget",
+  "kind": "other",
+  "year": "2024",
+  "subcommittee": false,
+  "link_text": "126-Board of Finance-FY25 (pdf)",
+  "filename": "126-Board-of-Finance-FY25.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2024/03/126-Board-of-Finance-FY25.pdf",
+  "listing_page": "https://eltownhall.com/government/departments/finance/budget-information/budget-fiscal-year-2024-2025/",
+  "upload_folder": "2024-03",
+  "first_seen_utc": "2026-12-13T16:20:10+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "61505f9c291d5037d6d8d30556662dc548392c0b69770563a274010c88671849",
+  "bytes": 47103,
+  "pages": 0,
+  "http_last_modified": "Wed, 13 Mar 2024 16:49:14 GMT",
+  "etag": "\"16805eb-b7ff-6138d8e00d680\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/town-budget-2024/2024-03-00_126-Board-of-Finance-FY25--61505f9c291d.pdf",
+  "versions": [
+    {
+      "sha256": "61505f9c291d5037d6d8d30556662dc548392c0b69770563a274010c88671849",
+      "bytes": 47103,
+      "retrieved_utc": "2026-12-13T16:20:10+00:00",
+      "http_last_modified": "Wed, 13 Mar 2024 16:49:14 GMT"
+    }
+  ]
+}

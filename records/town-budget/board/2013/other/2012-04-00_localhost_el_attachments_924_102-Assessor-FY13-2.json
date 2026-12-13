@@ -1,0 +1,29 @@
+{
+  "board": "town-budget",
+  "kind": "other",
+  "year": "2013",
+  "subcommittee": false,
+  "link_text": "102-Assessor-FY13(2).pdf (pdf)",
+  "filename": "localhost_el_attachments_924_102-Assessor-FY13(2).pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2012/04/localhost_el_attachments_924_102-Assessor-FY13(2).pdf",
+  "listing_page": "https://eltownhall.com/government/departments/finance/budget-information/budget-information-updated-fy-2013/",
+  "upload_folder": "2012-04",
+  "first_seen_utc": "2026-12-13T19:14:47+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "c435b9c76595dfb1c34f3d37a6cf8095d43c217bb8864e2c7e4b3eae69d056d7",
+  "bytes": 63880,
+  "pages": 0,
+  "http_last_modified": "Thu, 24 Sep 2015 18:02:41 GMT",
+  "etag": "\"16c05f3-f988-5208209837240\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/town-budget-2013/2012-04-00_localhost_el_attachments_924_102-Assessor-FY13-2--c435b9c76595.pdf",
+  "versions": [
+    {
+      "sha256": "c435b9c76595dfb1c34f3d37a6cf8095d43c217bb8864e2c7e4b3eae69d056d7",
+      "bytes": 63880,
+      "retrieved_utc": "2026-12-13T19:14:47+00:00",
+      "http_last_modified": "Thu, 24 Sep 2015 18:02:41 GMT"
+    }
+  ]
+}

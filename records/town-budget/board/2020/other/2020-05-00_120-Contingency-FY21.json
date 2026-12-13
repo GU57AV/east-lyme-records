@@ -1,0 +1,29 @@
+{
+  "board": "town-budget",
+  "kind": "other",
+  "year": "2020",
+  "subcommittee": false,
+  "link_text": "120 -Contingency-FY21 (pdf)",
+  "filename": "120-Contingency-FY21.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2020/05/120-Contingency-FY21.pdf",
+  "listing_page": "https://eltownhall.com/government/departments/finance/budget-information/budget-fiscal-year-2020-2021/",
+  "upload_folder": "2020-05",
+  "first_seen_utc": "2026-12-13T17:18:55+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "31fef5bbe9c1d6e31e54a685021a8e73457132db77696db913d1c83493745fc4",
+  "bytes": 59756,
+  "pages": 0,
+  "http_last_modified": "Fri, 15 May 2020 18:12:48 GMT",
+  "etag": "\"166168e-e96c-5a5b3c2b62800\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/town-budget-2020/2020-05-00_120-Contingency-FY21--31fef5bbe9c1.pdf",
+  "versions": [
+    {
+      "sha256": "31fef5bbe9c1d6e31e54a685021a8e73457132db77696db913d1c83493745fc4",
+      "bytes": 59756,
+      "retrieved_utc": "2026-12-13T17:18:55+00:00",
+      "http_last_modified": "Fri, 15 May 2020 18:12:48 GMT"
+    }
+  ]
+}

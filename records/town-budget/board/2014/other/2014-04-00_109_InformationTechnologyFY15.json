@@ -1,0 +1,29 @@
+{
+  "board": "town-budget",
+  "kind": "other",
+  "year": "2014",
+  "subcommittee": false,
+  "link_text": "109_InformationTechnologyFY15 (pdf)",
+  "filename": "109_InformationTechnologyFY15.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2014/04/109_InformationTechnologyFY15.pdf",
+  "listing_page": "https://eltownhall.com/government/departments/finance/budget-information/budget-information-fy14-15/",
+  "upload_folder": "2014-04",
+  "first_seen_utc": "2026-12-13T18:46:57+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "311b3e85cf8ba32882385b29e4effd630ab3574f12d3db65e4d2689ce176c4a9",
+  "bytes": 97500,
+  "pages": 0,
+  "http_last_modified": "Thu, 24 Sep 2015 18:10:17 GMT",
+  "etag": "\"1663410-17cdc-5208224b17440\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/town-budget-2014/2014-04-00_109_InformationTechnologyFY15--311b3e85cf8b.pdf",
+  "versions": [
+    {
+      "sha256": "311b3e85cf8ba32882385b29e4effd630ab3574f12d3db65e4d2689ce176c4a9",
+      "bytes": 97500,
+      "retrieved_utc": "2026-12-13T18:46:57+00:00",
+      "http_last_modified": "Thu, 24 Sep 2015 18:10:17 GMT"
+    }
+  ]
+}

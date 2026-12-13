@@ -1,0 +1,29 @@
+{
+  "board": "town-budget",
+  "kind": "other",
+  "year": "2024",
+  "subcommittee": false,
+  "link_text": "109-Information Technology - FY25 (pdf)",
+  "filename": "109-Information-Technology-FY25.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2024/03/109-Information-Technology-FY25.pdf",
+  "listing_page": "https://eltownhall.com/government/departments/finance/budget-information/budget-fiscal-year-2024-2025/",
+  "upload_folder": "2024-03",
+  "first_seen_utc": "2026-12-13T16:23:32+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "67add9d88931d2c4f8fef9b78e009373be326e620348dc6082d87cdcf3b2b850",
+  "bytes": 143150,
+  "pages": 0,
+  "http_last_modified": "Wed, 13 Mar 2024 16:49:09 GMT",
+  "etag": "\"16805b4-22f2e-6138d8db48b40\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/town-budget-2024/2024-03-00_109-Information-Technology-FY25--67add9d88931.pdf",
+  "versions": [
+    {
+      "sha256": "67add9d88931d2c4f8fef9b78e009373be326e620348dc6082d87cdcf3b2b850",
+      "bytes": 143150,
+      "retrieved_utc": "2026-12-13T16:23:32+00:00",
+      "http_last_modified": "Wed, 13 Mar 2024 16:49:09 GMT"
+    }
+  ]
+}

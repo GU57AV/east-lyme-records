@@ -1,0 +1,29 @@
+{
+  "board": "town-budget",
+  "kind": "other",
+  "year": "2024",
+  "subcommittee": false,
+  "link_text": "102-Assessor-FY25 (pdf)",
+  "filename": "102-Assessor-FY25.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2024/03/102-Assessor-FY25.pdf",
+  "listing_page": "https://eltownhall.com/government/departments/finance/budget-information/budget-fiscal-year-2024-2025/",
+  "upload_folder": "2024-03",
+  "first_seen_utc": "2026-12-13T16:25:53+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "8baa2247389b72695530bfe0a4906f8f75f4578e26e30dd57f8e79c628b98b15",
+  "bytes": 61760,
+  "pages": 0,
+  "http_last_modified": "Wed, 13 Mar 2024 16:49:06 GMT",
+  "etag": "\"1680597-f140-6138d8d86c480\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/town-budget-2024/2024-03-00_102-Assessor-FY25--8baa2247389b.pdf",
+  "versions": [
+    {
+      "sha256": "8baa2247389b72695530bfe0a4906f8f75f4578e26e30dd57f8e79c628b98b15",
+      "bytes": 61760,
+      "retrieved_utc": "2026-12-13T16:25:53+00:00",
+      "http_last_modified": "Wed, 13 Mar 2024 16:49:06 GMT"
+    }
+  ]
+}

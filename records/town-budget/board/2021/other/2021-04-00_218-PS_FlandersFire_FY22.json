@@ -1,0 +1,29 @@
+{
+  "board": "town-budget",
+  "kind": "other",
+  "year": "2021",
+  "subcommittee": false,
+  "link_text": "218-PS_FlandersFire_FY22 (pdf)",
+  "filename": "218-PS_FlandersFire_FY22.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2021/04/218-PS_FlandersFire_FY22.pdf",
+  "listing_page": "https://eltownhall.com/government/departments/finance/budget-information/budget-fiscal-year-2021-2022/",
+  "upload_folder": "2021-04",
+  "first_seen_utc": "2026-12-13T17:00:27+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "d1d96895cdeb2f6ab5f28c6180bf7b574b86ea2af9098ff40895668f0dcdd93c",
+  "bytes": 74582,
+  "pages": 0,
+  "http_last_modified": "Wed, 28 Apr 2021 16:12:58 GMT",
+  "etag": "\"1680433-12356-5c10aa6edf680\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/town-budget-2021/2021-04-00_218-PS_FlandersFire_FY22--d1d96895cdeb.pdf",
+  "versions": [
+    {
+      "sha256": "d1d96895cdeb2f6ab5f28c6180bf7b574b86ea2af9098ff40895668f0dcdd93c",
+      "bytes": 74582,
+      "retrieved_utc": "2026-12-13T17:00:27+00:00",
+      "http_last_modified": "Wed, 28 Apr 2021 16:12:58 GMT"
+    }
+  ]
+}

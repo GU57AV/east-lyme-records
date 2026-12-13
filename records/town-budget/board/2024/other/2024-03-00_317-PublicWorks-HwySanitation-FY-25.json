@@ -1,0 +1,29 @@
+{
+  "board": "town-budget",
+  "kind": "other",
+  "year": "2024",
+  "subcommittee": false,
+  "link_text": "317-PublicWorks-HwySanitation-FY 25 (pdf)",
+  "filename": "317-PublicWorks-HwySanitation-FY-25.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2024/03/317-PublicWorks-HwySanitation-FY-25.pdf",
+  "listing_page": "https://eltownhall.com/government/departments/finance/budget-information/budget-fiscal-year-2024-2025/",
+  "upload_folder": "2024-03",
+  "first_seen_utc": "2026-12-13T16:14:08+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "8a213b297117a8f368e1a0208fa5b397474c41fc59fd471b0d1513b849f7e087",
+  "bytes": 54293,
+  "pages": 0,
+  "http_last_modified": "Tue, 19 Mar 2024 20:03:21 GMT",
+  "etag": "\"1680620-d415-61408f7443440\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/town-budget-2024/2024-03-00_317-PublicWorks-HwySanitation-FY-25--8a213b297117.pdf",
+  "versions": [
+    {
+      "sha256": "8a213b297117a8f368e1a0208fa5b397474c41fc59fd471b0d1513b849f7e087",
+      "bytes": 54293,
+      "retrieved_utc": "2026-12-13T16:14:08+00:00",
+      "http_last_modified": "Tue, 19 Mar 2024 20:03:21 GMT"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "board": "town-budget",
+  "kind": "other",
+  "year": "2017",
+  "subcommittee": false,
+  "link_text": "(updated 04-25-2017) Dept Summary 2017-18",
+  "filename": "2017-04-25-Dept-Summary-2017-18.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2017/02/2017-04-25-Dept-Summary-2017-18.pdf",
+  "listing_page": "https://eltownhall.com/government/departments/finance/budget-information/fiscal-year-2017-2018/",
+  "upload_folder": "2017-02",
+  "first_seen_utc": "2026-12-13T17:58:46+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "209e228a39aabf51c7870df8c31bd97d413664adfc2f887b2f002ab15ef81301",
+  "bytes": 38210,
+  "pages": 0,
+  "http_last_modified": "Fri, 28 Apr 2017 18:28:17 GMT",
+  "etag": "\"16a02d1-9542-54e3e3cb53240\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/town-budget-2017/2017-04-25_2017-04-25-Dept-Summary-2017-18--209e228a39aa.pdf",
+  "versions": [
+    {
+      "sha256": "209e228a39aabf51c7870df8c31bd97d413664adfc2f887b2f002ab15ef81301",
+      "bytes": 38210,
+      "retrieved_utc": "2026-12-13T17:58:46+00:00",
+      "http_last_modified": "Fri, 28 Apr 2017 18:28:17 GMT"
+    }
+  ]
+}

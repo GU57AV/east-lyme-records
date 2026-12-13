@@ -1,0 +1,29 @@
+{
+  "board": "town-budget",
+  "kind": "other",
+  "year": "2018",
+  "subcommittee": false,
+  "link_text": "105-TownEngineer-FY19 (pdf)",
+  "filename": "105-TownEngineer-FY19.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2018/05/105-TownEngineer-FY19.pdf",
+  "listing_page": "https://eltownhall.com/government/departments/finance/budget-information/budget-fiscal-year-2018-2019/",
+  "upload_folder": "2018-05",
+  "first_seen_utc": "2026-12-13T17:56:17+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "8fa0121fcb5e5abdb922a510d8917d1b6ea35338d0d820a6480e06394401d170",
+  "bytes": 60943,
+  "pages": 0,
+  "http_last_modified": "Fri, 18 May 2018 17:29:07 GMT",
+  "etag": "\"16c0ab2-ee0f-56c7e4a03dec0\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/town-budget-2018/2018-05-00_105-TownEngineer-FY19--8fa0121fcb5e.pdf",
+  "versions": [
+    {
+      "sha256": "8fa0121fcb5e5abdb922a510d8917d1b6ea35338d0d820a6480e06394401d170",
+      "bytes": 60943,
+      "retrieved_utc": "2026-12-13T17:56:17+00:00",
+      "http_last_modified": "Fri, 18 May 2018 17:29:07 GMT"
+    }
+  ]
+}

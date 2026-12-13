@@ -1,0 +1,29 @@
+{
+  "board": "town-budget",
+  "kind": "other",
+  "year": "2021",
+  "subcommittee": false,
+  "link_text": "110-Registrars-FY22 (pdf)",
+  "filename": "110-Registrars-FY22.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2021/04/110-Registrars-FY22.pdf",
+  "listing_page": "https://eltownhall.com/government/departments/finance/budget-information/budget-fiscal-year-2021-2022/",
+  "upload_folder": "2021-04",
+  "first_seen_utc": "2026-12-13T17:08:10+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "6250eae920af00c16a1bb401397447417463ec5c5ea3ee540c30329521da022f",
+  "bytes": 68107,
+  "pages": 0,
+  "http_last_modified": "Wed, 28 Apr 2021 16:12:36 GMT",
+  "etag": "\"1680422-10a0b-5c10aa59e4500\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/town-budget-2021/2021-04-00_110-Registrars-FY22--6250eae920af.pdf",
+  "versions": [
+    {
+      "sha256": "6250eae920af00c16a1bb401397447417463ec5c5ea3ee540c30329521da022f",
+      "bytes": 68107,
+      "retrieved_utc": "2026-12-13T17:08:10+00:00",
+      "http_last_modified": "Wed, 28 Apr 2021 16:12:36 GMT"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "board": "town-budget",
+  "kind": "other",
+  "year": "2019",
+  "subcommittee": false,
+  "link_text": "130-Zoning Board Appeals-FY20 (pdf)",
+  "filename": "130-Zoning-Board-Appeals-FY20.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2019/05/130-Zoning-Board-Appeals-FY20.pdf",
+  "listing_page": "https://eltownhall.com/government/departments/finance/budget-information/budget-fiscal-year-2019-2020/",
+  "upload_folder": "2019-05",
+  "first_seen_utc": "2026-12-13T17:36:21+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "d9f15c209108e7e423124aff6bf36dbda4093bc417535ba58803fc99a669e71f",
+  "bytes": 53094,
+  "pages": 0,
+  "http_last_modified": "Mon, 13 May 2019 15:19:12 GMT",
+  "etag": "\"16c1abe-cf66-588c670449c00\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/town-budget-2019/2019-05-00_130-Zoning-Board-Appeals-FY20--d9f15c209108.pdf",
+  "versions": [
+    {
+      "sha256": "d9f15c209108e7e423124aff6bf36dbda4093bc417535ba58803fc99a669e71f",
+      "bytes": 53094,
+      "retrieved_utc": "2026-12-13T17:36:21+00:00",
+      "http_last_modified": "Mon, 13 May 2019 15:19:12 GMT"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "board": "town-budget",
+  "kind": "other",
+  "year": "2024",
+  "subcommittee": false,
+  "link_text": "103-TaxCollector-FY25 (pdf)",
+  "filename": "103-TaxCollector-FY25.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2024/03/103-TaxCollector-FY25.pdf",
+  "listing_page": "https://eltownhall.com/government/departments/finance/budget-information/budget-fiscal-year-2024-2025/",
+  "upload_folder": "2024-03",
+  "first_seen_utc": "2026-12-13T16:25:33+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "eb6c6f5b0c6b39ce5eacb86fadd489b0fa924051d34197818bb7d12656f389bd",
+  "bytes": 63042,
+  "pages": 0,
+  "http_last_modified": "Wed, 13 Mar 2024 16:49:07 GMT",
+  "etag": "\"168061f-f642-6138d8d9606c0\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/town-budget-2024/2024-03-00_103-TaxCollector-FY25--eb6c6f5b0c6b.pdf",
+  "versions": [
+    {
+      "sha256": "eb6c6f5b0c6b39ce5eacb86fadd489b0fa924051d34197818bb7d12656f389bd",
+      "bytes": 63042,
+      "retrieved_utc": "2026-12-13T16:25:33+00:00",
+      "http_last_modified": "Wed, 13 Mar 2024 16:49:07 GMT"
+    }
+  ]
+}

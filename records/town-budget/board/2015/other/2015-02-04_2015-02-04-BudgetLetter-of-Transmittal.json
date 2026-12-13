@@ -1,0 +1,29 @@
+{
+  "board": "town-budget",
+  "kind": "other",
+  "year": "2015",
+  "subcommittee": false,
+  "link_text": "First Selectman\u2019s Letter of Transmittal to Board of Selectmen",
+  "filename": "2015-02-04-BudgetLetter-of-Transmittal.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2015-02-04-BudgetLetter-of-Transmittal.pdf",
+  "listing_page": "https://eltownhall.com/government/departments/finance/budget-information/fiscal-year-2015-2016/",
+  "upload_folder": null,
+  "first_seen_utc": "2026-12-13T18:29:18+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "7926b553c192bc250f5d505c996fd446c31a730c94e4d839d32ddc9bc9026419",
+  "bytes": 452096,
+  "pages": 0,
+  "http_last_modified": "Thu, 24 Sep 2015 18:27:14 GMT",
+  "etag": "\"1663f8a-6e600-52082614fa480\"",
+  "text_method": "ocrmypdf (OCR)",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/town-budget-2015/2015-02-04_2015-02-04-BudgetLetter-of-Transmittal--7926b553c192.pdf",
+  "versions": [
+    {
+      "sha256": "7926b553c192bc250f5d505c996fd446c31a730c94e4d839d32ddc9bc9026419",
+      "bytes": 452096,
+      "retrieved_utc": "2026-12-13T18:29:18+00:00",
+      "http_last_modified": "Thu, 24 Sep 2015 18:27:14 GMT"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "board": "town-budget",
+  "kind": "other",
+  "year": "2022",
+  "subcommittee": false,
+  "link_text": "Proposed Revenues FY 2022-23",
+  "filename": "Proposed-Revenues-2022-23_BoS-2022-03-02.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2022/03/Proposed-Revenues-2022-23_BoS-2022-03-02.pdf",
+  "listing_page": "https://eltownhall.com/government/departments/finance/budget-information/budget-fiscal-year-2022-2023/",
+  "upload_folder": "2022-03",
+  "first_seen_utc": "2026-12-13T16:40:40+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "d24676c8a6d1a7c6354d8dd8696e9b3727e3861e71b2c1658704d22bd4a39a23",
+  "bytes": 74919,
+  "pages": 0,
+  "http_last_modified": "Tue, 08 Mar 2022 20:46:54 GMT",
+  "etag": "\"16a09f6-124a7-5d9bb14c32b80\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/town-budget-2022/2022-03-02_Proposed-Revenues-2022-23_BoS-2022-03-02--d24676c8a6d1.pdf",
+  "versions": [
+    {
+      "sha256": "d24676c8a6d1a7c6354d8dd8696e9b3727e3861e71b2c1658704d22bd4a39a23",
+      "bytes": 74919,
+      "retrieved_utc": "2026-12-13T16:40:40+00:00",
+      "http_last_modified": "Tue, 08 Mar 2022 20:46:54 GMT"
+    }
+  ]
+}

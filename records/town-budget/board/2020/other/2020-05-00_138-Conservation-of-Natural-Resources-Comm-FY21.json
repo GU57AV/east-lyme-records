@@ -1,0 +1,29 @@
+{
+  "board": "town-budget",
+  "kind": "other",
+  "year": "2020",
+  "subcommittee": false,
+  "link_text": "138-Conservation of Natural Resources Comm-FY21 (pdf)",
+  "filename": "138-Conservation-of-Natural-Resources-Comm-FY21.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2020/05/138-Conservation-of-Natural-Resources-Comm-FY21.pdf",
+  "listing_page": "https://eltownhall.com/government/departments/finance/budget-information/budget-fiscal-year-2020-2021/",
+  "upload_folder": "2020-05",
+  "first_seen_utc": "2026-12-13T17:21:56+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "35ef1d455f822434ff4cf6c0139c993eacf5037304c510449a5feb757ee9c912",
+  "bytes": 61607,
+  "pages": 0,
+  "http_last_modified": "Fri, 15 May 2020 18:12:39 GMT",
+  "etag": "\"16616b5-f0a7-5a5b3c22cd3c0\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/town-budget-2020/2020-05-00_138-Conservation-of-Natural-Resources-Comm-FY21--35ef1d455f82.pdf",
+  "versions": [
+    {
+      "sha256": "35ef1d455f822434ff4cf6c0139c993eacf5037304c510449a5feb757ee9c912",
+      "bytes": 61607,
+      "retrieved_utc": "2026-12-13T17:21:56+00:00",
+      "http_last_modified": "Fri, 15 May 2020 18:12:39 GMT"
+    }
+  ]
+}

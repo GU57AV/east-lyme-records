@@ -1,0 +1,29 @@
+{
+  "board": "town-budget",
+  "kind": "other",
+  "year": "2026",
+  "subcommittee": false,
+  "link_text": "F - Capital Projects Requests FY2027 as of 5-28-2026 (pdf)",
+  "filename": "F-Capital-Projects-Requests-FY2027-as-of-5-28-2026.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2026/05/F-Capital-Projects-Requests-FY2027-as-of-5-28-2026.pdf",
+  "listing_page": "https://eltownhall.com/government/departments/finance/budget-information/budget-fiscal-year-2026-2027/",
+  "upload_folder": "2026-05",
+  "first_seen_utc": "2026-12-13T16:07:45+00:00",
+  "seen_in_initial_import": true,
+  "not_on_site_at_utc": null,
+  "sha256": "d00b52c1543b981e0a5364adb86ad737e29ed01b216d32274a7d028c6cfc78d5",
+  "bytes": 183007,
+  "pages": 0,
+  "http_last_modified": "Fri, 29 May 2026 16:21:22 GMT",
+  "etag": "\"1700646-2cadf-652f73c4db214\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/town-budget-2026/2026-05-28_F-Capital-Projects-Requests-FY2027-as-of-5-28-2026--d00b52c1543b.pdf",
+  "versions": [
+    {
+      "sha256": "d00b52c1543b981e0a5364adb86ad737e29ed01b216d32274a7d028c6cfc78d5",
+      "bytes": 183007,
+      "retrieved_utc": "2026-12-13T16:07:45+00:00",
+      "http_last_modified": "Fri, 29 May 2026 16:21:22 GMT"
+    }
+  ]
+}
