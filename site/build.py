@@ -930,6 +930,130 @@ def finance_table(fin):
             'the year it ends; a grand list dated October 1 pays for the fiscal year that begins 21 months later.</p>')
 
 
+
+def mill_projection():
+    """FY2028 mill-rate projection from site/data/mill_rate_projection.json: low, likely and high cases.
+    Each case: (grand list, budget, levy, mill rate, change in real-property taxes)."""
+    f = ROOT / "site" / "data" / "mill_rate_projection.json"
+    if not f.exists():
+        return None
+    p = json.loads(f.read_text(encoding="utf-8"))
+    pr, gl, bd, rv = p["prior"], p["grand_list"], p["budget"], p["revenue"]
+    pg = pr["grand_list"]
+    prior_re = pg["real_property_gross"] - pg["real_property_exemptions"]
+    prior_re_tax = prior_re * pr["mill_rate"] / 1000
+
+    def grand_list(g):
+        if gl.get("actual"):
+            other = (pg["motor_vehicles"] + pg["personal_property"]) * (1 + gl["vehicles_and_personal_property_growth"])
+            return gl["actual"], gl["actual"] - other
+        market = pg["real_property_gross"] / gl["assessment_ratio"]["value"]  # at the ratio's date
+        years = int(gl["date"][:4]) - int(gl["assessment_ratio"]["as_of"][:4])
+        re_ = (market * (1 + g) ** years * (1 + gl["new_construction"]) * gl["legal_ratio"]
+               - pg["real_property_exemptions"])
+        other = (pg["motor_vehicles"] + pg["personal_property"]) * (1 + gl["vehicles_and_personal_property_growth"])
+        return re_ + other, re_
+
+    fy0 = adopted_budgets().get(str(pr["fiscal_year"]), {})
+    def budget(r):
+        if bd.get("total"):
+            return bd["total"]
+        return ((fy0["board_of_education"] + fy0["town_operations"]) * (1 + r) + bd["debt_service"] + bd["capital"])
+
+    cases = {}
+    for name, gk, bk in (("low", "high", "low"), ("mid", "mid", "mid"), ("high", "low", "high")):
+        total, re_ = grand_list(gl["market_growth_per_year"][gk])
+        b = budget(bd["operating_growth"][bk])
+        levy = (b - rv["non_tax"] - rv["fund_balance"] - rv["other_tax"]) / rv["collection_rate"]
+        mill = 1000 * levy / total
+        cases[name] = {"grand_list": total, "budget": b, "levy": levy, "mill": mill,
+                       "re_tax_change": 100 * (re_ * mill / 1000 / prior_re_tax - 1),
+                       "gl_change": 100 * (total / pg["net_total"] - 1)}
+    same_gl = 1000 * cases["mid"]["levy"] / (pg["net_total"] * (1 + gl["new_construction"]))
+    return {"p": p, "cases": cases, "same_gl": same_gl, "fy0_total": fy0.get("total")}
+
+
+def source_links(p):
+    out = []
+    for s_ in p.get("sources", []):
+        href = site_path(s_["path"]) if s_.get("path") else s_.get("url", "")
+        out.append(f'<li><a href="{esc(href, quote=True)}">{esc(s_["title"])}</a></li>')
+    return "<ul class=\"small\">" + "".join(out) + "</ul>"
+
+
+def mill_box(m):
+    """Small box at the top right of the Budget page."""
+    if not m:
+        return ""
+    p, c = m["p"], m["cases"]
+    fy, prior = p["fiscal_year"], p["prior"]
+    if p.get("adopted_mill_rate"):
+        head, big, rng = f"FY{fy} mill rate", f'{p["adopted_mill_rate"]:.2f}', "set by the Board of Finance"
+    else:
+        head = f"FY{fy} mill rate, projected"
+        big = f'about {c["mid"]["mill"]:.1f}'
+        rng = f'likely {c["low"]["mill"]:.1f} to {c["high"]["mill"]:.1f}'
+    reval = (f'<p>FY{prior["fiscal_year"]}: {prior["mill_rate"]:.2f}. The rate falls because the 2026 revaluation '
+             f'raises assessments; taxes still go up. Taxes to raise: about {charts.money(c["mid"]["levy"])} '
+             f'({100 * (c["mid"]["levy"] / prior["levy"] - 1):+.0f}%).</p>' if p["grand_list"].get("revaluation") else
+             f'<p>FY{prior["fiscal_year"]}: {prior["mill_rate"]:.2f}.</p>')
+    return (f'<aside class="millbox" aria-label="{esc(head)}"><p class="mb-k">{esc(head)}</p>'
+            f'<p class="mb-n">{esc(big)} <span>mills</span></p><p class="mb-r">{esc(rng)}</p>{reval}'
+            f'<p class="mb-u">Updated {esc(pretty_date(p["updated"]))} · <a href="#mill-rate">How it\'s calculated</a></p>'
+            '</aside>')
+
+
+def mill_section(m):
+    if not m:
+        return ""
+    p, c = m["p"], m["cases"]
+    fy, pr, gl, bd, rv = p["fiscal_year"], p["prior"], p["grand_list"], p["budget"], p["revenue"]
+    mid = c["mid"]
+    gl_txt = (f'the October 1, 2026 grand list, signed by the Assessor: {charts.money(gl["actual"])}' if gl.get("actual") else
+              f'the October 1, 2026 grand list is a <b>revaluation</b>, the first since 2021. By the state\'s sales '
+              f'figures, real property was assessed at about {100 * gl["assessment_ratio"]["value"]:.0f}% of market '
+              f'value on October 1, 2024; a revaluation resets it to the {100 * gl["legal_ratio"]:.0f}% the law '
+              f'requires. With home prices rising {100 * gl["market_growth_per_year"]["mid"]:.0f}% a year since then '
+              f'(we tried 0% to {100 * gl["market_growth_per_year"]["high"]:.0f}%), the grand list grows about '
+              f'<b>{mid["gl_change"]:.0f}%</b>, to about {charts.money(mid["grand_list"])} '
+              f'({c["high"]["gl_change"]:.0f}% to {c["low"]["gl_change"]:.0f}%). Vehicles and business '
+              f'property are not revalued.')
+    bd_txt = (f'the {esc(bd["status"])} FY{fy} budget: {charts.money(bd["total"])}' if bd.get("total") else
+              f'the Board of Finance asked the Town and the Board of Education to keep their FY{fy} operating '
+              f'budgets to <b>{100 * bd["operating_growth"]["mid"]:.2f}%</b> above FY{pr["fiscal_year"]} (we tried '
+              f'{100 * bd["operating_growth"]["low"]:.0f}% to {100 * bd["operating_growth"]["high"]:.1f}%), with debt '
+              f'payments and capital held at FY{pr["fiscal_year"]} amounts: a budget of about '
+              f'<b>{charts.money(mid["budget"])}</b> ({100 * (mid["budget"] / m["fy0_total"] - 1):+.1f}%).')
+    rows = "".join(f'<tr><th>{lbl}</th><td class="nw">{charts.money(x["grand_list"])} ({x["gl_change"]:+.0f}%)</td>'
+                   f'<td class="nw">{charts.money(x["budget"])}</td><td class="nw">{charts.money(x["levy"])}</td>'
+                   f'<td class="nw"><b>{x["mill"]:.2f}</b></td><td class="nw">{x["re_tax_change"]:+.0f}%</td></tr>'
+                   for lbl, x in (("Lower", c["low"]), ("Likely", mid), ("Higher", c["high"])))
+    return (f'<h2 id="mill-rate">The FY{fy} mill rate: a projection</h2>'
+            f'<p>The mill rate is the tax per $1,000 of assessed value. It is set each spring from two things: how much '
+            f'the budget needs from property taxes, and the grand list it is spread over. For FY{fy}, {gl_txt}</p>'
+            f'<p>For the budget, {bd_txt}</p>'
+            f'<p>Taking out {charts.money(rv["non_tax"])} of state aid, fees and interest, '
+            f'{charts.money(rv["fund_balance"])} from the Town\'s savings (fund balance), and {charts.money(rv["other_tax"])} of back taxes '
+            f'and interest, and allowing for {100 - 100 * rv["collection_rate"]:.0f}% of taxes not collected, the '
+            f'Town would need to bill about <b>{charts.money(mid["levy"])}</b> in property tax, '
+            f'{100 * (mid["levy"] / pr["levy"] - 1):.1f}% more than FY{pr["fiscal_year"]}. That gives a mill rate of '
+            f'about <b>{mid["mill"]:.1f}</b>, down from {pr["mill_rate"]:.2f}. Without the revaluation it would '
+            f'have been about {m["same_gl"]:.1f}.</p>'
+            f'<p><b>A lower rate does not mean a lower bill.</b> Because homes are revalued and cars are not, '
+            f'homeowners carry more of the total: real-property taxes as a whole would change by about '
+            f'<b>{mid["re_tax_change"]:+.0f}%</b>. A home whose assessment rises more than the town average pays more '
+            f'than that; one that rises less pays less.</p>'
+            '<div class="tbl"><table><tr><th>Case</th><th>Grand list</th><th>Budget</th><th>Taxes to bill</th>'
+            f'<th>Mill rate</th><th>Real-property taxes</th></tr>{rows}</table></div>'
+            f'<p class="small">Calculated by East Lyme Watch, not by the Town. The method reproduces the FY{pr["fiscal_year"]} '
+            f'rate exactly ({pr["mill_rate"]:.2f}) from that year\'s budget and grand list. "Lower" pairs fast home-price '
+            'growth with a lean budget; "Higher" pairs flat prices with a larger budget. Not included: a phase-in of '
+            'the revaluation, which the Town may vote; changes in state aid; new borrowing. This projection is '
+            f'updated as figures come in: the grand list by January 31, 2027, then the proposed and adopted budgets. '
+            f'{esc(rv.get("note", ""))}</p>'
+            '<p class="small">Sources:</p>' + source_links(p))
+
+
 def finance_section():
     fin = town_finance()
     if not fin.get("series"):
@@ -965,11 +1089,12 @@ def build_budget_page(site):
     ups = "".join(f'<li><a href="{site_path(f.relative_to(ROOT).as_posix())}">'
                   f'{esc(first_heading(f.read_text(encoding="utf-8"), f.stem))}</a> '
                   f'<span class="small">{esc(pretty_date(budget_date(f.name)))}</span></li>' for f in upd[:12])
-    parts = ['<p class="kicker">Town of East Lyme and East Lyme Public Schools</p><h1>Budget</h1>',
+    mill = mill_projection()
+    parts = [mill_box(mill), '<p class="kicker">Town of East Lyme and East Lyme Public Schools</p><h1>Budget</h1>',
              '<p class="lede">Where the money goes, year by year: the budget documents the Town and the Board of '
              'Education post, saved here as they are posted, and short updates on what changed each time new ones '
              'appear. Every document links to the Town\'s original file. The fiscal year runs July 1 to June 30.</p>',
-             finance_section(),
+             finance_section(), mill_section(mill),
              '<h2>Budget updates</h2>',
              '<p class="small">Written automatically when new budget documents are posted: what changed, and what '
              'explanation, if any, the documents give, with charts over the years. Every statement and number links '

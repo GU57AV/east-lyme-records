@@ -1,0 +1,47 @@
+{
+ "_how_to_update": "Edit this file as new figures come out; the Budget page recalculates on the next build. When the October 1, 2026 grand list is signed (due by January 31, 2027), put its net total in grand_list.actual. When a proposed or adopted FY2028 budget total is known, put it in budget.total and say which in budget.status. When the Board of Finance sets the FY2028 mill rate, put it in adopted_mill_rate. Add each new source to sources. Change updated to the day you edit.",
+ "fiscal_year": 2028,
+ "updated": "2026-12-13",
+ "adopted_mill_rate": null,
+ "prior": {
+  "fiscal_year": 2027,
+  "mill_rate": 28.95,
+  "levy": 82957173,
+  "grand_list": {"date": "2025-10-01", "real_property_gross": 2582896568, "real_property_exemptions": 16498930,
+                 "motor_vehicles": 209584500, "personal_property": 90800151, "net_total": 2866782289}
+ },
+ "grand_list": {
+  "date": "2026-10-01",
+  "revaluation": true,
+  "actual": null,
+  "assessment_ratio": {"value": 0.453, "as_of": "2024-10-01",
+                       "note": "real property assessments as a share of market value, from the state's sales-ratio figures (assessed 2,547,777,348; estimated market value 5,624,040,077)"},
+  "legal_ratio": 0.70,
+  "market_growth_per_year": {"low": 0.0, "mid": 0.04, "high": 0.08},
+  "new_construction": 0.01,
+  "vehicles_and_personal_property_growth": 0.02
+ },
+ "budget": {
+  "status": "target",
+  "total": null,
+  "operating_growth": {"low": 0.03, "mid": 0.0497, "high": 0.065},
+  "debt_service": 7266120,
+  "capital": 1000000
+ },
+ "revenue": {
+  "non_tax": 16500000,
+  "fund_balance": 1000000,
+  "other_tax": 1400000,
+  "collection_rate": 0.99,
+  "note": "State aid, fees and interest are held at their FY2027 level, as the Board of Finance's model assumes flat state revenue; back taxes and interest at the FY2026 amount."
+ },
+ "sources": [
+  {"title": "Board of Finance, November 12, 2026: 4.97% spending target for FY2028 (passed 4-1)", "path": "records/board-of-finance/board/2026/minutes/2026-11-12_BOF-Cover-combined.md"},
+  {"title": "Board of Finance, October 14, 2026: the FY2028 projection model (Town about 4.1%, schools about 5.0%)", "path": "records/board-of-finance/board/2026/minutes/2026-10-14_BOF-October-14-2026-Minutes.md"},
+  {"title": "Board of Finance, June 11, 2026: FY2027 mill rate set at 28.95", "path": "records/board-of-finance/board/2026/minutes/2026-06-11_BOF-June-11-2026-Special-Meeting-Minutes.md"},
+  {"title": "Equalized Net Grand List by Town (state sales-ratio figures)", "url": "https://data.ct.gov/d/8rr8-a322"},
+  {"title": "Net Grand List by Town", "url": "https://data.ct.gov/d/webp-fgt3"},
+  {"title": "Tax Levy by Municipality, FY2019-2027", "url": "https://data.ct.gov/d/he33-brru"},
+  {"title": "Summary Financial Information from Adopted Municipal Budgets", "url": "https://data.ct.gov/d/pcg4-s5rc"}
+ ]
+}
