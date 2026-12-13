@@ -1135,8 +1135,10 @@ FORUM_BODY = """
 <h1>Forum</h1>
 <p class="lede">Discuss what East Lyme's boards are deciding, the records behind it, and what residents can do.
 Every document and FOIA request page also has its own discussion at the bottom.</p>
-<div class="rules small"><b>House rules.</b> Sign in with a Google account; your name shows as first name and last
-initial. Stick to public business and the records. Be civil: no personal attacks, no threats, and no one's personal
+<div class="rules small"><b>How it works.</b> To post, create an account with a <b>passkey</b>: you pick the name
+others see, and your phone or computer keeps the key (you unlock it with your face, fingerprint or device PIN). No
+email, no password, no Google or Facebook, and nothing about you is stored except that name. A new account's first few
+posts are checked by a moderator before everyone can see them.<br><b>House rules.</b> Stick to public business and the records. Be civil: no personal attacks, no threats, and no one's personal
 information (home addresses, phone numbers, family). Moderators may hide posts or close accounts that break these
 rules. This forum is run by a resident, not the Town of East Lyme.</div>
 <div id="forum-list"><p class="small">Loading…</p></div>

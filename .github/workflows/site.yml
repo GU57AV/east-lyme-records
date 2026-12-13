@@ -4,8 +4,9 @@ name: Publish website
 # https://eastlyme.org). Runs after every archive run, when the site code changes, and by hand.
 # Needs repository secrets CLOUDFLARE_API_TOKEN (account token, permission "Pages Write" only)
 # and CLOUDFLARE_ACCOUNT_ID. Without them the build still runs as a check but nothing is published.
-# The forum API in site/functions needs, in the Pages project settings: a D1 binding named DB, and the variables
-# GOOGLE_CLIENT_ID, GOOGLE_CLIENT_SECRET (secret) and ADMIN_EMAILS. Until then it answers "not set up yet".
+# The forum API in site/functions needs, in the Pages project settings: a D1 binding named DB; optionally
+# TURNSTILE_SITE_KEY + TURNSTILE_SECRET (bot check at sign-up) and ADMIN_USERS (moderators' account numbers).
+# Without DB it answers "not set up yet". Sign-in is with passkeys; no outside sign-in service.
 
 on:
   workflow_run:
@@ -42,8 +43,9 @@ jobs:
         working-directory: site
         run: |
           npx --yes wrangler@4 pages dev ../_site --port 8788 --compatibility-date=2025-01-01 \
-            --d1 DB --binding DEV_LOGIN=1 --binding ADMIN_EMAILS=mod@example.com > /tmp/wrangler.log 2>&1 &
+            --d1 DB --binding DEV_LOGIN=1 --binding ADMIN_USERS=1 > /tmp/wrangler.log 2>&1 &
           for i in $(seq 1 60); do curl -sf http://127.0.0.1:8788/api/me > /dev/null && break; sleep 2; done
+          pip install --quiet cryptography
           python3 tests/test_forum.py http://127.0.0.1:8788 || { tail -50 /tmp/wrangler.log; exit 1; }
 
       - name: Publish to Cloudflare Pages
