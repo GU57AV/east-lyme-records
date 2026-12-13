@@ -165,6 +165,12 @@
       "slug": "youth-services-commission",
       "name": "East Lyme Youth Services Commission (repealed 2023)",
       "url": "https://eltownhall.com/government/boards-commissions/youth-services-commission/"
+    },
+    {
+      "slug": "town-budget",
+      "name": "Town Budget (Finance Department)",
+      "url": "https://eltownhall.com/government/departments/finance/budget-information/",
+      "depth": 2
     }
   ],
   "watch": [

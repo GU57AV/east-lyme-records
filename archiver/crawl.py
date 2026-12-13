@@ -229,8 +229,10 @@ def crawl_board(f: Fetcher, board: dict, full: bool = True, quick: bool = False,
         f"{' (current agendas only)' if quick else '' if full else ' (recent years only)'}")
     found, seen, complete = [], set(), True
     # Documents linked directly from the board page count too.
-    pages = [(base, html)] + [(u, None) for u in listings]
-    for url, body in pages:
+    pages = [(base, html, 0)] + [(u, None, 1) for u in listings]
+    depth = int(board.get("depth", 1))  # 2: listing pages have listing pages of their own (the Town's budget pages)
+    queued = {base} | set(listings)
+    for url, body, level in pages:  # pages grows while it is read when depth > 1
         if body is None:
             r = f.get(url)
             if r.status_code != 200:
@@ -240,6 +242,14 @@ def crawl_board(f: Fetcher, board: dict, full: bool = True, quick: bool = False,
             body = r.text
             if checks is not None:
                 checks[url] = now_utc()
+        if 1 <= level < depth:
+            lp = urlparse(url).path.rstrip("/")
+            for sub, _ in main_links(body, url):
+                sp = urlparse(sub)
+                if (sp.netloc == urlparse(base).netloc and sp.path.startswith(lp + "/") and not is_doc(sub)
+                        and sub not in queued):
+                    queued.add(sub)
+                    pages.append((sub, None, level + 1))
         for doc, text in main_links(body, url):
             if is_doc(doc) and doc not in seen:
                 seen.add(doc)

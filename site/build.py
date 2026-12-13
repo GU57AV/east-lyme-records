@@ -92,6 +92,8 @@ def resolve_link(src_rel, href):
             if (full / idx).exists() and site_path(f"{target.rstrip('/')}/{idx}"):
                 return site_path(f"{target.rstrip('/')}/{idx}") + anchor
         return TREE + target.rstrip("/") + anchor
+    if target.startswith("reports/budget/") and target.endswith(".svg") and full.is_file():
+        return "/" + urllib.parse.quote(target)  # budget charts, copied by build_budget()
     return BLOB + target + anchor
 
 
@@ -177,6 +179,7 @@ def page(title, body, url, base, description="", built=""):
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="alternate" type="application/rss+xml" title="New documents" href="https://raw.githubusercontent.com/GU57AV/east-lyme-records/main/feeds/documents.xml">
 <link rel="alternate" type="application/rss+xml" title="Weekly recap" href="/recap.xml">
+<link rel="alternate" type="application/rss+xml" title="Budget updates" href="/budget.xml">
 </head>
 <body>
 <header class="site">
@@ -397,11 +400,15 @@ def build(out, base):
     # reports index
     items = "".join(f'<li><a href="{site_path(r)}">{esc(t)}</a></li>'
                     for r, t in sorted(reports, key=lambda x: (x[0].count("/"), x[1]))
-                    if "/digest/" not in r and "/recap/" not in r)
+                    if "/digest/" not in r and "/recap/" not in r and "/budget/" not in r)
     digests = sorted((r for r in reports if "/digest/" in r[0]), reverse=True)
     dig = "".join(f'<li><a href="{site_path(r)}">{esc(t)}</a></li>' for r, t in digests)
     recaps = sorted((r for r in reports if re.search(r"/recap/20\d\d-W", r[0])), reverse=True)
     rec = "".join(f'<li><a href="{site_path(r)}">{esc(t)}</a></li>' for r, t in recaps)
+    budgets = sorted((r for r in reports if re.search(r"/budget/(town|school)-", r[0])),
+                     key=lambda r: budget_date(r[0]), reverse=True)
+    bud = "".join(f'<li><a href="{site_path(r)}">{esc(t)}</a> <span class="small">{esc(budget_date(r))}</span></li>'
+                  for r, t in budgets)
     if not (out / "reports/index.html").exists():
         site.write("/reports/", "Reports",
                    "<h1>Reports</h1><p>Produced automatically from the archive and updated with every run.</p>"
@@ -409,6 +416,10 @@ def build(out, base):
                    + (f'<h2>Weekly recaps</h2><p class="small">Written automatically from the week\'s agendas and '
                       f'minutes and checked before publishing. <a href="/reports/recap/">About the recaps</a> · <a href="/recap.xml">RSS feed</a></p>'
                       f"<ul>{rec}</ul>" if rec else "")
+                   + (f'<h2>Budget updates</h2><p class="small">What changed when new Town or school budget documents '
+                      f'were posted, and what explanation the documents give. Written automatically and checked before '
+                      f'publishing. <a href="/reports/budget/">About the budget updates</a> · <a href="/budget.xml">RSS '
+                      f'feed</a></p><ul>{bud}</ul>' if bud else "")
                    + (f"<h2>Weekly digests</h2><ul>{dig}</ul>" if dig else ""))
     if changes and not (out / "changes/index.html").exists():
         lst = "".join(f'<li><a href="{site_path(r)}">{esc(t)}</a></li>' for r, t in sorted(changes, reverse=True))
@@ -418,6 +429,7 @@ def build(out, base):
 
     foia_count = build_foia(site)
     build_recap_feed(site)
+    build_budget(site)
 
     # search data
     blist = sorted({d["b"] for d in docs})
@@ -497,7 +509,7 @@ def build(out, base):
     toggle = "".join(f'<button type="button" class="ptab" data-period="{i}" aria-pressed="{"true" if i == 0 else "false"}">'
                      f'{esc(label)}</button>' for i, (label, _) in enumerate(periods))
     bcards = "".join(bcard(b) for b in sorted(blist, key=lambda b: -counts[b]))
-    home = HOME_BODY.format(recap=latest_recap(), n=f"{len(docs):,}", nb=len(blist), added=f"{added30:,}", fy=first_year, ly=today.year,
+    home = HOME_BODY.format(recap=latest_budget() + latest_recap(), n=f"{len(docs):,}", nb=len(blist), added=f"{added30:,}", fy=first_year, ly=today.year,
                             cards=cards, bcards=bcards, asof=esc(site.built), toggle=toggle)
     site.write("/", SITE_NAME, home)
 
@@ -548,6 +560,62 @@ def build_recap_feed(site):
            + "".join(items) + "</channel></rss>\n")
     (site.out / "recap.xml").write_text(xml, encoding="utf-8")
     return len(items)
+
+
+def budget_date(rel):
+    m = re.search(r"(20\d\d-\d\d-\d\d)-[0-9a-f]{6}\.md$", rel)
+    return m.group(1) if m else ""
+
+
+def budget_files():
+    return sorted((f for f in (ROOT / "reports" / "budget").glob("*.md") if budget_date(f.name)),
+                  key=lambda f: budget_date(f.name), reverse=True)
+
+
+def build_budget(site):
+    """Budget updates (reports/budget/): copy their chart images, and write the RSS feed /budget.xml with each
+    update's full text, absolute links and charts. Updates reach main only when the editor merges their PR."""
+    from email.utils import format_datetime
+    base = ROOT / "reports" / "budget"
+    for svg in base.glob("*.svg"):
+        dest = site.out / "reports" / "budget" / svg.name
+        dest.parent.mkdir(parents=True, exist_ok=True)
+        shutil.copy2(svg, dest)
+    items = []
+    for f in budget_files()[:20]:
+        rel = f.relative_to(ROOT).as_posix()
+        text = f.read_text(encoding="utf-8")
+        html_body = rewrite_links(rel, md_to_html(re.sub(r"\A#[^\n]*\n", "", text)))
+        html_body = re.sub(r'(href|src)="/', lambda m: f'{m.group(1)}="{site.base}/', html_body)
+        when = dt.datetime.combine(dt.date.fromisoformat(budget_date(f.name)), dt.time(17), dt.timezone.utc)
+        url = site.base + site_path(rel)
+        items.append(f"<item><title>{esc(first_heading(text, f.stem))}</title><link>{esc(url)}</link>"
+                     f'<guid isPermaLink="true">{esc(url)}</guid><pubDate>{format_datetime(when)}</pubDate>'
+                     f"<description>{esc(html_body)}</description></item>")
+    xml = ('<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0"><channel>'
+           f"<title>East Lyme Records: budget updates</title><link>{esc(site.base)}/reports/budget/</link>"
+           "<description>When the Town of East Lyme or its schools post new budget documents: what changed and "
+           "what explanation the documents give. Drafted automatically from the documents and checked before "
+           "publishing. Unofficial; the Town's and the school district's documents are the official source."
+           "</description><language>en-us</language>" + "".join(items) + "</channel></rss>\n")
+    (site.out / "budget.xml").write_text(xml, encoding="utf-8")
+    return len(items)
+
+
+def latest_budget():
+    """Home page block for a budget update published in the last 45 days (so it shows in budget season only)."""
+    files = budget_files()
+    if not files or dt.date.fromisoformat(budget_date(files[0].name)) < dt.date.today() - dt.timedelta(days=45):
+        return ""
+    rel = files[0].relative_to(ROOT).as_posix()
+    text = files[0].read_text(encoding="utf-8")
+    m = re.search(r"^## What was posted[ \t]*\n(.*?)(?=^## |\Z)", text, re.M | re.S)
+    hl = rewrite_links(rel, md_to_html(m.group(1).strip())) if m else ""
+    url = site_path(rel)
+    return (f'<div class="recap"><p class="kicker">Budget update · written automatically, checked before publishing</p>'
+            f'<h3><a href="{url}">{esc(first_heading(text, files[0].stem))}</a></h3>{hl}'
+            f'<p class="small"><a href="{url}">What changed and why</a> · '
+            f'<a href="/reports/budget/">All budget updates</a> · <a href="/budget.xml">RSS feed</a></p></div>')
 
 
 def latest_recap():
@@ -735,6 +803,7 @@ DOWNLOADS_BODY = """
 <li><a href="https://raw.githubusercontent.com/GU57AV/east-lyme-records/main/feeds/calendar.xml">Town calendar changes</a></li>
 <li><a href="https://raw.githubusercontent.com/GU57AV/east-lyme-records/main/feeds/digest.xml">Weekly digest</a></li>
 <li><a href="https://eastlyme.org/recap.xml">Weekly recap</a> (the full article each week)</li>
+<li><a href="https://eastlyme.org/budget.xml">Budget updates</a> (what changed when new budget documents are posted)</li>
 </ul>
 <p>Everything else (metadata, fingerprints, blockchain proofs, full history) is in the
 <a href="{repo}">GitHub repository</a>.</p>

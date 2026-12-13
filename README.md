@@ -25,6 +25,8 @@ See [Getting updates](#getting-updates).
 
 **Weekly recap:** a short article each week about what the boards did, drafted automatically by an AI model from that week's agendas and minutes, checked before it's published, with every statement linked to its source: [reports/recap](reports/recap/README.md), also on the front page of [eastlyme.org](https://eastlyme.org). Follow it in a news-reader (RSS) app: [eastlyme.org/recap.xml](https://eastlyme.org/recap.xml).
 
+**Budget updates:** when the Town or the schools post new budget documents, a short report on what changed and what explanation, if any, the documents give, with charts of the figures over the years. Drafted automatically by an AI model, every amount checked against the document it cites, and reviewed before it's published: [reports/budget](reports/budget/README.md), RSS at [eastlyme.org/budget.xml](https://eastlyme.org/budget.xml). The Town's budget pages (Finance department, every fiscal year since 2010-11) are archived like the boards' records.
+
 ## Start here: how to use this archive
 
 New to GitHub? This section walks through everything step by step. You don't need an account to

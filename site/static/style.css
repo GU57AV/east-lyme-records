@@ -249,3 +249,5 @@ ol.posts { list-style: none; padding: 0; margin: 1rem 0; }
 .mod { margin-left: .6rem; display: inline-flex; gap: .6rem; font-size: .8rem; }
 .pbody p { margin: 0 0 .6rem; overflow-wrap: anywhere; }
 .pbody p:last-child { margin-bottom: 0; }
+main img[src$=".svg"] { max-width: 100%; height: auto; border: 1px solid var(--line); border-radius: 8px; background: #fff; }
+main details { margin: .5rem 0 1rem; } main summary { cursor: pointer; color: var(--muted); }
