@@ -23,7 +23,7 @@ November 29, 2026; since then the archive keeps itself current on its own.
 [weekly digest](https://raw.githubusercontent.com/GU57AV/east-lyme-records/main/feeds/digest.xml).
 See [Getting updates](#getting-updates).
 
-**Weekly recap:** a short article each week about what the boards did, drafted automatically by an AI model from that week's agendas and minutes, checked before it's published, with every statement linked to its source: [reports/recap](reports/recap/README.md), also on the front page of [eastlyme.org](https://eastlyme.org).
+**Weekly recap:** a short article each week about what the boards did, drafted automatically by an AI model from that week's agendas and minutes, checked before it's published, with every statement linked to its source: [reports/recap](reports/recap/README.md), also on the front page of [eastlyme.org](https://eastlyme.org). Follow it in a news-reader (RSS) app: [eastlyme.org/recap.xml](https://eastlyme.org/recap.xml).
 
 ## Start here: how to use this archive
 

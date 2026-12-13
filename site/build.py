@@ -176,6 +176,7 @@ def page(title, body, url, base, description="", built=""):
 <link rel="stylesheet" href="/style.css">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="alternate" type="application/rss+xml" title="New documents" href="https://raw.githubusercontent.com/GU57AV/east-lyme-records/main/feeds/documents.xml">
+<link rel="alternate" type="application/rss+xml" title="Weekly recap" href="/recap.xml">
 </head>
 <body>
 <header class="site">
@@ -406,7 +407,7 @@ def build(out, base):
                    "<h1>Reports</h1><p>Produced automatically from the archive and updated with every run.</p>"
                    f"<ul>{items}</ul>"
                    + (f'<h2>Weekly recaps</h2><p class="small">Written automatically from the week\'s agendas and '
-                      f'minutes and checked before publishing. <a href="/reports/recap/">About the recaps</a></p>'
+                      f'minutes and checked before publishing. <a href="/reports/recap/">About the recaps</a> · <a href="/recap.xml">RSS feed</a></p>'
                       f"<ul>{rec}</ul>" if rec else "")
                    + (f"<h2>Weekly digests</h2><ul>{dig}</ul>" if dig else ""))
     if changes and not (out / "changes/index.html").exists():
@@ -416,6 +417,7 @@ def build(out, base):
                    f"<ul>{lst}</ul>")
 
     foia_count = build_foia(site)
+    build_recap_feed(site)
 
     # search data
     blist = sorted({d["b"] for d in docs})
@@ -518,6 +520,36 @@ def build(out, base):
         sys.exit(f"Files over 24 MB: {big}")
 
 
+def build_recap_feed(site):
+    """RSS feed of the published weekly recaps (reports/recap/), newest first, with each recap's full text and
+    absolute links, at /recap.xml. Rebuilt with the site, so a recap enters the feed when its pull request is merged."""
+    from email.utils import format_datetime
+    files = sorted((ROOT / "reports" / "recap").glob("20*-W*.md"), reverse=True)[:20]
+    items = []
+    for f in files:
+        rel = f.relative_to(ROOT).as_posix()
+        text = f.read_text(encoding="utf-8")
+        title = first_heading(text, f.stem).replace("This week in East Lyme: ", "Week of ")
+        body = re.sub(r"\A#[^\n]*\n", "", text)
+        html_body = rewrite_links(rel, md_to_html(body))
+        html_body = re.sub(r'(href|src)="/', lambda m: f'{m.group(1)}="{site.base}/', html_body)
+        y, w = re.match(r"(\d{4})-W(\d{2})", f.stem).groups()
+        when = dt.datetime.combine(dt.date.fromisocalendar(int(y), int(w), 1) + dt.timedelta(days=7),
+                                   dt.time(12), dt.timezone.utc)  # the Monday after the week, when it's drafted
+        url = site.base + site_path(rel)
+        items.append(f"<item><title>{esc(title)}</title><link>{esc(url)}</link>"
+                     f'<guid isPermaLink="true">{esc(url)}</guid><pubDate>{format_datetime(when)}</pubDate>'
+                     f"<description>{esc(html_body)}</description></item>")
+    xml = ('<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0"><channel>'
+           f"<title>East Lyme Records: weekly recap</title><link>{esc(site.base)}/reports/recap/</link>"
+           "<description>A short article each week about what East Lyme's boards and commissions did, drafted "
+           "automatically from the meeting agendas and minutes and checked before publishing. Unofficial; the "
+           "Town's records are the official source.</description><language>en-us</language>"
+           + "".join(items) + "</channel></rss>\n")
+    (site.out / "recap.xml").write_text(xml, encoding="utf-8")
+    return len(items)
+
+
 def latest_recap():
     """Home page block for the newest weekly recap (reports/recap/). Recaps reach main only when the editor
     merges the pull request with the draft, so whatever is here has been approved."""
@@ -533,7 +565,7 @@ def latest_recap():
     return (f'<div class="recap"><p class="kicker">Weekly recap · written automatically, checked before publishing</p>'
             f'<h3><a href="{url}">{esc(title)}</a></h3>{hl}'
             f'<p class="small"><a href="{url}">Read the recap</a> (numbers in brackets link to each source) · '
-            f'<a href="/reports/recap/">All recaps</a></p></div>')
+            f'<a href="/reports/recap/">All recaps</a> · <a href="/recap.xml">RSS feed</a></p></div>')
 
 
 STATUS = {"pending": "Pending", "partial": "Partly answered", "complete": "Complete", "denied": "Denied",
@@ -702,6 +734,7 @@ DOWNLOADS_BODY = """
 <li><a href="https://raw.githubusercontent.com/GU57AV/east-lyme-records/main/feeds/reminders.xml">Deadline reminders</a></li>
 <li><a href="https://raw.githubusercontent.com/GU57AV/east-lyme-records/main/feeds/calendar.xml">Town calendar changes</a></li>
 <li><a href="https://raw.githubusercontent.com/GU57AV/east-lyme-records/main/feeds/digest.xml">Weekly digest</a></li>
+<li><a href="https://eastlyme.org/recap.xml">Weekly recap</a> (the full article each week)</li>
 </ul>
 <p>Everything else (metadata, fingerprints, blockchain proofs, full history) is in the
 <a href="{repo}">GitHub repository</a>.</p>
