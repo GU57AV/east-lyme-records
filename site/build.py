@@ -707,15 +707,46 @@ def budget_banner():
             f'<a class="cta" href="/budget/">Review the budget &rarr;</a></section>')
 
 
+BUDGET_PARTS = ("board_of_education", "town_operations", "debt_and_capital")
+BUDGET_PART_NAMES = {"board_of_education": "Board of Education", "town_operations": "Town operations",
+                     "debt_and_capital": "Debt and capital"}
+
+
+def adopted_budgets() -> dict:
+    """The Town's adopted budgets by fiscal year, read by hand from its budget summaries (site/data). Each year's
+    parts must add up to its total, or the build stops."""
+    data = json.loads((Path(__file__).resolve().parent / "data" / "adopted_budgets.json").read_text(encoding="utf-8"))
+    out = {}
+    for y, r in data["years"].items():
+        parts = r["town_operations"] + r["debt_service"] + r["capital"] + r["board_of_education"]
+        if parts != r["total"]:
+            raise SystemExit(f"adopted_budgets.json FY{y}: parts add up to {parts:,}, not the total {r['total']:,}")
+        out[y] = {**r, "debt_and_capital": r["debt_service"] + r["capital"]}
+    return out
+
+
 def town_finance():
+    """The state's open data (state/town_finance.json, refreshed by the archive bot) plus the Town's own adopted
+    budgets. The state's 'spending cap' budget figure is not used: it leaves out costs such as debt service and
+    special education, so it is far below the real budget."""
     f = ROOT / "state" / "town_finance.json"
     try:
-        return json.loads(f.read_text(encoding="utf-8")) if f.exists() else {}
+        fin = json.loads(f.read_text(encoding="utf-8")) if f.exists() else {}
     except ValueError:
-        return {}
+        fin = {}
+    ser = fin.setdefault("series", {})
+    ser.pop("adopted_budget", None)
+    fin.get("sources", {}).pop("adopted_budget", None)
+    bud = adopted_budgets()
+    ser["adopted_budget"] = {y: r["total"] for y, r in bud.items()}
+    ser["school_budget"] = {y: r["board_of_education"] for y, r in bud.items()}
+    ser["town_budget"] = {y: r["total"] - r["board_of_education"] for y, r in bud.items()}
+    fin["budgets"] = bud
+    return fin
 
 
-FIN_NAMES = {"adopted_budget": "Adopted budget", "total_spending": "Total spending (audited)",
+FIN_NAMES = {"adopted_budget": "Adopted budget (total)", "school_budget": "Board of Education",
+             "town_budget": "Town (operations, debt, capital)", "total_spending": "Total spending (audited)",
              "property_tax": "Property tax collected (audited)", "net_grand_list": "Grand list (assessed)",
              "equalized_grand_list": "Grand list (market value, state estimate)"}
 
@@ -737,6 +768,48 @@ def growth_chart(fin, base="2019", keys=("adopted_budget", "net_grand_list", "eq
                        marks=marks, baseline=100)
 
 
+def budget_chart(bud, w=640, h=320):
+    """The adopted budget each year, stacked: Board of Education, Town operations, debt and capital."""
+    return charts.stacked([(f"FY{y[2:]}", [r[p] for p in BUDGET_PARTS]) for y, r in sorted(bud.items())],
+                          [BUDGET_PART_NAMES[p] for p in BUDGET_PARTS], "Adopted budget by fiscal year, by part",
+                          fmt=charts.money, w=w, h=h)
+
+
+ITEMS = (("total", "Total budget"), ("board_of_education", "Board of Education"),
+         ("town_operations", "Town operations"), ("debt_service", "Debt service"), ("capital", "Cash capital"))
+
+
+def item_growth_chart(bud, w=640, h=300):
+    """Each budget item as a share of its first year's amount (= 100), so their growth can be compared."""
+    ys = sorted(bud)
+    # same colors as the stacked chart: schools, Town operations, debt; then the total
+    out = [(name, {f"FY{y[2:]}": 100 * bud[y][k] / bud[ys[0]][k] for y in ys})
+           for k, name in (ITEMS[1], ITEMS[2], ITEMS[3], ITEMS[0])]
+    return charts.line(out, f"Growth of each part of the budget since fiscal year {ys[0]}, {ys[0]} = 100",
+                       fmt=lambda v: f"{v:.0f}", w=w, h=h, baseline=100)
+
+
+def item_growth_table(bud):
+    """Change from the year before for every item, plus the whole period and the average yearly rate."""
+    ys = sorted(bud)
+    first, last, n = ys[0], ys[-1], len(ys) - 1
+    head = "".join(f"<th>{esc(name)}</th>" for _, name in ITEMS)
+    rows = ""
+    for y in reversed(ys):
+        prev = str(int(y) - 1)
+        cells = "".join(f'<td class="nw">{charts.money(bud[y][k])}'
+                        + (f' <span class="small">({pct(bud[prev][k], bud[y][k]):+.1f}%)</span>' if prev in bud else "")
+                        + "</td>" for k, _ in ITEMS)
+        rows += f"<tr><th>FY{y}</th>{cells}</tr>"
+    tot = "".join(f'<td class="nw"><b>{pct(bud[first][k], bud[last][k]):+.0f}%</b></td>' for k, _ in ITEMS)
+    avg = "".join(f'<td class="nw">{100 * ((bud[last][k] / bud[first][k]) ** (1 / n) - 1):+.1f}%</td>' for k, _ in ITEMS)
+    return (f'<div class="tbl"><table><tr><th>Fiscal year</th>{head}</tr>'
+            f'<tr><th>FY{first}–FY{last}</th>{tot}</tr><tr><th>Average per year</th>{avg}</tr>{rows}</table></div>'
+            '<p class="small">Each amount is followed by its change from the year before. Cash capital is small and '
+            'swings from year to year, so it is left out of the chart. "Average per year" is the steady yearly '
+            'rate that gives the same overall change.</p>')
+
+
 def growth_summary(fin, base="2019"):
     """Plain sentences comparing budget and grand list growth; every figure is computed from the state data."""
     ser = fin.get("series", {})
@@ -745,10 +818,16 @@ def growth_summary(fin, base="2019"):
         return ""
     end = max(y for y in bud if y in net)
     b, n = pct(bud[base], bud[end]), pct(net[base], net[end])
+    sch, twn = ser.get("school_budget", {}), ser.get("town_budget", {})
+    split = ""
+    if base in sch and end in sch:
+        split = (f" Within the budget, the Board of Education's share grew {pct(sch[base], sch[end]):.0f}% and the "
+                 f"Town's (operations, debt and capital) {pct(twn[base], twn[end]):.0f}%; in fiscal year {end} the "
+                 f"schools were {100 * sch[end] / bud[end]:.0f}% of the total.")
     txt = (f"From fiscal year {base} to {end}, the adopted budget grew <b>{b:.0f}%</b> and the assessed grand list "
            f"grew <b>{n:.0f}%</b>, so the budget grew {'faster' if b > n else 'slower' if b < n else 'at the same rate'}. "
            "The assessed figure includes the jump from the town-wide revaluation of October 2021, first taxed in "
-           "fiscal year 2023.")
+           "fiscal year 2023." + split)
     if base in eq:
         e_end = max(eq)
         e = pct(eq[base], eq[e_end])
@@ -756,12 +835,13 @@ def growth_summary(fin, base="2019"):
         txt += (f" The state's estimate of full market value (the equalized grand list), which isn't affected by "
                 f"revaluations, grew <b>{e:.0f}%</b> from {base} to {e_end}"
                 + (f", while the budget grew {b2:.0f}% over the same years." if b2 is not None else "."))
-    return f'<p>{txt} <span class="small">(Percentages calculated from the state data below.)</span></p>'
+    return f'<p>{txt} <span class="small">(Percentages calculated from the figures below.)</span></p>'
 
 
 def finance_table(fin):
     ser = fin.get("series", {})
-    keys = [k for k in ("adopted_budget", "total_spending", "property_tax", "net_grand_list", "equalized_grand_list")
+    keys = [k for k in ("adopted_budget", "school_budget", "town_budget", "total_spending", "property_tax",
+                        "net_grand_list", "equalized_grand_list")
             if ser.get(k)]
     years = sorted({y for k in keys for y in ser[k]}, reverse=True)
     head = "".join(f"<th>{esc(FIN_NAMES[k])}</th>" for k in keys)
@@ -775,19 +855,39 @@ def finance_table(fin):
         rows += f"<tr><th>FY{y}</th>{cells}</tr>"
     srcs = " · ".join(f'<a href="{esc(v["url"])}">{esc(v["dataset"])}</a>'
                       for v in {d["url"]: d for d in fin.get("sources", {}).values()}.values())
+    bud = fin.get("budgets", {})
+    budsrc = " · ".join(f'<a href="{esc(r["source"])}" title="{esc(r["source_title"] + ", column " + r["column"], quote=True)}">'
+                        f'FY{y}</a>' for y, r in sorted(bud.items()))
+    notes = "".join(f' FY{y}: {esc(r["note"])}' for y, r in sorted(bud.items()) if r.get("note"))
     return (f'<details><summary>The numbers, by fiscal year (change from the year before)</summary><div class="tbl"><table>'
             f'<tr><th>Fiscal year</th>{head}</tr>{rows}</table></div></details>'
-            f'<p class="small">Source: State of Connecticut open data, {srcs}. A fiscal year runs July 1 to June 30 '
-            'and is named by the year it ends; a grand list dated October 1 pays for the fiscal year that begins 21 '
-            'months later. The adopted budget is as certified for the state\'s municipal spending cap, which can leave '
-            'out some items such as debt service.</p>')
+            f'<p class="small">Budgets: the Town of East Lyme\'s adopted General Fund budget for each year, from its own '
+            f'budget summaries ({budsrc}); every year\'s parts add up to its total.{notes} Spending, property tax and '
+            f'grand lists: State of Connecticut open data, {srcs}. A fiscal year runs July 1 to June 30 and is named by '
+            'the year it ends; a grand list dated October 1 pays for the fiscal year that begins 21 months later.</p>')
 
 
 def finance_section():
     fin = town_finance()
     if not fin.get("series"):
         return ""
-    return ('<h2 id="growth">Is the budget growing faster than property values?</h2>'
+    bud = fin.get("budgets", {})
+    latest = max(bud) if bud else None
+    lead = ""
+    if latest:
+        r = bud[latest]
+        lead = ('<h2 id="adopted">The budget, year by year</h2>'
+                f'<p>The fiscal year {latest} budget is <b>{charts.money(r["total"])}</b>: the Board of Education '
+                f'{charts.money(r["board_of_education"])} ({100 * r["board_of_education"] / r["total"]:.0f}%), Town '
+                f'operations {charts.money(r["town_operations"])}, and debt payments and capital '
+                f'{charts.money(r["debt_and_capital"])}.</p>'
+                f'<div class="chartbox">{charts.responsive(budget_chart(bud), budget_chart(bud, w=380, h=320))}</div>'
+                '<h2 id="items">How fast each part is growing</h2>'
+                '<p class="small">Each line starts at 100 in the first year; a line at 140 means that part is 40% '
+                'bigger than it was then.</p>'
+                f'<div class="chartbox">{charts.responsive(item_growth_chart(bud), item_growth_chart(bud, w=380, h=300))}</div>'
+                + item_growth_table(bud))
+    return (lead + '<h2 id="growth">Is the budget growing faster than property values?</h2>'
             '<p class="small">The grand list is the total value of taxable property in town; the budget is mostly '
             'paid for by taxing it. When the budget grows faster than the grand list, the tax rate goes up.</p>'
             f'<div class="chartbox">{charts.responsive(growth_chart(fin), growth_chart(fin, w=380, h=300))}</div>'
@@ -964,12 +1064,10 @@ def numbers_band(docs, periods, site):
     if fin.get("series"):
         tiles.append(("Budget and property values", "/budget/#growth", "Growth since fiscal year 2019 (2019 = 100)",
                       growth_chart(fin, w=TILE_W, h=TILE_H), "Compare budget growth with the grand list"))
-        bud = fin["series"].get("adopted_budget", {})
+        bud = fin.get("budgets", {})
         if bud:
-            tiles.append(("Adopted budget", "/budget/", "Town budget by fiscal year",
-                          charts.bars([(f"FY{y[2:]}", v) for y, v in bud.items()], "Adopted budget by fiscal year",
-                                      fmt=charts.money, w=TILE_W, h=TILE_H, highlight={f"FY{max(bud)[2:]}"}),
-                          "Budget documents, year by year"))
+            tiles.append(("Adopted budget", "/budget/#growth", "Town and school budget by fiscal year",
+                          budget_chart(bud, w=TILE_W, h=TILE_H), "Budget documents, year by year"))
     this_year = dt.date.today().year
     per_year = {}
     for d in docs:

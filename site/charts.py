@@ -152,6 +152,50 @@ def bars(items: list[tuple[str, float]], label: str, fmt=lambda v: f"{v:,.0f}", 
     return _fallback("".join(o))
 
 
+def stacked(items: list[tuple[str, list[float]]], names: list[str], label: str, fmt=lambda v: f"{v:,.0f}",
+            w=640, h=300) -> str:
+    """Stacked vertical bars: (label, [part per name]) per bar, bottom part first, with a legend and each bar's
+    total above it. Part i uses color .ch-s{i}."""
+    if not items:
+        return ""
+    hi = max(sum(parts) for _, parts in items) or 1
+    step = nice_step(hi)
+    hi = -(-hi // step) * step
+    legend, lx, row = [], 54, 0
+    for i, name in enumerate(names):
+        width = 28 + 6.6 * len(name)
+        if lx + width > w - 10 and lx > 54:
+            lx, row = 54, row + 1
+        legend.append((i, name, lx, 12 + 20 * row))
+        lx += width + 14
+    L, R, T, B = 54, 10, 20 * (row + 1) + 24, 30
+    pw, ph = w - L - R, h - T - B
+    Y = lambda v: T + ph - ph * v / hi
+    o = _frame(w, h, label)
+    for i, name, lx, ly in legend:
+        o.append(f'<rect class="ch-s{i % PALETTE}" x="{lx}" y="{ly - 10}" width="12" height="12" rx="2"/>'
+                 f'<text class="ch-t" x="{lx + 18}" y="{ly}">{esc(name)}</text>')
+    v = 0.0
+    while v <= hi + step / 2:
+        o.append(f'<line class="ch-grid" x1="{L}" x2="{w - R}" y1="{Y(v):.1f}" y2="{Y(v):.1f}"/>'
+                 f'<text class="ch-t ch-y" x="{L - 6}" y="{Y(v) + 4:.1f}">{esc(fmt(v))}</text>')
+        v += step
+    slot = pw / len(items)
+    bw = min(46, slot * 0.72)
+    for i, (lab, parts) in enumerate(items):
+        x = L + slot * i + (slot - bw) / 2
+        base = 0.0
+        for j, part in enumerate(parts):
+            o.append(f'<rect class="ch-s{j % PALETTE}" x="{x:.1f}" y="{Y(base + part):.1f}" width="{bw:.1f}" '
+                     f'height="{max(0, Y(base) - Y(base + part)):.1f}"><title>{esc(lab)}, {esc(names[j])}: '
+                     f'{esc(fmt(part))}</title></rect>')
+            base += part
+        o.append(f'<text class="ch-t ch-v" x="{x + bw / 2:.1f}" y="{Y(base) - 5:.1f}">{esc(fmt(base))}</text>'
+                 f'<text class="ch-t ch-x" x="{x + bw / 2:.1f}" y="{h - 10}">{esc(lab)}</text>')
+    o.append("</svg>")
+    return _fallback("".join(o))
+
+
 def hbars(rows: list[tuple[str, float, str]], label: str, maxv: float = 100, suffix: str = "%", w=640) -> str:
     """Horizontal bars: (label, value, css class) per row, e.g. on-time share by board with a grade color."""
     if not rows:
