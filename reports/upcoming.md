@@ -1,6 +1,6 @@
 # Upcoming posting deadlines
 
-_Updated Dec 12, 2026 6:08 PM ET. Unofficial and automatic._
+_Updated Dec 14, 2026 1:25 AM ET. Unofficial and automatic._
 
 Meetings come from the Town calendar (including special meetings, once they are on it) and from each board's published schedule of meetings. Agendas and special-meeting notices are due at least 24 hours before the meeting; minutes are due within seven days after a meeting (Connecticut FOI Act, CGS § 1-225). A special meeting not yet on the calendar can't be predicted, and a scheduled meeting may be cancelled. Schedules are often scanned, so a date can occasionally be misread or missed.
 
@@ -21,3 +21,6 @@ Meetings come from the Town calendar (including special meetings, once they are 
 | by the end of Thu Dec 17 | Minutes | Youth, Family and Human Services Commission | Thu Dec 10, 2026 | not posted yet |
 | by Fri Dec 18, 9:00 AM | Agenda | Inland Wetlands Agency | Sat Dec 19, 2026 | not posted yet |
 | by the end of Fri Dec 18 | Minutes | Water & Sewer Commission | Fri Dec 11, 2026 | not posted yet |
+| by the end of Mon Dec 21 | Minutes | Board of Education | Mon Dec 14, 2026 | not posted yet |
+| by the end of Mon Dec 21 | Minutes | Board of Police Commissioners | Mon Dec 14, 2026 | not posted yet |
+| by the end of Mon Dec 21 | Minutes | Commission On Aging | Mon Dec 14, 2026 | not posted yet |

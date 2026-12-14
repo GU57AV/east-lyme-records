@@ -1,11 +1,12 @@
 # Town calendar cross-check
 
-_Updated Dec 13, 2026 2:16 PM ET. Unofficial and automatic._
+_Updated Dec 14, 2026 1:25 AM ET. Unofficial and automatic._
 
 Meetings on the [Town calendar](https://eltownhall.com/news-and-events/calendar/) in the 30 days before and after today, for boards whose records this archive has fully imported, with whether an agenda and minutes have been posted. Snapshots of the calendar, with every change to every entry, are kept in [calendar/](../calendar/). The calendar is not the legal notice of a meeting, and entries can be changed at any time, so this is a cross-check, not proof.
 
 | When | Meeting | Board | Agenda | Minutes |
 |---|---|---|---|---|
+| Wed Jan 13, 2027 7:00 PM | Conservation Of Natural Resources | Conservation of Natural Resources Commission | not found | — |
 | Tue Jan 12, 2027 7:00 PM | Planning Commission | Planning Commission | not found | — |
 | Mon Jan 11, 2027 5:00 PM | COA | Commission On Aging | not found | — |
 | Fri Jan 8, 2027 7:00 PM | Parks & Rec Commission | Parks & Recreation Commission | not found | — |

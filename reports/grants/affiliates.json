@@ -1,0 +1,54 @@
+{
+ "source": "Connecticut Business Registry, data.ct.gov (https://data.ct.gov/d/ka36-64k6)",
+ "orgs": {
+  "giving garden": {
+   "name": "Giving Garden",
+   "match": {
+    "name": "EAST LYME GIVING GARDEN, INC.",
+    "status": "Active",
+    "type": "Non-Stock",
+    "url": "https://service.ct.gov/business/s/onlinebusinesssearch?businessNameEn=EAST LYME GIVING GARDEN, INC."
+   },
+   "people": [
+    {
+     "name": "Bruce Cohen",
+     "role": "Director",
+     "town_boards": []
+    }
+   ]
+  },
+  "niantic main street": {
+   "name": "Niantic Main Street",
+   "match": null
+  },
+  "safe futures": {
+   "name": "Safe Futures",
+   "match": null
+  },
+  "sexual assault crisis center of eastem ct": {
+   "name": "Sexual Assault Crisis Center of Eastem CT, Inc.",
+   "match": null
+  },
+  "shoreline soup kitchens and pantries": {
+   "name": "Shoreline Soup Kitchens and Pantries",
+   "match": null
+  },
+  "warriors for warriors": {
+   "name": "Warriors for Warriors",
+   "match": {
+    "name": "WARRIORS FOR WARRIORS INC.",
+    "status": "Active",
+    "type": "Non-Stock",
+    "url": "https://service.ct.gov/business/s/onlinebusinesssearch?businessNameEn=WARRIORS FOR WARRIORS INC."
+   },
+   "people": [
+    {
+     "name": "David Lopriore",
+     "role": "Director",
+     "town_boards": []
+    }
+   ]
+  }
+ },
+ "checked_utc": "2026-12-14T06:29:49+00:00"
+}
