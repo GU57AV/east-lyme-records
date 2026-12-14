@@ -964,8 +964,11 @@ def mill_projection():
         b = budget(bd["operating_growth"][bk], bd.get("debt_service_increase", {}).get(bk, 0))
         levy = (b - rv["non_tax"] - rv["fund_balance"] - rv["other_tax"]) / rv["collection_rate"]
         mill = 1000 * levy / total
+        prior_other = pg["net_total"] - prior_re
         cases[name] = {"grand_list": total, "budget": b, "levy": levy, "mill": mill,
                        "re_tax_change": 100 * (re_ * mill / 1000 / prior_re_tax - 1),
+                       "other_tax_change": 100 * ((total - re_) * mill / (prior_other * pr["mill_rate"]) - 1),
+                       "all_tax_change": 100 * (total * mill / (pg["net_total"] * pr["mill_rate"]) - 1),
                        "gl_change": 100 * (total / pg["net_total"] - 1)}
     same_gl = 1000 * cases["mid"]["levy"] / (pg["net_total"] * 1.01)  # one more year of ordinary growth
     return {"p": p, "cases": cases, "same_gl": same_gl, "fy0_total": fy0.get("total")}
@@ -992,8 +995,11 @@ def mill_box(m):
         big = f'about {c["mid"]["mill"]:.1f}'
         rng = f'likely {c["low"]["mill"]:.1f} to {c["high"]["mill"]:.1f}'
     reval = (f'<p>FY{prior["fiscal_year"]}: {prior["mill_rate"]:.2f}. The rate falls because the 2026 revaluation '
-             f'raises assessments; taxes still go up. Taxes to raise: about {charts.money(c["mid"]["levy"])} '
-             f'({100 * (c["mid"]["levy"] / prior["levy"] - 1):+.0f}%).</p>' if p["grand_list"].get("revaluation") else
+             f'raises assessments; taxes still go up.</p><ul class="mb-t">'
+             f'<li>Homes, land and buildings: <b>about {c["mid"]["re_tax_change"]:+.0f}%</b></li>'
+             f'<li>Cars and business equipment: about {c["mid"]["other_tax_change"]:+.0f}%</li>'
+             f'<li>All property tax: about {c["mid"]["all_tax_change"]:+.0f}% '
+             f'({charts.money(c["mid"]["levy"])})</li></ul>' if p["grand_list"].get("revaluation") else
              f'<p>FY{prior["fiscal_year"]}: {prior["mill_rate"]:.2f}.</p>')
     return (f'<aside class="millbox" aria-label="{esc(head)}"><p class="mb-k">{esc(head)}</p>'
             f'<p class="mb-n">{esc(big)} <span>mills</span></p><p class="mb-r">{esc(rng)}</p>{reval}'

@@ -328,6 +328,8 @@ svg.chart { display: block; width: 100%; height: auto; overflow: visible; }
 .millbox .mb-n { font: 700 2rem/1.1 var(--serif); margin: .15rem 0 .1rem; }
 .millbox .mb-n span { font-size: .95rem; font-weight: 500; color: var(--muted); }
 .millbox .mb-r { color: var(--muted); }
+.millbox .mb-t { margin: 0 0 .45rem; padding-left: 1.05rem; }
+.millbox .mb-t li { margin: .1rem 0; }
 .millbox .mb-u { font-size: .78rem; color: var(--muted); margin: .3rem 0 0; }
 @media (max-width: 720px) { .millbox { float: none; width: auto; margin: 0 0 1.2rem; } }
 
