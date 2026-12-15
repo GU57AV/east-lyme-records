@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-07T23:35:55+00:00",
+ "updated_utc": "2026-12-15T07:24:56+00:00",
  "source": "https://boards.eltownhall.com",
  "boards": {
   "5509": {
@@ -132,7 +132,7 @@
     "contact_form": "https://boards.eltownhall.com/board/contact/4445/1",
     "website": "https://eltownhall.com",
     "contact": "Diane Vitagliano",
-    "phone": "860-739-6931 ext. 1107"
+    "phone": "860-739-6931 x1107"
    }
   },
   "4449": {
@@ -259,13 +259,13 @@
    "url": "https://boards.eltownhall.com/board/4450",
    "seats": [
     {
-     "member": "Lauren McNamara",
-     "member_id": "42519",
+     "member": "Mark Hightower",
+     "member_id": "97213",
      "title": "Member",
-     "party": "Unaffiliated (On Elected Board - Republican for Minority Representation Purposes)",
+     "party": "Republican",
      "seat": "Seat 1",
      "status": "Active",
-     "start": "2023-12-04",
+     "start": "2026-12-10",
      "term_start": "2023-12-04",
      "term_end": "2027-12-06"
     },
@@ -329,7 +329,7 @@
     "contact_form": "https://boards.eltownhall.com/board/contact/4450/1",
     "website": "https://eltownhall.com",
     "contact": "Kevin Gervais",
-    "phone": "860-739-6931 ext. 1111"
+    "phone": "860-739-6931 x1111"
    }
   },
   "4529": {
@@ -712,7 +712,7 @@
     "contact_form": "https://boards.eltownhall.com/board/contact/4960/1",
     "website": "https://eltownhall.com",
     "contact": "Frank Lathrop",
-    "phone": "860-739-6931 ext. 1117"
+    "phone": "860-739-6931 x1117"
    }
   },
   "4841": {
@@ -1104,7 +1104,7 @@
    "contact": {
     "type": "Board",
     "total vacancies": "1",
-    "expiring soon": "1"
+    "expiring soon": "0"
    }
   },
   "5672": {
@@ -1245,7 +1245,7 @@
    ],
    "contact": {
     "website": "http://www.eltownhall.com",
-    "phone": "8607396931"
+    "phone": "860-739-6931"
    }
   },
   "4965": {
@@ -1611,7 +1611,7 @@
     "contact_form": "https://boards.eltownhall.com/board/contact/4453/1",
     "website": "https://eltownhall.com",
     "contact": "Gary Goeschel",
-    "phone": "860-739-6931 ext. 1105"
+    "phone": "860-739-6931 x1105"
    }
   },
   "5500": {
@@ -2111,7 +2111,7 @@
     "contact_form": "https://boards.eltownhall.com/board/contact/4528/1",
     "website": "https://eltownhall.com",
     "contact": "Gary Goeschel",
-    "phone": "860-739-6931 ext. 1105"
+    "phone": "860-739-6931 x1105"
    }
   },
   "5539": {
@@ -2270,7 +2270,7 @@
    ],
    "contact": {
     "website": "https://eltownhall.com",
-    "phone": "860-739-6782 or 860-739-6147"
+    "phone": "860-739-6782"
    }
   },
   "6576": {
@@ -2852,7 +2852,7 @@
     "contact_form": "https://boards.eltownhall.com/board/contact/4963/1",
     "website": "https://eltownhall.com",
     "contact": "Alex Klose",
-    "phone": "860-739-6931 ext. 1112"
+    "phone": "860-739-6931 x1112"
    }
   },
   "5207": {
@@ -3130,7 +3130,7 @@
     "contact_form": "https://boards.eltownhall.com/board/contact/4808/1",
     "website": "https://eltownhall.com",
     "contact": "Ben North",
-    "phone": "860-739-6931 ext. 1108"
+    "phone": "860-739-6931 x1108"
    }
   },
   "5546": {
@@ -3207,7 +3207,7 @@
     "contact_form": "https://boards.eltownhall.com/board/contact/4809/1",
     "website": "http://www.eltownhall.com",
     "contact": "Ben North",
-    "phone": "860-739-6931 ext. 1108"
+    "phone": "860-739-6931 x1108"
    }
   },
   "4810": {
@@ -3483,7 +3483,7 @@
     "contact_form": "https://boards.eltownhall.com/board/contact/4812/1",
     "website": "https://eltownhall.com",
     "contact": "Jessica Laroco",
-    "phone": "860-739-6931 ext. 1114"
+    "phone": "860-739-6931 x1114"
    }
   },
   "4813": {
@@ -3594,7 +3594,7 @@
     "contact_form": "https://boards.eltownhall.com/board/contact/4813/1",
     "website": "https://eltownhall.com",
     "contact": "Jessica Laroco",
-    "phone": "860-739-6931 ext. 1114"
+    "phone": "860-739-6931 x1114"
    }
   },
   "5562": {
@@ -6118,6 +6118,19 @@
    ]
   },
   {
+   "name": "Mark Hightower",
+   "member_id": "97213",
+   "appointments": [
+    {
+     "board_id": "4450",
+     "board": "Board of Finance",
+     "seat": "Member - Seat 1",
+     "start": "2026-12-10",
+     "end": "2027-12-06"
+    }
+   ]
+  },
+  {
    "name": "Regina Hitchery",
    "member_id": "42438",
    "appointments": [
@@ -7166,7 +7179,7 @@
      "board": "Board of Finance",
      "seat": "Member - Seat 1",
      "start": "2023-12-04",
-     "end": "2027-12-06"
+     "end": "2026-12-08"
     },
     {
      "board_id": "4450",
@@ -9094,6 +9107,23 @@
    "url": "https://eltownhall.com/government/boards-commissions/youth-services-commission/",
    "onboard_id": null,
    "staff": []
+  },
+  "town-budget": {
+   "name": "Town Budget (Finance Department)",
+   "url": "https://eltownhall.com/government/departments/finance/budget-information/",
+   "onboard_id": null,
+   "staff": [
+    {
+     "name": "Kevin Gervais Jr.",
+     "role": "Finance Director",
+     "email": "kgervais@eltownhall.com"
+    },
+    {
+     "name": "Mitch Nixon",
+     "role": "Deputy Finance Director/Purchasing Agent",
+     "email": "mnixon@eltownhall.com"
+    }
+   ]
   }
  }
 }
