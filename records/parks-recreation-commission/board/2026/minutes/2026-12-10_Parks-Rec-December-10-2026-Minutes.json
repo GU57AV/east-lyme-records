@@ -1,0 +1,29 @@
+{
+  "board": "parks-recreation-commission",
+  "kind": "minutes",
+  "year": "2026",
+  "subcommittee": false,
+  "link_text": "Parks & Rec December 10 2026 Minutes (pdf)",
+  "filename": "Parks-Rec-December-10-2026-Minutes.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2026/12/Parks-Rec-December-10-2026-Minutes.pdf",
+  "listing_page": "https://eltownhall.com/government/boards-commissions/parks-recreation-commission/parks-recreation-commission-2026-minutes/",
+  "upload_folder": "2026-12",
+  "first_seen_utc": "2026-12-15T04:23:56+00:00",
+  "seen_in_initial_import": false,
+  "not_on_site_at_utc": "2026-12-13T20:45:59+00:00",
+  "sha256": "b2ced511855c66ce61bcafa210f2ecae605efeffa99f195e1555c36be942815e",
+  "bytes": 168778,
+  "pages": 0,
+  "http_last_modified": "Mon, 14 Dec 2026 16:23:21 GMT",
+  "etag": "\"17c01ea-2934a-6629a75d573d2\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/parks-recreation-commission-2026/2026-12-10_Parks-Rec-December-10-2026-Minutes--b2ced511855c.pdf",
+  "versions": [
+    {
+      "sha256": "b2ced511855c66ce61bcafa210f2ecae605efeffa99f195e1555c36be942815e",
+      "bytes": 168778,
+      "retrieved_utc": "2026-12-15T04:23:56+00:00",
+      "http_last_modified": "Mon, 14 Dec 2026 16:23:21 GMT"
+    }
+  ]
+}

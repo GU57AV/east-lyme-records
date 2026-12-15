@@ -1,11 +1,12 @@
 # Town calendar cross-check
 
-_Updated Dec 14, 2026 1:25 AM ET. Unofficial and automatic._
+_Updated Dec 15, 2026 12:26 AM ET. Unofficial and automatic._
 
 Meetings on the [Town calendar](https://eltownhall.com/news-and-events/calendar/) in the 30 days before and after today, for boards whose records this archive has fully imported, with whether an agenda and minutes have been posted. Snapshots of the calendar, with every change to every entry, are kept in [calendar/](../calendar/). The calendar is not the legal notice of a meeting, and entries can be changed at any time, so this is a cross-check, not proof.
 
 | When | Meeting | Board | Agenda | Minutes |
 |---|---|---|---|---|
+| Thu Jan 14, 2027 12:00 AM | YFHSC | Youth, Family and Human Services Commission | not found | — |
 | Wed Jan 13, 2027 7:00 PM | Conservation Of Natural Resources | Conservation of Natural Resources Commission | not found | — |
 | Tue Jan 12, 2027 7:00 PM | Planning Commission | Planning Commission | not found | — |
 | Mon Jan 11, 2027 5:00 PM | COA | Commission On Aging | not found | — |
@@ -20,16 +21,17 @@ Meetings on the [Town calendar](https://eltownhall.com/news-and-events/calendar/
 | Wed Dec 23, 2026 6:00 PM | Fair Rent Commission | Fair Rent Commission | not found | — |
 | Tue Dec 22, 2026 6:00 PM | Playground Replacement Sub-Committee | Parks & Recreation Commission | not found | — |
 | Sat Dec 19, 2026 9:00 AM | IWA Site Walk | Inland Wetlands Agency | not found | — |
-| Thu Dec 17, 2026 7:00 PM | WELSCO (Waterford Town Hall) | Waterford-Shellfish Commission | not found | — |
+| Thu Dec 17, 2026 7:00 PM | WELSCO (Waterford Town Hall) | Waterford-Shellfish Commission | [posted](../records/waterford-east-lyme-shellfish-commission/board/2026/agendas/2026-12-17_WELSCO-December-17-2026-Agenda.md) | — |
 | Wed Dec 16, 2026 7:00 PM | Board of Selectmen | Board of Selectmen | [posted](../records/board-of-selectmen/board/2026/agendas/2026-12-16_BOS-December-16-2026-Agenda.md) | — |
 | Tue Dec 15, 2026 7:00 PM | Harbor Management Shellfish Commission | Harbor Management/Shellfish Commission | not found | — |
 | Tue Dec 15, 2026 7:00 PM | Water & Sewer | Water & Sewer Commission | [posted](../records/water-sewer-commission/board/2026/agendas/2026-12-15_Water-Sewer-December-15-2026-Revised-Agenda.md) | — |
 | Tue Dec 15, 2026 2:00 PM | Health & Safety (CANCELLED) | Health & Safety Committee | — | cancelled |
-| Mon Dec 14, 2026 6:00 PM | Board of Police Commissioners | Board of Police Commissioners | [posted](../records/police-commission/board/2026/agendas/2026-12-14_Board-of-Police-Commissioners-December-14-2026-Agenda.md) | — |
-| Mon Dec 14, 2026 5:00 PM | COA | Commission On Aging | [posted](../records/commission-on-aging/board/2026/agendas/2026-12-14_COA-December-14-2026-Agenda.md) | — |
+| Tue Dec 15, 2026 2:00 PM | Water & Sewer Capacity Subcommittee | Water & Sewer Commission | [posted](../records/water-sewer-commission/board/2026/agendas/2026-12-15_Water-Sewer-Capacity-Subcommittee-December-15-2026-Agenda.md) | — |
+| Mon Dec 14, 2026 6:00 PM | Board of Police Commissioners | Board of Police Commissioners | [posted](../records/police-commission/board/2026/agendas/2026-12-14_Board-of-Police-Commissioners-December-14-2026-Agenda.md) | not yet |
+| Mon Dec 14, 2026 5:00 PM | COA | Commission On Aging | [posted](../records/commission-on-aging/board/2026/agendas/2026-12-14_COA-December-14-2026-Agenda.md) | not yet |
 | Fri Dec 11, 2026 9:00 AM | Water & Sewer (Sewer Capacity) | Water & Sewer Commission | [posted](../records/water-sewer-commission/board/2026/agendas/2026-12-11_Water-Sewer-Sewer-Capacity-Sub-Committee-December-11-2026-Agenda.md) | not yet |
-| Thu Dec 10, 2026 7:00 PM | Parks & Rec Commission | Parks & Recreation Commission | [posted](../records/parks-recreation-commission/board/2026/agendas/2026-12-10_Parks-Rec-December-10-2026-Agenda.md) | not yet |
-| Thu Dec 10, 2026 6:00 PM | Youth Family & Human Services | Youth, Family and Human Services Commission | [posted](../records/yfhs-commission/board/2026/agendas/2026-12-10_YFHS-December-10-2026-Agenda.md) | not yet |
+| Thu Dec 10, 2026 7:00 PM | Parks & Rec Commission | Parks & Recreation Commission | [posted](../records/parks-recreation-commission/board/2026/agendas/2026-12-10_Parks-Rec-December-10-2026-Agenda.md) | posted |
+| Thu Dec 10, 2026 6:00 PM | Youth Family & Human Services | Youth, Family and Human Services Commission | [posted](../records/yfhs-commission/board/2026/agendas/2026-12-10_YFHS-December-10-2026-Agenda.md) | posted |
 | Wed Dec 9, 2026 7:00 PM | Conservation Of Natural Resources | Conservation of Natural Resources Commission | [posted](../records/conservation-of-natural-resources-commission/board/2026/agendas/2026-12-09_CNRC-December-9-2026-Agenda.md) | not yet |
 | Wed Dec 9, 2026 5:30 PM | Board of Finance | Board of Finance | [posted](../records/board-of-finance/board/2026/agendas/2026-12-09_BOF-December-9-2026-Agenda-With-Zoom-Link.md) | not yet |
 | Tue Dec 8, 2026 7:00 PM | Planning Commission | Planning Commission | [posted](../records/planning-commission/board/2026/agendas/2026-12-08_Planning-Commission-December-8-2026-Amended-Agenda.md) | posted |

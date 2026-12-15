@@ -5,6 +5,7 @@ Unofficial archive, newest meeting first. **Date** is the meeting date taken fro
 
 | Date | Body | Type | Document | Text | Original | Archived |
 |---|---|---|---|---|---|---|
+| Dec 17, 2026 | Board | agendas | WELSCO December 17 2026 Agenda (pdf) | [text](board/2026/agendas/2026-12-17_WELSCO-December-17-2026-Agenda.md) | [original](https://github.com/GU57AV/east-lyme-records/releases/download/waterford-east-lyme-shellfish-commission-2026/2026-12-17_WELSCO-December-17-2026-Agenda--e1877cc51785.pdf) | 2026-12-15 |
 | Nov 19, 2026 | Board | agendas | WELSCO November 19 2026 Agenda (pdf) | [text](board/2026/agendas/2026-11-19_WELSCO-November-19-2026-Agenda.md) | [original](https://github.com/GU57AV/east-lyme-records/releases/download/waterford-east-lyme-shellfish-commission-2026/2026-11-19_WELSCO-November-19-2026-Agenda--6934d00de7d0.pdf) | 2026-11-29 |
 | Nov 19, 2026 | Board | minutes | WELSCO November 19 2026 Minutes (pdf) | [text](board/2026/minutes/2026-11-19_WELSCO-November-19-2026-Minutes.md) | [original](https://github.com/GU57AV/east-lyme-records/releases/download/waterford-east-lyme-shellfish-commission-2026/2026-11-19_WELSCO-November-19-2026-Minutes--35e25c49713c.pdf) | 2026-11-29 |
 | ~2026-11 (posted) | Board | agendas | WELSCO 2027 Schedule of Meetings (pdf) | [text](board/2027/agendas/2026-11-00_WELSCO-2027-Schedule-of-Meetings.md) | [original](https://github.com/GU57AV/east-lyme-records/releases/download/waterford-east-lyme-shellfish-commission-2027/2026-11-00_WELSCO-2027-Schedule-of-Meetings--214594ac3749.pdf) | 2026-11-29 |

@@ -1,24 +1,24 @@
 # Transparency scorecard
 
-_Updated Dec 14, 2026 1:25 AM ET. Unofficial and automatic._
+_Updated Dec 15, 2026 12:26 AM ET. Unofficial and automatic._
 
 How reliably and how promptly each board posts agendas and minutes, for boards whose records this archive has fully imported. Connecticut's Freedom of Information Act (CGS § 1-225) requires agendas at least 24 hours before a meeting and minutes within seven days after it.
 
 ## Last 12 months
 
-Meetings from Dec 14, 2025 through yesterday.
+Meetings from Dec 15, 2025 through yesterday.
 
 | Board | Meeting days | Agenda found | Agenda 24 h ahead | Minutes found | Minutes within 7 days | Median days to minutes | Open flags |
 |---|---|---|---|---|---|---|---|
 | Aquifer Protection Agency | 1 | 100% (1/1) | 100% (1/1) | 100% (1/1) | 100% (1/1) | 4 | 0 |
 | Board of Assessment Appeals | 3 | 67% (2/3) | 100% (2/2) | 100% (3/3) | 33% (1/3) | 9 | 0 |
-| Board of Education | 42 | 100% (42/42) | 100% (20/20) | 92% (37/40) | 100% (11/11) | 3 | 1 |
+| Board of Education | 43 | 100% (43/43) | 100% (21/21) | 92% (37/40) | 100% (11/11) | 3 | 1 |
 | Board of Finance | 24 | 100% (24/24) | 96% (23/24) | 100% (23/23) | 13% (3/23) | 15 | 0 |
-| Board of Police Commissioners | 13 | 100% (13/13) | 100% (13/13) | 100% (13/13) | 100% (13/13) | 3 | 3 |
+| Board of Police Commissioners | 14 | 100% (14/14) | 100% (14/14) | 100% (13/13) | 100% (13/13) | 3 | 3 |
 | Board of Selectmen | 29 | 100% (29/29) | 100% (29/29) | 100% (29/29) | 86% (24/28) | 6 | 1 |
 | Brookside Farm Museum Commission | 3 | 67% (2/3) | 100% (2/2) | 67% (2/3) | 0% (0/2) | 17 | 15 |
 | Cable TV Advisory Council | 6 | 100% (6/6) | 100% (6/6) | 100% (6/6) | 100% (6/6) | 0.5 | 0 |
-| Commission On Aging | 9 | 100% (9/9) | 100% (9/9) | 100% (9/9) | 100% (9/9) | 3 | 0 |
+| Commission On Aging | 10 | 100% (10/10) | 100% (10/10) | 100% (9/9) | 100% (9/9) | 3 | 0 |
 | Conservation of Natural Resources Commission | 24 | 100% (24/24) | 96% (23/24) | 78% (18/23) | 56% (10/18) | 7 | 9 |
 | Fair Rent Commission | 1 | 0% (0/1) | — | 0% (0/1) | — | — | 4 |
 | Harbor Management/Shellfish Commission | 10 | 100% (10/10) | 100% (10/10) | 80% (8/10) | 12% (1/8) | 14.5 | 3 |
@@ -45,13 +45,13 @@ Meetings from Dec 14, 2025 through yesterday.
 | Ad Hoc Short-Term Rental Committee | 16 | 100% (16/16) | 100% (16/16) | 100% (16/16) | 38% (6/16) | 9 | 0 |
 | Aquifer Protection Agency | 2 | 100% (2/2) | 100% (2/2) | 100% (2/2) | 100% (2/2) | 4 | 0 |
 | Board of Assessment Appeals | 9 | 89% (8/9) | 100% (8/8) | 100% (9/9) | 56% (5/9) | 7 | 0 |
-| Board of Education | 107 | 100% (107/107) | 100% (27/27) | 90% (94/105) | 100% (12/12) | 3.5 | 1 |
+| Board of Education | 108 | 100% (108/108) | 100% (28/28) | 90% (94/105) | 100% (12/12) | 3.5 | 1 |
 | Board of Finance | 63 | 97% (61/63) | 97% (59/61) | 100% (62/62) | 15% (9/61) | 12 | 0 |
-| Board of Police Commissioners | 51 | 94% (48/51) | 98% (47/48) | 94% (48/51) | 100% (48/48) | 3 | 3 |
+| Board of Police Commissioners | 52 | 94% (49/52) | 98% (48/49) | 94% (48/51) | 100% (48/48) | 3 | 3 |
 | Board of Selectmen | 87 | 99% (86/87) | 100% (86/86) | 99% (86/87) | 87% (74/85) | 5.5 | 1 |
 | Brookside Farm Museum Commission | 21 | 57% (12/21) | 92% (11/12) | 62% (13/21) | 69% (9/13) | 6 | 15 |
 | Cable TV Advisory Council | 18 | 100% (18/18) | 100% (18/18) | 100% (18/18) | 88% (15/17) | 0 | 0 |
-| Commission On Aging | 30 | 100% (30/30) | 100% (30/30) | 100% (30/30) | 97% (29/30) | 2 | 0 |
+| Commission On Aging | 31 | 100% (31/31) | 100% (31/31) | 100% (30/30) | 97% (29/30) | 2 | 0 |
 | Conservation of Natural Resources Commission | 70 | 100% (70/70) | 97% (68/70) | 86% (59/69) | 56% (33/59) | 7 | 9 |
 | Fair Rent Commission | 10 | 70% (7/10) | 100% (7/7) | 70% (7/10) | 86% (6/7) | 6 | 4 |
 | Harbor Management/Shellfish Commission | 31 | 100% (31/31) | 97% (30/31) | 90% (28/31) | 57% (16/28) | 7 | 3 |

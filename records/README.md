@@ -11,7 +11,7 @@
 | [East Lyme Board of Education](board-of-education/INDEX.md) | 1508 | complete |
 | [East Lyme Zoning Board of Appeals](zoning-board-of-appeals/INDEX.md) | 141 | complete |
 | [East Lyme Inland Wetlands Agency](inland-wetlands-agency/INDEX.md) | 680 | complete |
-| [East Lyme Water & Sewer Commission](water-sewer-commission/INDEX.md) | 574 | complete |
+| [East Lyme Water & Sewer Commission](water-sewer-commission/INDEX.md) | 575 | complete |
 | [East Lyme Charter Revision Commission](charter-revision-commission/INDEX.md) | 88 | complete |
 | [East Lyme Ad Hoc Short-Term Rental Committee](ad-hoc-short-term-rental-committee/INDEX.md) | 69 | complete |
 | [East Lyme Aquifer Protection Agency](aquifer-protection-agency/INDEX.md) | 69 | complete |
@@ -28,10 +28,10 @@
 | [East Lyme Health & Safety Committee](health-safety-committee/INDEX.md) | 232 | complete |
 | [East Lyme Historic Properties Commission](historic-properties-commission/INDEX.md) | 317 | complete |
 | [East Lyme Niantic River Watershed Committee](niantic-river-watershed-committee/INDEX.md) | 420 | complete |
-| [East Lyme Parks & Recreation Commission](parks-recreation-commission/INDEX.md) | 451 | complete |
+| [East Lyme Parks & Recreation Commission](parks-recreation-commission/INDEX.md) | 452 | complete |
 | [East Lyme Pension Board](pension-board/INDEX.md) | 103 | complete |
 | [East Lyme Town Building Committee](town-building-committee/INDEX.md) | 216 | complete |
-| [East Lyme Waterford-East Lyme Shellfish Commission](waterford-east-lyme-shellfish-commission/INDEX.md) | 366 | complete |
-| [East Lyme Youth, Family and Human Services Commission](yfhs-commission/INDEX.md) | 71 | complete |
+| [East Lyme Waterford-East Lyme Shellfish Commission](waterford-east-lyme-shellfish-commission/INDEX.md) | 367 | complete |
+| [East Lyme Youth, Family and Human Services Commission](yfhs-commission/INDEX.md) | 72 | complete |
 | [East Lyme Youth Services Commission (repealed 2023)](youth-services-commission/INDEX.md) | 118 | complete |
 | [Town Budget (Finance Department)](town-budget/INDEX.md) | 912 | complete |

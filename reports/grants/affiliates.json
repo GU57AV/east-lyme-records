@@ -1,6 +1,42 @@
 {
  "source": "Connecticut Business Registry, data.ct.gov (https://data.ct.gov/d/ka36-64k6)",
  "orgs": {
+  "blue door foundation": {
+   "name": "Blue Door Foundation",
+   "match": {
+    "name": "The Blue Door Foundation, Inc.",
+    "status": "Active",
+    "type": "Non-Stock",
+    "url": "https://service.ct.gov/business/s/onlinebusinesssearch?businessNameEn=The Blue Door Foundation, Inc."
+   },
+   "people": [
+    {
+     "name": "Alexa Powers",
+     "role": "Officer;Director",
+     "town_boards": []
+    },
+    {
+     "name": "Catherine Powers",
+     "role": "Officer;Director",
+     "town_boards": []
+    },
+    {
+     "name": "Gerard Powers",
+     "role": "Officer;Director",
+     "town_boards": []
+    },
+    {
+     "name": "Gregory Massad",
+     "role": "Director",
+     "town_boards": []
+    },
+    {
+     "name": "Jack Powers",
+     "role": "Officer;Director",
+     "town_boards": []
+    }
+   ]
+  },
   "giving garden": {
    "name": "Giving Garden",
    "match": {
@@ -50,5 +86,5 @@
    ]
   }
  },
- "checked_utc": "2026-12-14T06:29:49+00:00"
+ "checked_utc": "2026-12-15T05:26:46+00:00"
 }

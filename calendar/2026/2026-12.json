@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "source_url": "https://eltownhall.com/wp-json/my-calendar/v1/events?from=2026-12-01&to=2026-12-31",
- "sha256": "b4bfd6c49f637107e7b2ee233aedcf8e48e1cb0c9bee4a5ccecedfc312971b66",
+ "sha256": "485a85f9d71ee1022470f7fa193f6a3ae130199972829713a7e14b08c2d7b924",
  "note": "Unofficial snapshot of the Town of East Lyme calendar. Times are local (America/New_York).",
  "events": {
   "5529": {
@@ -377,6 +377,18 @@
    "first_seen_utc": "2026-11-23T21:06:55+00:00",
    "seen_in_backfill": true
   },
+  "5847": {
+   "occur_id": "5847",
+   "event_id": "5108",
+   "title": "Water & Sewer Capacity Subcommittee",
+   "begin": "2026-12-15 14:00",
+   "end": "2026-12-15 15:00",
+   "added": "2026-12-14 12:01",
+   "link": "https://eltownhall.com/wp-content/uploads/2026/12/Water-Sewer-Capacity-Subcommittee-December-15-2026-Agenda.pdf",
+   "location": "",
+   "category": "Meetings",
+   "first_seen_utc": "2026-12-15T02:10:13+00:00"
+  },
   "5154": {
    "occur_id": "5154",
    "event_id": "4474",
@@ -454,11 +466,22 @@
    "begin": "2026-12-17 19:00",
    "end": "2026-12-17 20:00",
    "added": "2025-11-25 13:04",
-   "link": "",
+   "link": "https://eltownhall.com/wp-content/uploads/2026/12/WELSCO-December-17-2026-Agenda.pdf",
    "location": "",
    "category": "Meetings",
    "first_seen_utc": "2026-11-23T21:06:55+00:00",
-   "seen_in_backfill": true
+   "seen_in_backfill": true,
+   "history": [
+    {
+     "at": "2026-12-15T02:10:13+00:00",
+     "changes": {
+      "link": [
+       "",
+       "https://eltownhall.com/wp-content/uploads/2026/12/WELSCO-December-17-2026-Agenda.pdf"
+      ]
+     }
+    }
+   ]
   },
   "5287": {
    "occur_id": "5287",

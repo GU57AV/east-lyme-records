@@ -1,0 +1,29 @@
+{
+  "board": "yfhs-commission",
+  "kind": "minutes",
+  "year": "2026",
+  "subcommittee": false,
+  "link_text": "YFHSC December 10 2026 Minutes (pdf)",
+  "filename": "YFHSC-December-10-2026-Minutes.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2026/12/YFHSC-December-10-2026-Minutes.pdf",
+  "listing_page": "https://eltownhall.com/government/boards-commissions/yfhs-commission/yfhs-commission-2026-minutes/",
+  "upload_folder": "2026-12",
+  "first_seen_utc": "2026-12-15T05:20:41+00:00",
+  "seen_in_initial_import": false,
+  "not_on_site_at_utc": "2026-12-13T20:58:49+00:00",
+  "sha256": "cebcb1b9992d0db85857e41f5585fb8540b932298e6fe2a8367540724088c602",
+  "bytes": 106794,
+  "pages": 0,
+  "http_last_modified": "Mon, 14 Dec 2026 15:04:38 GMT",
+  "etag": "\"17c0064-1a12a-662995c4844dc\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/yfhs-commission-2026/2026-12-10_YFHSC-December-10-2026-Minutes--cebcb1b9992d.pdf",
+  "versions": [
+    {
+      "sha256": "cebcb1b9992d0db85857e41f5585fb8540b932298e6fe2a8367540724088c602",
+      "bytes": 106794,
+      "retrieved_utc": "2026-12-15T05:20:41+00:00",
+      "http_last_modified": "Mon, 14 Dec 2026 15:04:38 GMT"
+    }
+  ]
+}
