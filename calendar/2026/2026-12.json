@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "source_url": "https://eltownhall.com/wp-json/my-calendar/v1/events?from=2026-12-01&to=2026-12-31",
- "sha256": "a929629d83b940d8decc0070ce1ce561a961aaa375f99b28d2bcb15cd1fa91ed",
+ "sha256": "e5d3e3c2e0b515970aac8196f5291c78e400dd498fed46b410afa5bbd9cc215e",
  "note": "Unofficial snapshot of the Town of East Lyme calendar. Times are local (America/New_York).",
  "events": {
   "5529": {
@@ -527,11 +527,22 @@
    "begin": "2026-12-23 18:00",
    "end": "2026-12-23 19:00",
    "added": "2025-12-08 13:24",
-   "link": "",
+   "link": "https://eltownhall.com/wp-content/uploads/2026/12/Fair-Rent-Commission-December-23-2026-Public-Hearing-Minutes.pdf",
    "location": "",
    "category": "Meetings",
    "first_seen_utc": "2026-11-23T21:06:55+00:00",
-   "seen_in_backfill": true
+   "seen_in_backfill": true,
+   "history": [
+    {
+     "at": "2026-12-16T21:15:23+00:00",
+     "changes": {
+      "link": [
+       "",
+       "https://eltownhall.com/wp-content/uploads/2026/12/Fair-Rent-Commission-December-23-2026-Public-Hearing-Minutes.pdf"
+      ]
+     }
+    }
+   ]
   }
  }
 }

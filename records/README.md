@@ -22,7 +22,7 @@
 | [East Lyme Conservation of Natural Resources Commission](conservation-of-natural-resources-commission/INDEX.md) | 575 | complete |
 | [East Lyme East Lyme Public Library Board of Trustees](east-lyme-public-library-meetings-page/INDEX.md) | 156 | complete |
 | [East Lyme Economic Development Commission](economic-development-commission/INDEX.md) | 12 | complete |
-| [East Lyme Fair Rent Commission](fair-rent-commission/INDEX.md) | 40 | complete |
+| [East Lyme Fair Rent Commission](fair-rent-commission/INDEX.md) | 41 | complete |
 | [East Lyme Harbor Management/Shellfish Commission](harbor-mgt-shellfish-commission/INDEX.md) | 427 | complete |
 | [East Lyme Hazard Mitigation Plan Committee](hazard-mitigation-plan-committee/INDEX.md) | 7 | complete |
 | [East Lyme Health & Safety Committee](health-safety-committee/INDEX.md) | 232 | complete |
