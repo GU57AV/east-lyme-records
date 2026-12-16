@@ -1,0 +1,35 @@
+{
+  "board": "board-of-education",
+  "kind": "minutes",
+  "year": "2026",
+  "subcommittee": false,
+  "link_text": "Board of Education Regular Meeting - Dec 07 2026 - Signed Minutes",
+  "filename": "Board-of-Education-Regular-Meeting-Dec-07-2026-Signed-Minutes.pdf",
+  "source_url": "https://eastlymeschools.community.highbond.com/document/19956",
+  "listing_page": "https://eastlymeschools.community.highbond.com/Portal/MeetingInformation.aspx?Org=Cal&Id=576",
+  "upload_folder": null,
+  "first_seen_utc": "2026-12-15T23:41:49+00:00",
+  "seen_in_initial_import": false,
+  "not_on_site_at_utc": "2026-12-15T03:18:48+00:00",
+  "sha256": "ba00a336cbfc8766f599362ca60040a471e2508d7ef3399d479b2d8a3ac579c3",
+  "bytes": 127460,
+  "pages": 0,
+  "http_last_modified": "Tue, 15 Dec 2026 17:14:01",
+  "etag": null,
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/board-of-education-2026/2026-12-07_Board-of-Education-Regular-Meeting-Dec-07-2026-Signed-Minutes--887246ef--ba00a336cbfc.pdf",
+  "versions": [
+    {
+      "sha256": "ba00a336cbfc8766f599362ca60040a471e2508d7ef3399d479b2d8a3ac579c3",
+      "bytes": 127460,
+      "retrieved_utc": "2026-12-15T23:41:49+00:00",
+      "http_last_modified": "Tue, 15 Dec 2026 17:14:01"
+    }
+  ],
+  "source": "highbond",
+  "meeting_id": 576,
+  "meeting_date": "2026-12-07",
+  "meeting_type": "Board of Education Regular Meeting",
+  "portal_document_id": 19956,
+  "portal_last_modified_utc": "2026-12-15T17:14:01+00:00"
+}

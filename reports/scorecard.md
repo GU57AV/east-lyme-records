@@ -1,6 +1,6 @@
 # Transparency scorecard
 
-_Updated Dec 15, 2026 12:26 AM ET. Unofficial and automatic._
+_Updated Dec 15, 2026 7:10 PM ET. Unofficial and automatic._
 
 How reliably and how promptly each board posts agendas and minutes, for boards whose records this archive has fully imported. Connecticut's Freedom of Information Act (CGS § 1-225) requires agendas at least 24 hours before a meeting and minutes within seven days after it.
 
@@ -21,7 +21,7 @@ Meetings from Dec 15, 2025 through yesterday.
 | Commission On Aging | 10 | 100% (10/10) | 100% (10/10) | 100% (9/9) | 100% (9/9) | 3 | 0 |
 | Conservation of Natural Resources Commission | 24 | 100% (24/24) | 96% (23/24) | 78% (18/23) | 56% (10/18) | 7 | 9 |
 | Fair Rent Commission | 1 | 0% (0/1) | — | 0% (0/1) | — | — | 4 |
-| Harbor Management/Shellfish Commission | 10 | 100% (10/10) | 100% (10/10) | 80% (8/10) | 12% (1/8) | 14.5 | 3 |
+| Harbor Management/Shellfish Commission | 10 | 100% (10/10) | 100% (10/10) | 80% (8/10) | 12% (1/8) | 14.5 | 4 |
 | Hazard Mitigation Plan Committee | 2 | 100% (2/2) | 100% (2/2) | 0% (0/2) | — | — | 2 |
 | Health & Safety Committee | 8 | 100% (8/8) | 62% (5/8) | 100% (8/8) | 62% (5/8) | 4.5 | 5 |
 | Historic Properties Commission | 12 | 100% (12/12) | 82% (9/11) | 42% (5/12) | 0% (0/5) | 27 | 8 |
@@ -54,7 +54,7 @@ Meetings from Dec 15, 2025 through yesterday.
 | Commission On Aging | 31 | 100% (31/31) | 100% (31/31) | 100% (30/30) | 97% (29/30) | 2 | 0 |
 | Conservation of Natural Resources Commission | 70 | 100% (70/70) | 97% (68/70) | 86% (59/69) | 56% (33/59) | 7 | 9 |
 | Fair Rent Commission | 10 | 70% (7/10) | 100% (7/7) | 70% (7/10) | 86% (6/7) | 6 | 4 |
-| Harbor Management/Shellfish Commission | 31 | 100% (31/31) | 97% (30/31) | 90% (28/31) | 57% (16/28) | 7 | 3 |
+| Harbor Management/Shellfish Commission | 31 | 100% (31/31) | 97% (30/31) | 90% (28/31) | 57% (16/28) | 7 | 4 |
 | Hazard Mitigation Plan Committee | 4 | 75% (3/4) | 100% (3/3) | 50% (2/4) | 0% (0/2) | 89.5 | 2 |
 | Health & Safety Committee | 32 | 91% (29/32) | 86% (25/29) | 88% (28/32) | 57% (16/28) | 6 | 5 |
 | Historic Properties Commission | 35 | 100% (35/35) | 88% (30/34) | 77% (27/35) | 0% (0/27) | 27 | 8 |

@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "source_url": "https://eltownhall.com/wp-json/my-calendar/v1/events?from=2026-12-01&to=2026-12-31",
- "sha256": "485a85f9d71ee1022470f7fa193f6a3ae130199972829713a7e14b08c2d7b924",
+ "sha256": "a929629d83b940d8decc0070ce1ce561a961aaa375f99b28d2bcb15cd1fa91ed",
  "note": "Unofficial snapshot of the Town of East Lyme calendar. Times are local (America/New_York).",
  "events": {
   "5529": {
@@ -396,11 +396,22 @@
    "begin": "2026-12-15 19:00",
    "end": "2026-12-15 20:00",
    "added": "2025-11-25 10:30",
-   "link": "",
+   "link": "https://eltownhall.com/wp-content/uploads/2026/12/Harbor-Management-Decemebr-15-2026-Agenda.pdf",
    "location": "",
    "category": "Meetings",
    "first_seen_utc": "2026-11-23T21:06:55+00:00",
-   "seen_in_backfill": true
+   "seen_in_backfill": true,
+   "history": [
+    {
+     "at": "2026-12-15T23:28:10+00:00",
+     "changes": {
+      "link": [
+       "",
+       "https://eltownhall.com/wp-content/uploads/2026/12/Harbor-Management-Decemebr-15-2026-Agenda.pdf"
+      ]
+     }
+    }
+   ]
   },
   "5407": {
    "occur_id": "5407",

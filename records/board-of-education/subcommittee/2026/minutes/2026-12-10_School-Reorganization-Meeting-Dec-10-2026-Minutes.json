@@ -1,0 +1,35 @@
+{
+  "board": "board-of-education",
+  "kind": "minutes",
+  "year": "2026",
+  "subcommittee": true,
+  "link_text": "School Reorganization Meeting - Dec 10 2026 - Minutes",
+  "filename": "School-Reorganization-Meeting-Dec-10-2026-Minutes.pdf",
+  "source_url": "https://eastlymeschools.community.highbond.com/document/19954/?printPdf=true",
+  "listing_page": "https://eastlymeschools.community.highbond.com/Portal/MeetingInformation.aspx?Org=Cal&Id=621",
+  "upload_folder": null,
+  "first_seen_utc": "2026-12-15T23:42:10+00:00",
+  "seen_in_initial_import": false,
+  "not_on_site_at_utc": "2026-12-15T03:18:28+00:00",
+  "sha256": "467408cd2adb5c6808d3aad1ad544d6f02ee595ed164a5d3c799125abc528d6f",
+  "bytes": 52937,
+  "pages": 0,
+  "http_last_modified": null,
+  "etag": null,
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/board-of-education-2026/2026-12-10_School-Reorganization-Meeting-Dec-10-2026-Minutes--467408cd2adb.pdf",
+  "versions": [
+    {
+      "sha256": "467408cd2adb5c6808d3aad1ad544d6f02ee595ed164a5d3c799125abc528d6f",
+      "bytes": 52937,
+      "retrieved_utc": "2026-12-15T23:42:10+00:00",
+      "http_last_modified": null
+    }
+  ],
+  "source": "highbond",
+  "meeting_id": 621,
+  "meeting_date": "2026-12-10",
+  "meeting_type": "Ad Hoc Committee Meeting",
+  "portal_document_id": 19954,
+  "portal_last_modified_utc": "2026-12-15T14:58:38+00:00"
+}

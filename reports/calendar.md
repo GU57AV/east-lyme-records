@@ -1,6 +1,6 @@
 # Town calendar cross-check
 
-_Updated Dec 15, 2026 12:26 AM ET. Unofficial and automatic._
+_Updated Dec 15, 2026 7:10 PM ET. Unofficial and automatic._
 
 Meetings on the [Town calendar](https://eltownhall.com/news-and-events/calendar/) in the 30 days before and after today, for boards whose records this archive has fully imported, with whether an agenda and minutes have been posted. Snapshots of the calendar, with every change to every entry, are kept in [calendar/](../calendar/). The calendar is not the legal notice of a meeting, and entries can be changed at any time, so this is a cross-check, not proof.
 
@@ -23,10 +23,10 @@ Meetings on the [Town calendar](https://eltownhall.com/news-and-events/calendar/
 | Sat Dec 19, 2026 9:00 AM | IWA Site Walk | Inland Wetlands Agency | not found | — |
 | Thu Dec 17, 2026 7:00 PM | WELSCO (Waterford Town Hall) | Waterford-Shellfish Commission | [posted](../records/waterford-east-lyme-shellfish-commission/board/2026/agendas/2026-12-17_WELSCO-December-17-2026-Agenda.md) | — |
 | Wed Dec 16, 2026 7:00 PM | Board of Selectmen | Board of Selectmen | [posted](../records/board-of-selectmen/board/2026/agendas/2026-12-16_BOS-December-16-2026-Agenda.md) | — |
-| Tue Dec 15, 2026 7:00 PM | Harbor Management Shellfish Commission | Harbor Management/Shellfish Commission | not found | — |
-| Tue Dec 15, 2026 7:00 PM | Water & Sewer | Water & Sewer Commission | [posted](../records/water-sewer-commission/board/2026/agendas/2026-12-15_Water-Sewer-December-15-2026-Revised-Agenda.md) | — |
+| Tue Dec 15, 2026 7:00 PM | Harbor Management Shellfish Commission | Harbor Management/Shellfish Commission | [posted](../records/harbor-mgt-shellfish-commission/board/2026/agendas/2026-12-15_Harbor-Management-Decemebr-15-2026-Agenda.md) | not yet |
+| Tue Dec 15, 2026 7:00 PM | Water & Sewer | Water & Sewer Commission | [posted](../records/water-sewer-commission/board/2026/agendas/2026-12-15_Water-Sewer-December-15-2026-Revised-Agenda.md) | not yet |
 | Tue Dec 15, 2026 2:00 PM | Health & Safety (CANCELLED) | Health & Safety Committee | — | cancelled |
-| Tue Dec 15, 2026 2:00 PM | Water & Sewer Capacity Subcommittee | Water & Sewer Commission | [posted](../records/water-sewer-commission/board/2026/agendas/2026-12-15_Water-Sewer-Capacity-Subcommittee-December-15-2026-Agenda.md) | — |
+| Tue Dec 15, 2026 2:00 PM | Water & Sewer Capacity Subcommittee | Water & Sewer Commission | [posted](../records/water-sewer-commission/board/2026/agendas/2026-12-15_Water-Sewer-Capacity-Subcommittee-December-15-2026-Agenda.md) | not yet |
 | Mon Dec 14, 2026 6:00 PM | Board of Police Commissioners | Board of Police Commissioners | [posted](../records/police-commission/board/2026/agendas/2026-12-14_Board-of-Police-Commissioners-December-14-2026-Agenda.md) | not yet |
 | Mon Dec 14, 2026 5:00 PM | COA | Commission On Aging | [posted](../records/commission-on-aging/board/2026/agendas/2026-12-14_COA-December-14-2026-Agenda.md) | not yet |
 | Fri Dec 11, 2026 9:00 AM | Water & Sewer (Sewer Capacity) | Water & Sewer Commission | [posted](../records/water-sewer-commission/board/2026/agendas/2026-12-11_Water-Sewer-Sewer-Capacity-Sub-Committee-December-11-2026-Agenda.md) | not yet |
