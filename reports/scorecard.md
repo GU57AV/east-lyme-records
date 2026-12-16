@@ -1,18 +1,18 @@
 # Transparency scorecard
 
-_Updated Dec 15, 2026 7:10 PM ET. Unofficial and automatic._
+_Updated Dec 16, 2026 10:05 AM ET. Unofficial and automatic._
 
 How reliably and how promptly each board posts agendas and minutes, for boards whose records this archive has fully imported. Connecticut's Freedom of Information Act (CGS § 1-225) requires agendas at least 24 hours before a meeting and minutes within seven days after it.
 
 ## Last 12 months
 
-Meetings from Dec 15, 2025 through yesterday.
+Meetings from Dec 16, 2025 through yesterday.
 
 | Board | Meeting days | Agenda found | Agenda 24 h ahead | Minutes found | Minutes within 7 days | Median days to minutes | Open flags |
 |---|---|---|---|---|---|---|---|
 | Aquifer Protection Agency | 1 | 100% (1/1) | 100% (1/1) | 100% (1/1) | 100% (1/1) | 4 | 0 |
 | Board of Assessment Appeals | 3 | 67% (2/3) | 100% (2/2) | 100% (3/3) | 33% (1/3) | 9 | 0 |
-| Board of Education | 43 | 100% (43/43) | 100% (21/21) | 92% (37/40) | 100% (11/11) | 3 | 1 |
+| Board of Education | 42 | 100% (42/42) | 100% (21/21) | 92% (37/40) | 100% (12/12) | 3.5 | 1 |
 | Board of Finance | 24 | 100% (24/24) | 96% (23/24) | 100% (23/23) | 13% (3/23) | 15 | 0 |
 | Board of Police Commissioners | 14 | 100% (14/14) | 100% (14/14) | 100% (13/13) | 100% (13/13) | 3 | 3 |
 | Board of Selectmen | 29 | 100% (29/29) | 100% (29/29) | 100% (29/29) | 86% (24/28) | 6 | 1 |
@@ -21,7 +21,7 @@ Meetings from Dec 15, 2025 through yesterday.
 | Commission On Aging | 10 | 100% (10/10) | 100% (10/10) | 100% (9/9) | 100% (9/9) | 3 | 0 |
 | Conservation of Natural Resources Commission | 24 | 100% (24/24) | 96% (23/24) | 78% (18/23) | 56% (10/18) | 7 | 9 |
 | Fair Rent Commission | 1 | 0% (0/1) | — | 0% (0/1) | — | — | 4 |
-| Harbor Management/Shellfish Commission | 10 | 100% (10/10) | 100% (10/10) | 80% (8/10) | 12% (1/8) | 14.5 | 4 |
+| Harbor Management/Shellfish Commission | 11 | 100% (11/11) | 91% (10/11) | 80% (8/10) | 12% (1/8) | 14.5 | 4 |
 | Hazard Mitigation Plan Committee | 2 | 100% (2/2) | 100% (2/2) | 0% (0/2) | — | — | 2 |
 | Health & Safety Committee | 8 | 100% (8/8) | 62% (5/8) | 100% (8/8) | 62% (5/8) | 4.5 | 5 |
 | Historic Properties Commission | 12 | 100% (12/12) | 82% (9/11) | 42% (5/12) | 0% (0/5) | 27 | 8 |
@@ -32,7 +32,7 @@ Meetings from Dec 15, 2025 through yesterday.
 | Planning Commission | 15 | 100% (15/15) | 100% (15/15) | 93% (13/14) | 46% (6/13) | 8 | 0 |
 | Public Library Board of Trustees | 7 | 0% (0/7) | — | 86% (6/7) | 33% (2/6) | 16.5 | 15 |
 | Town Building Committee | 7 | 86% (6/7) | 100% (6/6) | 57% (4/7) | 100% (4/4) | 6 | 3 |
-| Water & Sewer Commission | 22 | 100% (22/22) | 91% (20/22) | 76% (16/21) | 38% (6/16) | 8.5 | 0 |
+| Water & Sewer Commission | 23 | 100% (23/23) | 91% (21/23) | 76% (16/21) | 38% (6/16) | 8.5 | 0 |
 | Waterford-Shellfish Commission | 10 | 100% (10/10) | 100% (10/10) | 100% (10/10) | 100% (10/10) | 4 | 1 |
 | Youth, Family and Human Services Commission | 7 | 100% (7/7) | 100% (7/7) | 100% (6/6) | 100% (6/6) | 4 | 0 |
 | Zoning Board of Appeals | 2 | 100% (2/2) | 100% (2/2) | 50% (1/2) | 0% (0/1) | 9 | 2 |
@@ -45,7 +45,7 @@ Meetings from Dec 15, 2025 through yesterday.
 | Ad Hoc Short-Term Rental Committee | 16 | 100% (16/16) | 100% (16/16) | 100% (16/16) | 38% (6/16) | 9 | 0 |
 | Aquifer Protection Agency | 2 | 100% (2/2) | 100% (2/2) | 100% (2/2) | 100% (2/2) | 4 | 0 |
 | Board of Assessment Appeals | 9 | 89% (8/9) | 100% (8/8) | 100% (9/9) | 56% (5/9) | 7 | 0 |
-| Board of Education | 108 | 100% (108/108) | 100% (28/28) | 90% (94/105) | 100% (12/12) | 3.5 | 1 |
+| Board of Education | 108 | 100% (108/108) | 100% (28/28) | 90% (95/106) | 100% (13/13) | 4 | 1 |
 | Board of Finance | 63 | 97% (61/63) | 97% (59/61) | 100% (62/62) | 15% (9/61) | 12 | 0 |
 | Board of Police Commissioners | 52 | 94% (49/52) | 98% (48/49) | 94% (48/51) | 100% (48/48) | 3 | 3 |
 | Board of Selectmen | 87 | 99% (86/87) | 100% (86/86) | 99% (86/87) | 87% (74/85) | 5.5 | 1 |
@@ -54,7 +54,7 @@ Meetings from Dec 15, 2025 through yesterday.
 | Commission On Aging | 31 | 100% (31/31) | 100% (31/31) | 100% (30/30) | 97% (29/30) | 2 | 0 |
 | Conservation of Natural Resources Commission | 70 | 100% (70/70) | 97% (68/70) | 86% (59/69) | 56% (33/59) | 7 | 9 |
 | Fair Rent Commission | 10 | 70% (7/10) | 100% (7/7) | 70% (7/10) | 86% (6/7) | 6 | 4 |
-| Harbor Management/Shellfish Commission | 31 | 100% (31/31) | 97% (30/31) | 90% (28/31) | 57% (16/28) | 7 | 4 |
+| Harbor Management/Shellfish Commission | 32 | 100% (32/32) | 94% (30/32) | 90% (28/31) | 57% (16/28) | 7 | 4 |
 | Hazard Mitigation Plan Committee | 4 | 75% (3/4) | 100% (3/3) | 50% (2/4) | 0% (0/2) | 89.5 | 2 |
 | Health & Safety Committee | 32 | 91% (29/32) | 86% (25/29) | 88% (28/32) | 57% (16/28) | 6 | 5 |
 | Historic Properties Commission | 35 | 100% (35/35) | 88% (30/34) | 77% (27/35) | 0% (0/27) | 27 | 8 |
@@ -65,7 +65,7 @@ Meetings from Dec 15, 2025 through yesterday.
 | Planning Commission | 37 | 100% (37/37) | 100% (37/37) | 97% (35/36) | 69% (24/35) | 7 | 0 |
 | Public Library Board of Trustees | 19 | 26% (5/19) | 100% (5/5) | 89% (17/19) | 18% (3/17) | 21 | 15 |
 | Town Building Committee | 10 | 90% (9/10) | 89% (8/9) | 60% (6/10) | 100% (6/6) | 5 | 3 |
-| Water & Sewer Commission | 47 | 98% (46/47) | 96% (44/46) | 87% (40/46) | 45% (18/40) | 8 | 0 |
+| Water & Sewer Commission | 48 | 98% (47/48) | 96% (45/47) | 87% (40/46) | 45% (18/40) | 8 | 0 |
 | Waterford-Shellfish Commission | 33 | 97% (32/33) | 100% (32/32) | 97% (32/33) | 100% (32/32) | 4 | 1 |
 | Youth, Family and Human Services Commission | 27 | 100% (27/27) | 96% (26/27) | 100% (26/26) | 100% (26/26) | 4 | 0 |
 | Zoning Board of Appeals | 10 | 90% (9/10) | 100% (9/9) | 90% (9/10) | 89% (8/9) | 2 | 2 |
@@ -166,7 +166,7 @@ Meetings from Dec 15, 2025 through yesterday.
 
 </details>
 
-<details><summary>Harbor Management/Shellfish Commission (9)</summary>
+<details><summary>Harbor Management/Shellfish Commission (10)</summary>
 
 - Tue Dec 16, 2025 — Harbor Management Shellfish Commission: no minutes found ([document](../records/harbor-mgt-shellfish-commission/board/2025/agendas/2025-12-16_Harbor-Management-Shellfish-Commission-December-16-2025-Agenda.md))
 - Tue Jan 20, 2026 — Harbor Management Shellfish Commission: current minutes file uploaded after 21 days ([document](../records/harbor-mgt-shellfish-commission/board/2026/agendas/2026-01-20_Harbor-Management-Shellfish-Commission-January-20-2026-Agenda.md))
@@ -177,6 +177,7 @@ Meetings from Dec 15, 2025 through yesterday.
 - Tue Sep 15, 2026 — Harbor Management Shellfish Commission: current minutes file uploaded after 14 days ([document](../records/harbor-mgt-shellfish-commission/board/2026/agendas/2026-09-15_Harbor-Management-Shellfish-Commission-September-15-2026-Agenda.md))
 - Tue Oct 20, 2026 — Harbor Management Shellfish Commission: current minutes file uploaded after 15 days ([document](../records/harbor-mgt-shellfish-commission/board/2026/agendas/2026-10-20_Harbor-Management-Shellfish-Commission-October-20-2026-Agenda.md))
 - Tue Nov 17, 2026 — Harbor Management Shellfish Commission: no minutes found ([document](../records/harbor-mgt-shellfish-commission/board/2026/agendas/2026-11-17_Harbor-Management-Shellfish-Commission-November-17-2026-Agenda.md))
+- Tue Dec 15, 2026 — Harbor Management Shellfish Commission: agenda not online 24 h ahead ([document](../records/harbor-mgt-shellfish-commission/board/2026/agendas/2026-12-15_Harbor-Management-Decemebr-15-2026-Agenda.md))
 
 </details>
 

@@ -118,5 +118,13 @@
   "label": "Board of Finance",
   "channel": "town",
   "first_seen_utc": "2026-12-13T02:49:20+00:00"
+ },
+ "KcH8NFSt4gM": {
+  "title": "East Lyme, CT Water Sewer Commission 12/15/2026",
+  "board": "water-sewer-commission",
+  "date": "2026-12-15",
+  "label": "Water Sewer Commission",
+  "channel": "town",
+  "first_seen_utc": "2026-12-16T15:06:08+00:00"
  }
 }

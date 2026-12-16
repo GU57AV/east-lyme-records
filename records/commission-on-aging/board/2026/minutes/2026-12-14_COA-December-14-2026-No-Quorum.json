@@ -1,0 +1,29 @@
+{
+  "board": "commission-on-aging",
+  "kind": "minutes",
+  "year": "2026",
+  "subcommittee": false,
+  "link_text": "COA December 14 2026 (No Quorum) (pdf)",
+  "filename": "COA-December-14-2026-No-Quorum.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2026/12/COA-December-14-2026-No-Quorum.pdf",
+  "listing_page": "https://eltownhall.com/government/boards-commissions/commission-on-aging/commission-on-aging-2026-minutes/",
+  "upload_folder": "2026-12",
+  "first_seen_utc": "2026-12-16T13:34:21+00:00",
+  "seen_in_initial_import": false,
+  "not_on_site_at_utc": "2026-12-15T03:47:46+00:00",
+  "sha256": "78cc4073159c4e32ae235cfffefaf50f52c85df515f889e34f757dd7e9c58f48",
+  "bytes": 37289,
+  "pages": 0,
+  "http_last_modified": "Tue, 15 Dec 2026 14:05:03 GMT",
+  "etag": "\"17c01ed-91a9-662aca5158efd\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/commission-on-aging-2026/2026-12-14_COA-December-14-2026-No-Quorum--78cc4073159c.pdf",
+  "versions": [
+    {
+      "sha256": "78cc4073159c4e32ae235cfffefaf50f52c85df515f889e34f757dd7e9c58f48",
+      "bytes": 37289,
+      "retrieved_utc": "2026-12-16T13:34:21+00:00",
+      "http_last_modified": "Tue, 15 Dec 2026 14:05:03 GMT"
+    }
+  ]
+}
