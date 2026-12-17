@@ -1,6 +1,6 @@
 # Transparency scorecard
 
-_Updated Dec 17, 2026 5:44 AM ET. Unofficial and automatic._
+_Updated Dec 17, 2026 4:17 PM ET. Unofficial and automatic._
 
 How reliably and how promptly each board posts agendas and minutes, for boards whose records this archive has fully imported. Connecticut's Freedom of Information Act (CGS § 1-225) requires agendas at least 24 hours before a meeting and minutes within seven days after it.
 
@@ -32,7 +32,7 @@ Meetings from Dec 17, 2025 through yesterday.
 | Planning Commission | 14 | 100% (14/14) | 100% (14/14) | 93% (13/14) | 54% (7/13) | 7 | 0 |
 | Public Library Board of Trustees | 7 | 0% (0/7) | — | 86% (6/7) | 33% (2/6) | 16.5 | 15 |
 | Town Building Committee | 8 | 88% (7/8) | 100% (6/6) | 57% (4/7) | 100% (4/4) | 6 | 3 |
-| Water & Sewer Commission | 22 | 100% (22/22) | 91% (20/22) | 75% (15/20) | 40% (6/15) | 8 | 0 |
+| Water & Sewer Commission | 22 | 100% (22/22) | 91% (20/22) | 90% (18/20) | 33% (6/18) | 9.5 | 3 |
 | Waterford-Shellfish Commission | 10 | 100% (10/10) | 100% (10/10) | 100% (10/10) | 100% (10/10) | 4 | 1 |
 | Youth, Family and Human Services Commission | 7 | 100% (7/7) | 100% (7/7) | 100% (6/6) | 100% (6/6) | 4 | 0 |
 | Zoning Board of Appeals | 2 | 100% (2/2) | 100% (2/2) | 50% (1/2) | 0% (0/1) | 9 | 2 |
@@ -65,7 +65,7 @@ Meetings from Dec 17, 2025 through yesterday.
 | Planning Commission | 37 | 100% (37/37) | 100% (37/37) | 97% (36/37) | 69% (25/36) | 7 | 0 |
 | Public Library Board of Trustees | 19 | 26% (5/19) | 100% (5/5) | 89% (17/19) | 18% (3/17) | 21 | 15 |
 | Town Building Committee | 11 | 91% (10/11) | 89% (8/9) | 60% (6/10) | 100% (6/6) | 5 | 3 |
-| Water & Sewer Commission | 48 | 98% (47/48) | 96% (45/47) | 87% (40/46) | 45% (18/40) | 8 | 0 |
+| Water & Sewer Commission | 48 | 98% (47/48) | 96% (45/47) | 93% (43/46) | 42% (18/43) | 8 | 3 |
 | Waterford-Shellfish Commission | 33 | 97% (32/33) | 100% (32/32) | 97% (32/33) | 100% (32/32) | 4 | 1 |
 | Youth, Family and Human Services Commission | 27 | 100% (27/27) | 96% (26/27) | 100% (26/26) | 100% (26/26) | 4 | 0 |
 | Zoning Board of Appeals | 10 | 90% (9/10) | 100% (9/9) | 90% (9/10) | 89% (8/9) | 2 | 2 |
@@ -305,10 +305,10 @@ Meetings from Dec 17, 2025 through yesterday.
 - Tue Jul 28, 2026 — Water & Sewer: current minutes file uploaded after 20 days ([document](../records/water-sewer-commission/board/2026/agendas/2026-07-28_Water-Sewer-July-28-2026-Agenda.md))
 - Wed Aug 19, 2026 — Sewer Capacity Sub-Committee: current minutes file uploaded after 27 days ([document](../records/water-sewer-commission/board/2026/agendas/2026-08-19_Water-Sewer-Sewer-Capacity-Sub-Committee-August-19-2026-Agenda.md))
 - Tue Sep 22, 2026 — Water & Sewer: current minutes file uploaded after 9 days ([document](../records/water-sewer-commission/board/2026/agendas/2026-09-22_Water-Sewer-September-22-2026-Agenda.md))
-- Thu Oct 22, 2026 — Sewer Capacity Sub-Committee: no minutes found ([document](../records/water-sewer-commission/board/2026/agendas/2026-10-22_Sewer-Capacity-Sub-Committee-October-22-2026-Agenda.md))
+- Thu Oct 22, 2026 — Sewer Capacity Sub-Committee: minutes appeared after 56 days ([document](../records/water-sewer-commission/board/2026/agendas/2026-10-22_Sewer-Capacity-Sub-Committee-October-22-2026-Agenda.md))
 - Tue Oct 27, 2026 — Water & Sewer: current minutes file uploaded after 10 days ([document](../records/water-sewer-commission/board/2026/agendas/2026-10-27_Water-Sewer-October-27-2026-Agenda.md))
-- Tue Nov 3, 2026 — Sewer Capacity Subcommittee: no minutes found ([document](../records/water-sewer-commission/board/2026/agendas/2026-11-03_Water-Sewer-November-3-2026-Sewer-Capacity-SubCommittee-Agenda.md))
-- Mon Nov 16, 2026 — Sewer Capacity Subcommittee: no minutes found ([document](../records/water-sewer-commission/board/2026/agendas/2026-11-16_Water-Sewer-November-16-206-Sewer-Capacity-Subcommittee.md))
+- Tue Nov 3, 2026 — Sewer Capacity Subcommittee: minutes appeared after 44 days ([document](../records/water-sewer-commission/board/2026/agendas/2026-11-03_Water-Sewer-November-3-2026-Sewer-Capacity-SubCommittee-Agenda.md))
+- Mon Nov 16, 2026 — Sewer Capacity Subcommittee: minutes appeared after 31 days ([document](../records/water-sewer-commission/board/2026/agendas/2026-11-16_Water-Sewer-November-16-206-Sewer-Capacity-Subcommittee.md))
 
 </details>
 

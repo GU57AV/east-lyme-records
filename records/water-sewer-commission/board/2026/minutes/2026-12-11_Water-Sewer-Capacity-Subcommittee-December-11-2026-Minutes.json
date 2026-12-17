@@ -1,0 +1,29 @@
+{
+  "board": "water-sewer-commission",
+  "kind": "minutes",
+  "year": "2026",
+  "subcommittee": false,
+  "link_text": "Water & Sewer Capacity Subcommittee December 11 2026 Minutes (pdf)",
+  "filename": "Water-Sewer-Capacity-Subcommittee-December-11-2026-Minutes.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2026/12/Water-Sewer-Capacity-Subcommittee-December-11-2026-Minutes.pdf",
+  "listing_page": "https://eltownhall.com/government/boards-commissions/water-sewer-commission/water-sewer-commission-2026-minutes/",
+  "upload_folder": "2026-12",
+  "first_seen_utc": "2026-12-17T20:10:39+00:00",
+  "seen_in_initial_import": false,
+  "not_on_site_at_utc": "2026-12-16T13:16:15+00:00",
+  "sha256": "1d023f9c7d6260de70743f2ce4f7dd6a7f62aedfa7e2b92f63b5d86170ab782f",
+  "bytes": 120845,
+  "pages": 0,
+  "http_last_modified": "Thu, 17 Dec 2026 17:02:56 GMT",
+  "etag": "\"17c01f7-1d80d-662d75ced5d60\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/water-sewer-commission-2026/2026-12-11_Water-Sewer-Capacity-Subcommittee-December-11-2026-Minutes--1d023f9c7d62.pdf",
+  "versions": [
+    {
+      "sha256": "1d023f9c7d6260de70743f2ce4f7dd6a7f62aedfa7e2b92f63b5d86170ab782f",
+      "bytes": 120845,
+      "retrieved_utc": "2026-12-17T20:10:39+00:00",
+      "http_last_modified": "Thu, 17 Dec 2026 17:02:56 GMT"
+    }
+  ]
+}

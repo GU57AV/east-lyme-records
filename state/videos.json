@@ -134,5 +134,13 @@
   "label": "Water Sewer Commission",
   "channel": "town",
   "first_seen_utc": "2026-12-16T15:06:08+00:00"
+ },
+ "P4zIRyLcKf8": {
+  "title": "East Lyme, CT Board of Selectmen 12/16/2026",
+  "board": "board-of-selectmen",
+  "date": "2026-12-16",
+  "label": "Board of Selectmen",
+  "channel": "town",
+  "first_seen_utc": "2026-12-17T21:18:43+00:00"
  }
 }

@@ -7,6 +7,10 @@ automatically on a later run, usually within a few hours. How to check one yours
 
 | Manifest | Documents | Bitcoin block | Block time | Proof |
 |---|---|---|---|---|
+| [2026-12-17T211521Z](2026-12-17T211521Z.txt) | 14585 | pending (usually confirms within a few hours) | | [.ots](2026-12-17T211521Z.txt.ots) |
+| [2026-12-17T184204Z](2026-12-17T184204Z.txt) | 14578 | pending (usually confirms within a few hours) | | [.ots](2026-12-17T184204Z.txt.ots) |
+| [2026-12-17T183818Z](2026-12-17T183818Z.txt) | 14578 | pending (usually confirms within a few hours) | | [.ots](2026-12-17T183818Z.txt.ots) |
+| [2026-12-17T180034Z](2026-12-17T180034Z.txt) | 14577 | pending (usually confirms within a few hours) | | [.ots](2026-12-17T180034Z.txt.ots) |
 | [2026-12-16T215400Z](2026-12-16T215400Z.txt) | 14577 | [980,464](https://mempool.space/block/980464) | 2026-12-16 22:19 UTC | [.ots](2026-12-16T215400Z.txt.ots) |
 | [2026-12-16T211605Z](2026-12-16T211605Z.txt) | 14576 | [980,464](https://mempool.space/block/980464) | 2026-12-16 22:19 UTC | [.ots](2026-12-16T211605Z.txt.ots) |
 | [2026-12-16T150504Z](2026-12-16T150504Z.txt) | 14576 | [980,433](https://mempool.space/block/980433) | 2026-12-16 16:18 UTC | [.ots](2026-12-16T150504Z.txt.ots) |

@@ -758,5 +758,37 @@
   "message": "Minutes for the Dec 11 meeting should be posted by the end of Fri Dec 18.",
   "link": "https://github.com/GU57AV/east-lyme-records/blob/main/reports/upcoming.md",
   "at": "2026-12-17T10:45:10+00:00"
+ },
+ {
+  "id": "1dc5a22802e8b788",
+  "feed": "calendar",
+  "title": "Added: Board of Police Commissioners",
+  "message": "Added: Board of Police Commissioners — Mon Jan 11, 2027 6:00 PM",
+  "link": "https://github.com/GU57AV/east-lyme-records/blob/main/reports/calendar.md",
+  "at": "2026-12-17T18:00:33+00:00"
+ },
+ {
+  "id": "6447c268dacaf569",
+  "feed": "calendar",
+  "title": "Added: Board of Police Commissioners",
+  "message": "Added: Board of Police Commissioners — Mon Feb 8, 2027 6:00 PM",
+  "link": "https://github.com/GU57AV/east-lyme-records/blob/main/reports/calendar.md",
+  "at": "2026-12-17T18:42:03+00:00"
+ },
+ {
+  "id": "225e9ff698d845b8",
+  "feed": "alerts",
+  "title": "East Lyme: 3 posting-deadline flags",
+  "message": "Water & Sewer Commission, 2026-10-22: Minutes not on the Town site within 7 days\nWater & Sewer Commission, 2026-11-03: Minutes not on the Town site within 7 days\nWater & Sewer Commission, 2026-11-16: Minutes not on the Town site within 7 days",
+  "link": "https://github.com/GU57AV/east-lyme-records/blob/main/reports/compliance.md",
+  "at": "2026-12-17T21:18:43+00:00"
+ },
+ {
+  "id": "dc2efda6a023af0c",
+  "feed": "alerts",
+  "title": "East Lyme topic alert: executive session, speed camera",
+  "message": "speed camera: Board of Police Commissioners December 14 2026 Minutes (pdf) (Board of Police Commissioners)\nexecutive session: Board of Police Commissioners December 14 2026 Minutes (pdf) (Board of Police Commissioners)",
+  "link": "https://github.com/GU57AV/east-lyme-records/blob/main/reports/topics.md",
+  "at": "2026-12-17T21:18:43+00:00"
  }
 ]

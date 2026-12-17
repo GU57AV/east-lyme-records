@@ -1,0 +1,29 @@
+{
+  "board": "police-commission",
+  "kind": "agendas",
+  "year": "2027",
+  "subcommittee": false,
+  "link_text": "Board of Police Commissioners 2027 Schedule of Meetings (pdf)",
+  "filename": "Police-Commission-2027-Schedule-of-Meetings.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2026/12/Police-Commission-2027-Schedule-of-Meetings.pdf",
+  "listing_page": "https://eltownhall.com/government/boards-commissions/police-commission/police-commission-2027-agendas/",
+  "upload_folder": "2026-12",
+  "first_seen_utc": "2026-12-17T18:08:26+00:00",
+  "seen_in_initial_import": false,
+  "not_on_site_at_utc": "2026-12-17T10:14:02+00:00",
+  "sha256": "f84b5d363d8b06b2ebb9cf743310dea4ab9ba1ad88efd8f4b56946a1f6c6bf4f",
+  "bytes": 46879,
+  "pages": 0,
+  "http_last_modified": "Thu, 17 Dec 2026 15:11:32 GMT",
+  "etag": "\"17c01f3-b71f-662d5ce7e57e0\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/police-commission-2027/2026-12-00_Police-Commission-2027-Schedule-of-Meetings--f84b5d363d8b.pdf",
+  "versions": [
+    {
+      "sha256": "f84b5d363d8b06b2ebb9cf743310dea4ab9ba1ad88efd8f4b56946a1f6c6bf4f",
+      "bytes": 46879,
+      "retrieved_utc": "2026-12-17T18:08:26+00:00",
+      "http_last_modified": "Thu, 17 Dec 2026 15:11:32 GMT"
+    }
+  ]
+}

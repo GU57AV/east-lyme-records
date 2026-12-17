@@ -1,0 +1,29 @@
+{
+  "board": "conservation-of-natural-resources-commission",
+  "kind": "minutes",
+  "year": "2026",
+  "subcommittee": false,
+  "link_text": "CNRC December 9 2026 Minutes (pdf)",
+  "filename": "CNRC-December-9-2026-Minutes.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2026/12/CNRC-December-9-2026-Minutes.pdf",
+  "listing_page": "https://eltownhall.com/government/boards-commissions/conservation-of-natural-resources-commission/conservation-of-natural-resources-commission-2026-minutes/",
+  "upload_folder": "2026-12",
+  "first_seen_utc": "2026-12-17T20:36:06+00:00",
+  "seen_in_initial_import": false,
+  "not_on_site_at_utc": "2026-12-16T13:37:08+00:00",
+  "sha256": "2348f7ef4d66ade3d2bc22dd54b42843ebd2e62e21a9d2b916ad3d14ff11fbcb",
+  "bytes": 194078,
+  "pages": 0,
+  "http_last_modified": "Wed, 16 Dec 2026 13:48:41 GMT",
+  "etag": "\"17c01f0-2f61e-662c08863a147\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/conservation-of-natural-resources-commission-2026/2026-12-09_CNRC-December-9-2026-Minutes--2348f7ef4d66.pdf",
+  "versions": [
+    {
+      "sha256": "2348f7ef4d66ade3d2bc22dd54b42843ebd2e62e21a9d2b916ad3d14ff11fbcb",
+      "bytes": 194078,
+      "retrieved_utc": "2026-12-17T20:36:06+00:00",
+      "http_last_modified": "Wed, 16 Dec 2026 13:48:41 GMT"
+    }
+  ]
+}

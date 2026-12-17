@@ -1,0 +1,29 @@
+{
+  "board": "police-commission",
+  "kind": "minutes",
+  "year": "2026",
+  "subcommittee": false,
+  "link_text": "Board of Police Commissioners December 14 2026 Minutes (pdf)",
+  "filename": "Police-Commission-December-14-2026-Minutes.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2026/12/Police-Commission-December-14-2026-Minutes.pdf",
+  "listing_page": "https://eltownhall.com/government/boards-commissions/police-commission/police-commission-2026-minutes/",
+  "upload_folder": "2026-12",
+  "first_seen_utc": "2026-12-17T19:55:34+00:00",
+  "seen_in_initial_import": false,
+  "not_on_site_at_utc": "2026-12-16T13:01:30+00:00",
+  "sha256": "3266ca5317e22aa265f4047e6d12c1a0ccd5354b17171d3b2ff24ec9994d4264",
+  "bytes": 324132,
+  "pages": 0,
+  "http_last_modified": "Thu, 17 Dec 2026 15:10:09 GMT",
+  "etag": "\"17c01f2-4f224-662d5c990d6fd\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/police-commission-2026/2026-12-14_Police-Commission-December-14-2026-Minutes--3266ca5317e2.pdf",
+  "versions": [
+    {
+      "sha256": "3266ca5317e22aa265f4047e6d12c1a0ccd5354b17171d3b2ff24ec9994d4264",
+      "bytes": 324132,
+      "retrieved_utc": "2026-12-17T19:55:34+00:00",
+      "http_last_modified": "Thu, 17 Dec 2026 15:10:09 GMT"
+    }
+  ]
+}
