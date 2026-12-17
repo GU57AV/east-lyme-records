@@ -1,12 +1,12 @@
 # Transparency scorecard
 
-_Updated Dec 16, 2026 10:05 AM ET. Unofficial and automatic._
+_Updated Dec 17, 2026 5:44 AM ET. Unofficial and automatic._
 
 How reliably and how promptly each board posts agendas and minutes, for boards whose records this archive has fully imported. Connecticut's Freedom of Information Act (CGS § 1-225) requires agendas at least 24 hours before a meeting and minutes within seven days after it.
 
 ## Last 12 months
 
-Meetings from Dec 16, 2025 through yesterday.
+Meetings from Dec 17, 2025 through yesterday.
 
 | Board | Meeting days | Agenda found | Agenda 24 h ahead | Minutes found | Minutes within 7 days | Median days to minutes | Open flags |
 |---|---|---|---|---|---|---|---|
@@ -15,24 +15,24 @@ Meetings from Dec 16, 2025 through yesterday.
 | Board of Education | 42 | 100% (42/42) | 100% (21/21) | 92% (37/40) | 100% (12/12) | 3.5 | 1 |
 | Board of Finance | 24 | 100% (24/24) | 96% (23/24) | 100% (23/23) | 13% (3/23) | 15 | 0 |
 | Board of Police Commissioners | 14 | 100% (14/14) | 100% (14/14) | 100% (13/13) | 100% (13/13) | 3 | 3 |
-| Board of Selectmen | 29 | 100% (29/29) | 100% (29/29) | 100% (29/29) | 86% (24/28) | 6 | 1 |
+| Board of Selectmen | 30 | 100% (30/30) | 100% (30/30) | 100% (29/29) | 86% (24/28) | 6 | 1 |
 | Brookside Farm Museum Commission | 3 | 67% (2/3) | 100% (2/2) | 67% (2/3) | 0% (0/2) | 17 | 15 |
 | Cable TV Advisory Council | 6 | 100% (6/6) | 100% (6/6) | 100% (6/6) | 100% (6/6) | 0.5 | 0 |
 | Commission On Aging | 10 | 100% (10/10) | 100% (10/10) | 100% (9/9) | 100% (9/9) | 3 | 0 |
 | Conservation of Natural Resources Commission | 24 | 100% (24/24) | 96% (23/24) | 78% (18/23) | 56% (10/18) | 7 | 9 |
 | Fair Rent Commission | 1 | 0% (0/1) | — | 0% (0/1) | — | — | 4 |
-| Harbor Management/Shellfish Commission | 11 | 100% (11/11) | 91% (10/11) | 80% (8/10) | 12% (1/8) | 14.5 | 4 |
+| Harbor Management/Shellfish Commission | 11 | 91% (10/11) | 90% (9/10) | 89% (8/9) | 12% (1/8) | 14.5 | 4 |
 | Hazard Mitigation Plan Committee | 2 | 100% (2/2) | 100% (2/2) | 0% (0/2) | — | — | 2 |
-| Health & Safety Committee | 8 | 100% (8/8) | 62% (5/8) | 100% (8/8) | 62% (5/8) | 4.5 | 5 |
+| Health & Safety Committee | 7 | 100% (7/7) | 57% (4/7) | 100% (7/7) | 57% (4/7) | 6 | 5 |
 | Historic Properties Commission | 12 | 100% (12/12) | 82% (9/11) | 42% (5/12) | 0% (0/5) | 27 | 8 |
 | Inland Wetlands Agency | 16 | 81% (13/16) | 100% (13/13) | 62% (10/16) | 60% (6/10) | 6.5 | 20 |
 | Niantic River Watershed Committee | 13 | 92% (12/13) | 82% (9/11) | 85% (11/13) | 9% (1/11) | 62 | 4 |
-| Parks & Recreation Commission | 36 | 86% (31/36) | 100% (31/31) | 94% (32/34) | 100% (32/32) | 1 | 3 |
+| Parks & Recreation Commission | 36 | 86% (31/36) | 100% (31/31) | 91% (32/35) | 100% (32/32) | 1 | 3 |
 | Pension Board | 6 | 100% (6/6) | 100% (6/6) | 100% (6/6) | 100% (6/6) | 6 | 1 |
-| Planning Commission | 15 | 100% (15/15) | 100% (15/15) | 93% (13/14) | 46% (6/13) | 8 | 0 |
+| Planning Commission | 14 | 100% (14/14) | 100% (14/14) | 93% (13/14) | 54% (7/13) | 7 | 0 |
 | Public Library Board of Trustees | 7 | 0% (0/7) | — | 86% (6/7) | 33% (2/6) | 16.5 | 15 |
-| Town Building Committee | 7 | 86% (6/7) | 100% (6/6) | 57% (4/7) | 100% (4/4) | 6 | 3 |
-| Water & Sewer Commission | 23 | 100% (23/23) | 91% (21/23) | 76% (16/21) | 38% (6/16) | 8.5 | 0 |
+| Town Building Committee | 8 | 88% (7/8) | 100% (6/6) | 57% (4/7) | 100% (4/4) | 6 | 3 |
+| Water & Sewer Commission | 22 | 100% (22/22) | 91% (20/22) | 75% (15/20) | 40% (6/15) | 8 | 0 |
 | Waterford-Shellfish Commission | 10 | 100% (10/10) | 100% (10/10) | 100% (10/10) | 100% (10/10) | 4 | 1 |
 | Youth, Family and Human Services Commission | 7 | 100% (7/7) | 100% (7/7) | 100% (6/6) | 100% (6/6) | 4 | 0 |
 | Zoning Board of Appeals | 2 | 100% (2/2) | 100% (2/2) | 50% (1/2) | 0% (0/1) | 9 | 2 |
@@ -48,23 +48,23 @@ Meetings from Dec 16, 2025 through yesterday.
 | Board of Education | 108 | 100% (108/108) | 100% (28/28) | 90% (95/106) | 100% (13/13) | 4 | 1 |
 | Board of Finance | 63 | 97% (61/63) | 97% (59/61) | 100% (62/62) | 15% (9/61) | 12 | 0 |
 | Board of Police Commissioners | 52 | 94% (49/52) | 98% (48/49) | 94% (48/51) | 100% (48/48) | 3 | 3 |
-| Board of Selectmen | 87 | 99% (86/87) | 100% (86/86) | 99% (86/87) | 87% (74/85) | 5.5 | 1 |
+| Board of Selectmen | 88 | 99% (87/88) | 100% (87/87) | 99% (86/87) | 87% (74/85) | 5.5 | 1 |
 | Brookside Farm Museum Commission | 21 | 57% (12/21) | 92% (11/12) | 62% (13/21) | 69% (9/13) | 6 | 15 |
 | Cable TV Advisory Council | 18 | 100% (18/18) | 100% (18/18) | 100% (18/18) | 88% (15/17) | 0 | 0 |
 | Commission On Aging | 31 | 100% (31/31) | 100% (31/31) | 100% (30/30) | 97% (29/30) | 2 | 0 |
 | Conservation of Natural Resources Commission | 70 | 100% (70/70) | 97% (68/70) | 86% (59/69) | 56% (33/59) | 7 | 9 |
 | Fair Rent Commission | 10 | 70% (7/10) | 100% (7/7) | 70% (7/10) | 86% (6/7) | 6 | 4 |
-| Harbor Management/Shellfish Commission | 32 | 100% (32/32) | 94% (30/32) | 90% (28/31) | 57% (16/28) | 7 | 4 |
+| Harbor Management/Shellfish Commission | 33 | 97% (32/33) | 94% (30/32) | 90% (28/31) | 57% (16/28) | 7 | 4 |
 | Hazard Mitigation Plan Committee | 4 | 75% (3/4) | 100% (3/3) | 50% (2/4) | 0% (0/2) | 89.5 | 2 |
 | Health & Safety Committee | 32 | 91% (29/32) | 86% (25/29) | 88% (28/32) | 57% (16/28) | 6 | 5 |
 | Historic Properties Commission | 35 | 100% (35/35) | 88% (30/34) | 77% (27/35) | 0% (0/27) | 27 | 8 |
 | Inland Wetlands Agency | 46 | 89% (41/46) | 98% (40/41) | 67% (31/46) | 65% (20/31) | 7 | 20 |
 | Niantic River Watershed Committee | 37 | 97% (36/37) | 80% (28/35) | 92% (34/37) | 3% (1/34) | 62 | 4 |
-| Parks & Recreation Commission | 71 | 92% (65/71) | 100% (65/65) | 93% (64/69) | 92% (59/64) | 2 | 3 |
+| Parks & Recreation Commission | 71 | 92% (65/71) | 100% (65/65) | 91% (64/70) | 92% (59/64) | 2 | 3 |
 | Pension Board | 17 | 94% (16/17) | 100% (16/16) | 94% (16/17) | 62% (10/16) | 6.5 | 1 |
-| Planning Commission | 37 | 100% (37/37) | 100% (37/37) | 97% (35/36) | 69% (24/35) | 7 | 0 |
+| Planning Commission | 37 | 100% (37/37) | 100% (37/37) | 97% (36/37) | 69% (25/36) | 7 | 0 |
 | Public Library Board of Trustees | 19 | 26% (5/19) | 100% (5/5) | 89% (17/19) | 18% (3/17) | 21 | 15 |
-| Town Building Committee | 10 | 90% (9/10) | 89% (8/9) | 60% (6/10) | 100% (6/6) | 5 | 3 |
+| Town Building Committee | 11 | 91% (10/11) | 89% (8/9) | 60% (6/10) | 100% (6/6) | 5 | 3 |
 | Water & Sewer Commission | 48 | 98% (47/48) | 96% (45/47) | 87% (40/46) | 45% (18/40) | 8 | 0 |
 | Waterford-Shellfish Commission | 33 | 97% (32/33) | 100% (32/32) | 97% (32/33) | 100% (32/32) | 4 | 1 |
 | Youth, Family and Human Services Commission | 27 | 100% (27/27) | 96% (26/27) | 100% (26/26) | 100% (26/26) | 4 | 0 |
@@ -168,7 +168,6 @@ Meetings from Dec 16, 2025 through yesterday.
 
 <details><summary>Harbor Management/Shellfish Commission (10)</summary>
 
-- Tue Dec 16, 2025 — Harbor Management Shellfish Commission: no minutes found ([document](../records/harbor-mgt-shellfish-commission/board/2025/agendas/2025-12-16_Harbor-Management-Shellfish-Commission-December-16-2025-Agenda.md))
 - Tue Jan 20, 2026 — Harbor Management Shellfish Commission: current minutes file uploaded after 21 days ([document](../records/harbor-mgt-shellfish-commission/board/2026/agendas/2026-01-20_Harbor-Management-Shellfish-Commission-January-20-2026-Agenda.md))
 - Tue Apr 21, 2026 — Harbor Management Shellfish Commission: current minutes file uploaded after 27 days ([document](../records/harbor-mgt-shellfish-commission/board/2026/agendas/2026-04-21_Harbor-Management-April-21-2026-Agenda.md))
 - Tue May 19, 2026 — Harbor Management Shellfish Commission: current minutes file uploaded after 14 days ([document](../records/harbor-mgt-shellfish-commission/board/2026/agendas/2026-05-19_Harbor-Management-Shellfish-Commission-May-19-2026-Agenda.md))
@@ -178,6 +177,7 @@ Meetings from Dec 16, 2025 through yesterday.
 - Tue Oct 20, 2026 — Harbor Management Shellfish Commission: current minutes file uploaded after 15 days ([document](../records/harbor-mgt-shellfish-commission/board/2026/agendas/2026-10-20_Harbor-Management-Shellfish-Commission-October-20-2026-Agenda.md))
 - Tue Nov 17, 2026 — Harbor Management Shellfish Commission: no minutes found ([document](../records/harbor-mgt-shellfish-commission/board/2026/agendas/2026-11-17_Harbor-Management-Shellfish-Commission-November-17-2026-Agenda.md))
 - Tue Dec 15, 2026 — Harbor Management Shellfish Commission: agenda not online 24 h ahead ([document](../records/harbor-mgt-shellfish-commission/board/2026/agendas/2026-12-15_Harbor-Management-Decemebr-15-2026-Agenda.md))
+- Wed Dec 16, 2026: no agenda found ([document](../records/harbor-mgt-shellfish-commission/board/2025/minutes/2026-12-16_Harbor-Management-Shellfish-Commission-December-16-2026-Minutes.md))
 
 </details>
 
@@ -248,19 +248,19 @@ Meetings from Dec 16, 2025 through yesterday.
 
 </details>
 
-<details><summary>Parks & Recreation Commission (5)</summary>
+<details><summary>Parks & Recreation Commission (6)</summary>
 
 - Mon Aug 10, 2026: no agenda found ([document](../records/parks-recreation-commission/subcommittee/2026/minutes/2026-08-10_Dog-Park-Subcommittee-August-10-2026-Special-Meeting-Minutes.md))
 - Wed Oct 21, 2026: no agenda found ([document](../records/parks-recreation-commission/subcommittee/2026/minutes/2026-10-21_Multi-Sport-Field-Sub-Committee-October-21-2026-No-Quorum.md))
 - Tue Oct 27, 2026 — Playground Replacement Sub-Committee: no agenda found; no minutes found
 - Tue Nov 17, 2026: no agenda found ([document](../records/parks-recreation-commission/subcommittee/2026/minutes/2026-11-17_Playground-Subcommittee-November-17-2026-Minutes.md))
 - Tue Nov 24, 2026 — Playground Replacement Sub-Committee: no agenda found; no minutes found
+- Tue Dec 8, 2026 — Playground Replacement Subcommittee: no minutes found ([document](../records/parks-recreation-commission/subcommittee/2026/agendas/2026-12-08_Playground-Replacement-Subcommittee-December-8-2026-Agenda.md))
 
 </details>
 
-<details><summary>Planning Commission (8)</summary>
+<details><summary>Planning Commission (7)</summary>
 
-- Tue Dec 16, 2025 — Planning Commission (Special): current minutes file uploaded after 8 days ([document](../records/planning-commission/board/2025/agendas/2025-12-16_Planning-Commission-December-16-2025-Special-Meeting-Agenda.md))
 - Tue Jan 13, 2026 — Planning Commission: current minutes file uploaded after 17 days ([document](../records/planning-commission/board/2026/agendas/2026-01-13_Planning-Commission-January-13-2026-Agenda.md))
 - Tue Mar 10, 2026 — Planning Commission: current minutes file uploaded after 15 days ([document](../records/planning-commission/board/2026/agendas/2026-03-10_Planning-Commission-March-10-2026-Agenda.md))
 - Tue Apr 14, 2026 — Planning Commission: current minutes file uploaded after 9 days ([document](../records/planning-commission/board/2026/agendas/2026-04-14_Planning-Commission-April-14-2026-Agenda.md))
@@ -292,9 +292,8 @@ Meetings from Dec 16, 2025 through yesterday.
 
 </details>
 
-<details><summary>Water & Sewer Commission (16)</summary>
+<details><summary>Water & Sewer Commission (15)</summary>
 
-- Tue Dec 16, 2025 — Water & Sewer: current minutes file uploaded after 14 days ([document](../records/water-sewer-commission/board/2025/agendas/2025-12-16_Water-Sewer-December-16-2025-Agenda.md))
 - Thu Jan 15, 2026 — Water & Sewer Sub-Committee: no minutes found ([document](../records/water-sewer-commission/board/2026/agendas/2026-01-15_Water-Sewer-Subcommittee-January-15-2026-Agenda.md))
 - Thu Jan 22, 2026 — Water & Sewer Subcommittee Special Meeting: agenda not online 24 h ahead; current minutes file uploaded after 8 days ([document](../records/water-sewer-commission/board/2026/agendas/2026-01-22_Water-Sewer-Subcommittee-January-22-2026-Special-Meeting-Agenda.md))
 - Fri Feb 6, 2026 — Water & Sewer Finance Subcommittee: agenda not online 24 h ahead ([document](../records/water-sewer-commission/board/2026/agendas/2026-02-06_Water-Sewer-Finance-Subcommittee-Special-Meeting-Agenda.md))

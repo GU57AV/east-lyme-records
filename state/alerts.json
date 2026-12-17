@@ -129,6 +129,7 @@
   "missing-minutes:niantic-river-watershed-committee:False:2026-12-03:meeting|No minutes found more than 8 days after the meeting",
   "missing-minutes:parks-recreation-commission:False:2024-11-14:meeting|No minutes found more than 8 days after the meeting",
   "missing-minutes:parks-recreation-commission:False:2025-03-13:meeting|No minutes found more than 8 days after the meeting",
+  "missing-minutes:parks-recreation-commission:True:2026-12-08:meeting|No minutes found more than 8 days after the meeting",
   "missing-minutes:pension-board:False:2024-09-12:meeting|No minutes found more than 8 days after the meeting",
   "missing-minutes:planning-commission:False:2024-07-09:hearing|No minutes found more than 8 days after the public hearing",
   "missing-minutes:planning-commission:False:2024-11-12:hearing|No minutes found more than 8 days after the public hearing",
@@ -271,6 +272,7 @@
   "agenda:health-safety-committee:False:2026-12-15",
   "agenda:historic-properties-commission:False:2026-12-01",
   "agenda:inland-wetlands-agency:False:2026-11-28",
+  "agenda:inland-wetlands-agency:False:2026-12-19",
   "agenda:niantic-river-watershed-committee:False:2026-12-03",
   "agenda:police-commission:False:2026-12-08",
   "agenda:water-sewer-commission:False:2026-12-01",
@@ -282,6 +284,7 @@
   "minutes:historic-properties-commission:False:2026-12-01:meeting",
   "minutes:niantic-river-watershed-committee:False:2026-12-03:meeting",
   "minutes:parks-recreation-commission:True:2026-12-08:meeting",
+  "minutes:water-sewer-commission:False:2026-12-11:meeting",
   "minutes:zoning-commission:False:2026-11-19:hearing",
   "minutes:zoning-commission:False:2026-11-19:meeting"
  ],

@@ -734,5 +734,29 @@
   "message": "Changed: Fair Rent Commission — Wed Dec 23, 2026 6:00 PM (agenda link changed)",
   "link": "https://github.com/GU57AV/east-lyme-records/blob/main/reports/calendar.md",
   "at": "2026-12-16T21:16:04+00:00"
+ },
+ {
+  "id": "f5669b60b5bc4b60",
+  "feed": "alerts",
+  "title": "East Lyme: 1 posting-deadline flag",
+  "message": "Parks & Recreation Commission (subcommittee), 2026-12-08: No minutes found more than 8 days after the meeting",
+  "link": "https://github.com/GU57AV/east-lyme-records/blob/main/reports/compliance.md",
+  "at": "2026-12-17T10:45:10+00:00"
+ },
+ {
+  "id": "36ac6537b3cfc7c2",
+  "feed": "reminders",
+  "title": "Deadline tomorrow: agenda for Inland Wetlands Agency",
+  "message": "Agenda for the Dec 19 meeting should be posted by Fri Dec 18, 9:00 AM.",
+  "link": "https://github.com/GU57AV/east-lyme-records/blob/main/reports/upcoming.md",
+  "at": "2026-12-17T10:45:10+00:00"
+ },
+ {
+  "id": "278a6ce9820ccc5c",
+  "feed": "reminders",
+  "title": "Deadline tomorrow: minutes for Water & Sewer Commission",
+  "message": "Minutes for the Dec 11 meeting should be posted by the end of Fri Dec 18.",
+  "link": "https://github.com/GU57AV/east-lyme-records/blob/main/reports/upcoming.md",
+  "at": "2026-12-17T10:45:10+00:00"
  }
 ]
