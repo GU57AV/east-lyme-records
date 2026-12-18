@@ -2,21 +2,31 @@
 
 Money the Town of East Lyme, its boards, funds and town meetings granted, donated or awarded to outside organizations, as recorded in the minutes. Extracted automatically by an AI model, with every record checked against the exact words of the minutes it cites, and reviewed before it is published. A grant recorded at several meetings (recommended, approved, paid) is counted once. Only what the archived minutes record is included, so totals can be incomplete. On the website: [eastlyme.org/grants/](https://eastlyme.org/grants/).
 
-24 grants to 17 organizations, $137,272 in all.
+43 grants to 27 organizations, $439,722 in all.
 
 | Organization | Grants | Total | Years |
 |---|---|---|---|
-| Niantic Main Street | 4 | $74,000 | 2025–2026 |
-| American Legion | 1 | $13,950 | 2023 |
-| Shoreline Soup Kitchens and Pantries | 2 | $10,500 | 2023–2026 |
+| Niantic Main Street | 6 | $143,000 | 2022–2026 |
+| Safe Futures, Inc. | 3 | $52,000 | 2022–2026 |
+| American Legion | 2 | $27,900 | 2022–2023 |
+| East Lyme Giving Garden | 1 | $25,000 | 2022 |
+| Care and Share | 2 | $23,500 | 2022–2025 |
+| East Lyme Historical Society | 1 | $22,000 | 2022 |
+| Shoreline Soup Kitchens and Pantries | 3 | $20,500 | 2021–2026 |
+| Niantic Community Church | 1 | $20,000 | 2022 |
+| East Coast Taco | 1 | $20,000 | 2022 |
+| East Lyme Puppetry Project | 1 | $12,000 | 2022 |
+| New London Homeless Hospitality Center | 3 | $9,000 | 2022–2025 |
+| VFW Post 5949 | 1 | $9,000 | 2022 |
 | VFW | 1 | $9,000 | 2023 |
-| New London Homeless Hospitality Center | 2 | $7,000 | 2023–2025 |
+| Serendipthrifty LLC | 1 | $8,000 | 2022 |
+| SEC-TV | 2 | $7,000 | 2022–2025 |
+| East Lyme Veterans Council | 1 | $5,000 | 2022 |
+| Zen & Now, LLC | 1 | $5,000 | 2022 |
+| Save the River-Save the Hills | 2 | $5,000 | 2022–2024 |
 | Giving Garden | 2 | $5,000 | 2025–2026 |
-| Save the River- Save the Hills | 1 | $2,500 | 2024 |
-| Care and Share | 1 | $2,500 | 2025 |
-| SEC-TV | 1 | $2,000 | 2025 |
+| Pollinator Pathway | 1 | $3,000 | 2022 |
 | United Community and Family Services | 1 | $2,000 | 2025 |
-| Safe Futures | 2 | $2,000 | 2025–2026 |
 | EL Police Cadets | 1 | $1,600 | 2025 |
 | Pollinator Pathways | 1 | $1,500 | 2025 |
 | Warriors for Warriors | 1 | $1,036 | 2026 |
@@ -52,3 +62,22 @@ Money the Town of East Lyme, its boards, funds and town meetings granted, donate
 | 2023-04-12 | Shoreline Soup Kitchens and Pantries | $10,000.00 | paid | Board of Finance | [minutes](../../records/board-of-finance/board/2023/minutes/2023-04-12_BOF-April-12-2023-Minutes-1.md) |
 | 2023-04-12 | New London Homeless Hospitality Center | $2,000.00 | paid | Board of Finance | [minutes](../../records/board-of-finance/board/2023/minutes/2023-04-12_BOF-April-12-2023-Minutes-1.md) |
 | 2023-04-12 | American Legion | $13,950.00 | paid | Board of Finance | [minutes](../../records/board-of-finance/board/2023/minutes/2023-04-12_BOF-April-12-2023-Minutes-1.md) |
+| 2022-11-16 | SEC-TV | $5,000.00 | approved | Cable TV Advisory Council | [minutes](../../records/cable-tv-advisory-council/board/2022/minutes/2022-11-16_Cable-Advisory-Council-Minutes-2022-11-16.md) |
+| 2022-09-21 | East Lyme Historical Society | $22,000.00 | paid | Board of Selectmen | [minutes](../../records/board-of-selectmen/board/2022/minutes/2022-09-21_BOS-September-21-2022-Minutes.md) |
+| 2022-06-16 | Save the River-Save the Hills | $2,500.00 | approved | Waterford-Shellfish Commission | [minutes](../../records/waterford-east-lyme-shellfish-commission/board/2022/minutes/2022-06-16_WELSCO-June-16-2022-Minutes.md) |
+| 2022-03-16 | VFW Post 5949 | $9,000.00 | awarded | Board of Selectmen | [minutes](../../records/board-of-selectmen/board/2022/minutes/2022-03-16_BOS-March-16-2022-Public-Hearing-and-Regular-Meeting-Minutes.md) |
+| 2022-03-16 | Safe Futures, Inc. | $50,000.00 | recommended | Board of Selectmen | [minutes](../../records/board-of-selectmen/board/2022/minutes/2022-03-16_BOS-March-16-2022-Public-Hearing-and-Regular-Meeting-Minutes.md) |
+| 2022-03-16 | Niantic Community Church | $20,000.00 | recommended | Board of Selectmen | [minutes](../../records/board-of-selectmen/board/2022/minutes/2022-03-16_BOS-March-16-2022-Public-Hearing-and-Regular-Meeting-Minutes.md) |
+| 2022-03-16 | East Coast Taco | $20,000.00 | recommended | Board of Selectmen | [minutes](../../records/board-of-selectmen/board/2022/minutes/2022-03-16_BOS-March-16-2022-Public-Hearing-and-Regular-Meeting-Minutes.md) |
+| 2022-03-10 | Zen & Now, LLC | $5,000.00 | recommended | Board of Selectmen | [minutes](../../records/board-of-selectmen/subcommittee/2022/minutes/2022-03-10_ARP-Sub-Committee-March-10-2022-Minutes.md) |
+| 2022-03-03 | Niantic Main Street | $39,000.00 | recommended | Board of Selectmen | [minutes](../../records/board-of-selectmen/subcommittee/2022/minutes/2022-03-03_ARP-Sub-Committee-March-3-2022-Minutes.md) |
+| 2022-03-03 | East Lyme Veterans Council | $5,000.00 | recommended | Board of Selectmen | [minutes](../../records/board-of-selectmen/subcommittee/2022/minutes/2022-03-03_ARP-Sub-Committee-March-3-2022-Minutes.md) |
+| 2022-03-03 | Care and Share | $21,000.00 | recommended | Board of Selectmen | [minutes](../../records/board-of-selectmen/subcommittee/2022/minutes/2022-03-03_ARP-Sub-Committee-March-3-2022-Minutes.md) |
+| 2022-02-24 | Serendipthrifty LLC | $8,000.00 | recommended | Board of Selectmen | [minutes](../../records/board-of-selectmen/subcommittee/2022/minutes/2022-02-24_ARP-Adhoc-Subcommittee-February-24-2022-Minutes.md) |
+| 2022-02-24 | Pollinator Pathway | $3,000.00 | recommended | Board of Selectmen | [minutes](../../records/board-of-selectmen/subcommittee/2022/minutes/2022-02-24_ARP-Adhoc-Subcommittee-February-24-2022-Minutes.md) |
+| 2022-02-24 | East Lyme Puppetry Project | $12,000.00 | recommended | Board of Selectmen | [minutes](../../records/board-of-selectmen/subcommittee/2022/minutes/2022-02-24_ARP-Adhoc-Subcommittee-February-24-2022-Minutes.md) |
+| 2022-01-20 | Niantic Main Street | $30,000.00 | approved | Board of Selectmen | [minutes](../../records/board-of-selectmen/subcommittee/2022/minutes/2022-01-20_ARP-ADHOC-Subcommittee-January-20-2022-Minutes.md) |
+| 2022-01-20 | New London Homeless Hospitality Center | $2,000.00 | approved | Board of Selectmen | [minutes](../../records/board-of-selectmen/subcommittee/2022/minutes/2022-01-20_ARP-ADHOC-Subcommittee-January-20-2022-Minutes.md) |
+| 2022-01-20 | East Lyme Giving Garden | $25,000.00 | approved | Board of Selectmen | [minutes](../../records/board-of-selectmen/subcommittee/2022/minutes/2022-01-20_ARP-ADHOC-Subcommittee-January-20-2022-Minutes.md) |
+| 2022-01-20 | American Legion | $13,950.00 | approved | Board of Selectmen | [minutes](../../records/board-of-selectmen/subcommittee/2022/minutes/2022-01-20_ARP-ADHOC-Subcommittee-January-20-2022-Minutes.md) |
+| 2021-08-11 | Shoreline Soup Kitchens and Pantries | $10,000.00 | approved | Board of Finance | [minutes](../../records/board-of-finance/board/2021/minutes/2021-08-11_BOF-August-11-2021-Minutes.md) |
