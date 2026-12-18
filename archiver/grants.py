@@ -192,6 +192,25 @@ ALIASES = {
 }
 
 
+# Records removed by the editor (with the reason), so a later re-read never adds them back.
+EXCLUDED = {
+    "8956f17ca8b7": "Apr 7, 2025: a passing remark about past ARPA funding to Niantic Main Street, not an award",
+    "b588ca94e949": "Apr 7, 2025: a passing remark about past ARPA funding to Niantic Main Street, not an award",
+}
+
+# Business Registry search terms for names the minutes shorten or word differently (a reasonable guess at
+# the registered name). Terms listed here are also searched statewide, whatever their length.
+REGISTRY_TERMS = {
+    "safe futures": "SAFE FUTURES",                     # Safe Futures, Inc. (New London)
+    "pollinator pathways": "POLLINATOR PATHWAY",        # registered names use the singular
+    "care and share": "CARE%SHARE%EAST LYME",           # Care & Share of East Lyme
+    "el police cadets": "EAST LYME POLICE%CADET",
+    "sec tv": "SOUTHEASTERN CONNECTICUT TELEVISION",
+    "vfw": "VETERANS OF FOREIGN WARS%NIANTIC",
+    "american legion": "AMERICAN LEGION%NIANTIC",
+}
+
+
 def clean_name(name: str) -> str:
     for pat, rep in NAME_FIXES:
         name = pat.sub(rep, name)
@@ -240,7 +259,7 @@ def apply(brief_path: Path, records_path: Path, pr_path: Path | None) -> int:
             rejected.append((r, why))
             continue
         gid = hashlib.sha1(f"{p['md']}|{org_key(recip)}|{amount:.2f}|{quote[:80]}".encode()).hexdigest()[:12]
-        if gid in have:
+        if gid in have or gid in EXCLUDED:
             continue
         have.add(gid)
         name = clean_name(recip)
@@ -363,6 +382,7 @@ def affiliates() -> int:
             q = re.sub(r"[,.\s]*\b(INC|INCORPORATED|LLC)\b\.?$", "", q).strip(" ,.")
             # "Soup Kitchens and Pantries" = "Soup Kitchens & Pantries"; "River- Save" = "River-Save"
             q = " ".join(re.sub(r"\s*(?:\bAND\b|&|,|-)\s*", "%", q).split())
+            q = REGISTRY_TERMS.get(key, q)
             rows = requests.get(api.format(MASTER), headers=ua, timeout=60, params={
                 "$select": "id,name,status,business_type,billingcity",
                 "$where": f"upper(name) like '%{q}%' AND (upper(billingcity) in ('EAST LYME','NIANTIC','FLANDERS') "
@@ -371,7 +391,8 @@ def affiliates() -> int:
             scope = "local"
             # Regional nonprofits (New London, Old Saybrook...) aren't registered in East Lyme. Look statewide,
             # but only for names specific enough not to match the wrong group (three words or more).
-            if isinstance(rows, list) and not rows and len(re.findall(r"[A-Z0-9]{2,}", q)) >= 3:
+            if isinstance(rows, list) and not rows and (key in REGISTRY_TERMS or
+                                                        len(re.findall(r"[A-Z0-9]{2,}", q)) >= 3):
                 rows = requests.get(api.format(MASTER), headers=ua, timeout=60, params={
                     "$select": "id,name,status,business_type,billingcity",
                     "$where": f"upper(name) like '%{q}%'", "$limit": 5}).json()

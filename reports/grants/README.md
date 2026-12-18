@@ -2,15 +2,15 @@
 
 Money the Town of East Lyme, its boards, funds and town meetings granted, donated or awarded to outside organizations, as recorded in the minutes. Extracted automatically by an AI model, with every record checked against the exact words of the minutes it cites, and reviewed before it is published. A grant recorded at several meetings (recommended, approved, paid) is counted once. Only what the archived minutes record is included, so totals can be incomplete. On the website: [eastlyme.org/grants/](https://eastlyme.org/grants/).
 
-24 grants to 17 organizations, $137,272 in all.
+22 grants to 17 organizations, $68,272 in all.
 
 | Organization | Grants | Total | Years |
 |---|---|---|---|
-| Niantic Main Street | 4 | $74,000 | 2025–2026 |
 | American Legion | 1 | $13,950 | 2023 |
 | Shoreline Soup Kitchens and Pantries | 2 | $10,500 | 2023–2026 |
 | VFW | 1 | $9,000 | 2023 |
 | New London Homeless Hospitality Center | 2 | $7,000 | 2023–2025 |
+| Niantic Main Street | 2 | $5,000 | 2025–2026 |
 | Giving Garden | 2 | $5,000 | 2025–2026 |
 | Save the River- Save the Hills | 1 | $2,500 | 2024 |
 | Care and Share | 1 | $2,500 | 2025 |
@@ -35,8 +35,6 @@ Money the Town of East Lyme, its boards, funds and town meetings granted, donate
 | 2026-07-01 | Safe Futures | $1,000.00 | approved | Board of Selectmen | [minutes](../../records/board-of-selectmen/board/2026/minutes/2026-07-01_BOS-July-1-2026-Minutes.md) |
 | 2026-07-01 | Niantic Main Street | $2,500.00 | approved | Board of Selectmen | [minutes](../../records/board-of-selectmen/board/2026/minutes/2026-07-01_BOS-July-1-2026-Minutes.md) |
 | 2026-07-01 | Giving Garden | $2,500.00 | approved | Board of Selectmen | [minutes](../../records/board-of-selectmen/board/2026/minutes/2026-07-01_BOS-July-1-2026-Minutes.md) |
-| 2025-04-07 | Niantic Main Street | $30,000.00 | paid | Board of Finance | [minutes](../../records/board-of-finance/board/2025/minutes/2025-04-07_BOF-April-7-2025-Specoal-Meeting-Minutes.md) |
-| 2025-04-07 | Niantic Main Street | $39,000.00 | paid | Board of Finance | [minutes](../../records/board-of-finance/board/2025/minutes/2025-04-07_BOF-April-7-2025-Specoal-Meeting-Minutes.md) |
 | 2025-03-05 | United Community and Family Services | $2,000.00 | approved | Board of Selectmen | [minutes](../../records/board-of-selectmen/board/2025/minutes/2025-03-05_BOS-March-5-2025-Regular-Meeting-Minutes.md) |
 | 2025-03-05 | Thames Valley Council for Community Action | $1,000.00 | approved | Board of Selectmen | [minutes](../../records/board-of-selectmen/board/2025/minutes/2025-03-05_BOS-March-5-2025-Regular-Meeting-Minutes.md) |
 | 2025-03-05 | Safe Futures | $1,000.00 | approved | Board of Selectmen | [minutes](../../records/board-of-selectmen/board/2025/minutes/2025-03-05_BOS-March-5-2025-Regular-Meeting-Minutes.md) |
