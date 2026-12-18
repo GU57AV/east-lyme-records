@@ -1,12 +1,18 @@
 {
  "source": "Connecticut Business Registry, data.ct.gov (https://data.ct.gov/d/ka36-64k6)",
  "orgs": {
+  "american legion": {
+   "name": "American Legion",
+   "match": null
+  },
   "blue door foundation": {
    "name": "Blue Door Foundation",
    "match": {
     "name": "The Blue Door Foundation, Inc.",
     "status": "Active",
     "type": "Non-Stock",
+    "city": "Niantic",
+    "scope": "local",
     "url": "https://service.ct.gov/business/s/onlinebusinesssearch?businessNameEn=The Blue Door Foundation, Inc."
    },
    "people": [
@@ -37,12 +43,80 @@
     }
    ]
   },
+  "care and share": {
+   "name": "Care and Share",
+   "match": {
+    "name": "CARE AND SHARE OF EAST LYME, INC.",
+    "status": "Active",
+    "type": "Non-Stock",
+    "city": "NIANTIC",
+    "scope": "local",
+    "url": "https://service.ct.gov/business/s/onlinebusinesssearch?businessNameEn=CARE AND SHARE OF EAST LYME, INC."
+   },
+   "people": [
+    {
+     "name": "Barbara Kamicker",
+     "role": "Officer",
+     "town_boards": []
+    },
+    {
+     "name": "Diane Hessinger",
+     "role": "Officer",
+     "town_boards": []
+    },
+    {
+     "name": "Hugh Mckenney",
+     "role": "Officer",
+     "town_boards": []
+    },
+    {
+     "name": "Renee Lyall",
+     "role": "Officer",
+     "town_boards": []
+    },
+    {
+     "name": "Sharon Kittel",
+     "role": "Officer",
+     "town_boards": []
+    }
+   ]
+  },
+  "el police cadets": {
+   "name": "EL Police Cadets",
+   "match": {
+    "name": "EAST LYME POLICE CADETS, INC.",
+    "status": "Active",
+    "type": "Non-Stock",
+    "city": "NIANTIC",
+    "scope": "local",
+    "url": "https://service.ct.gov/business/s/onlinebusinesssearch?businessNameEn=EAST LYME POLICE CADETS, INC."
+   },
+   "people": [
+    {
+     "name": "Anita Hallbauer",
+     "role": "Officer",
+     "town_boards": []
+    },
+    {
+     "name": "Christopher Dube",
+     "role": "Officer",
+     "town_boards": []
+    },
+    {
+     "name": "Mark Hallbauer",
+     "role": "Director",
+     "town_boards": []
+    }
+   ]
+  },
   "giving garden": {
    "name": "Giving Garden",
    "match": {
     "name": "EAST LYME GIVING GARDEN, INC.",
     "status": "Active",
     "type": "Non-Stock",
+    "city": "East Lyme",
+    "scope": "local",
     "url": "https://service.ct.gov/business/s/onlinebusinesssearch?businessNameEn=EAST LYME GIVING GARDEN, INC."
    },
    "people": [
@@ -53,20 +127,371 @@
     }
    ]
   },
+  "new london homeless hospitality center": {
+   "name": "New London Homeless Hospitality Center",
+   "match": {
+    "name": "NEW LONDON HOMELESS HOSPITALITY CENTER, INC.",
+    "status": "Active",
+    "type": "Non-Stock",
+    "city": "NEW LONDON",
+    "scope": "statewide",
+    "url": "https://service.ct.gov/business/s/onlinebusinesssearch?businessNameEn=NEW LONDON HOMELESS HOSPITALITY CENTER, INC."
+   },
+   "people": [
+    {
+     "name": "Catherine Zall",
+     "role": "Officer",
+     "town_boards": []
+    },
+    {
+     "name": "Mary Lenzini",
+     "role": "Director",
+     "town_boards": []
+    },
+    {
+     "name": "Matthew Barrett",
+     "role": "Director",
+     "town_boards": []
+    }
+   ]
+  },
   "niantic main street": {
    "name": "Niantic Main Street",
    "match": null
   },
+  "pollinator pathways": {
+   "name": "Pollinator Pathways",
+   "match": {
+    "name": "POLLINATOR PATHWAY EAST LYME, INC.",
+    "status": "Active",
+    "type": "Non-Stock",
+    "city": "EAST LYME",
+    "scope": "local",
+    "url": "https://service.ct.gov/business/s/onlinebusinesssearch?businessNameEn=POLLINATOR PATHWAY EAST LYME, INC."
+   },
+   "people": [
+    {
+     "name": "Angela Kackowski",
+     "role": "Officer",
+     "town_boards": []
+    },
+    {
+     "name": "Marjorie Meekhoff",
+     "role": "Officer",
+     "town_boards": [
+      "Commission For The Conservation Of Natural Resources (2022–2026)",
+      "Commission For The Conservation Of Natural Resources (2026–2030)"
+     ]
+    },
+    {
+     "name": "Phyllis Lee",
+     "role": "Officer",
+     "town_boards": []
+    }
+   ]
+  },
   "safe futures": {
    "name": "Safe Futures",
-   "match": null
+   "match": {
+    "name": "SAFE FUTURES, INC.",
+    "status": "Active",
+    "type": "Non-Stock",
+    "city": "NEW LONDON",
+    "scope": "statewide",
+    "url": "https://service.ct.gov/business/s/onlinebusinesssearch?businessNameEn=SAFE FUTURES, INC."
+   },
+   "people": [
+    {
+     "name": "Andrew Barker",
+     "role": "Officer",
+     "town_boards": []
+    },
+    {
+     "name": "Gregory Massad, Esq.",
+     "role": "Officer",
+     "town_boards": []
+    },
+    {
+     "name": "Katherine Verano",
+     "role": "Officer",
+     "town_boards": []
+    },
+    {
+     "name": "Louis Fusaro, Jr",
+     "role": "Officer",
+     "town_boards": []
+    },
+    {
+     "name": "Thomas Lafauci",
+     "role": "Officer",
+     "town_boards": []
+    }
+   ]
   },
-  "sexual assault crisis center of eastem ct": {
-   "name": "Sexual Assault Crisis Center of Eastem CT, Inc.",
-   "match": null
+  "save river save hills": {
+   "name": "Save the River- Save the Hills",
+   "match": {
+    "name": "SAVE THE RIVER - SAVE THE HILLS INC.",
+    "status": "Active",
+    "type": "Non-Stock",
+    "city": "WATERFORD",
+    "scope": "statewide",
+    "url": "https://service.ct.gov/business/s/onlinebusinesssearch?businessNameEn=SAVE THE RIVER - SAVE THE HILLS INC."
+   },
+   "people": [
+    {
+     "name": "Deb Moshier-Dunn",
+     "role": "Officer",
+     "town_boards": []
+    },
+    {
+     "name": "Jim Paganetti",
+     "role": "Officer",
+     "town_boards": []
+    },
+    {
+     "name": "Linda Henderson",
+     "role": "",
+     "town_boards": []
+    }
+   ]
+  },
+  "sec tv": {
+   "name": "SEC-TV",
+   "match": {
+    "name": "SOUTHEASTERN CONNECTICUT TELEVISION, INC.",
+    "status": "Active",
+    "type": "Non-Stock",
+    "city": "GROTON",
+    "scope": "statewide",
+    "url": "https://service.ct.gov/business/s/onlinebusinesssearch?businessNameEn=SOUTHEASTERN CONNECTICUT TELEVISION, INC."
+   },
+   "people": [
+    {
+     "name": "Frank Facchini",
+     "role": "Officer",
+     "town_boards": []
+    },
+    {
+     "name": "John C. Wirzbicki",
+     "role": "Officer;Director",
+     "town_boards": []
+    },
+    {
+     "name": "Teresa Roper",
+     "role": "Officer;Director",
+     "town_boards": []
+    }
+   ]
+  },
+  "sexual assault crisis center of eastern connecticut": {
+   "name": "Sexual Assault Crisis Center of Eastern Connecticut",
+   "match": {
+    "name": "SEXUAL ASSAULT CRISIS CENTER OF EASTERN CONNECTICUT, INC.",
+    "status": "Active",
+    "type": "Non-Stock",
+    "city": "WILLIMANTIC",
+    "scope": "statewide",
+    "url": "https://service.ct.gov/business/s/onlinebusinesssearch?businessNameEn=SEXUAL ASSAULT CRISIS CENTER OF EASTERN CONNECTICUT, INC."
+   },
+   "people": [
+    {
+     "name": "Ellen Sostman",
+     "role": "Officer",
+     "town_boards": []
+    },
+    {
+     "name": "Georgette J. Katin",
+     "role": "Officer",
+     "town_boards": []
+    },
+    {
+     "name": "Marc A. Scrivener",
+     "role": "Officer",
+     "town_boards": []
+    },
+    {
+     "name": "Maria Busineau",
+     "role": "Director",
+     "town_boards": []
+    },
+    {
+     "name": "Rachel Tambling Phd",
+     "role": "Officer",
+     "town_boards": []
+    },
+    {
+     "name": "Timothy A. Davis Ii",
+     "role": "Officer",
+     "town_boards": []
+    }
+   ]
   },
   "shoreline soup kitchens and pantries": {
    "name": "Shoreline Soup Kitchens and Pantries",
+   "match": {
+    "name": "THE SHORELINE SOUP KITCHENS & PANTRIES, INC.",
+    "status": "Active",
+    "type": "Non-Stock",
+    "city": "ESSEX",
+    "scope": "statewide",
+    "url": "https://service.ct.gov/business/s/onlinebusinesssearch?businessNameEn=THE SHORELINE SOUP KITCHENS & PANTRIES, INC."
+   },
+   "people": [
+    {
+     "name": "Laura Becker",
+     "role": "Officer;Director",
+     "town_boards": []
+    },
+    {
+     "name": "Marci Bellows",
+     "role": "Officer;Director",
+     "town_boards": []
+    },
+    {
+     "name": "Rev. Amy Hollis",
+     "role": "Officer",
+     "town_boards": []
+    },
+    {
+     "name": "Rev. Charles Hamill",
+     "role": "Officer;Director",
+     "town_boards": []
+    },
+    {
+     "name": "Sarah May",
+     "role": "Officer;Director",
+     "town_boards": []
+    }
+   ]
+  },
+  "thames valley council for community action": {
+   "name": "Thames Valley Council for Community Action",
+   "match": {
+    "name": "THAMES VALLEY COUNCIL FOR COMMUNITY ACTION, INC.",
+    "status": "Active",
+    "type": "Non-Stock",
+    "city": "JEWETT CITY",
+    "scope": "statewide",
+    "url": "https://service.ct.gov/business/s/onlinebusinesssearch?businessNameEn=THAMES VALLEY COUNCIL FOR COMMUNITY ACTION, INC."
+   },
+   "people": [
+    {
+     "name": "Anthony Madeira",
+     "role": "Director",
+     "town_boards": []
+    },
+    {
+     "name": "Audrey Leone",
+     "role": "Director",
+     "town_boards": []
+    },
+    {
+     "name": "Bill Eyberse",
+     "role": "Officer",
+     "town_boards": []
+    },
+    {
+     "name": "Cindy Beauregard",
+     "role": "Director",
+     "town_boards": []
+    },
+    {
+     "name": "Crystal Sides",
+     "role": "Director",
+     "town_boards": []
+    },
+    {
+     "name": "David Miller",
+     "role": "Director",
+     "town_boards": []
+    },
+    {
+     "name": "Debbie Kievits",
+     "role": "Director",
+     "town_boards": []
+    },
+    {
+     "name": "Diane Weston",
+     "role": "Director",
+     "town_boards": []
+    },
+    {
+     "name": "Ellen Gunther",
+     "role": "Director",
+     "town_boards": []
+    },
+    {
+     "name": "Eva Bocachica",
+     "role": "Director",
+     "town_boards": []
+    },
+    {
+     "name": "Jodi Milardo",
+     "role": "Director",
+     "town_boards": []
+    },
+    {
+     "name": "Josh Kelly",
+     "role": "Director",
+     "town_boards": []
+    },
+    {
+     "name": "Kathleen Mccarty",
+     "role": "Director",
+     "town_boards": []
+    },
+    {
+     "name": "Kevin Fitzgerald",
+     "role": "Director",
+     "town_boards": []
+    },
+    {
+     "name": "Marina Vracevic",
+     "role": "Director",
+     "town_boards": []
+    },
+    {
+     "name": "Michael Lampasona",
+     "role": "Officer",
+     "town_boards": []
+    },
+    {
+     "name": "Tamara Lanier",
+     "role": "Director",
+     "town_boards": []
+    },
+    {
+     "name": "Tammie Gildea Hullivan",
+     "role": "Officer;Director",
+     "town_boards": []
+    },
+    {
+     "name": "Thomas Sparkman",
+     "role": "Director",
+     "town_boards": []
+    },
+    {
+     "name": "Tricia Volpe",
+     "role": "Director",
+     "town_boards": []
+    }
+   ]
+  },
+  "united community and family services": {
+   "name": "United Community and Family Services",
+   "match": {
+    "name": "UNITED COMMUNITY AND FAMILY SERVICES, INC.",
+    "status": "Active",
+    "type": "Special Chartered",
+    "city": null,
+    "scope": "statewide",
+    "url": "https://service.ct.gov/business/s/onlinebusinesssearch?businessNameEn=UNITED COMMUNITY AND FAMILY SERVICES, INC."
+   },
+   "people": []
+  },
+  "vfw": {
+   "name": "VFW",
    "match": null
   },
   "warriors for warriors": {
@@ -75,6 +500,8 @@
     "name": "WARRIORS FOR WARRIORS INC.",
     "status": "Active",
     "type": "Non-Stock",
+    "city": "EAST LYME",
+    "scope": "local",
     "url": "https://service.ct.gov/business/s/onlinebusinesssearch?businessNameEn=WARRIORS FOR WARRIORS INC."
    },
    "people": [
@@ -86,5 +513,5 @@
    ]
   }
  },
- "checked_utc": "2026-12-15T05:26:46+00:00"
+ "checked_utc": "2026-12-18T23:09:08+00:00"
 }
