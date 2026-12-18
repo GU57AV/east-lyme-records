@@ -2,8 +2,8 @@
  "grants": [
   {
    "id": "990c56128ad3",
-   "recipient": "Sexual Assault Crisis Center of Eastem CT, Inc.",
-   "org": "sexual assault crisis center of eastem ct",
+   "recipient": "Sexual Assault Crisis Center of Eastern Connecticut",
+   "org": "sexual assault crisis center of eastern connecticut",
    "amount": 650.0,
    "purpose": "support of services to residents",
    "fund": "",
@@ -100,8 +100,8 @@
   },
   {
    "id": "8956f17ca8b7",
-   "recipient": "Main Street organization",
-   "org": "main street organization",
+   "recipient": "Niantic Main Street",
+   "org": "niantic main street",
    "amount": 30000.0,
    "purpose": "study primarily focused on Niantic",
    "fund": "ARPA",
@@ -114,8 +114,8 @@
   },
   {
    "id": "b588ca94e949",
-   "recipient": "Main Street organization",
-   "org": "main street organization",
+   "recipient": "Niantic Main Street",
+   "org": "niantic main street",
    "amount": 39000.0,
    "purpose": "arts, streetscape improvements and signs in Flanders and Niantic",
    "fund": "ARPA",
@@ -128,8 +128,8 @@
   },
   {
    "id": "3e39490f0cc8",
-   "recipient": "UCFS",
-   "org": "ucfs",
+   "recipient": "United Community and Family Services",
+   "org": "united community and family services",
    "amount": 2000.0,
    "purpose": "services to community",
    "fund": "",
@@ -142,8 +142,8 @@
   },
   {
    "id": "8b7377221aef",
-   "recipient": "TVCCA",
-   "org": "tvcca",
+   "recipient": "Thames Valley Council for Community Action",
+   "org": "thames valley council for community action",
    "amount": 1000.0,
    "purpose": "services to community",
    "fund": "",
@@ -198,8 +198,8 @@
   },
   {
    "id": "f7fe1e3f3a85",
-   "recipient": "NLHHC",
-   "org": "nlhhc",
+   "recipient": "New London Homeless Hospitality Center",
+   "org": "new london homeless hospitality center",
    "amount": 5000.0,
    "purpose": "services to community",
    "fund": "",
@@ -296,8 +296,8 @@
   },
   {
    "id": "7752ee3f1d3a",
-   "recipient": "Shoreline Kitchen and Food Pantry",
-   "org": "shoreline kitchen and food pantry",
+   "recipient": "Shoreline Soup Kitchens and Pantries",
+   "org": "shoreline soup kitchens and pantries",
    "amount": 10000.0,
    "purpose": "",
    "fund": "ARPA",
@@ -310,8 +310,8 @@
   },
   {
    "id": "1edd3407359b",
-   "recipient": "NL Homeless Hospitality Center",
-   "org": "nl homeless hospitality center",
+   "recipient": "New London Homeless Hospitality Center",
+   "org": "new london homeless hospitality center",
    "amount": 2000.0,
    "purpose": "",
    "fund": "ARPA",

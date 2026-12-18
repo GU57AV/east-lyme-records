@@ -176,6 +176,28 @@ def org_key(name: str) -> str:
     return " ".join(re.sub(r"[^a-z0-9 ]", " ", n.lower()).split())
 
 
+# OCR misreadings in organization names. Fixed in the recipient's name only: the quote stays as the minutes print it.
+NAME_FIXES = [(re.compile(r"\bEastem\b"), "Eastern")]
+
+# Names the minutes write differently (abbreviations, variants) -> one name, so totals combine and the
+# Business Registry lookup finds the organization. Keyed by org_key of the name as written.
+ALIASES = {
+    "nlhhc": "New London Homeless Hospitality Center",
+    "nl homeless hospitality center": "New London Homeless Hospitality Center",
+    "tvcca": "Thames Valley Council for Community Action",
+    "ucfs": "United Community and Family Services",
+    "main street organization": "Niantic Main Street",
+    "shoreline kitchen and food pantry": "Shoreline Soup Kitchens and Pantries",
+    "sexual assault crisis center of eastern ct": "Sexual Assault Crisis Center of Eastern Connecticut",
+}
+
+
+def clean_name(name: str) -> str:
+    for pat, rep in NAME_FIXES:
+        name = pat.sub(rep, name)
+    return ALIASES.get(org_key(name), name)
+
+
 def apply(brief_path: Path, records_path: Path, pr_path: Path | None) -> int:
     meta = json.loads(brief_path.with_suffix(".json").read_text(encoding="utf-8"))
     by_p = {p["n"]: p for p in meta["passages"]}
@@ -221,7 +243,8 @@ def apply(brief_path: Path, records_path: Path, pr_path: Path | None) -> int:
         if gid in have:
             continue
         have.add(gid)
-        ok.append({"id": gid, "recipient": recip, "org": org_key(recip), "amount": amount,
+        name = clean_name(recip)
+        ok.append({"id": gid, "recipient": name, "org": org_key(name), "amount": amount,
                    "purpose": norm_ws(str(r.get("purpose", ""))), "fund": norm_ws(str(r.get("fund", ""))),
                    "action": r["action"], "body": p["board"], "date": p["date"], "md": p["md"],
                    "title": p["title"], "quote": quote})
@@ -336,12 +359,23 @@ def affiliates() -> int:
     for key, name in sorted(orgs.items()):
         try:
             q = name.upper().replace("'", "''")
-            q = re.sub(r"\b(THE|INC\.?|INCORPORATED|LLC)\b", "", q).strip(" ,.")
+            q = re.sub(r"^THE\s+", "", q)
+            q = re.sub(r"[,.\s]*\b(INC|INCORPORATED|LLC)\b\.?$", "", q).strip(" ,.")
+            # "Soup Kitchens and Pantries" = "Soup Kitchens & Pantries"; "River- Save" = "River-Save"
+            q = " ".join(re.sub(r"\s*(?:\bAND\b|&|,|-)\s*", "%", q).split())
             rows = requests.get(api.format(MASTER), headers=ua, timeout=60, params={
                 "$select": "id,name,status,business_type,billingcity",
                 "$where": f"upper(name) like '%{q}%' AND (upper(billingcity) in ('EAST LYME','NIANTIC','FLANDERS') "
                           f"OR upper(name) like '%EAST LYME%' OR upper(name) like '%NIANTIC%')",
                 "$limit": 5}).json()
+            scope = "local"
+            # Regional nonprofits (New London, Old Saybrook...) aren't registered in East Lyme. Look statewide,
+            # but only for names specific enough not to match the wrong group (three words or more).
+            if isinstance(rows, list) and not rows and len(re.findall(r"[A-Z0-9]{2,}", q)) >= 3:
+                rows = requests.get(api.format(MASTER), headers=ua, timeout=60, params={
+                    "$select": "id,name,status,business_type,billingcity",
+                    "$where": f"upper(name) like '%{q}%'", "$limit": 5}).json()
+                scope = "statewide"
         except Exception as e:  # noqa: BLE001
             print(f"{name}: {e}")
             if key in old["orgs"]:
@@ -367,7 +401,8 @@ def affiliates() -> int:
             people.append({"name": full.title(), "role": (p.get("designation") or "").title(),
                            "town_boards": sorted(set(town)) if town else []})
         out["orgs"][key] = {"name": name, "match": {"name": biz.get("name"), "status": biz.get("status"),
-                                                     "type": biz.get("business_type"),
+                                                     "type": biz.get("business_type"), "city": biz.get("billingcity"),
+                                                     "scope": scope,
                                                      "url": f"https://service.ct.gov/business/s/onlinebusinesssearch?businessNameEn={biz.get('name', '')}"},
                             "people": sorted(people, key=lambda p: p["name"])}
     out["checked_utc"] = dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds")
