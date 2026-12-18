@@ -1,25 +1,25 @@
 # Transparency scorecard
 
-_Updated Dec 17, 2026 4:17 PM ET. Unofficial and automatic._
+_Updated Dec 18, 2026 1:16 AM ET. Unofficial and automatic._
 
 How reliably and how promptly each board posts agendas and minutes, for boards whose records this archive has fully imported. Connecticut's Freedom of Information Act (CGS § 1-225) requires agendas at least 24 hours before a meeting and minutes within seven days after it.
 
 ## Last 12 months
 
-Meetings from Dec 17, 2025 through yesterday.
+Meetings from Dec 18, 2025 through yesterday.
 
 | Board | Meeting days | Agenda found | Agenda 24 h ahead | Minutes found | Minutes within 7 days | Median days to minutes | Open flags |
 |---|---|---|---|---|---|---|---|
 | Aquifer Protection Agency | 1 | 100% (1/1) | 100% (1/1) | 100% (1/1) | 100% (1/1) | 4 | 0 |
 | Board of Assessment Appeals | 3 | 67% (2/3) | 100% (2/2) | 100% (3/3) | 33% (1/3) | 9 | 0 |
 | Board of Education | 42 | 100% (42/42) | 100% (21/21) | 92% (37/40) | 100% (12/12) | 3.5 | 1 |
-| Board of Finance | 24 | 100% (24/24) | 96% (23/24) | 100% (23/23) | 13% (3/23) | 15 | 0 |
+| Board of Finance | 24 | 100% (24/24) | 96% (23/24) | 96% (23/24) | 13% (3/23) | 15 | 1 |
 | Board of Police Commissioners | 14 | 100% (14/14) | 100% (14/14) | 100% (13/13) | 100% (13/13) | 3 | 3 |
-| Board of Selectmen | 30 | 100% (30/30) | 100% (30/30) | 100% (29/29) | 86% (24/28) | 6 | 1 |
+| Board of Selectmen | 29 | 100% (29/29) | 100% (29/29) | 100% (28/28) | 85% (23/27) | 6 | 1 |
 | Brookside Farm Museum Commission | 3 | 67% (2/3) | 100% (2/2) | 67% (2/3) | 0% (0/2) | 17 | 15 |
 | Cable TV Advisory Council | 6 | 100% (6/6) | 100% (6/6) | 100% (6/6) | 100% (6/6) | 0.5 | 0 |
 | Commission On Aging | 10 | 100% (10/10) | 100% (10/10) | 100% (9/9) | 100% (9/9) | 3 | 0 |
-| Conservation of Natural Resources Commission | 24 | 100% (24/24) | 96% (23/24) | 78% (18/23) | 56% (10/18) | 7 | 9 |
+| Conservation of Natural Resources Commission | 24 | 100% (24/24) | 96% (23/24) | 79% (19/24) | 56% (10/18) | 7 | 9 |
 | Fair Rent Commission | 1 | 0% (0/1) | — | 0% (0/1) | — | — | 4 |
 | Harbor Management/Shellfish Commission | 11 | 91% (10/11) | 90% (9/10) | 89% (8/9) | 12% (1/8) | 14.5 | 4 |
 | Hazard Mitigation Plan Committee | 2 | 100% (2/2) | 100% (2/2) | 0% (0/2) | — | — | 2 |
@@ -33,7 +33,7 @@ Meetings from Dec 17, 2025 through yesterday.
 | Public Library Board of Trustees | 7 | 0% (0/7) | — | 86% (6/7) | 33% (2/6) | 16.5 | 15 |
 | Town Building Committee | 8 | 88% (7/8) | 100% (6/6) | 57% (4/7) | 100% (4/4) | 6 | 3 |
 | Water & Sewer Commission | 22 | 100% (22/22) | 91% (20/22) | 90% (18/20) | 33% (6/18) | 9.5 | 3 |
-| Waterford-Shellfish Commission | 10 | 100% (10/10) | 100% (10/10) | 100% (10/10) | 100% (10/10) | 4 | 1 |
+| Waterford-Shellfish Commission | 11 | 100% (11/11) | 100% (11/11) | 100% (10/10) | 100% (10/10) | 4 | 1 |
 | Youth, Family and Human Services Commission | 7 | 100% (7/7) | 100% (7/7) | 100% (6/6) | 100% (6/6) | 4 | 0 |
 | Zoning Board of Appeals | 2 | 100% (2/2) | 100% (2/2) | 50% (1/2) | 0% (0/1) | 9 | 2 |
 | Zoning Commission | 22 | 95% (21/22) | 100% (21/21) | 95% (21/22) | 52% (11/21) | 7 | 2 |
@@ -46,13 +46,13 @@ Meetings from Dec 17, 2025 through yesterday.
 | Aquifer Protection Agency | 2 | 100% (2/2) | 100% (2/2) | 100% (2/2) | 100% (2/2) | 4 | 0 |
 | Board of Assessment Appeals | 9 | 89% (8/9) | 100% (8/8) | 100% (9/9) | 56% (5/9) | 7 | 0 |
 | Board of Education | 108 | 100% (108/108) | 100% (28/28) | 90% (95/106) | 100% (13/13) | 4 | 1 |
-| Board of Finance | 63 | 97% (61/63) | 97% (59/61) | 100% (62/62) | 15% (9/61) | 12 | 0 |
+| Board of Finance | 63 | 97% (61/63) | 97% (59/61) | 98% (62/63) | 15% (9/61) | 12 | 1 |
 | Board of Police Commissioners | 52 | 94% (49/52) | 98% (48/49) | 94% (48/51) | 100% (48/48) | 3 | 3 |
 | Board of Selectmen | 88 | 99% (87/88) | 100% (87/87) | 99% (86/87) | 87% (74/85) | 5.5 | 1 |
 | Brookside Farm Museum Commission | 21 | 57% (12/21) | 92% (11/12) | 62% (13/21) | 69% (9/13) | 6 | 15 |
 | Cable TV Advisory Council | 18 | 100% (18/18) | 100% (18/18) | 100% (18/18) | 88% (15/17) | 0 | 0 |
 | Commission On Aging | 31 | 100% (31/31) | 100% (31/31) | 100% (30/30) | 97% (29/30) | 2 | 0 |
-| Conservation of Natural Resources Commission | 70 | 100% (70/70) | 97% (68/70) | 86% (59/69) | 56% (33/59) | 7 | 9 |
+| Conservation of Natural Resources Commission | 70 | 100% (70/70) | 97% (68/70) | 86% (60/70) | 56% (33/59) | 7 | 9 |
 | Fair Rent Commission | 10 | 70% (7/10) | 100% (7/7) | 70% (7/10) | 86% (6/7) | 6 | 4 |
 | Harbor Management/Shellfish Commission | 33 | 97% (32/33) | 94% (30/32) | 90% (28/31) | 57% (16/28) | 7 | 4 |
 | Hazard Mitigation Plan Committee | 4 | 75% (3/4) | 100% (3/3) | 50% (2/4) | 0% (0/2) | 89.5 | 2 |
@@ -66,7 +66,7 @@ Meetings from Dec 17, 2025 through yesterday.
 | Public Library Board of Trustees | 19 | 26% (5/19) | 100% (5/5) | 89% (17/19) | 18% (3/17) | 21 | 15 |
 | Town Building Committee | 11 | 91% (10/11) | 89% (8/9) | 60% (6/10) | 100% (6/6) | 5 | 3 |
 | Water & Sewer Commission | 48 | 98% (47/48) | 96% (45/47) | 93% (43/46) | 42% (18/43) | 8 | 3 |
-| Waterford-Shellfish Commission | 33 | 97% (32/33) | 100% (32/32) | 97% (32/33) | 100% (32/32) | 4 | 1 |
+| Waterford-Shellfish Commission | 34 | 97% (33/34) | 100% (33/33) | 97% (32/33) | 100% (32/32) | 4 | 1 |
 | Youth, Family and Human Services Commission | 27 | 100% (27/27) | 96% (26/27) | 100% (26/26) | 100% (26/26) | 4 | 0 |
 | Zoning Board of Appeals | 10 | 90% (9/10) | 100% (9/9) | 90% (9/10) | 89% (8/9) | 2 | 2 |
 | Zoning Commission | 66 | 92% (61/66) | 100% (61/61) | 98% (65/66) | 82% (53/65) | 4 | 2 |
@@ -99,7 +99,7 @@ Meetings from Dec 17, 2025 through yesterday.
 
 </details>
 
-<details><summary>Board of Finance (20)</summary>
+<details><summary>Board of Finance (21)</summary>
 
 - Wed Feb 11, 2026 — Board of Finance: agenda not online 24 h ahead; current minutes file uploaded after 19 days ([document](../records/board-of-finance/board/2026/agendas/2026-02-11_BOF-February-11-2026-Regular-Meeting-Agenda-With-Zoom-Link.md))
 - Wed Mar 11, 2026 — Board of Finance: current minutes file uploaded after 14 days ([document](../records/board-of-finance/board/2026/agendas/2026-03-11_BOF-March-11-2026-Regular-Meeting-Agenda.md))
@@ -121,6 +121,7 @@ Meetings from Dec 17, 2025 through yesterday.
 - Wed Sep 9, 2026 — Board of Finance: current minutes file uploaded after 29 days ([document](../records/board-of-finance/board/2026/agendas/2026-09-09_BOF-September-9-2026-Agenda-With-Zoom-Link.md))
 - Wed Oct 14, 2026 — Board of Finance: current minutes file uploaded after 27 days ([document](../records/board-of-finance/board/2026/agendas/2026-10-14_BOF-October-14-2026-Agenda-With-Zoom-Link.md))
 - Thu Nov 12, 2026 — BOF Hybrid Meeting: current minutes file uploaded after 11 days ([document](../records/board-of-finance/board/2026/agendas/2026-11-12_BOF-November-12-2026-Agenda-with-Zoom-Link.md))
+- Wed Dec 9, 2026 — Board of Finance: no minutes found ([document](../records/board-of-finance/board/2026/agendas/2026-12-09_BOF-December-9-2026-Agenda-With-Zoom-Link.md))
 
 </details>
 

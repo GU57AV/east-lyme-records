@@ -1,6 +1,6 @@
 # Town calendar cross-check
 
-_Updated Dec 17, 2026 4:17 PM ET. Unofficial and automatic._
+_Updated Dec 18, 2026 1:16 AM ET. Unofficial and automatic._
 
 Meetings on the [Town calendar](https://eltownhall.com/news-and-events/calendar/) in the 30 days before and after today, for boards whose records this archive has fully imported, with whether an agenda and minutes have been posted. Snapshots of the calendar, with every change to every entry, are kept in [calendar/](../calendar/). The calendar is not the legal notice of a meeting, and entries can be changed at any time, so this is a cross-check, not proof.
 
@@ -22,7 +22,7 @@ Meetings on the [Town calendar](https://eltownhall.com/news-and-events/calendar/
 | Wed Dec 23, 2026 6:00 PM | Fair Rent Commission | Fair Rent Commission | [posted](../records/fair-rent-commission/board/2026/agendas/2026-12-23_Fair-Rent-Commission-December-23-2026-Public-Hearing-Minutes.md) | — |
 | Tue Dec 22, 2026 6:00 PM | Playground Replacement Sub-Committee | Parks & Recreation Commission | not found | — |
 | Sat Dec 19, 2026 9:00 AM | IWA Site Walk | Inland Wetlands Agency | not found | — |
-| Thu Dec 17, 2026 7:00 PM | WELSCO (Waterford Town Hall) | Waterford-Shellfish Commission | [posted](../records/waterford-east-lyme-shellfish-commission/board/2026/agendas/2026-12-17_WELSCO-December-17-2026-Agenda.md) | — |
+| Thu Dec 17, 2026 7:00 PM | WELSCO (Waterford Town Hall) | Waterford-Shellfish Commission | [posted](../records/waterford-east-lyme-shellfish-commission/board/2026/agendas/2026-12-17_WELSCO-December-17-2026-Agenda.md) | not yet |
 | Wed Dec 16, 2026 7:00 PM | Board of Selectmen | Board of Selectmen | [posted](../records/board-of-selectmen/board/2026/agendas/2026-12-16_BOS-December-16-2026-Agenda.md) | not yet |
 | Tue Dec 15, 2026 7:00 PM | Harbor Management Shellfish Commission | Harbor Management/Shellfish Commission | [posted](../records/harbor-mgt-shellfish-commission/board/2026/agendas/2026-12-15_Harbor-Management-Decemebr-15-2026-Agenda.md) | not yet |
 | Tue Dec 15, 2026 7:00 PM | Water & Sewer | Water & Sewer Commission | [posted](../records/water-sewer-commission/board/2026/agendas/2026-12-15_Water-Sewer-December-15-2026-Revised-Agenda.md) | not yet |
@@ -53,9 +53,6 @@ Meetings on the [Town calendar](https://eltownhall.com/news-and-events/calendar/
 | Wed Nov 18, 2026 7:05 PM | Board of Selectmen (Immed following Public Hearing) | Board of Selectmen | [posted](../records/board-of-selectmen/board/2026/agendas/2026-11-18_BOS-November-18-2026-Amended-Agenda.md) | posted |
 | Wed Nov 18, 2026 7:00 PM | Conservation Of Natural Resources | Conservation of Natural Resources Commission | [posted](../records/conservation-of-natural-resources-commission/board/2026/agendas/2026-11-18_CNRC-November-18-2026-Agenda.md) | posted |
 | Wed Nov 18, 2026 7:00 PM | BOS (Public Hearing) | Board of Selectmen | [posted](../records/board-of-selectmen/board/2026/agendas/2026-11-18_BOS-November-18-2026-Public-Hearing-Notice.md) | posted |
-| Tue Nov 17, 2026 7:00 PM | Harbor Management Shellfish Commission | Harbor Management/Shellfish Commission | [posted](../records/harbor-mgt-shellfish-commission/board/2026/agendas/2026-11-17_Harbor-Management-Shellfish-Commission-November-17-2026-Agenda.md) | not yet |
-| Tue Nov 17, 2026 6:30 PM | Water & Sewer | Water & Sewer Commission | [posted](../records/water-sewer-commission/board/2026/agendas/2026-11-17_Water-Sewer-November-17-2026-Revised-Agenda.md) | posted |
-| Tue Nov 17, 2026 2:00 PM | Health & Safety | Health & Safety Committee | [posted](../records/health-safety-committee/board/2026/agendas/2026-11-17_Health-Safety-November-17-2026-Agenda.md) | posted |
 
 **Calendar entries for bodies this archive doesn't follow** (not checked): POCD Sub-Committee (9), CIP Committee (8), CI Program Committee (5), America 250 (CANCELLED) (5), Agri-Business @ ELHS (4), America 250 (4), POCD Implementation Sub-Committee (3), Affordable Housing Sub-Committee (3), POCD Subcommittee (2), Route 161 Corridor Study – Public Meeting (2), CIP (2), Housing Growth Plan Sub-Committee (2), Agri-Business (1), Run for the Hills (1), Test (1), Pattagansett Lake Association Annual Meeting (1), Capital Improvement Program (1), CIP Facilities Tour (Starts at Senior Center) (1), CIP Committee (Cancelled) (1)
 

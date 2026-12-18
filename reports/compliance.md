@@ -1,6 +1,6 @@
 # Posting-deadline report
 
-_Updated Dec 17, 2026 4:17 PM ET. Unofficial and automatic: each flag is a lead to review, not a finding._
+_Updated Dec 18, 2026 1:16 AM ET. Unofficial and automatic: each flag is a lead to review, not a finding._
 
 **How this works.** For documents first seen after the archive started, the archive records the last check of the Town's page that did *not* show the document and the check that first did. A flag is raised only when the document was provably missing at a check made after its deadline. Documents already online when the archive started are not checked.
 
@@ -8,11 +8,12 @@ _Updated Dec 17, 2026 4:17 PM ET. Unofficial and automatic: each flag is a lead 
 
 **Limits.** The archive sees only the board pages it watches; a document posted somewhere else, or a meeting that was cancelled, can produce a flag. Times are only as precise as the checks.
 
-## Flags (107)
+## Flags (108)
 
 | Meeting date | Board | Document | Issue | Evidence |
 |---|---|---|---|---|
 | 2026-12-15 | Harbor Management/Shellfish Commission | [Harbor Management Shellfish Commission December 15 2026 Agenda (pdf)](../records/harbor-mgt-shellfish-commission/board/2026/agendas/2026-12-15_Harbor-Management-Decemebr-15-2026-Agenda.md) ([Town](https://eltownhall.com/wp-content/uploads/2026/12/Harbor-Management-Decemebr-15-2026-Agenda.pdf)) | Agenda not on the Town site 24 hours before the meeting | Meeting Dec 15, 2026 7:00 PM ET; not on the site at Dec 14, 2026 11:02 PM ET, 20.0 h before the meeting. |
+| 2026-12-09 | Board of Finance | [BOF December 9 2026 Agenda (With Zoom Link) (pdf)](../records/board-of-finance/board/2026/agendas/2026-12-09_BOF-December-9-2026-Agenda-With-Zoom-Link.md) ([Town](https://eltownhall.com/wp-content/uploads/2026/12/BOF-December-9-2026-Agenda-With-Zoom-Link.pdf)) | No minutes found more than 8 days after the meeting | An agenda was posted but no minutes for that date have appeared on the board's pages (the meeting may have been cancelled). |
 | 2026-12-08 | Parks & Recreation Commission (subcommittee) | [Playground Replacement Subcommittee December 8 2026 Agenda (pdf)](../records/parks-recreation-commission/subcommittee/2026/agendas/2026-12-08_Playground-Replacement-Subcommittee-December-8-2026-Agenda.md) ([Town](https://eltownhall.com/wp-content/uploads/2026/12/Playground-Replacement-Subcommittee-December-8-2026-Agenda.pdf)) | No minutes found more than 8 days after the meeting | An agenda was posted but no minutes for that date have appeared on the board's pages (the meeting may have been cancelled). |
 | 2026-12-03 | Niantic River Watershed Committee | [NRWC December 3 2026 Agenda (pdf)](../records/niantic-river-watershed-committee/board/2026/agendas/2026-12-03_NRWC-December-3-2026-Agenda.md) ([Town](https://eltownhall.com/wp-content/uploads/2026/12/NRWC-December-3-2026-Agenda.pdf)) | No minutes found more than 8 days after the meeting | An agenda was posted but no minutes for that date have appeared on the board's pages (the meeting may have been cancelled). |
 | 2026-12-01 | Historic Properties Commission | [Historic Properties December 1 2026 Agenda (pdf)](../records/historic-properties-commission/board/2026/agendas/2026-12-01_Historic-Properties-December-1-2026-Agenda.md) ([Town](https://eltownhall.com/wp-content/uploads/2026/11/Historic-Properties-December-1-2026-Agenda.pdf)) | No minutes found more than 8 days after the meeting | An agenda was posted but no minutes for that date have appeared on the board's pages (the meeting may have been cancelled). |
