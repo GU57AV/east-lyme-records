@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 380" width="720" height="380" font-family="system-ui,-apple-system,Segoe UI,Roboto,sans-serif" font-size="12" role="img" aria-label="Salaries and benefits by fiscal year"><rect width="720" height="380" fill="#fff"/>
+<text x="78" y="22" font-size="15" font-weight="600" fill="#222">Salaries and benefits by fiscal year</text>
+<rect x="78" y="34" width="11" height="11" fill="#2a6fb0"/><text x="94" y="44" fill="#333">Salaries</text>
+<rect x="248" y="34" width="11" height="11" fill="#d9822b"/><text x="264" y="44" fill="#333">Benefits</text>
+<line x1="78" x2="704" y1="316.0" y2="316.0" stroke="#e4e4e4"/><text x="72" y="320.0" text-anchor="end" fill="#666">$0</text>
+<line x1="78" x2="704" y1="253.0" y2="253.0" stroke="#e4e4e4"/><text x="72" y="257.0" text-anchor="end" fill="#666">$12.5M</text>
+<line x1="78" x2="704" y1="190.0" y2="190.0" stroke="#e4e4e4"/><text x="72" y="194.0" text-anchor="end" fill="#666">$25.0M</text>
+<line x1="78" x2="704" y1="127.0" y2="127.0" stroke="#e4e4e4"/><text x="72" y="131.0" text-anchor="end" fill="#666">$37.5M</text>
+<line x1="78" x2="704" y1="64.0" y2="64.0" stroke="#e4e4e4"/><text x="72" y="68.0" text-anchor="end" fill="#666">$50.0M</text>
+<text x="182.3" y="332" text-anchor="middle" fill="#333">2025-26</text>
+<text x="182.3" y="345" text-anchor="middle" fill="#333">(adopted)</text>
+<text x="391.0" y="332" text-anchor="middle" fill="#333">2026-27</text>
+<text x="391.0" y="345" text-anchor="middle" fill="#333">(adopted)</text>
+<text x="599.7" y="332" text-anchor="middle" fill="#333">2027-28</text>
+<text x="599.7" y="345" text-anchor="middle" fill="#333">(requested)</text>
+<rect x="126.3" y="120.3" width="54.0" height="195.7" fill="#2a6fb0"><title>Salaries, 2025-26 (adopted): $38.8M</title></rect><text x="153.3" y="115.3" text-anchor="middle" font-size="11" fill="#333">$38.8M</text>
+<rect x="335.0" y="115.3" width="54.0" height="200.7" fill="#2a6fb0"><title>Salaries, 2026-27 (adopted): $39.8M</title></rect><text x="362.0" y="110.3" text-anchor="middle" font-size="11" fill="#333">$39.8M</text>
+<rect x="543.7" y="104.0" width="54.0" height="212.0" fill="#2a6fb0"><title>Salaries, 2027-28 (requested): $42.1M</title></rect><text x="570.7" y="99.0" text-anchor="middle" font-size="11" fill="#333">$42.1M</text>
+<rect x="182.3" y="259.3" width="54.0" height="56.7" fill="#d9822b"><title>Benefits, 2025-26 (adopted): $11.3M</title></rect><text x="209.3" y="254.3" text-anchor="middle" font-size="11" fill="#333">$11.3M</text>
+<rect x="391.0" y="254.2" width="54.0" height="61.8" fill="#d9822b"><title>Benefits, 2026-27 (adopted): $12.3M</title></rect><text x="418.0" y="249.2" text-anchor="middle" font-size="11" fill="#333">$12.3M</text>
+<rect x="599.7" y="246.5" width="54.0" height="69.5" fill="#d9822b"><title>Benefits, 2027-28 (requested): $13.8M</title></rect><text x="626.7" y="241.5" text-anchor="middle" font-size="11" fill="#333">$13.8M</text>
+<line x1="78" x2="704" y1="316" y2="316" stroke="#999"/></svg>
