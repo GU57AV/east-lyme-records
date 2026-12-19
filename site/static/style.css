@@ -12,7 +12,7 @@
   color-scheme: dark;
 }
 :root[data-theme="light"] {
-  /* light theme follows the East Lyme Privacy Substack: white page, navy cover, rust accent, amber kickers */
+  /* light theme follows the East Lyme Watch Substack: white page, navy cover, rust accent, amber kickers */
   --bg: #ffffff; --bg2: #f4f4f6; --card: #ffffff; --card-hi: #fbfbfc; --line: #e3e3e8; --fg: #363737; --muted: #6b6c70;
   --teal: #b7791f; --teal-dim: #e8c48a; --rust: #b84a33; --rust-hi: #a4422d; --link: #b84a33;
   --good: #2f8a5b; --ok: #b7791f; --poor: #b84a33;

@@ -43,7 +43,7 @@ BLOB = REPO + "/blob/main/"
 TREE = REPO + "/tree/main/"
 RELEASES = REPO + "/releases/download/download/"
 SITE_NAME = "East Lyme Watch"
-SUBSTACK = "https://eastlymeprivacy.substack.com/"
+SUBSTACK = "https://eastlyme.substack.com/"
 MAX_FILES = 19500
 MD_DIRS = ("records", "reports", "charter_code", "changes")
 PAGES = Path(__file__).resolve().parent / "pages"  # pages written for the website (About, FOIA how-to)
@@ -225,7 +225,7 @@ def page(title, body, url, base, description="", built=""):
 <footer>
   <p>East Lyme Watch is an independent, resident-run site that archives East Lyme's public records and tracks its budgets and grants. Source, data and history:
   <a href="{REPO}">GitHub</a>. <a href="/updates/">Get updates</a> · <a href="/downloads/">Download everything</a> · <a href="/search/">Search by title, board and date</a>. Report a problem: <a href="mailto:{CONTACT}">{CONTACT}</a>.
-  News and analysis: <a href="{SUBSTACK}">East Lyme Privacy on Substack</a>.</p>
+  News and analysis: <a href="{SUBSTACK}">East Lyme Watch on Substack</a>.</p>
   <p class="small">Site built {esc(built)}.</p>
 </footer>
 </body>
@@ -524,7 +524,7 @@ def build(out, base):
         f'<p>{foia_count} Freedom of Information request{"" if foia_count == 1 else "s"} to East Lyme agencies, '
         'with everything that came back: contracts, policies, audits, emails and studies.</p>'
         '<p><a href="/foia/about.html">Add a request</a></p></div>'
-        f'<div class="card"><p class="kicker">Newsletter</p><h3><a href="{SUBSTACK}">East Lyme Privacy</a></h3>'
+        f'<div class="card"><p class="kicker">Newsletter</p><h3><a href="{SUBSTACK}">East Lyme Watch</a></h3>'
         '<p>Reporting and analysis drawn from these records, on Substack.</p>'
         f'<p><a href="{SUBSTACK}">Read and subscribe</a></p></div>')
     scores = load_scores(site)
@@ -1576,7 +1576,7 @@ Add the <b>Weekly recap</b>.</p>
 </div>
 
 <h2>Prefer email?</h2>
-<p>The <a href="{substack}">East Lyme Privacy newsletter on Substack</a> sends news and analysis by email.</p>
+<p>The <a href="{substack}">East Lyme Watch newsletter on Substack</a> sends news and analysis by email.</p>
 <script src="/updates.js" defer></script>
 """
 
