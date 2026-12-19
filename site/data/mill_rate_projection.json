@@ -1,7 +1,24 @@
 {
- "_how_to_update": "Edit this file as new figures come out; the Budget page recalculates on the next build. When the October 1, 2026 grand list is signed (due by January 31, 2027), put its net total in grand_list.actual (the revaluation estimate is then ignored). When a proposed or adopted FY2028 budget total is known, put it in budget.total and say which in budget.status. When the Board of Finance sets the FY2028 mill rate, put it in adopted_mill_rate. Add each new source to sources. Change updated to the day you edit.",
+ "_how_to_update": "Edit this file as new figures come out; the Budget page recalculates on the next build. When the October 1, 2026 grand list is signed (due by January 31, 2027), put its net total in grand_list.actual (the revaluation estimate is then ignored). When the schools or the Town publish a newer request, change budget.school_growth.mid or budget.town_growth.mid. When a proposed or adopted FY2028 budget total is known, put it in budget.total and say which in budget.status. When the Board of Finance sets the FY2028 mill rate, put it in adopted_mill_rate. Add each new source to sources. Change updated to the day you edit. BEFORE changing any input, add the result now on the site to history (date, mill_rate, low, high, and its updated_why as why); then write the new reason in updated_why. The tracking chart adds the current result by itself.",
  "fiscal_year": 2028,
- "updated": "2026-12-13",
+ "updated": "2026-12-19",
+ "updated_why": "Now uses the schools' preliminary 2027-28 request, up 7.89%, in place of the Board of Finance's 4.97% target",
+ "history": [
+  {
+   "date": "2026-12-13",
+   "mill_rate": 18.94,
+   "low": 17.27,
+   "high": 20.72,
+   "why": "First projection"
+  },
+  {
+   "date": "2026-12-13",
+   "mill_rate": 19.44,
+   "low": 17.63,
+   "high": 21.69,
+   "why": "Method corrected the same day: East Lyme's last two revaluations did not catch all of the rise in home prices, and debt payments are growing"
+  }
+ ],
  "adopted_mill_rate": null,
  "prior": {
   "fiscal_year": 2027,
@@ -43,12 +60,23 @@
   "real_property_exemptions": 16498930
  },
  "budget": {
-  "status": "target",
+  "status": "schools: preliminary request; Town: Board of Finance target",
   "total": null,
-  "operating_growth": {
+  "target_growth": 0.0497,
+  "town_growth": {
    "low": 0.03,
    "mid": 0.0497,
    "high": 0.065
+  },
+  "school_growth": {
+   "low": 0.03,
+   "mid": 0.0789,
+   "high": 0.0928,
+   "note": "mid: the schools' 2027-28 request after the Superintendent's adjustments ($71,235,026); high: the departments' request before them ($72,153,868). Replace mid with each newer school figure"
+  },
+  "last_year_school": {
+   "requested": 0.0787,
+   "adopted": 0.0442
   },
   "debt_service": 7266120,
   "capital": 1000000,
@@ -67,6 +95,14 @@
   "note": "State aid, fees and interest are held at their FY2027 level, as the Board of Finance's model assumes flat state revenue; back taxes and interest at the FY2026 amount."
  },
  "sources": [
+  {
+   "title": "Board of Education budget workshop, December 14, 2026: preliminary 2027-28 school request, up 7.89%",
+   "path": "records/board-of-education/board/2026/other/2026-12-14_Committee-of-the-Whole-Budget-Workshop-Dec-14-2026-Agenda-Packet.md"
+  },
+  {
+   "title": "Board of Education budget workshop, December 15, 2025: last year's request at the same stage, up 7.87%",
+   "path": "records/board-of-education/board/2025/other/2025-12-15_Committee-of-the-Whole-Budget-Workshop-Dec-15-2025-Agenda-Packet.md"
+  },
   {
    "title": "Board of Finance, November 12, 2026: 4.97% spending target for FY2028 (passed 4-1)",
    "path": "records/board-of-finance/board/2026/minutes/2026-11-12_BOF-Cover-combined.md"

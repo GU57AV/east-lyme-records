@@ -341,3 +341,9 @@ a.stat.millcard:hover { border-color: var(--rust-hi); }
 .millcard b small { font: 500 1rem var(--sans, system-ui); color: var(--muted); }
 .millcard .mc-go { display: block; margin-top: .45rem; color: var(--teal); font-weight: 600; font-size: .9rem; }
 @media (max-width: 900px) { .stats .millcard { grid-column: 1 / -1; } }
+
+/* range bars and log of the mill rate projection's updates */
+.ch-range { fill: var(--s1); fill-opacity: .25; }
+.mill-log { list-style: none; padding: 0; margin: 1rem 0; }
+.mill-log li { padding: .55rem 0; border-top: 1px solid var(--line); }
+.mill-log li:last-child { border-bottom: 1px solid var(--line); }

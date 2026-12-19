@@ -33,7 +33,7 @@ FALLBACK = {
     "ch-l2": 'fill="none" stroke="#d9a441" stroke-width="2.5"', "ch-l3": 'fill="none" stroke="#8fa3ff" stroke-width="2.5"',
     "ch-grid": 'stroke="#6b6d85" stroke-opacity=".5"', "ch-base": 'stroke="#8e90a6"',
     "ch-mark": 'stroke="#8e90a6" stroke-dasharray="4 4"',
-    "ch-ref": 'fill="none" stroke="#aeb0c2" stroke-width="2.5" stroke-dasharray="7 5"', "ch-refdot": 'fill="#aeb0c2"', "ch-track": 'fill="#8e90a6" fill-opacity=".25"',
+    "ch-ref": 'fill="none" stroke="#aeb0c2" stroke-width="2.5" stroke-dasharray="7 5"', "ch-refdot": 'fill="#aeb0c2"', "ch-track": 'fill="#8e90a6" fill-opacity=".25"', "ch-range": 'fill="#e0664b" fill-opacity=".25"',
     "ch-ga": 'fill="#2f9e6b"', "ch-gb": 'fill="#4fb3a3"', "ch-gc": 'fill="#d9a441"', "ch-gd": 'fill="#e0823b"',
     "ch-gf": 'fill="#d2503a"',
 }
@@ -126,6 +126,39 @@ def line(series: list[tuple[str, dict]], label: str, fmt=lambda v: f"{v:,.0f}", 
         for a, b, x, val in pts:
             o.append(f'<circle class="{dc}" cx="{a:.1f}" cy="{b:.1f}" r="{2.5 if name in reference else 3}">'
                      f'<title>{esc(name)}, {esc(x)}: {esc(fmt(val))}</title></circle>')
+    o.append("</svg>")
+    return _fallback("".join(o))
+
+
+def track(points: list[tuple[str, float, float, float]], label: str, fmt=lambda v: f"{v:.1f}", w=640, h=280) -> str:
+    """How an estimate changed, one step per update, evenly spaced: (label, value, low, high). A line joins the
+    values; a bar behind each shows its range. The axis does not start at zero, so callers should show values."""
+    if not points:
+        return ""
+    lo, hi = min(p[2] for p in points), max(p[3] for p in points)
+    step = nice_step(hi - lo)
+    lo, hi = (lo // step) * step, -(-hi // step) * step
+    L, R, T, B = 44, 14, 14, 30
+    pw, ph = w - L - R, h - T - B
+    X = lambda i: L + pw * (i + 0.5) / len(points)
+    Y = lambda v: T + ph - ph * (v - lo) / ((hi - lo) or 1)
+    o = _frame(w, h, label)
+    v = lo
+    while v <= hi + step / 2:
+        o.append(f'<line class="ch-grid" x1="{L}" x2="{w - R}" y1="{Y(v):.1f}" y2="{Y(v):.1f}"/>'
+                 f'<text class="ch-t ch-y" x="{L - 6}" y="{Y(v) + 4:.1f}">{v:g}</text>')
+        v += step
+    bw = min(26, pw / len(points) * 0.5)
+    for i, (x, val, a, b) in enumerate(points):
+        o.append(f'<rect class="ch-range" x="{X(i) - bw / 2:.1f}" y="{Y(b):.1f}" width="{bw:.1f}" '
+                 f'height="{Y(a) - Y(b):.1f}" rx="4"><title>{esc(x)}: range {esc(fmt(a))} to {esc(fmt(b))}</title></rect>')
+    o.append('<polyline class="ch-l1" points="' + " ".join(f"{X(i):.1f},{Y(p[1]):.1f}" for i, p in enumerate(points)) + '"/>')
+    every = max(1, round(len(points) / (w / 80)))
+    for i, (x, val, a, b) in enumerate(points):
+        o.append(f'<circle class="ch-s1" cx="{X(i):.1f}" cy="{Y(val):.1f}" r="4.5"><title>{esc(x)}: {esc(fmt(val))}</title></circle>')
+        if i % every == 0 or i == len(points) - 1:
+            o.append(f'<text class="ch-t ch-v" x="{X(i):.1f}" y="{Y(val) - 10:.1f}">{esc(fmt(val))}</text>'
+                     f'<text class="ch-t ch-x" x="{X(i):.1f}" y="{h - 10}">{esc(x)}</text>')
     o.append("</svg>")
     return _fallback("".join(o))
 

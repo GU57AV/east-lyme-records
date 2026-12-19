@@ -932,7 +932,7 @@ def finance_table(fin):
 
 
 def mill_projection():
-    """FY2028 mill-rate projection from site/data/mill_rate_projection.json: low, likely and high cases.
+    """FY2028 mill-rate projection from site/data/mill_rate_projection.json: low, current and high cases.
     Each case: (grand list, budget, levy, mill rate, change in real-property taxes)."""
     f = ROOT / "site" / "data" / "mill_rate_projection.json"
     if not f.exists():
@@ -952,17 +952,20 @@ def mill_projection():
         return re_ + other, re_
 
     fy0 = adopted_budgets().get(str(pr["fiscal_year"]), {})
-    def budget(r, debt_up):
+    def budget(school, town, debt_up):
         if bd.get("total"):
             return bd["total"]
-        return ((fy0["board_of_education"] + fy0["town_operations"]) * (1 + r) + bd["debt_service"] + debt_up
-                + bd["capital"])
+        return (fy0["board_of_education"] * (1 + school) + fy0["town_operations"] * (1 + town)
+                + bd["debt_service"] + debt_up + bd["capital"])
+
+    def levy_for(b):
+        return (b - rv["non_tax"] - rv["fund_balance"] - rv["other_tax"]) / rv["collection_rate"]
 
     cases = {}
     for name, gk, bk in (("low", "low", "low"), ("mid", "mid", "mid"), ("high", "high", "high")):
         total, re_ = grand_list(gl["capture"][gk] if "capture" in gl else 1)
-        b = budget(bd["operating_growth"][bk], bd.get("debt_service_increase", {}).get(bk, 0))
-        levy = (b - rv["non_tax"] - rv["fund_balance"] - rv["other_tax"]) / rv["collection_rate"]
+        b = budget(bd["school_growth"][bk], bd["town_growth"][bk], bd.get("debt_service_increase", {}).get(bk, 0))
+        levy = levy_for(b)
         mill = 1000 * levy / total
         prior_other = pg["net_total"] - prior_re
         cases[name] = {"grand_list": total, "budget": b, "levy": levy, "mill": mill,
@@ -971,7 +974,9 @@ def mill_projection():
                        "all_tax_change": 100 * (total * mill / (pg["net_total"] * pr["mill_rate"]) - 1),
                        "gl_change": 100 * (total / pg["net_total"] - 1)}
     same_gl = 1000 * cases["mid"]["levy"] / (pg["net_total"] * 1.01)  # one more year of ordinary growth
-    return {"p": p, "cases": cases, "same_gl": same_gl, "fy0_total": fy0.get("total")}
+    at_target = 1000 * levy_for(budget(bd["target_growth"], bd["town_growth"]["mid"],
+                                       bd.get("debt_service_increase", {}).get("mid", 0))) / cases["mid"]["grand_list"]
+    return {"p": p, "cases": cases, "same_gl": same_gl, "at_target": at_target, "fy0_total": fy0.get("total")}
 
 
 def source_links(p):
@@ -993,13 +998,16 @@ def mill_box(m):
     else:
         head = f"FY{fy} mill rate, projected"
         big = f'about {c["mid"]["mill"]:.1f}'
-        rng = f'likely {c["low"]["mill"]:.1f} to {c["high"]["mill"]:.1f}'
+        rng = f'range {c["low"]["mill"]:.1f} to {c["high"]["mill"]:.1f}'
+    old = p.get("history") or []
+    prev = (f'<p>Was {old[-1]["mill_rate"]:.1f} on {esc(pretty_date(old[-1]["date"]))}. '
+            f'<a href="#mill-history">What changed</a></p>' if old else "")
     reval = (f'<p>FY{prior["fiscal_year"]}: {prior["mill_rate"]:.2f}. The rate falls because the 2026 revaluation '
              f'raises assessments; taxes still go up.</p><ul class="mb-t">'
              f'<li>Homes, land and buildings: <b>about {c["mid"]["re_tax_change"]:+.0f}%</b></li>'
              f'<li>Cars and business equipment: about {c["mid"]["other_tax_change"]:+.0f}%</li>'
              f'<li>All property tax: about {c["mid"]["all_tax_change"]:+.0f}% '
-             f'({charts.money(c["mid"]["levy"])})</li></ul>' if p["grand_list"].get("revaluation") else
+             f'({charts.money(c["mid"]["levy"])})</li></ul>{prev}' if p["grand_list"].get("revaluation") else
              f'<p>FY{prior["fiscal_year"]}: {prior["mill_rate"]:.2f}.</p>')
     return (f'<aside class="millbox" aria-label="{esc(head)}"><p class="mb-k">{esc(head)}</p>'
             f'<p class="mb-n">{esc(big)} <span>mills</span></p><p class="mb-r">{esc(rng)}</p>{reval}'
@@ -1018,12 +1026,34 @@ def home_mill():
         head, big, sub = f"FY{fy} mill rate", f'{p["adopted_mill_rate"]:.2f}', "set by the Board of Finance"
     else:
         head, big = f"FY{fy} mill rate, projected", f'{c["mid"]["mill"]:.1f}'
-        sub = f'likely {c["low"]["mill"]:.1f}–{c["high"]["mill"]:.1f}, down from {prior["mill_rate"]:.2f}'
+        sub = f'range {c["low"]["mill"]:.1f}–{c["high"]["mill"]:.1f}, down from {prior["mill_rate"]:.2f}'
     why = (f'Revaluation lowers the rate, but homeowners\' taxes are projected to rise about '
            f'{c["mid"]["re_tax_change"]:.0f}%.' if p["grand_list"].get("revaluation") else "")
     return (f'<a class="stat millcard" href="/budget/#mill-rate"><span class="mc-k">{esc(head)}</span>'
             f'<b>{esc(big)} <small>mills</small></b><span>{esc(sub)}. {esc(why)}</span>'
             f'<span class="mc-go">See the budget and how it\'s calculated &rarr;</span></a>')
+
+
+def mill_history(m):
+    """Chart and log of every published projection; the last point is the current calculation (or the rate set)."""
+    p, c = m["p"], m["cases"]
+    if not p.get("history"):
+        return ""
+    now = {"date": p["updated"], "mill_rate": c["mid"]["mill"], "low": c["low"]["mill"], "high": c["high"]["mill"],
+           "why": p.get("updated_why", "")}
+    if p.get("adopted_mill_rate"):
+        now.update(mill_rate=p["adopted_mill_rate"], low=p["adopted_mill_rate"], high=p["adopted_mill_rate"])
+    log = p["history"] + [now]
+    day = lambda r: f'{dt.date.fromisoformat(r["date"]):%b} {int(r["date"][8:])}'
+    pts = [(day(r), r["mill_rate"], r["low"], r["high"]) for r in log]
+    label = f'Projected FY{p["fiscal_year"]} mill rate at each update: ' + ", ".join(f"{x} {v:.1f}" for x, v, _, _ in pts)
+    rows = "".join(f'<li><b>{r["mill_rate"]:.1f} mills</b> <span class="small">(range {r["low"]:.1f} to {r["high"]:.1f}) · '
+                   f'{esc(pretty_date(r["date"]))}</span><br>{esc(r["why"])}.</li>' for r in reversed(log))
+    return ('<h3 id="mill-history">How the projection has changed</h3>'
+            '<p class="small">One point for each update; the bar behind it is the range from the lower to the higher '
+            'case. The scale does not start at zero.</p>'
+            f'<div class="chartbox">{charts.responsive(charts.track(pts, label), charts.track(pts, label, w=380, h=260))}</div>'
+            f'<ul class="mill-log">{rows}</ul>')
 
 
 def mill_section(m):
@@ -1045,17 +1075,23 @@ def mill_section(m):
               f'<b>{mid["gl_change"]:.0f}%</b>, to about {charts.money(mid["grand_list"])} '
               f'({c["high"]["gl_change"]:.0f}% to {c["low"]["gl_change"]:.0f}%). Vehicles and business '
               f'property are not revalued.')
+    sg, tg, ly = bd["school_growth"], bd["town_growth"], bd["last_year_school"]
     bd_txt = (f'the {esc(bd["status"])} FY{fy} budget: {charts.money(bd["total"])}' if bd.get("total") else
-              f'the Board of Finance asked the Town and the Board of Education to keep their FY{fy} operating '
-              f'budgets to <b>{100 * bd["operating_growth"]["mid"]:.2f}%</b> above FY{pr["fiscal_year"]} (we tried '
-              f'{100 * bd["operating_growth"]["low"]:.0f}% to {100 * bd["operating_growth"]["high"]:.1f}%), with debt '
+              f'we use the latest figure from each side. The schools\' preliminary request is <b>{100 * sg["mid"]:.2f}%</b> '
+              f'above FY{pr["fiscal_year"]} (we tried {100 * sg["low"]:.0f}% to {100 * sg["high"]:.2f}%). The Town has not '
+              f'published a request yet, so its side uses the Board of Finance\'s target of '
+              f'<b>{100 * tg["mid"]:.2f}%</b> (we tried {100 * tg["low"]:.0f}% to {100 * tg["high"]:.1f}%). With debt '
               f'payments up about {charts.money(bd.get("debt_service_increase", {}).get("mid", 0))} for new borrowing '
-              f'and cash capital held at FY{pr["fiscal_year"]}\'s amount: a budget of about '
-              f'<b>{charts.money(mid["budget"])}</b> ({100 * (mid["budget"] / m["fy0_total"] - 1):+.1f}%).')
+              f'and cash capital held at FY{pr["fiscal_year"]}\'s amount, that is a budget of about '
+              f'<b>{charts.money(mid["budget"])}</b> ({100 * (mid["budget"] / m["fy0_total"] - 1):+.1f}%).</p>'
+              f'<p><b>The school figure is a request, not an adopted budget, and may be cut.</b> At the same stage last '
+              f'year the schools asked for {100 * ly["requested"]:.2f}% and {100 * ly["adopted"]:.2f}% was adopted. If the '
+              f'schools also came in at the {100 * bd["target_growth"]:.2f}% target, the rate would be about '
+              f'<b>{m["at_target"]:.1f}</b>.')
     rows = "".join(f'<tr><th>{lbl}</th><td class="nw">{charts.money(x["grand_list"])} ({x["gl_change"]:+.0f}%)</td>'
                    f'<td class="nw">{charts.money(x["budget"])}</td><td class="nw">{charts.money(x["levy"])}</td>'
                    f'<td class="nw"><b>{x["mill"]:.2f}</b></td><td class="nw">{x["re_tax_change"]:+.0f}%</td></tr>'
-                   for lbl, x in (("Lower", c["low"]), ("Likely", mid), ("Higher", c["high"])))
+                   for lbl, x in (("Lower", c["low"]), ("Current figures", mid), ("Higher", c["high"])))
     return (f'<h2 id="mill-rate">The FY{fy} mill rate: a projection</h2>'
             f'<p>The mill rate is the tax per $1,000 of assessed value. It is set each spring from two things: how much '
             f'the budget needs from property taxes, and the grand list it is spread over. For FY{fy}, {gl_txt}</p>'
@@ -1072,7 +1108,7 @@ def mill_section(m):
             f'<b>{mid["re_tax_change"]:+.0f}%</b>. A home whose assessment rises more than the town average pays more '
             f'than that; one that rises less pays less.</p>'
             '<div class="tbl"><table><tr><th>Case</th><th>Grand list</th><th>Budget</th><th>Taxes to bill</th>'
-            f'<th>Mill rate</th><th>Real-property taxes</th></tr>{rows}</table></div>'
+            f'<th>Mill rate</th><th>Real-property taxes</th></tr>{rows}</table></div>' + mill_history(m) +
             f'<p class="small">Calculated by East Lyme Watch, not by the Town. The method reproduces the FY{pr["fiscal_year"]} '
             f'rate exactly ({pr["mill_rate"]:.2f}) from that year\'s budget and grand list. "Lower" pairs a revaluation that '
             'catches more of the price rise with a lean budget; "Higher" the reverse. Not included: a phase-in of '
