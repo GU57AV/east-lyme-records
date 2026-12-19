@@ -1,18 +1,18 @@
 # Transparency scorecard
 
-_Updated Dec 18, 2026 1:16 AM ET. Unofficial and automatic._
+_Updated Dec 19, 2026 5:04 AM ET. Unofficial and automatic._
 
 How reliably and how promptly each board posts agendas and minutes, for boards whose records this archive has fully imported. Connecticut's Freedom of Information Act (CGS § 1-225) requires agendas at least 24 hours before a meeting and minutes within seven days after it.
 
 ## Last 12 months
 
-Meetings from Dec 18, 2025 through yesterday.
+Meetings from Dec 19, 2025 through yesterday.
 
 | Board | Meeting days | Agenda found | Agenda 24 h ahead | Minutes found | Minutes within 7 days | Median days to minutes | Open flags |
 |---|---|---|---|---|---|---|---|
 | Aquifer Protection Agency | 1 | 100% (1/1) | 100% (1/1) | 100% (1/1) | 100% (1/1) | 4 | 0 |
 | Board of Assessment Appeals | 3 | 67% (2/3) | 100% (2/2) | 100% (3/3) | 33% (1/3) | 9 | 0 |
-| Board of Education | 42 | 100% (42/42) | 100% (21/21) | 92% (37/40) | 100% (12/12) | 3.5 | 1 |
+| Board of Education | 42 | 100% (42/42) | 100% (21/21) | 93% (38/41) | 100% (13/13) | 4 | 1 |
 | Board of Finance | 24 | 100% (24/24) | 96% (23/24) | 96% (23/24) | 13% (3/23) | 15 | 1 |
 | Board of Police Commissioners | 14 | 100% (14/14) | 100% (14/14) | 100% (13/13) | 100% (13/13) | 3 | 3 |
 | Board of Selectmen | 29 | 100% (29/29) | 100% (29/29) | 100% (28/28) | 85% (23/27) | 6 | 1 |
@@ -22,19 +22,19 @@ Meetings from Dec 18, 2025 through yesterday.
 | Conservation of Natural Resources Commission | 24 | 100% (24/24) | 96% (23/24) | 79% (19/24) | 56% (10/18) | 7 | 9 |
 | Fair Rent Commission | 1 | 0% (0/1) | — | 0% (0/1) | — | — | 4 |
 | Harbor Management/Shellfish Commission | 11 | 91% (10/11) | 90% (9/10) | 89% (8/9) | 12% (1/8) | 14.5 | 4 |
-| Hazard Mitigation Plan Committee | 2 | 100% (2/2) | 100% (2/2) | 0% (0/2) | — | — | 2 |
+| Hazard Mitigation Plan Committee | 1 | 100% (1/1) | 100% (1/1) | 0% (0/1) | — | — | 2 |
 | Health & Safety Committee | 7 | 100% (7/7) | 57% (4/7) | 100% (7/7) | 57% (4/7) | 6 | 5 |
 | Historic Properties Commission | 12 | 100% (12/12) | 82% (9/11) | 42% (5/12) | 0% (0/5) | 27 | 8 |
 | Inland Wetlands Agency | 16 | 81% (13/16) | 100% (13/13) | 62% (10/16) | 60% (6/10) | 6.5 | 20 |
 | Niantic River Watershed Committee | 13 | 92% (12/13) | 82% (9/11) | 85% (11/13) | 9% (1/11) | 62 | 4 |
-| Parks & Recreation Commission | 36 | 86% (31/36) | 100% (31/31) | 91% (32/35) | 100% (32/32) | 1 | 3 |
+| Parks & Recreation Commission | 36 | 86% (31/36) | 100% (31/31) | 92% (33/36) | 100% (33/33) | 1 | 3 |
 | Pension Board | 6 | 100% (6/6) | 100% (6/6) | 100% (6/6) | 100% (6/6) | 6 | 1 |
 | Planning Commission | 14 | 100% (14/14) | 100% (14/14) | 93% (13/14) | 54% (7/13) | 7 | 0 |
 | Public Library Board of Trustees | 7 | 0% (0/7) | — | 86% (6/7) | 33% (2/6) | 16.5 | 15 |
 | Town Building Committee | 8 | 88% (7/8) | 100% (6/6) | 57% (4/7) | 100% (4/4) | 6 | 3 |
 | Water & Sewer Commission | 22 | 100% (22/22) | 91% (20/22) | 90% (18/20) | 33% (6/18) | 9.5 | 3 |
-| Waterford-Shellfish Commission | 11 | 100% (11/11) | 100% (11/11) | 100% (10/10) | 100% (10/10) | 4 | 1 |
-| Youth, Family and Human Services Commission | 7 | 100% (7/7) | 100% (7/7) | 100% (6/6) | 100% (6/6) | 4 | 0 |
+| Waterford-Shellfish Commission | 10 | 100% (10/10) | 100% (10/10) | 100% (9/9) | 100% (9/9) | 4 | 1 |
+| Youth, Family and Human Services Commission | 7 | 100% (7/7) | 100% (7/7) | 100% (7/7) | 100% (7/7) | 4 | 0 |
 | Zoning Board of Appeals | 2 | 100% (2/2) | 100% (2/2) | 50% (1/2) | 0% (0/1) | 9 | 2 |
 | Zoning Commission | 22 | 95% (21/22) | 100% (21/21) | 95% (21/22) | 52% (11/21) | 7 | 2 |
 
@@ -45,7 +45,7 @@ Meetings from Dec 18, 2025 through yesterday.
 | Ad Hoc Short-Term Rental Committee | 16 | 100% (16/16) | 100% (16/16) | 100% (16/16) | 38% (6/16) | 9 | 0 |
 | Aquifer Protection Agency | 2 | 100% (2/2) | 100% (2/2) | 100% (2/2) | 100% (2/2) | 4 | 0 |
 | Board of Assessment Appeals | 9 | 89% (8/9) | 100% (8/8) | 100% (9/9) | 56% (5/9) | 7 | 0 |
-| Board of Education | 108 | 100% (108/108) | 100% (28/28) | 90% (95/106) | 100% (13/13) | 4 | 1 |
+| Board of Education | 108 | 100% (108/108) | 100% (28/28) | 90% (96/107) | 100% (14/14) | 4.5 | 1 |
 | Board of Finance | 63 | 97% (61/63) | 97% (59/61) | 98% (62/63) | 15% (9/61) | 12 | 1 |
 | Board of Police Commissioners | 52 | 94% (49/52) | 98% (48/49) | 94% (48/51) | 100% (48/48) | 3 | 3 |
 | Board of Selectmen | 88 | 99% (87/88) | 100% (87/87) | 99% (86/87) | 87% (74/85) | 5.5 | 1 |
@@ -60,14 +60,14 @@ Meetings from Dec 18, 2025 through yesterday.
 | Historic Properties Commission | 35 | 100% (35/35) | 88% (30/34) | 77% (27/35) | 0% (0/27) | 27 | 8 |
 | Inland Wetlands Agency | 46 | 89% (41/46) | 98% (40/41) | 67% (31/46) | 65% (20/31) | 7 | 20 |
 | Niantic River Watershed Committee | 37 | 97% (36/37) | 80% (28/35) | 92% (34/37) | 3% (1/34) | 62 | 4 |
-| Parks & Recreation Commission | 71 | 92% (65/71) | 100% (65/65) | 91% (64/70) | 92% (59/64) | 2 | 3 |
+| Parks & Recreation Commission | 71 | 92% (65/71) | 100% (65/65) | 92% (65/71) | 92% (60/65) | 2 | 3 |
 | Pension Board | 17 | 94% (16/17) | 100% (16/16) | 94% (16/17) | 62% (10/16) | 6.5 | 1 |
 | Planning Commission | 37 | 100% (37/37) | 100% (37/37) | 97% (36/37) | 69% (25/36) | 7 | 0 |
 | Public Library Board of Trustees | 19 | 26% (5/19) | 100% (5/5) | 89% (17/19) | 18% (3/17) | 21 | 15 |
 | Town Building Committee | 11 | 91% (10/11) | 89% (8/9) | 60% (6/10) | 100% (6/6) | 5 | 3 |
 | Water & Sewer Commission | 48 | 98% (47/48) | 96% (45/47) | 93% (43/46) | 42% (18/43) | 8 | 3 |
 | Waterford-Shellfish Commission | 34 | 97% (33/34) | 100% (33/33) | 97% (32/33) | 100% (32/32) | 4 | 1 |
-| Youth, Family and Human Services Commission | 27 | 100% (27/27) | 96% (26/27) | 100% (26/26) | 100% (26/26) | 4 | 0 |
+| Youth, Family and Human Services Commission | 27 | 100% (27/27) | 96% (26/27) | 100% (27/27) | 100% (27/27) | 4 | 0 |
 | Zoning Board of Appeals | 10 | 90% (9/10) | 100% (9/9) | 90% (9/10) | 89% (8/9) | 2 | 2 |
 | Zoning Commission | 66 | 92% (61/66) | 100% (61/61) | 98% (65/66) | 82% (53/65) | 4 | 2 |
 
@@ -182,9 +182,8 @@ Meetings from Dec 18, 2025 through yesterday.
 
 </details>
 
-<details><summary>Hazard Mitigation Plan Committee (2)</summary>
+<details><summary>Hazard Mitigation Plan Committee (1)</summary>
 
-- Thu Dec 18, 2025 — Hazard Mitigation Plan Committee: no minutes found ([document](../records/hazard-mitigation-plan-committee/board/2025/agendas/2025-12-18_Hazard-Mitigation-Plan-Committee-December-18-2025-Agenda.md))
 - Thu Jun 18, 2026 — Hazard Mitigation Plan Committee: no minutes found ([document](../records/hazard-mitigation-plan-committee/board/2026/agendas/2026-06-18_Hazard-Mitigation-Plan-Committee-June-18-2026-Agenda.md))
 
 </details>
