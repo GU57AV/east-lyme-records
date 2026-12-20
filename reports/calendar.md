@@ -1,11 +1,12 @@
 # Town calendar cross-check
 
-_Updated Dec 19, 2026 12:51 PM ET. Unofficial and automatic._
+_Updated Dec 20, 2026 12:56 AM ET. Unofficial and automatic._
 
 Meetings on the [Town calendar](https://eltownhall.com/news-and-events/calendar/) in the 30 days before and after today, for boards whose records this archive has fully imported, with whether an agenda and minutes have been posted. Snapshots of the calendar, with every change to every entry, are kept in [calendar/](../calendar/). The calendar is not the legal notice of a meeting, and entries can be changed at any time, so this is a cross-check, not proof.
 
 | When | Meeting | Board | Agenda | Minutes |
 |---|---|---|---|---|
+| Tue Jan 19, 2027 7:00 PM | Harbor Management/Shellfish Commission | Harbor Management/Shellfish Commission | not found | — |
 | Thu Jan 14, 2027 12:00 AM | YFHSC | Youth, Family and Human Services Commission | not found | — |
 | Wed Jan 13, 2027 7:00 PM | Conservation Of Natural Resources | Conservation of Natural Resources Commission | not found | — |
 | Tue Jan 12, 2027 7:00 PM | Planning Commission | Planning Commission | not found | — |
@@ -47,9 +48,6 @@ Meetings on the [Town calendar](https://eltownhall.com/news-and-events/calendar/
 | Wed Nov 25, 2026 6:00 PM | Fair Rent Commission | Fair Rent Commission | not found | not yet |
 | Tue Nov 24, 2026 6:00 PM | Playground Replacement Sub-Committee | Parks & Recreation Commission | not found | not yet |
 | Mon Nov 23, 2026 4:00 PM | Board of Police Commissioners (Special) | Board of Police Commissioners | [posted](../records/police-commission/board/2026/agendas/2026-11-23_Police-Commission-November-23-2026-Special-Meeting-Agenda.md) | posted |
-| Thu Nov 19, 2026 7:30 PM | Zoning Commission | Zoning Commission | [posted](../records/zoning-commission/board/2026/agendas/2026-11-19_Zoning-Commission-November-19-2026-Agenda.md) | posted |
-| Thu Nov 19, 2026 7:00 PM | WELSCO | Waterford-Shellfish Commission | [posted](../records/waterford-east-lyme-shellfish-commission/board/2026/agendas/2026-11-19_WELSCO-November-19-2026-Agenda.md) | posted |
-| Thu Nov 19, 2026 6:30 PM | Agri-Business Subcommittee | Conservation of Natural Resources Commission | [posted](../records/conservation-of-natural-resources-commission/subcommittee/2026/agendas/2026-11-19_Agri-Business-November-19-2026-Agenda-1.md) | not yet |
 
 **Calendar entries for bodies this archive doesn't follow** (not checked): POCD Sub-Committee (9), CIP Committee (8), CI Program Committee (5), America 250 (CANCELLED) (5), Agri-Business @ ELHS (4), America 250 (4), POCD Implementation Sub-Committee (3), Affordable Housing Sub-Committee (3), POCD Subcommittee (2), Route 161 Corridor Study – Public Meeting (2), CIP (2), Housing Growth Plan Sub-Committee (2), Agri-Business (1), Run for the Hills (1), Test (1), Pattagansett Lake Association Annual Meeting (1), Capital Improvement Program (1), CIP Facilities Tour (Starts at Senior Center) (1), CIP Committee (Cancelled) (1)
 
