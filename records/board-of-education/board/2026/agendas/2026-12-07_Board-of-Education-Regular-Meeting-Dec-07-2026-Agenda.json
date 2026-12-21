@@ -11,18 +11,24 @@
   "first_seen_utc": "2026-12-04T22:52:44+00:00",
   "seen_in_initial_import": false,
   "not_on_site_at_utc": null,
-  "sha256": "fd30479f3ba5781c7cca8b249b827b329616ccf849f072824d183dd496bfb054",
+  "sha256": "924ea8ce1772b4eca61baaf111798cfa5dd018a298e4ecb409620ae3c32fdc10",
   "bytes": 98576,
   "pages": 0,
   "http_last_modified": null,
   "etag": null,
   "text_method": "pdftotext",
-  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/board-of-education-2026/2026-12-07_Board-of-Education-Regular-Meeting-Dec-07-2026-Agenda--fd30479f3ba5.pdf",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/board-of-education-2026/2026-12-07_Board-of-Education-Regular-Meeting-Dec-07-2026-Agenda--924ea8ce1772.pdf",
   "versions": [
     {
       "sha256": "fd30479f3ba5781c7cca8b249b827b329616ccf849f072824d183dd496bfb054",
       "bytes": 98576,
       "retrieved_utc": "2026-12-04T22:52:44+00:00",
+      "http_last_modified": null
+    },
+    {
+      "sha256": "924ea8ce1772b4eca61baaf111798cfa5dd018a298e4ecb409620ae3c32fdc10",
+      "bytes": 98576,
+      "retrieved_utc": "2026-12-21T21:40:02+00:00",
       "http_last_modified": null
     }
   ],
@@ -31,5 +37,5 @@
   "meeting_date": "2026-12-07",
   "meeting_type": "Board of Education Regular Meeting",
   "portal_document_id": 19797,
-  "portal_last_modified_utc": "2026-12-04T20:43:43+00:00"
+  "portal_last_modified_utc": "2026-12-07T19:55:40+00:00"
 }

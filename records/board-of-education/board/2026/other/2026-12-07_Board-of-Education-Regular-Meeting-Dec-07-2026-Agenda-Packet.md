@@ -4,12 +4,12 @@ board: board-of-education
 kind: other
 source_url: https://eastlymeschools.community.highbond.com/document/19800
 listing_page: https://eastlymeschools.community.highbond.com/Portal/MeetingInformation.aspx?Org=Cal&Id=576
-sha256: c0079a602f5b8b81e9941f86a6f747aa0b361506f92d78647822c242f19da037
+sha256: cf06ffe4801975a6804c4b78ea5f27141f132715748bf7d819fe9d9e3b49d614
 text_method: pdftotext
 first_seen_utc: 2026-12-04T22:53:05+00:00
 ---
 
-> Unofficial text copy made automatically from the Town's file. OCR may contain errors; the original is authoritative: https://github.com/GU57AV/east-lyme-records/releases/download/board-of-education-2026/2026-12-07_Board-of-Education-Regular-Meeting-Dec-07-2026-Agenda-Packet--c0079a602f5b.pdf
+> Unofficial text copy made automatically from the Town's file. OCR may contain errors; the original is authoritative: https://github.com/GU57AV/east-lyme-records/releases/download/board-of-education-2026/2026-12-07_Board-of-Education-Regular-Meeting-Dec-07-2026-Agenda-Packet--cf06ffe48019.pdf
 
 ```text
 East Lyme Board of Education Regular Meeting Agenda
@@ -43,52 +43,52 @@ responsible, independent, and critical thinker.
        A.        BOE Regular Meeting Minutes - November 16, 2026                                                    4
                  Board of Education Regular Meeting - Nov 16 2026 - Minutes - Html
 
-       B.        Policy Series 4000 - Personnel                                                                     9
+       B.        Policy Series 4000 - Personnel                                                                    10
                  Second Review of Policy 4112.5 - Employment and Student Teacher Checks
                  4112.5 Policy - Employment and Student Teacher Checks
                  Second Review of Policy 4152.6 - Family & Medical Leave
                  4152.6 Policy - Family and Medical Leave Act
 
-                                                                                                          Page 1 of 101
+                                                                                                          Page 1 of 102
             Second Review of Policy 4420 - Employee Use of the District's Computer Systems
             4420 Policy - Employee Use of the District's Computer Systems and Electronic
             Communications
 
-     C.     Policy Series 5000 - Students                                                       35
+     C.     Policy Series 5000 - Students                                                       36
             Second Review of Policy 5131.81 - Use of Private Technology Devices by Students
             5131.81 Policy - Use of Private Technology Devices by Students
             Second Review of Policy 5144 - Student Discipline
             5144 Policy - Student Discipline
 
-     D.     Integrated Preschool - Playground Installation Phase 2                              70
+     D.     Integrated Preschool - Playground Installation Phase 2                              71
             EST-003443.pdf
 
-     E.     Child Nutrition Programs - Authorized Signatures Change Form                        72
+     E.     Child Nutrition Programs - Authorized Signatures Change Form                        73
             Food Services Program Signature Form.pdf
 
-     F.     Experiential STEM (STEMACT) Donation                                                73
+     F.     Experiential STEM (STEMACT) Donation                                                74
             STEMACT Donation.pdf
 
 4.   DISCUSSION/ACTION ITEMS - INSTRUCTION
 
-     A.     Discussion/Action: School Reorganization/Middle School Capacity Study with MP       74
+     A.     Discussion/Action: School Reorganization/Middle School Capacity Study with MP       75
             Planning
             Exec_Summary_12_7_26.pdf
 
             RESTRUCTURING COST ANALYSIS SUMARY - BUILDING OPERATIONS.pdf
             ELPS_SOA_MPP_Middle_School.pdf
 
-     B.     Discussion/Action: School Reorganization Charter Revisions & Committee              96
+     B.     Discussion/Action: School Reorganization Charter Revisions & Committee              97
             Membership
             School Reorganization Charter Revised.pdf
             Proposed Reorganization Committee Roles.pdf
 
-     C.     Discussion/Action: Proposed ELPS District Calendar 2027-28                          98
+     C.     Discussion/Action: Proposed ELPS District Calendar 2027-28                          99
             ELPS 27.28 Draft Calendar.pdf
 
 5.   DISCUSSION/ACTION ITEMS - PERSONNEL
 
-     A.     Discussion/Action: Kelly Services Substitute Rates                                  99
+     A.     Discussion/Action: Kelly Services Substitute Rates                                 100
             PROPOSED SUBSTITUTE RATES-FY2027.pdf
 
 6.   DISCUSSION/ACTION ITEMS - FINANCE/FACILITIES/COMMUNITY
@@ -96,7 +96,7 @@ responsible, independent, and critical thinker.
      A.     Discussion: Bus Depot & New Location
 7.   DISCUSSION/ACTION ITEMS - OTHER
 
-                                                                                          Page 2 of 101
+                                                                                          Page 2 of 102
 8.    ADMINISTRATION REPORTS
 
       A.    Superintendent of Schools
@@ -119,7 +119,7 @@ responsible, independent, and critical thinker.
                  Elementary Global Language
 10.   NOTICES
 
-      A.    Personnel Actions                                                       101
+      A.    Personnel Actions                                                       102
             Personnel Notices 12.7.26.pdf
 
 11.   BOARD COMMENTS/FUTURE AGENDA ITEMS
@@ -133,63 +133,97 @@ responsible, independent, and critical thinker.
 
 
 
-                                                                               Page 3 of 101
+                                                                               Page 3 of 102
 Board of Education Regular Meeting Minutes
 Monday, November 16, 2026 at 6:00 PM
 East Lyme High School - B101 Rm
-Zoom:
+Zoom: https://us02web.zoom.us/s/83775783297
 
-Members in attendance: Eric Bauman, Chair; Leigh Gianakos, Acting Secretary; Alisa Bradley, William Derry,
-Esteban Garcia, Jaime Barr Shelburn, Catherine Steel
+Members in attendance: Eric Bauman, Chair; Leigh Gianakos, Acting Secretary; Alisa Bradley, William
+Derry, Esteban Garcia, Jaime Barr Shelburn, Catherine Steel
 Members present via zoom: Vivek Purohit (6:02 p.m.)
 Members absent: Jill Carini, Stephen Luber
-Administrators present in person: Jeffrey Newton, Annaliese Spaziano, Maryanna Stevens, Henry Kydd,
-ELHS Principal; Claudine Kelly, ELMS Principal; Brian Kalkreuth, LBH Principal; Danielle Schoman, FL
-Principal; Kevin Marcoux, Director of Athletics
+Administrators present in person: Jeffrey Newton, Superintendent; Annaliese Spaziano, Assistant
+Superintendent; Maryanna Stevens, Director of Finance; Dr. Christian Lund, Director of Facilities &
+Technology; Henry Kydd, ELHS Principal; Claudine Kelly, ELMS Principal; Brian Kalkreuth, LBH Principal;
+Danielle Schoman, FL Principal; Jeffrey Provost, NCS Principal; Kevin Marcoux, Director of Athletics
 
 
-1.      OPENING OF MEETING
-        A.     Call to Order
-        B.     Pledge of Allegiance
-        C.     Special Recognition
-               Viking Valor - Jennifer D'Angelo
-        D.     Public Comment
-               Sarah Susko, Willow Lane, cost of student at NCS - inequity at schools
-               Jennifer Murray, support of 4th and 5th grade, ncs parent, doesn't want to pit against -
-               create unity and no division
-               elhs website
-               Elsbeth Dowd,
-               Elise Piotrowski, references charter sept 2025
-               Sherman, engineer, building utilization
-               Kevin Leach, Park Street,
-               16 griswold drive, recently moved - please consider redistricting and not closing niantic
-               center school
-               mallory cotora, niantic center school supported.
-               Elizabeth Moll, madison grew up, different infastructure
-               Lynn Sullivan, East Pattagannset Rd, favorable in rebalance, culture, fiscal,
-               Daniella Costa, alumni 1st at NCS
-
-                                                                                                   Page 4 of 101
-           Keith Turner, Sunset Drive, keep
-           Chapman? Black Point Road
-           Monica Hyatt, NCS
+ 1.    OPENING OF MEETING
+       A.       Call to Order
+                A quorum was established the meeting was called to order at 6:00 p.m.
+       B.       Pledge of Allegiance
+                Eric Bauman led the Pledge of Allegiance.
+       C.       Special Recognition
+                Claudine Kelly presented a Viking Valor to Jennifer D'Angelo for her incredible dedication
+                and service to the ELMS community.
+       D.       Public Comment
+                -Sarah Susco, 25 Willow Lane, commented on cost-per-student differences across
+                elementary schools (NCS is the highest cost per student, LBH is the lowest) and
+                encouraged the Board to consider two K–5 elementary schools, with pre-K centralized at
+                the middle school campus.
+                -Jennifer Murray, 7 Tabernacle Avenue, expressed concerns about redistricting during the
+                Superintendent transition, potential neighborhood disruption, longer bus rides, and
+                teacher reassignment. Supported returning fifth graders to elementary schools and noted
+                difficulties navigating the high school website.
+                -Elsbeth Dowd, 66 East Pattagansett Road, thanked the Board for its work, suggested
+                NCS's higher per-student costs may reflect student-teacher ratios, and encouraged
+                redistricting as the least disruptive option.
+                -Elise Piotrowski, 5 Barone Road, questioned the status of the school reorganization
+                committee approved in September 2025 and why it had not participated in narrowing the
+                                                                                                Page 4 of 102
+           proposed scenarios. Expressed concerns about the pace and transparency of the process
+           and encouraged the Board to establish the committee and prioritize redistricting.
+           -Matthew Newman, 21 Sapia Drive, questioned building capacity calculations and
+           enrollment projections, citing potential growth from Electric Boat hiring, zoning changes,
+           and younger families moving to East Lyme.
+           -Kevin Leach, 15 Clark Street, expressed disappointment over the potential closure of NCS,
+           citing anticipated population growth and the importance of preserving school capacity
+           despite short-term budget pressures.
+           -Jennifer Couture, 16 Griswold Drive, encouraged the Board to pursue redistricting rather
+           than disrupt students' elementary-to-middle-school transition. Highlighted student
+           success at NCS, potential enrollment growth, and ongoing building costs.
+           -Malerie Couture, 16 Griswold Drive, shared her experience with large class sizes in
+           another district and advocated for keeping NCS open.
+           -Elizabeth Moll, 29 Brightwater Road, expressed concerns about grade-level
+           reconfiguration, transportation impacts, and placing fourth graders on the middle school
+           campus. Supported redistricting as the preferred approach. Her daughter also read a
+           letter in support of NCS.
+           -Lynn Sullivan, 85 East Pattagansett Road, supported redistricting to balance enrollment
+           across three elementary schools. Highlighted NCS's academic performance and average
+           class size of 17 students, encouraging the Board to use accurate enrollment and staffing
+           data.
+           -Danielle Costa, 38 Sea Spray Avenue, shared his experience as an ELPS alumnus who
+           returned to East Lyme for its schools. Expressed concerns about repurposing NCS,
+           particularly during the Superintendent transition, and supported redistricting and
+           additional community discussion.
+           -Keith Turner, 39 Sunset Avenue, advocated for keeping NCS open as a K–4 school,
+           distinguishing enrollment imbalances from budget challenges. Encouraged the Board to
+           survey families, consider voluntary transfers, and quantify potential consolidation savings.
+           -Jacqueline Shluger, 84 Old Black Point, encouraged a more strategic, data-informed
+           approach to school reorganization, beginning with educational priorities and
+           consideration of financial and community impacts. Supported addressing immediate
+           enrollment imbalances through less disruptive measures, slowing the timeline, and
+           meaningfully engaging families, teachers, and staff.
+           -Monica Guyot, 5 Park Court, expressed concerns about the pace of decision-making,
+           limited community participation, and insufficient supporting data. Questioned the impact
+           of moving fourth graders to the middle school campus and encouraged the Board to slow
+           the process, share data, and engage parents and educators.
 
 2.   SPECIAL REPORTS
      A.    ELHS Student Representatives
-           Syum Khanna & Angelina Huang provided updates
-           veterns day
-           armed services fair
-           half day - conferences
-
-
+           Syum Khanna & Angelina Huang shared updates on the Veterans Day Assembly,
+           parent/teacher conferences, the Armed Service Fair, and athletic updates on track,
+           volleyball, and diving.
      B.    Selectman's Representative
-           Candice Carlson, ex-officio shared BOS feedback regarding school
-           public heraing wednesday
-           purchasing policy 11/18
-           hatway property
-           open space for oswegatchie hill
-           approved 2027 meeting schedule
-           niantic annual stroll - 11/28
+           Candice Carlson, ex-officio, shared an update on the BOE presentation on school
+           rebalancing efforts, traffic safety device ordinances, purchasing policy tabled, Hathaway
+
+
+
+                                                                                            Page 5 of 102
+           property, open space agreement for Oswegatchie Hills, BOS 2027 meeting schedule, the
+           O'Niantic Race, Niantic Annual Stroll, and Buoys on the Bay opening soon.
 
 3.   CONSENT AGENDA
      A.    BOE Regular Meeting Minutes - November 2, 2026
@@ -200,116 +234,157 @@ Principal; Kevin Marcoux, Director of Athletics
            FISCAL YEAR PROJECTIONS-2025-2026--FINAL - EFS 1.pdf
      D.    Non-lapsing Account Reconciliation
            non lapsing financial SUMMARY BOE - 25-26.pdf
+
            MOTION:
            Motion to approve the Consent Agenda items A-D, as presented.
            Moved by: Catherine Steel; seconded by: Alisa Bradley
-           Pro: Eric Bauman, Jaime Barr Shelburn, Alisa Bradley, William Derry, Esteban
-           Garcia, Leigh Gianakos, Vivek Purohit, and Catherine Steel
-           Not Present at Vote: Jill Carini and Stephen Luber
-                                                                          Motion Carried 8-0
+           Pro: Eric Bauman, Alisa Bradley, William Derry, Esteban Garcia, Leigh Gianakos,
+           Vivek Purohit, Jaime Barr Shelburn, and Catherine Steel
+                                                                      Motion Carried 8-0
 
-
-                                                                                          Page 5 of 101
-4.   DISCUSSION/ACTION ITEMS - INSTRUCTION
-
-5.   DISCUSSION/ACTION ITEMS - PERSONNEL
-
+4.   DISCUSSION/ACTION ITEMS – INSTRUCTION
+5.   DISCUSSION/ACTION ITEMS – PERSONNEL
 6.   DISCUSSION/ACTION ITEMS - FINANCE/FACILITIES/COMMUNITY
-     A.     Discussion: Athletics Director Update - Kevin Marcoux
-            leadership group
+     A.    Discussion: Athletics Director Update - Kevin Marcoux
+           Kevin Marcoux shared an update on the 2026 Fall Season athletics. Some highlights:
+           •   The percentage of students participating is healthy. Overall enrollment is going down,
+               but participation numbers remain strong.
+           •   Middle school cross country and soccer had very successful seasons.
+           •   Social media continues to be a great tool to showcase our achievements and expand
+               our reach.
+           •   Class Act Leadership group continues to thrive, reinforcing high standards of
+               sportsmanship.
+           •   Boys Cross Country finished 4th at the ECC Championship, Girls Cross Country won their
+               2nd straight EC Championship, Boys Soccer competed at a high level against some of
+               the best teams in the league, Girls Soccer qualified for the ECC and state tournament,
+               Field Hockey won the ECC Regular Season Championship, Volleyball won their
+               4th straight ECC Tournament Championship, Girls Swim and Dive finished 2nd at the
+               ECC Championship, Football competed and improved throughout the year, and Unified
+               Soccer participated in the ECC Soccer Tournament.
 
+                                                                                           Page 6 of 102
+           •   Winter season starts November 30th for wrestling and Girls Basketball, and December
+               3rd for everyone else.
+     B.    Discussion: Presentation of Niantic Center School Air Quality Inspection
+           Christian Lund shared an update on the HVAC inspection at NCS, completed by SPA
+           engineers. Dr. Lund shared that he wasn't surprised by any of the findings given the
+           age of the building, but overall, the building is in good condition.
+           East Lyme Board of Education IAQ HVAC and TAB Report (Niantic Center
+           School).pdf
+     C.    Discussion/Action: Budget Transfer - Wireless Access Points
+           Christian Lund shared context on a request for budget transfers pertaining to
+           wireless access points at the middle school campus. Seeing degradation of access at
+           the middle school. Funded by E-Rate - we have a grant that covers 50%, leaving us
+           with a cost of $83,411.
+           BUDGET TRANSFER - ACCESS POINTS_11.16.26.pdf
 
-     B.     Discussion: Presentation of Niantic Center School Air Quality Inspection
-            East Lyme Board of Education IAQ HVAC and TAB Report (Niantic Center
-            School).pdf
-     C.     Discussion/Action: Budget Transfer - Wireless Access Points
-            BUDGET TRANSFER - ACCESS POINTS_11.16.26.pdf
-
-
-            MOTION:
-            Motion to approve the budget transfer, as presented.
-            Moved by: Alisa Bradley; seconded by: Catherine Steel
-     D.     Discussion: Initial Budget Discussion 2027/28
-            PRELIMINARY DEPT REQUEST - 11-16 WORKSHOP INFORMATION.pdf
-            AS began discussions of the preliminary budget adjustments
-            BOF - 4.97 % or under
-            bos & Bof
-            tiered prioritization list
-            benefits = workers comp, tuition reimbursement, health insurance,
-
+           MOTION:
+           Motion to approve the budget transfer, as presented.
+           Moved by: Alisa Bradley; seconded by: Catherine Steel
+           Pro: Eric Bauman, Alisa Bradley, William Derry, Esteban Garcia, Leigh Gianakos,
+           Vivek Purohit, Jaime Barr Shelburn, and Catherine Steel
+                                                                      Motion Carried 8-0
+     D.    Discussion: Initial Budget Discussion 2027/28
+           Annaliese Spaziano shared an initial budget overview for the 2027/28 school year,
+           including preliminary department requests. Discussion ensued amongst board
+           members and requested a tiered prioritization list of needs and requests for the
+           next budget discussion.
+           PRELIMINARY DEPT REQUEST - 11-16 WORKSHOP INFORMATION.pdf
 7.   DISCUSSION/ACTION ITEMS - OTHER
-     A.     Discussion/Action: BOE Meeting Dates 2027
-            CY 27 Draft BOE Mtg Date List.pdf
+     A.    Discussion/Action: BOE Meeting Dates 2027
+           The board reviewed the draft 2027 BOE meeting dates.
+           CY 27 Draft BOE Mtg Date List.pdf
+           ELPS 27 Draft BOE Meeting Calendar.pdf
 
-            ELPS 27 Draft BOE Meeting Calendar.pdf
+           MOTION:
+           Motion to approve the BOE Meeting Calendar as presented.
+           Moved by: Catherine Steel; seconded by: Alisa Bradley
+           Pro: Eric Bauman, Alisa Bradley, William Derry, Esteban Garcia, Leigh Gianakos,
+           Vivek Purohit, Jaime Barr Shelburn, and Catherine Steel
+                                                                      Motion Carried 8-0
 
+8.   ADMINISTRATION REPORTS
 
-            MOTION:
-
-            Motion to approve the BOE MEeting Calendar as presented.
-            Moved by: Catherine Steel; seconded by: Alisa Bradley
-            Pro: Eric Bauman, Jaime Barr Shelburn, Alisa Bradley, William Derry, Esteban
-            Garcia, Leigh Gianakos, Vivek Purohit, and Catherine Steel
-            Not Present at Vote: Jill Carini and Stephen Luber
-
-                                                                                           Page 6 of 101
-                                                                            Motion Carried 8-0
-
-8.    ADMINISTRATION REPORTS
-      A.    Superintendent of Schools
-            Jeffrey Newton sy calendar in the works for december approval
+                                                                                           Page 7 of 102
+      A.    Superintendent of Schools
+            Jeffery Newton shared an update on the 2027/28 SY Calendar, which will be shared with
+            the BOE in December . He also expressed deep gratitude for all of Carissa's work and
+            contributions. He's focused on transition items to Annaliese Spaziano given his upcoming
+            departure and wished everyone a happy Thanksgiving.
       B.    Assistant Superintendent of Curriculum, Instruction & Assessment
-            Annaliese Spaziano posting interim
-            transition
+            Annaliese Spaziano shared that she's been working closely with Jeffrey Newton on
+            transition items; the Interim Assistant Superintendent position is now posted.
       C.    Director of Finance, Marketing, & Growth Management
-            Maryanna Stevens - budget development
+            Maryanna Stevens shared that she's focused on planning for the 2027/28 budget and is
+            wrapping up the health insurance audit.
 
 9.    COMMITTEE REPORTS
       A.    Climate, Culture, and Innovation (CCI) Committee
+            No items.
       B.    Finance, Facilities, and Operations (FFO) Committee
-            CS provided update, air quality, rates, and
+            Catherine Steel shared updates on utilities, the NCS air quality report, and the health
+            insurance audit.
       C.    Policy Review Committee
+            No items.
       D.    Personnel Policy Committee (Non-Affiliated/Non-Administrative)
+            No items.
       E.    CABE/LEARN & Districtwide Committees
-            JBS - Supt of the Year transition fireside chat - CABE Convention
+            Jaime Barr Shelburn shared several updates on CABE:
+                • Convention is this weekend; Jeff will lead a fireside chat on Saturday morning.
+                • Delegate Assembly is Thursday.
+                • New Board Member Orientation is December 10th.
+                • Leonard is continuing his office hours for the Blue Ribbon Commission.
+                • Finance and Board Chair webinars are all available online.
 
-
-            LEARN
-
+            Eric Bauman shared that LEARN offered an update on a new pathway opportunity
+            ("DREAM"), where Electric Boat partnered with Groton to fund part of the program; there
+            could be an opportunity for East Lyme students.
 
       F.    Districtwide Ad-Hoc Committees
-                 High School Vision
-                 School Reorganization
-                 Elementary Global Language
+            No items.
 10.   NOTICES
       A.    Personnel Actions
             Personnel Notices 11.16.26.pdf
-
 11.   BOARD COMMENTS/FUTURE AGENDA ITEMS
-      A.    Board Comments
-            cate steel - public comment restrictions to agenda?
-            elms - limited club options ? available through the budget
-            EG - public comment at the end?
-            Bill - CCI
-            EB - Superintendent Survey - please respond
-
-
-                                                                                           Page 7 of 101
-      B.   Future Agenda Items
-12.   ADJOURNMENT
-      A.   Adjourn Meeting
-           MOTION:
-           Motion to ajourn at 7:55 p.m.
-           Moved by: Catherine Steel; seconded by: Alisa Bradley
-           Pro: Eric Bauman, Jaime Barr Shelburn, Alisa Bradley, William Derry, Esteban
-           Garcia, Leigh Gianakos, Vivek Purohit, and Catherine Steel
-           Not Present at Vote: Jill Carini and Stephen Luber
-                                                                         Motion Carried 8-0
 
 
 
 
-                                                                                          Page 8 of 101
+                                                                                              Page 8 of 102
+       A.      Board Comments
+               Jaime Barr Shelburn shared that she was sad to see Dave Fasulo's retirement, as he's done
+               so much for our pathways program. She also celebrated that NCS ranked #25 in the state
+               for Elementary Schools.
+               Catherine Steel requested that public comment be related to agenda items, noting that
+               there was a lot of redundancy in public comment tonight. She also noted that there are not
+               as many clubs at the middle school level due to budget constraints and personnel not
+               being available, sharing that our 55+ population could be utilized here. Finally,
+               considering the budgetary constraints, Catherine questioned how we could better utilize
+               our foundation.
+               Esteban Garcia noted that he's a fan of the open mic for public comment and suggested
+               that adding another public comment opportunity at the end of the meeting should be
+               considered.
+               William Derry noted that CCI has a meeting next Monday for curriculum overview and
+               pathway expansion discussion.
+               Eric Bauman urged the public to complete the survey for our Superintendent search,
+               which closes on December 1st at 4pm. Focus groups will take place the week after
+               Thanksgiving.
+       B.      Future Agenda Items
+               No items.
+ 12.   ADJOURNMENT
+       A.      Adjourn Meeting
+               MOTION:
+               Motion to adjourn at 7:55 p.m.
+               Moved by: Catherine Steel; seconded by: Alisa Bradley
+               Pro: Eric Bauman, Alisa Bradley, William Derry, Esteban Garcia, Leigh Gianakos,
+               Vivek Purohit, Jaime Barr Shelburn, and Catherine Steel
+                                                                          Motion Carried 8-0
+Minutes will be reviewed for approval by the Board of Education on December 7, 2026
+
+
+
+
+                                                                                              Page 9 of 102
 Policy: 4112.5
 Section: 4000 Personnel
 
@@ -347,7 +422,7 @@ language:
 
 
 
-                                                                                              Page 9 of 101
+                                                                                            Page 10 of 102
             criminal history record information shall be deemed to have never been
             arrested within the meaning of the general statutes with respect to the
             proceedings so erased and may so swear under oath.
@@ -391,7 +466,7 @@ I.     Employment History Check Procedures
 
 
 
-                                                                                               Page 10 of 101
+                                                                                               Page 11 of 102
 any position that is contracted for, if such applicant would have direct student contact,
 prior to the District:
    1.     Requiring the applicant:
@@ -433,7 +508,7 @@ prior to the District:
 
 
 
-                                                                                          Page 11 of 101
+                                                                                          Page 12 of 102
                        municipal police department, or an allegation involving the injury
                        or risk of injury to or impairing the morals of, a minor, was
                        pending or under investigation, or due to an allegation
@@ -477,7 +552,7 @@ prior to the District:
 
 
 
-                                                                                       Page 12 of 101
+                                                                                       Page 13 of 102
                            was reversed as a result of an appeal to DCF. Such review may be
                            conducted telephonically or through written
                            communication. Notwithstanding the provisions of subsection (g)
@@ -520,7 +595,7 @@ D.        The District may employ or contract with an applicant on a temporary b
 
 
 
-                                                                                         Page 13 of 101
+                                                                                         Page 14 of 102
      3.      The applicant affirms that the applicant is not disqualified from employment
              with the District.
 E.        The District shall not enter into a collective bargaining agreement, an employment
@@ -565,7 +640,7 @@ G.        In the case of an applicant who is a contractor, the contractor shall 
 
 
 
-                                                                                          Page 14 of 101
+                                                                                          Page 15 of 102
      indicating such a finding or otherwise receives any information indicating such a
      investigation or finding or otherwise has knowledge of such ainvestigation or
      finding, the contractor shall, notwithstanding the provisions of subsection (g) of
@@ -612,7 +687,7 @@ K.   Prior to offering employment to an applicant, the District shall make a
 
 
 
-                                                                                     Page 15 of 101
+                                                                                     Page 16 of 102
              recommendations that may be relevant to the applicant’s fitness for employment,
              including whether there is a pending investigation of the applicant for allegations
              of abuse or neglect or sexual misconduct. Such effort, however, shall not be
@@ -658,7 +733,7 @@ checks will be processed according to the following procedure:
 
 
 
-                                                                                             Page 16 of 101
+                                                                                             Page 17 of 102
                   designee. Failure of the applicant to submit the signed form to DCF or its out of
                   state equivalent within such ten-day period, without good cause, will be grounds
                   for the withdrawal of the offer of employment.
@@ -707,7 +782,7 @@ III.   Criminal Records Check Procedure
 
 
 
-                                                                                                 Page 17 of 101
+                                                                                                 Page 18 of 102
      Noncriminal Justice Applicant’s Privacy Rights; (3) and the Federal Bureau of
      Investigation, United States Department of Justice Privacy Act Statement.
 
@@ -753,7 +828,7 @@ III.   Criminal Records Check Procedure
 
 
 
-                                                                                Page 18 of 101
+                                                                                Page 19 of 102
       B.        Criminal Records Check for Substitute Teachers
                  A substitute teacher who is hired by the District must submit to state and
                  national criminal history record checks according to the procedures outlined
@@ -800,7 +875,7 @@ collect debts, transfer money or enter into contracts; (4) provide an expense ac
 
 
 
-                                                                                              Page 19 of 101
+                                                                                              Page 20 of 102
 debit or credit card; or (5) involve access to the District’s nonfinancial assets valued at two
 thousand five dollars or more.
 When a credit report will be requested as part of the employment process, the district will
@@ -846,7 +921,7 @@ an employee or applicant exclusively for personal purposes and unrelated to any 
 
 
 
-                                                                                              Page 20 of 101
+                                                                                              Page 21 of 102
 purpose of the district, including, but not limited to, electronic mail, social media and retail-
 based Internet web sites. “Personal online account” does not include any account created,
 maintained, used or accessed by an employee or applicant for a business purpose of the
@@ -888,7 +963,7 @@ IX.    Policy Inapplicable to Certain Individuals
 
 
 
-                                                                                                Page 21 of 101
+                                                                                                Page 22 of 102
         A.      A student employed by the District who attends a District school.
         B.       A person employed by the District as a teacher for a noncredit adult class or
                adult education activity, as defined in Conn. Gen. Stat. § 10-67, who is not
@@ -931,7 +1006,7 @@ May 14, 2013
 
 
 
-                                                                                             Page 22 of 101
+                                                                                             Page 23 of 102
 Policy: 4152.6
 Section: 4000 Personnel
 
@@ -970,7 +1045,7 @@ individual or an individual’s family member sought or received genetic service
 
 
 
-                                                                                             Page 23 of 101
+                                                                                             Page 24 of 102
 in clinical research which includes genetic services. “Genetic information” includes genetic
 information of a fetus carried by an individual or an individual’s family member or an embryo
 lawfully held by an individual or family member utilizing assistive reproductive technology.
@@ -1018,7 +1093,7 @@ REASONS FOR LEAVE
 
 
 
-                                                                                           Page 24 of 101
+                                                                                           Page 25 of 102
                     ▫ childcare and school activities;
                     ▫ financial and legal arrangements;
                     ▫ counseling;
@@ -1061,7 +1136,7 @@ LENGTH OF LEAVE
 
 
 
-                                                                                              Page 25 of 101
+                                                                                              Page 26 of 102
         (1) Leaves under the Federal FMLA: If a leave is requested for a Federal FMLA-qualifying
 reason, an employee may take up to a total of twelve (12) weeks unpaid family or medical leave
 in the 12-month entitlement period.
@@ -1108,7 +1183,7 @@ CT FMLA.
 
 
 
-                                                                                            Page 26 of 101
+                                                                                            Page 27 of 102
        Intermittent leave means leave taken due to a single qualifying reason in separate
 periods of time rather than for one continuous period of time. Examples of intermittent leave
 include: leave taken one day per week over a period of a few months; or leave taken on an
@@ -1157,7 +1232,7 @@ Federal and/or CT FMLA leave for other qualifying reasons in the 12-month entitl
 
 
 
-                                                                                            Page 27 of 101
+                                                                                            Page 28 of 102
 periods.
 
 (c)    Leave Taken by Instructional Employees Near the End of an Academic Term
@@ -1204,7 +1279,7 @@ SCHEDULING PLANNED MEDICAL TREATMENT
 
 
 
-                                                                                             Page 28 of 101
+                                                                                             Page 29 of 102
         When planning medical treatment for foreseeable Federal FMLA and/or CT FMLA leave,
 an employee must consult with the Human Resources Department and make a reasonable
 effort to schedule the treatment so as not to disrupt unduly the Board’s operations, subject to
@@ -1252,7 +1327,7 @@ accordance with the Americans with Disabilities Act.
 
 
 
-                                                                                           Page 29 of 101
+                                                                                           Page 30 of 102
         In connection with the Board’s request for medical information, employees must be
 aware that the Genetic Information Nondiscrimination Act of 2008 (“GINA”) prohibits
 employers and other entities covered by Title II of GINA from requesting or requiring genetic
@@ -1299,7 +1374,7 @@ employee’s regular weekly income level.
 
 
 
-                                                                                             Page 30 of 101
+                                                                                             Page 31 of 102
 MEDICAL INSURANCE AND OTHER BENEFITS
 
         During family or medical leaves approved in accordance with the Federal FMLA, the
@@ -1346,7 +1421,7 @@ Connecticut Department of Labor within one hundred eighty (180) calendar days of
 
 
 
-                                                                                            Page 31 of 101
+                                                                                            Page 32 of 102
 employer action that prompted the complaint, unless good cause exists from the late filing.
 Upon receipt of any such complaint, the Connecticut Department of Labor Commissioner, or
 the Commissioner’s designee, shall conduct an investigation and make a finding regarding
@@ -1391,7 +1466,7 @@ Draft Revision: October 28, 2025
 
 
 
-                                                                                            Page 32 of 101
+                                                                                            Page 33 of 102
 Policy: 4420
 Section: 4000 Personnel
 
@@ -1430,7 +1505,7 @@ systems at any time and for any reason or no reason. Typical examples include wh
 
 
 
-                                                                                          Page 33 of 101
+                                                                                          Page 34 of 102
 reason to suspect inappropriate conduct or there is a problem with the computer systems
 needing correction. Further, the system administrator and others managing the computer
 systems can access or monitor activity on the systems despite the use of passwords by
@@ -1472,7 +1547,7 @@ Last Reviewed Dates: May 20, 2024
 
 
 
-                                                                                          Page 34 of 101
+                                                                                          Page 35 of 102
 Policy: 5131.81
 Section: 5000 Students
 
@@ -1505,7 +1580,7 @@ specifically permitted by instructional staff or unless necessary for a student 
 
 
 
-                                                                                              Page 35 of 101
+                                                                                              Page 36 of 102
 District’s digital learning platform or otherwise engage in remote learning if remote learning
 has been authorized in accordance with applicable law.
 At the PK-8 level, no personal electronic device is allowed for student use during the school
@@ -1546,7 +1621,7 @@ lost, or damaged while at school or during a school-sponsored activity. For that
 
 
 
-                                                                                             Page 36 of 101
+                                                                                             Page 37 of 102
 students are advised to use good judgment when deciding to bring such items to school and
 advised not to share or loan their privately owned technological devices with other students.
 Disciplinary Action
@@ -1590,7 +1665,7 @@ bypassed for monitoring purposes. Therefore, students should be aware that they 
 
 
 
-                                                                                                Page 37 of 101
+                                                                                                Page 38 of 102
 have any expectation of personal privacy in the use of privately owned technological devices to
 access Board technology resources. This provision applies to any and all uses of the Board’s
 technology resources and any privately owned technological devices that access the same.
@@ -1616,7 +1691,7 @@ Last Revised: April 07, 2025
 
 
 
-                                                                                          Page 38 of 101
+                                                                                          Page 39 of 102
 Policy: 5144
 Section: 5000 Students
 
@@ -1654,7 +1729,7 @@ I.      Definitions
 
 
 
-                                                                                              Page 39 of 101
+                                                                                              Page 40 of 102
    commanded to attack.
 
 E. Deadly Weapon means any weapon, whether loaded or unloaded, from which a shot
@@ -1702,7 +1777,7 @@ K. Generative Artificial Intelligence (“AI”) refers to a technology system, 
 
 
 
-                                                                                       Page 40 of 101
+                                                                                       Page 41 of 102
 L. Protected Class Harassment is a form of discrimination on the basis of any protected
    characteristic (or protected class) including race, color, religion, age, sex, sexual
    orientation, marital status, national origin, alienage, ancestry, disability, pregnancy,
@@ -1750,7 +1825,7 @@ U. Weapon means any BB gun, any blackjack, any metal or brass knuckles, any poli
 
 
 
-                                                                                            Page 41 of 101
+                                                                                            Page 42 of 102
          one-half inches in length, any stiletto, any knife the edged portion of the blade of which
          is four inches and over in length, any martial arts weapon or electronic defense weapon,
          or any other dangerous or deadly weapon or instrument, unless permitted by law under
@@ -1798,7 +1873,7 @@ II.      Scope of the Student Discipline Policy
 
 
 
-                                                                                             Page 42 of 101
+                                                                                             Page 43 of 102
           involved the illegal use of drugs.
 
        D. Misconduct Involving Cannabis:
@@ -1846,7 +1921,7 @@ III.     Actions Leading to Disciplinary Action, including Removal from Class, S
 
 
 
-                                                                                                Page 43 of 101
+                                                                                                Page 44 of 102
       communications that are harmful, or humiliating based on Protected
       Class membership; bigoted conduct or communications; and/or physical ,
       written, electronic or verbal threats based on Protected Class
@@ -1894,7 +1969,7 @@ III.     Actions Leading to Disciplinary Action, including Removal from Class, S
 
 
 
-                                                                               Page 44 of 101
+                                                                               Page 45 of 102
 17.   Possession, sale, distribution, use, or consumption of tobacco, electronic
       nicotine delivery systems (e.g., e-cigarettes), electronic cannabis delivery
       system, or vapor products, or the unlawful possession, sale, distribution,
@@ -1941,7 +2016,7 @@ III.     Actions Leading to Disciplinary Action, including Removal from Class, S
 
 
 
-                                                                             Page 45 of 101
+                                                                             Page 46 of 102
       analyzing, packaging, repackaging, storing, containing or concealing, or
       injecting, ingesting, inhaling or otherwise introducing controlled drugs or
       controlled substances into the human body, including but not limited to
@@ -1988,7 +2063,7 @@ III.     Actions Leading to Disciplinary Action, including Removal from Class, S
 
 
 
-                                                                              Page 46 of 101
+                                                                              Page 47 of 102
 30.   Possession and/or use of a beeper or paging device on school grounds, on
       school transportation, or at a school-sponsored activity without the
       written permission of the principal or designee.
@@ -2036,7 +2111,7 @@ III.     Actions Leading to Disciplinary Action, including Removal from Class, S
 
 
 
-                                                                             Page 47 of 101
+                                                                             Page 48 of 102
              40.   Use of a privately owned electronic or technological device in violation of
                    school rules, including the unauthorized recording (photographic or
                    audio) of another individual without permission of the individual or a
@@ -2084,7 +2159,7 @@ IV.   Discretionary and Mandatory Expulsions
 
 
 
-                                                                                         Page 48 of 101
+                                                                                         Page 49 of 102
                    dispense, offering or administering is subject to criminal penalties under
                    Conn. Gen. Stat. §§21a-277 and 21a-278.
 
@@ -2130,7 +2205,7 @@ V.   Procedures Governing Behavior that Causes a Serious Disruption
 
 
 
-                                                                                         Page 49 of 101
+                                                                                         Page 50 of 102
        B.     Such notice shall include, but not be limited to, informing such parent or
               guardian that the teacher of record in the classroom in which such behavior
               occurred may request a behavior intervention meeting.
@@ -2176,7 +2251,7 @@ VII.   Procedures Governing Suspension
 
 
 
-                                                                                           Page 50 of 101
+                                                                                           Page 51 of 102
      opportunity to respond. In the event of an emergency, the informal
      hearing shall be held as soon after the suspension as possible.
 
@@ -2224,7 +2299,7 @@ VII.   Procedures Governing Suspension
 
 
 
-                                                                            Page 51 of 101
+                                                                            Page 52 of 102
              (iii) considers whether to convene a Planning and Placement
              Team (PPT) meeting for the purpose of conducting an evaluation
              to determine whether such student may require special education
@@ -2272,7 +2347,7 @@ VII.   Procedures Governing Suspension
 
 
 
-                                                                          Page 52 of 101
+                                                                          Page 53 of 102
                      where the student’s period of suspension is shortened or waived in
                      accordance with Section VII.A(10), above, the Administration may choose
                      to expunge the suspension notice from the cumulative record at the time
@@ -2318,7 +2393,7 @@ VIII.   Procedures Governing In-School Suspension
 
 
 
-                                                                                           Page 53 of 101
+                                                                                           Page 54 of 102
        B.      In-school suspension may not be imposed on a student without an informal
                hearing by the building principal or designee.
 
@@ -2367,7 +2442,7 @@ IX.   Procedures Governing Expulsion Hearing
 
 
 
-                                                                                                 Page 54 of 101
+                                                                                                 Page 55 of 102
 2. A copy of this Board policy on student discipline shall also be given to the
      student, and if the student is a minor, to the student’s parent(s) or guardian(s),
      at the time the notice is sent that an expulsion hearing will be convened.
@@ -2409,7 +2484,7 @@ IX.   Procedures Governing Expulsion Hearing
 
 
 
-                                                                                   Page 55 of 101
+                                                                                   Page 56 of 102
         Act, revised to December 23, 2022.
 
 
@@ -2453,7 +2528,7 @@ D.     Hearing Procedures:
 
 
 
-                                                                                      Page 56 of 101
+                                                                                      Page 57 of 102
 10. In cases where the student has denied the allegation, the Board must determine
     whether the student committed the offense(s) as charged by the
     Superintendent.
@@ -2497,7 +2572,7 @@ D.     Hearing Procedures:
 
 
 
-                                                                                Page 57 of 101
+                                                                                Page 58 of 102
          previously been suspended or expelled, if the student completes a Board-
          specified program and meets any other conditions required by the Board. The
          Board-specified program shall not require the student and/or the student’s
@@ -2545,7 +2620,7 @@ FG.       Stipulated Agreements:
 
 
 
-                                                                                      Page 58 of 101
+                                                                                      Page 59 of 102
              authority to enter into a Joint Stipulation and Recommendation on the student’s
              own behalf.
 
@@ -2593,7 +2668,7 @@ X.   Alternative Educational Opportunities for Expelled Students
 
 
 
-                                                                                              Page 59 of 101
+                                                                                              Page 60 of 102
      The Board of Education is not required to offer an alternative educational
      opportunity to expelled students eighteen (18) years of age or older.
 
@@ -2641,7 +2716,7 @@ F.   Students for whom an alternative educational opportunity is not required:
 
 
 
-                                                                                   Page 60 of 101
+                                                                                   Page 61 of 102
 XI.    Notice of Student Expulsion on Cumulative Record
 
        Notice of expulsion and the conduct for which the student was expelled shall be
@@ -2689,7 +2764,7 @@ XII.   Change of Residence During Expulsion Proceedings
 
 
 
-                                                                                            Page 61 of 101
+                                                                                            Page 62 of 102
                2.     Where a student enrolls in the district during the period of expulsion from
                       another public school district, the Board may adopt the decision of the
                       student expulsion hearing conducted by such other school district. The
@@ -2736,7 +2811,7 @@ XIII.   Procedures Governing Suspension and Expulsion of Students Identified as 
 
 
 
-                                                                                           Page 62 of 101
+                                                                                           Page 63 of 102
      2.    During the period of suspension, the school district is not required to
            provide any educational services to the IDEA student beyond that which
            is provided to all students suspended by the school district, except as set
@@ -2784,7 +2859,7 @@ B.   Expulsion and Suspensions that Constitute Changes in Placement for IDEA
 
 
 
-                                                                                 Page 63 of 101
+                                                                                 Page 64 of 102
      3.     If the student’s PPT finds that the behavior was a manifestation of the
              student’s disability, the Administration shall not proceed with the
              recommendation for expulsion or the suspension that constitutes a
@@ -2831,7 +2906,7 @@ C.   Removal of Special Education Students for Certain Offenses:
 
 
 
-                                                                                   Page 64 of 101
+                                                                                   Page 65 of 102
                              that such term does not include a pocket knife with a blade of less
                              than 2.5 inches in length.
 
@@ -2879,7 +2954,7 @@ XIV.   Procedures Governing Expulsions for Students Identified as Eligible under
 
 
 
-                                                                                              Page 65 of 101
+                                                                                              Page 66 of 102
                 student with a disability is recommended for expulsion based solely on the illegal
                 use or possession of drugs or alcohol, the 504 team shall not be required to meet
                 to review the relationship between the student’s disability and the behavior that
@@ -2927,7 +3002,7 @@ XVIII. Compliance with Documentation and Reporting Requirements
 
 
 
-                                                                                              Page 66 of 101
+                                                                                              Page 67 of 102
               distribution, sale, prescription, dispensing, transporting or possessing with the
               intent to sell or dispense, offering, or administration is the subject to criminal
               penalties under Conn. Gen. Stat. §§ 21a-277 and 21a-278, the Board shall refer
@@ -2975,7 +3050,7 @@ Legal References:
 
 
 
-                                                                                             Page 67 of 101
+                                                                                             Page 68 of 102
        § 53-344      Sale or delivery of cigarettes or tobacco products to persons under
        twenty-one.
        § 53-344b     Sale and delivery of electronic nicotine delivery system or vapor
@@ -3023,7 +3098,7 @@ Federal law:
 
 
 
-                                                                                   Page 68 of 101
+                                                                                   Page 69 of 102
 Adoption Date: August 15, 2022
 Last Revised: April 07, 2025
 Prior Revised Dates: April 22, 2024
@@ -3031,7 +3106,7 @@ Prior Revised Dates: April 22, 2024
 
 
 
-                                      Page 69 of 101
+                                      Page 70 of 102
                                                                   Estimate
                                                                      # EST-003443
 
@@ -3096,7 +3171,7 @@ Kimberly.Davis@elpsk12.org                    Name :
                                              Final Total                $28,038.00
 
                                                                            Page 1 of 2
-                                                                    Page 70 of 101
+                                                                    Page 71 of 102
 Please Note:
 Thank you for the opportunity to assist with your recreation project.
 
@@ -3140,7 +3215,7 @@ Accepted By:
 
 
                                                                                                                                             Page 2 of 2
-                                                                                                                                    Page 71 of 101
+                                                                                                                                    Page 72 of 102
                                                       Authorized Signatures                 Change Form
 
                  Read the Instructions for Comgleting the Authorized Signatures Change Form before completing this form. Scan
@@ -3176,7 +3251,7 @@ Accepted By:
                     phone       number: 860-739—3966 x5615
 
                  3. Signature      3: The signature below certi?es      the.above action.
-Page 72 of 101      Signature:
+Page 73 of 102      Signature:
                     Printed name: Eric Bauman
                                Board of Education Chair
                                             EAST LYME BOARD. OF EDUCATION
@@ -3212,7 +3287,7 @@ Page 72 of 101      Signature:
                  Ending Date of Program or Project: On-Going
 
                  Recommendation or Comment: The recommendation is to accept the donation of $3,700 to the East
-Page 73 of 101   Lyme Public Schools.
+Page 74 of 102   Lyme Public Schools.
 East Lyme Public Schools
 
            Executive Summary
@@ -3223,7 +3298,7 @@ Page 73 of 101   Lyme Public Schools.
 
               December 7, 2026
 
-                East Lyme Public Schools   Page 74 of 101
+                East Lyme Public Schools   Page 75 of 102
                                                         1
     Table of Contents
 • Process Overview
@@ -3234,7 +3309,7 @@ Page 73 of 101   Lyme Public Schools.
 
 
 
-                           East Lyme Public Schools   Page 75 of 101
+                           East Lyme Public Schools   Page 76 of 102
                                                                   2
                    “Big Picture” Timeline & Process
       Summer 2026 – Fall                 Fall 2026 – Summer 2027                   Fall 2027- Fall 2028
@@ -3261,7 +3336,7 @@ Page 73 of 101   Lyme Public Schools.
 
 
 
-                                            East Lyme Public Schools                                 Page 76 of 101
+                                            East Lyme Public Schools                                 Page 77 of 102
                                                                                                                  3
           Historic Enrollment Trends
 • After a period of declining
@@ -3281,7 +3356,7 @@ Page 73 of 101   Lyme Public Schools.
 
 
 
-                                        East Lyme Public Schools   Page 77 of 101
+                                        East Lyme Public Schools   Page 78 of 102
                                                                                     4
 Elementary Student (K-4)
 Enrollment Trends
@@ -3306,7 +3381,7 @@ Enrollment Trends
      due to outplaced students.
 
 
-                                                              East Lyme Public Schools   Page 78 of 101
+                                                              East Lyme Public Schools   Page 79 of 102
                                                                                                           5
              Districtwide Projections
 
@@ -3333,7 +3408,7 @@ Enrollment Trends
 
 
 
-                                                       East Lyme Public Schools                                                             Page 79 of 101
+                                                       East Lyme Public Schools                                                             Page 80 of 102
                                                                                                                                                                 6
               Districtwide Projections by Grade Level
 •   Elementary (K-4) is projected to increase by 6%
@@ -3356,7 +3431,7 @@ Enrollment Trends
 
 
 
-                                                      East Lyme Public Schools   Page 80 of 101
+                                                      East Lyme Public Schools   Page 81 of 102
                                                                                                   7
            ES (K-4) Projections (Medium)
                                                  K-4 Enrollment Projections, by School (Medium Model)
@@ -3380,7 +3455,7 @@ Niantic Center    189       190       199       195       202       193        1
 
 
 
-                                                                   East Lyme Public Schools                                                                  Page 81 of 101
+                                                                   East Lyme Public Schools                                                                  Page 82 of 102
                                                                                                                                                                               8
        Capacity Process Overview
 
@@ -3396,7 +3471,7 @@ Niantic Center    189       190       199       195       202       193        1
 • ELPS classroom loading levels were applied to the various types of teaching spaces
 • Capacity inventory was developed in the Summer of 2026.
 
-                                                   East Lyme Public Schools                                         Page 82 of 101
+                                                   East Lyme Public Schools                                         Page 83 of 102
                                                                                                                                      9
         Capacity Methodology
 • ELPS uses the following class sizes when determining staffing:
@@ -3418,7 +3493,7 @@ Niantic Center    189       190       199       195       202       193        1
     of students that can fit in a building. Note that a school that operates at 100% of the Planning Capacity is NOT overcrowded
     but rather operating efficiently from a class-size and staffing standpoint.
 
-                                                     East Lyme Public Schools                                           Page 83 of 101
+                                                     East Lyme Public Schools                                           Page 84 of 102
                                                                                                                                          10
         Elementary Capacity
                                                                    K-4 ES Classrooms Contributing to Capacity
@@ -3448,7 +3523,7 @@ Niantic Center    189       190       199       195       202       193        1
   Flanders at 79%.
 
 
-                                                                                   East Lyme Public Schools                                                                      Page 84 of 101
+                                                                                   East Lyme Public Schools                                                                      Page 85 of 102
                                                                                                                                                                                                   11
        Elementary Utilization
                                                               K-4 Projected Utilization, by School (Based on Medium Projections)
@@ -3480,7 +3555,7 @@ Niantic Center    189       190       199       195       202       193        1
     • Niantic Center is projected to operate at 72%.
 • K-4 seat surplus averages 238 seats over the next 5-years.
 
-                                                                                                   East Lyme Public Schools                                                                             Page 85 of 101
+                                                                                                   East Lyme Public Schools                                                                             Page 86 of 102
                                                                                                                                                                                                                          12
        Planning Option Exploration
  Rebalance Boundaries           Academy Model               2 ES Model (K-4th)         Reconfigure ES Grades
@@ -3505,7 +3580,7 @@ Niantic Center    189       190       199       195       202       193        1
     • Building Feasibility
     • District Climate
 
-                                                  East Lyme Public Schools                                                Page 86 of 101
+                                                  East Lyme Public Schools                                                Page 87 of 102
                                                                                                                                            13
                                                    EAST LYME PUBLIC SCHOOLS
                                               COST ANALYSIS - BUILDING OPERATIONS
@@ -3552,7 +3627,7 @@ FURNITURE AND EQUIPMENT TO ACCOMMODATE ALL STUDENTS                             
 
 
                                                                   Page 1 of 2
-                                                                                                                                        Page 87 of 101
+                                                                                                                                        Page 88 of 102
                                                    EAST LYME PUBLIC SCHOOLS
                                               COST ANALYSIS - BUILDING OPERATIONS
                                                REBALANCING ELEMENTARY SCHOOLS
@@ -3608,7 +3683,7 @@ The projects line is an estimate based on average expenditures that may occur
 
 
                                                                     Page 2 of 2
-                                                                                                                                          Page 88 of 101
+                                                                                                                                          Page 89 of 102
 Docusign Envelope ID: 6F651A5A-F0ED-8247-807B-AF7F6BB96E3A
 
 
@@ -3670,7 +3745,7 @@ The projects line is an estimate based on average expenditures that may occur
 
              _____________________________________________________________________
              40 Lindeman Drive    ·    Trumbull, CT    ·    Telephone: (203) 365-8803
-                                                                                                        Page 89 of 101
+                                                                                                        Page 90 of 102
 Docusign Envelope ID: 6F651A5A-F0ED-8247-807B-AF7F6BB96E3A
 
 
@@ -3705,7 +3780,7 @@ The projects line is an estimate based on average expenditures that may occur
 
              _____________________________________________________________________
              40 Lindeman Drive    ·    Trumbull, CT    ·    Telephone: (203) 365-8803
-                                                                                                           Page 90 of 101
+                                                                                                           Page 91 of 102
 Docusign Envelope ID: 6F651A5A-F0ED-8247-807B-AF7F6BB96E3A
                   Cooperative          PHONE           HOURS
                   Educational          (203) 365-8821  Monday - Friday
@@ -3762,7 +3837,7 @@ EAST LYME BOARD OF EDUCATION              11/12/2026                52965       
              P.O. BOX 220                                                                        Make checks payable to: Cooperative Educational Services
 
              EAST LYME, CT 06333-0176
-                                                                                                                                       Page 91 of 101
+                                                                                                                                       Page 92 of 102
 Docusign Envelope ID: 6F651A5A-F0ED-8247-807B-AF7F6BB96E3A
 
 
@@ -3817,7 +3892,7 @@ EAST LYME BOARD OF EDUCATION              11/12/2026                52965       
 
 
 
-                                                                     1                                                    Page 92 of 101
+                                                                     1                                                    Page 93 of 102
                                                              MP Planning Group
 Docusign Envelope ID: 6F651A5A-F0ED-8247-807B-AF7F6BB96E3A
 
@@ -3879,7 +3954,7 @@ EAST LYME BOARD OF EDUCATION              11/12/2026                52965       
 
 
                                                                         2
-                                                                MP Planning Group                                        Page 93 of 101
+                                                                MP Planning Group                                        Page 94 of 102
 Docusign Envelope ID: 6F651A5A-F0ED-8247-807B-AF7F6BB96E3A
 
 
@@ -3936,7 +4011,7 @@ EAST LYME BOARD OF EDUCATION              11/12/2026                52965       
                  hereby waives any and every claim which arises or may arise in its favor and against the other party hereto
 
                                                                       3
-                                                              MP Planning Group                                           Page 94 of 101
+                                                              MP Planning Group                                           Page 95 of 102
 Docusign Envelope ID: 6F651A5A-F0ED-8247-807B-AF7F6BB96E3A
 
 
@@ -3970,7 +4045,7 @@ EAST LYME BOARD OF EDUCATION              11/12/2026                52965       
 
 
                                                                       4
-                                                              MP Planning Group                                            Page 95 of 101
+                                                              MP Planning Group                                            Page 96 of 102
                          Charter for School Reorganization
          an ad-hoc subcommittee An Ad Hoc Committee of the East Lyme Board of Education
                                                   DRAFT
@@ -4014,7 +4089,7 @@ meetings.
 
 
 
-                                                                                                   Page 96 of 101
+                                                                                                   Page 97 of 102
                       Proposed Reorganization Committee Membership
                                                Draft
 
@@ -4048,7 +4123,7 @@ and expertise:
 
 
 
-                                                                                             Page 97 of 101
+                                                                                             Page 98 of 102
                                                                                    EAST LYME PUBLIC SCHOOLS
                                                                                   2027-2028 CALENDAR - DRAFT
                             AUGUST 2027          1          SEPTEMBER 2027             21        OCTOBER 2027               20             Date                             Event/Holiday
@@ -4094,7 +4169,7 @@ and expertise:
 
 
 
-Page 98 of 101
+Page 99 of 102
                  High School:     7:30 - 2:10 p.m.    High School:     7:30 - 11:00 a.m.
                  Middle School:   8:20 - 2:55 p.m.    Middle School:   8:20 - 11:55 a.m.
                  Elementary:      9:05 - 3:35 p.m.    Elementary:      9:05 - 12:35 p.m.
@@ -4130,7 +4205,7 @@ Annual % increase in minimum wage                                        2.85%  
 
 
                                                                                                                    12/3/2026
-                                                                                                            Page 99 of 101
+                                                                                                          Page 100 of 102
                                        EAST LYME PUBLIC SCHOOLS
                                         AREA SUBSTITUTE RATES
 
@@ -4156,13 +4231,12 @@ AVERAGE              $   136.96 $        154.17
 
 
 
-                                                                                                           Page 100 of 101
+                                                                                                           Page 101 of 102
                       Personnel Notices – December 7, 2026
 
 
 
 Assignments
-Hayley Gonzalez, B/A School Care Aide 0.42, 11/30/26
 Dennise Vega Vera, Instructional Assistant, Integrated Preschool, 11/30/26
 Mary Monticello, Instructional Assistant, ELHS, 12/7/2026
 Alexandria Revoir, Instructional Assistant, LBH, 12/14/26
@@ -4183,5 +4257,5 @@ David Gilchrist, Assistant Coach Fencing, ELHS
 
 
 
-                                                                             Page 101 of 101
+                                                                             Page 102 of 102
 ```

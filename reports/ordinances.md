@@ -1,6 +1,6 @@
 # Ordinance enactments: notice and publication check
 
-_Updated 2026-12-12 09:13 UTC._
+_Updated 2026-12-21 21:49 UTC._
 
 Every Board of Selectmen vote enacting an ordinance that the archive can read in the minutes, checked against the Charter:
 
@@ -16,7 +16,7 @@ Every Board of Selectmen vote enacting an ordinance that the archive can read in
 - **Hearing notice / proposed text (§ 3.4.2):** [BOS November 18 2026 Public Hearing Notice (pdf)](https://github.com/GU57AV/east-lyme-records/blob/main/records/board-of-selectmen/board/2026/agendas/2026-11-18_BOS-November-18-2026-Public-Hearing-Notice.md) — server file date Nov 5, 2026 (upload folder 2026-11)
 - **Notice of adoption (§ 3.4.3):** not found on the Town's website in the archive
 - **Full text posted after adoption:** not found in the archive
-- **On a third-party site (not the Town's website):** [Ord_74.08.pdf (linked from American Legal Publishing — East Lyme Advance Legislative Service (new ordinances not yet in the Code))](https://github.com/GU57AV/east-lyme-records/blob/main/records/watched/amlegal-advance-legislative-service/linked/Ord_74.08.md) — server file date Nov 21, 2026
+- **On a third-party site (not the Town's website):** [Ord_74.08.pdf (linked from American Legal Publishing — East Lyme Advance Legislative Service (new ordinances not yet in the Code))](https://github.com/GU57AV/east-lyme-records/blob/main/records/watched/amlegal-advance-legislative-service/linked/Ord_74.08.md) — server file date Nov 21, 2026; [Board of Education Regular Meeting - Dec 07 2026 - Agenda Packet](https://github.com/GU57AV/east-lyme-records/blob/main/records/board-of-education/board/2026/other/2026-12-07_Board-of-Education-Regular-Meeting-Dec-07-2026-Agenda-Packet.md) — first seen 2026-12-04 22:53 UTC (archive check)
 
 **To review:**
 - no notice of adoption found on the Town's website in the archive
@@ -42,7 +42,7 @@ Every Board of Selectmen vote enacting an ordinance that the archive can read in
 - **Hearing notice / proposed text (§ 3.4.2):** [BOS December 3 2025 Public Hearing Notice (With Proposed Ordinance) (pdf)](https://github.com/GU57AV/east-lyme-records/blob/main/records/board-of-selectmen/board/2025/agendas/2025-12-03_BOS-December-3-2025-Public-Hearing-Notice-With-Proposed-Ordinance.md) — server file date Dec 2, 2025 (upload folder 2025-12)
 - **Notice of adoption (§ 3.4.3):** not found on the Town's website in the archive
 - **Full text posted after adoption:** not found in the archive
-- **On a third-party site (not the Town's website):** [3591_001.pdf (linked from American Legal Publishing — East Lyme Advance Legislative Service (new ordinances not yet in the Code))](https://github.com/GU57AV/east-lyme-records/blob/main/records/watched/amlegal-advance-legislative-service/linked/3591_001.md) — server file date Jan 13, 2026; [Ord_74.08.pdf (linked from American Legal Publishing — East Lyme Advance Legislative Service (new ordinances not yet in the Code))](https://github.com/GU57AV/east-lyme-records/blob/main/records/watched/amlegal-advance-legislative-service/linked/Ord_74.08.md) — server file date Nov 21, 2026
+- **On a third-party site (not the Town's website):** [3591_001.pdf (linked from American Legal Publishing — East Lyme Advance Legislative Service (new ordinances not yet in the Code))](https://github.com/GU57AV/east-lyme-records/blob/main/records/watched/amlegal-advance-legislative-service/linked/3591_001.md) — server file date Jan 13, 2026; [Ord_74.08.pdf (linked from American Legal Publishing — East Lyme Advance Legislative Service (new ordinances not yet in the Code))](https://github.com/GU57AV/east-lyme-records/blob/main/records/watched/amlegal-advance-legislative-service/linked/Ord_74.08.md) — server file date Nov 21, 2026; [Board of Education Regular Meeting - Dec 07 2026 - Agenda Packet](https://github.com/GU57AV/east-lyme-records/blob/main/records/board-of-education/board/2026/other/2026-12-07_Board-of-Education-Regular-Meeting-Dec-07-2026-Agenda-Packet.md) — first seen 2026-12-04 22:53 UTC (archive check)
 
 **To review:**
 - no notice of adoption found on the Town's website in the archive
@@ -121,6 +121,7 @@ Every Board of Selectmen vote enacting an ordinance that the archive can read in
 - **Hearing notice / proposed text (§ 3.4.2):** [BOS March 19 2025 Public Hearing Notice (pdf)](https://github.com/GU57AV/east-lyme-records/blob/main/records/board-of-selectmen/board/2025/agendas/2025-03-19_BOS-March-19-2025-Public-Hearing-Notice-1.md) — server file date Mar 7, 2025 (upload folder 2025-03)
 - **Notice of adoption (§ 3.4.3):** not found on the Town's website in the archive
 - **Full text posted after adoption:** [Water & Sewer March 25 2025 Supporting Documentation (pdf)](https://github.com/GU57AV/east-lyme-records/blob/main/records/water-sewer-commission/board/2025/agendas/2025-03-25_Water-Sewer-March-25-2025-Supporting-Documentation.md) — server file date Apr 1, 2025 (upload folder 2025-04)
+- **On a third-party site (not the Town's website):** [Board of Education Regular Meeting - Dec 07 2026 - Agenda Packet](https://github.com/GU57AV/east-lyme-records/blob/main/records/board-of-education/board/2026/other/2026-12-07_Board-of-Education-Regular-Meeting-Dec-07-2026-Agenda-Packet.md) — first seen 2026-12-04 22:53 UTC (archive check)
 
 **To review:**
 - no notice of adoption found on the Town's website in the archive

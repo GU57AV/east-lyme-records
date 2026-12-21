@@ -1,6 +1,6 @@
 # Topic index
 
-_Updated Dec 17, 2026 4:17 PM ET. Every archived document that mentions each watched topic, newest meeting first. Edit `topics` in config.json to change the list._
+_Updated Dec 21, 2026 4:49 PM ET. Every archived document that mentions each watched topic, newest meeting first. Edit `topics` in config.json to change the list._
 
 ## speed camera (22)
 
@@ -200,12 +200,13 @@ _Updated Dec 17, 2026 4:17 PM ET. Every archived document that mentions each wat
 - undated — Town Budget (Finance Department): [1054201 - Police Department - FY2027 Operating Budget Request (pdf)](../records/town-budget/board/2026/other/2026-03-00_1054201-Police-Department-FY2027-Operating-Budget-Request.md) — “…well as for training. This is also for follow up investigations, narcotics enforcement/surveillance, court 51645 Overtime 505,050…”
 - undated — Waterford-Shellfish Commission: [2023 Comprehensive Sanitary Shoreline Survey Report](../records/waterford-east-lyme-shellfish-commission/board/2025/other/2025-08-00_2023-045-152-Sanitary-Survey-FINAL.md) — “…sump pump/roof leader Surveillance Outdoor shower,…”
 
-## executive session (1298)
+## executive session (1299)
 
 - 2026-12-16 — Board of Selectmen: [BOS December 16 2026 Agenda (pdf)](../records/board-of-selectmen/board/2026/agendas/2026-12-16_BOS-December-16-2026-Agenda.md) — “…cn 6. Public Comment 7 Selectman's Response 8 Executive Session - For the Purpose of Discussing Real Estate Matters 9 Adjourn…”
 - 2026-12-15 — Water & Sewer Commission: [Water & Sewer December 15 2026 Revised Agenda (pdf)](../records/water-sewer-commission/board/2026/agendas/2026-12-15_Water-Sewer-December-15-2026-Revised-Agenda.md) — “…7,2026 3. Delegations 4. Discussion and Possible Action on Draft Sewer Gapacity Report 5. Executive Session: Pending Litigation - Trakas Sewer Capacity Appeal 6. Discussion and Possible Action on 2…”
 - 2026-12-15 — Water & Sewer Commission: [Water & Sewer December 15 2026 Supporting Documentation (pdf)](../records/water-sewer-commission/board/2026/agendas/2026-12-15_Water-Sewer-December-15-2026-Supporting-Documentation-1.md) — “…7,2026 3. Delegations 4. Discussion and Possible Action on Draft Sewer Gapacity Report 5. Executive Session: Pending Litigation - Trakas Sewer Capacity Appeal 6. Discussion and Possible Action on 2…”
 - 2026-12-14 — Board of Education: [Board of Education Regular Meeting - Dec 14 2026 - Agenda](../records/board-of-education/board/2026/agendas/2026-12-14_Board-of-Education-Regular-Meeting-Dec-14-2026-Agenda.md) — “…of Allegiance C. Special Recognition D. Public Comment 2. EXECUTIVE SESSION A. Proposed Executive Session for discussion concerning the Interim Superi…”
+- 2026-12-14 — Board of Education: [Board of Education Regular Meeting - Dec 14 2026 - Signed Minutes](../records/board-of-education/board/2026/minutes/2026-12-14_Board-of-Education-Regular-Meeting-Dec-14-2026-Signed-Minutes.md) — “…upport for ELPS teachers and congratulated him on his tenure with ELPS. 2. EXECUTIVE SESSION A. Proposed Executive Session for discussion concerning the Interim Superintende…”
 - 2026-12-14 — Board of Education: [Board of Education Regular Meeting - Dec 14 2026 - Agenda Packet](../records/board-of-education/board/2026/other/2026-12-14_Board-of-Education-Regular-Meeting-Dec-14-2026-Agenda-Packet.md) — “…of Allegiance C. Special Recognition D. Public Comment 2. EXECUTIVE SESSION A. Proposed Executive Session for discussion concerning the Interim Superi…”
 - 2026-12-14 — Board of Police Commissioners: [Board of Police Commissioners December 14 2026 Agenda (pdf)](../records/police-commission/board/2026/agendas/2026-12-14_Board-of-Police-Commissioners-December-14-2026-Agenda.md) — “…cio Repo.rt 7. Commission(s) Report 8. Public Comment 9. Commissioner(s) Respgnse 10. Executive Session: For the purpose of discussing personnel matters 11. Discussion and possible action lel…”
 - 2026-12-14 — Board of Police Commissioners: [Board of Police Commissioners December 14 2026 Minutes (pdf)](../records/police-commission/board/2026/minutes/2026-12-14_Police-Commission-December-14-2026-Minutes.md) — “…d to help deter package thefts. 9. Commissioner(s) Response: There was none 10. Executive Session: For the purpose of discussing personnel matters MOTION: Made by S. Rebelowski,…”
@@ -501,7 +502,6 @@ _Updated Dec 17, 2026 4:17 PM ET. Every archived document that mentions each wat
 - 2024-05-09 — Board of Police Commissioners: [Board of Police Commissioners May 9 2024 Minutes (pdf)](../records/police-commission/board/2024/minutes/2024-05-09_Police-Commission-May-9-2024-Minutes-1.md) — “…D. Price asked First Selectman Cunningham selectman clarification on when an executive session is warranted' First…”
 - 2024-04-23 — Water & Sewer Commission: [Water & Sewer April 23 2024 Supporting Documentation (pdf)](../records/water-sewer-commission/board/2024/agendas/2024-04-23_Water-Sewer-April-23-2024-Supporting-Documentation.md) — “…re none. a) Se) pa) oO em) EAST LYME WATER & SEWER COMMISSION APR 23 2024 AGENDA# 20 6. Executive Session — Pending Litigation RE Sewer Assessments **MOTION (3) Mr. Murphy MOVED to enter into e…”
 - 2024-04-01 — Board of Education: [East Lyme Board of Education Regular Meeting, 6:00 p.m. - Apr 01 2024 - Agenda](../records/board-of-education/board/2024/agendas/2024-04-01_East-Lyme-Board-of-Education-Regular-Meeting-6-00-p-m-Apr-01-2024-Agenda.md) — “…te, but provide for follow-up by Board of Education members or staff. File Attachments 2. EXECUTIVE SESSION 3. SPECIAL RECOGNITION Subject A. ELHS - All State Music Festival Meeting Apr 1, 2024 - E…”
-- 2024-04-01 — Board of Education: [East Lyme Board of Education Regular Meeting, 6:00 p.m. - Apr 01 2024 - Minutes](../records/board-of-education/board/2024/minutes/2024-04-01_East-Lyme-Board-of-Education-Regular-Meeting-6-00-p-m-Apr-01-2024-Minutes.md) — “…e Chair Eric Bauman led the Pledge of Allegiance. C. Public Comment No public comment. 2. EXECUTIVE SESSION A. ACTION: Move to Enter Executive Session at 6:01 p.m. Motion to enter Executive Session…”
 
 ## notice of adoption (21)
 

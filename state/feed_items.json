@@ -854,5 +854,21 @@
   "message": "Minutes for the Dec 15 meeting should be posted by the end of Tue Dec 22.",
   "link": "https://github.com/GU57AV/east-lyme-records/blob/main/reports/upcoming.md",
   "at": "2026-12-21T11:31:59+00:00"
+ },
+ {
+  "id": "021c34d7b669bc7d",
+  "feed": "alerts",
+  "title": "East Lyme: 0 document(s) removed, 2 changed on the Town site",
+  "message": "Changed: Board of Education Regular Meeting - Dec 07 2026 - Agenda\nChanged: Board of Education Regular Meeting - Dec 07 2026 - Agenda Packet",
+  "link": "https://github.com/GU57AV/east-lyme-records/blob/main/changes/2026-12-21.md",
+  "at": "2026-12-21T21:49:08+00:00"
+ },
+ {
+  "id": "a2ed889288857e5e",
+  "feed": "alerts",
+  "title": "East Lyme topic alert: executive session",
+  "message": "executive session: Board of Education Regular Meeting - Dec 14 2026 - Signed Minutes (Board of Education)\nexecutive session: Board of Education Regular Meeting - Dec 07 2026 - Agenda Packet (Board of Education)",
+  "link": "https://github.com/GU57AV/east-lyme-records/blob/main/reports/topics.md",
+  "at": "2026-12-21T21:50:31+00:00"
  }
 ]

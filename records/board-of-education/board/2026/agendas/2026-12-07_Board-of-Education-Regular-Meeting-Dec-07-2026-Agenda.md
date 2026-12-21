@@ -4,12 +4,12 @@ board: board-of-education
 kind: agendas
 source_url: https://eastlymeschools.community.highbond.com/document/19797/?printPdf=true
 listing_page: https://eastlymeschools.community.highbond.com/Portal/MeetingInformation.aspx?Org=Cal&Id=576
-sha256: fd30479f3ba5781c7cca8b249b827b329616ccf849f072824d183dd496bfb054
+sha256: 924ea8ce1772b4eca61baaf111798cfa5dd018a298e4ecb409620ae3c32fdc10
 text_method: pdftotext
 first_seen_utc: 2026-12-04T22:52:44+00:00
 ---
 
-> Unofficial text copy made automatically from the Town's file. OCR may contain errors; the original is authoritative: https://github.com/GU57AV/east-lyme-records/releases/download/board-of-education-2026/2026-12-07_Board-of-Education-Regular-Meeting-Dec-07-2026-Agenda--fd30479f3ba5.pdf
+> Unofficial text copy made automatically from the Town's file. OCR may contain errors; the original is authoritative: https://github.com/GU57AV/east-lyme-records/releases/download/board-of-education-2026/2026-12-07_Board-of-Education-Regular-Meeting-Dec-07-2026-Agenda--924ea8ce1772.pdf
 
 ```text
 East Lyme Board of Education Regular Meeting Agenda
