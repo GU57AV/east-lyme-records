@@ -1,6 +1,6 @@
 # Boards, members and contacts
 
-_Updated 2026-12-15. Members, seats and terms come from the Town's membership site, [boards.eltownhall.com](https://boards.eltownhall.com); email addresses come from each board's page on [eltownhall.com](https://eltownhall.com): some board pages list members' Town email addresses, shown where they do; otherwise each board's **contact form** link reaches its listed contact. Where a page shows one address but its link opens another, both are noted. Machine-readable: [membership.json](membership.json)._
+_Updated 2026-12-21. Members, seats and terms come from the Town's membership site, [boards.eltownhall.com](https://boards.eltownhall.com); email addresses come from each board's page on [eltownhall.com](https://eltownhall.com): some board pages list members' Town email addresses, shown where they do; otherwise each board's **contact form** link reaches its listed contact. Where a page shows one address but its link opens another, both are noted. Machine-readable: [membership.json](membership.json)._
 
 ## Contents
 
@@ -74,15 +74,14 @@ _Updated 2026-12-15. Members, seats and terms come from the Town's membership si
 | Member | Title | Party | Seat | Term | Email (Town page) |
 |---|---|---|---|---|---|
 | Mark Hightower | Member | Republican | Seat 1 | 2023-12-04 to 2027-12-06 |  |
-| Richard Steel | Member | Democrat | Seat 2 | 2023-12-04 to 2027-12-06 | [rsteel@eltownboardmember.org](mailto:rsteel@eltownboardmember.org) |
-| Steven Scott McCallister | Chairman | Democrat | Seat 3 | 2023-12-04 to 2027-12-06 | [smccallister@eltownboardmember.org](mailto:smccallister@eltownboardmember.org) |
-| Barry Sheckley | Member | Democrat | Seat 4 | 2025-12-01 to 2029-12-03 | [bsheckley@eltownboardmember.org](mailto:bsheckley@eltownboardmember.org) |
-| Kimberly A. Kalajainen | Member | Democrat | Seat 5 | 2025-12-01 to 2029-12-03 | [lmcnamara@eltownboardmember.org](mailto:lmcnamara@eltownboardmember.org) (page shows kkalajainen@eltownboardmember.org) |
-| Sandra Bullock | Member | Republican | Seat 6 | 2025-12-01 to 2029-12-03 | [sbullock@eltownboardmember.org](mailto:sbullock@eltownboardmember.org) |
+| Richard Steel | Member | Democrat | Seat 2 | 2023-12-04 to 2027-12-06 |  |
+| Steven Scott McCallister | Chairman | Democrat | Seat 3 | 2023-12-04 to 2027-12-06 |  |
+| Barry Sheckley | Member | Democrat | Seat 4 | 2025-12-01 to 2029-12-03 |  |
+| Kimberly A. Kalajainen | Member | Democrat | Seat 5 | 2025-12-01 to 2029-12-03 |  |
+| Sandra Bullock | Member | Republican | Seat 6 | 2025-12-01 to 2029-12-03 |  |
 
 - Contact: Kevin Gervais, 860-739-6931 x1111
 - Email the board's contact: [contact form](https://boards.eltownhall.com/board/contact/4450/1)
-- Lauren McNamara: [lmccnamara@eltownboardmember.org](mailto:lmccnamara@eltownboardmember.org)
 - Town page: [https://eltownhall.com/government/boards-commissions/board-of-finance/](https://eltownhall.com/government/boards-commissions/board-of-finance/)
 - Membership page: [https://boards.eltownhall.com/board/4450](https://boards.eltownhall.com/board/4450)
 
@@ -107,12 +106,12 @@ _Updated 2026-12-15. Members, seats and terms come from the Town's membership si
 
 | Member | Title | Party | Seat | Term | Email (Town page) |
 |---|---|---|---|---|---|
-| Daniel Cunningham | First Selectman | Democrat | Seat 1 | 2025-12-01 to 2029-12-03 | [dcunningham@eltownhall.com](mailto:dcunningham@eltownhall.com) |
-| Ann Cicchiello | Deputy First Selectman | Democrat | Seat 2 | 2025-12-01 to 2029-12-03 | [acicchiello@eltownboardmember.org](mailto:acicchiello@eltownboardmember.org) |
-| Candice Carlson | Selectman | Republican | Seat 3 | 2025-12-01 to 2029-12-03 | [ccarlson@eltownboardmember.org](mailto:ccarlson@eltownboardmember.org) |
-| Anthony Attanasio | Selectman | Democrat | Seat 4 | 2025-12-01 to 2027-12-06 | [tattanasio@eltownboardmember.org](mailto:tattanasio@eltownboardmember.org) |
-| Jason Deeble | Selectman | Democrat | Seat 5 | 2025-12-01 to 2027-12-06 | [jdeeble@eltownboardmember.org](mailto:jdeeble@eltownboardmember.org) |
-| Rose Ann S. Hardy | Selectman | Unaffiliated (On Elected Board - Republican for Minority Representation Purposes) | Seat 6 | 2025-12-01 to 2027-12-06 | [rhardy@eltownboardmember.org](mailto:rhardy@eltownboardmember.org) |
+| Daniel Cunningham | First Selectman | Democrat | Seat 1 | 2025-12-01 to 2029-12-03 |  |
+| Ann Cicchiello | Deputy First Selectman | Democrat | Seat 2 | 2025-12-01 to 2029-12-03 |  |
+| Candice Carlson | Selectman | Republican | Seat 3 | 2025-12-01 to 2029-12-03 |  |
+| Anthony Attanasio | Selectman | Democrat | Seat 4 | 2025-12-01 to 2027-12-06 |  |
+| Jason Deeble | Selectman | Democrat | Seat 5 | 2025-12-01 to 2027-12-06 |  |
+| Rose Ann S. Hardy | Selectman | Unaffiliated (On Elected Board - Republican for Minority Representation Purposes) | Seat 6 | 2025-12-01 to 2027-12-06 |  |
 
 - Contact: Dan Cunningham, First Selectman, 860-739-6931
 - Email the board's contact: [contact form](https://boards.eltownhall.com/board/contact/4427/1)
@@ -157,7 +156,6 @@ _Updated 2026-12-15. Members, seats and terms come from the Town's membership si
 | Stephen Dinsmore | Alternate Member | Republican | Alternate Member | 2024-01-08 to 2028-01-03 |  |
 | Marjorie Meekhoff | Alternate Member | Republican | Alternate Member | 2026-01-05 to 2030-01-07 |  |
 
-- Town page: [https://eltownhall.com/government/boards-commissions/conservation-of-natural-resources-commission/](https://eltownhall.com/government/boards-commissions/conservation-of-natural-resources-commission/)
 - Membership page: [https://boards.eltownhall.com/board/4447](https://boards.eltownhall.com/board/4447)
 
 ## Commission on Aging
@@ -174,7 +172,6 @@ _Updated 2026-12-15. Members, seats and terms come from the Town's membership si
 
 - Contact: Kristen Caramanica, 860-739-5859
 - Email the board's contact: [contact form](https://boards.eltownhall.com/board/contact/4444/1)
-- Director, Senior Center: [cwilson@eltownhall.com](mailto:cwilson@eltownhall.com) (the page shows kcaramanica@eltownhall.com, but the link opens cwilson@eltownhall.com)
 - Town page: [https://eltownhall.com/government/boards-commissions/commission-on-aging/](https://eltownhall.com/government/boards-commissions/commission-on-aging/)
 - Membership page: [https://boards.eltownhall.com/board/4444](https://boards.eltownhall.com/board/4444)
 
@@ -183,11 +180,11 @@ _Updated 2026-12-15. Members, seats and terms come from the Town's membership si
 | Member | Title | Party | Seat | Term | Email (Town page) |
 |---|---|---|---|---|---|
 | Susan Gonzalez | Member | Democrat | Seat 1 | 2024-01-08 to 2028-01-03 |  |
-| Stephen Dinsmore | Chairman | Republican | Seat 2 | 2024-01-08 to 2028-01-03 |  |
+| Stephen Dinsmore | Member | Republican | Seat 2 | 2024-01-08 to 2028-01-03 |  |
 | Donald F. Landers, Jr. | Member | Democrat | Seat 3 | 2024-01-08 to 2028-01-03 |  |
 | Ron Johnson | Member | Republican (Democrat for Minority Representation Purposes) | Seat 4 | 2024-01-08 to 2028-01-03 |  |
 | J. Hull Manwaring | Member | Republican | Seat 5 | 2026-01-05 to 2030-01-07 |  |
-| Craig Mason | Member | Unaffiliated | Seat 6 | 2026-01-05 to 2030-01-07 |  |
+| Craig Mason | Chairman | Unaffiliated | Seat 6 | 2026-01-05 to 2030-01-07 |  |
 | Paul Grady | Member | Democrat | Seat 7 | 2026-01-05 to 2030-01-07 |  |
 
 - Town page: [https://eltownhall.com/government/boards-commissions/harbor-mgt-shellfish-commission/](https://eltownhall.com/government/boards-commissions/harbor-mgt-shellfish-commission/)
@@ -215,7 +212,6 @@ _Updated 2026-12-15. Members, seats and terms come from the Town's membership si
 _2 vacant seats._
 
 - Contact: 860-739-6931
-- formation about the Town of East Lyme’s Fair Rent Commission, you may contact: [frc@eltownhall.com](mailto:frc@eltownhall.com)
 - Town page: [https://eltownhall.com/government/boards-commissions/fair-rent-commission/](https://eltownhall.com/government/boards-commissions/fair-rent-commission/)
 - Membership page: [https://boards.eltownhall.com/board/6210](https://boards.eltownhall.com/board/6210)
 
@@ -252,9 +248,6 @@ _1 vacant seat._
 
 - Contact: Gary Goeschel, 860-739-6931 x1105
 - Email the board's contact: [contact form](https://boards.eltownhall.com/board/contact/4453/1)
-- Gary A. Goeschel, II, Director of Planning/Inland Wetlands Agent: [ggoeschel@eltownhall.com](mailto:ggoeschel@eltownhall.com)
-- Heather Clarkson, Administrative Assistant: [hthompson@eltownhall.com](mailto:hthompson@eltownhall.com) (the page shows hclarkson@eltownhall.com, but the link opens hthompson@eltownhall.com)
-- Gary Goeschel II, Wetlands Enforcement Officer: [ggoeschel@eltownhall.com](mailto:ggoeschel@eltownhall.com)
 - Town page: [https://eltownhall.com/government/boards-commissions/inland-wetlands-agency/](https://eltownhall.com/government/boards-commissions/inland-wetlands-agency/)
 - Membership page: [https://boards.eltownhall.com/board/4453](https://boards.eltownhall.com/board/4453)
 
@@ -338,10 +331,6 @@ _1 vacant seat._
 
 - Contact: Gary Goeschel, 860-739-6931 x1105
 - Email the board's contact: [contact form](https://boards.eltownhall.com/board/contact/4528/1)
-- Gary A. Goeschel, II, Director of Planning/Inland Wetlands Agent: [ggoeschel@eltownhall.com](mailto:ggoeschel@eltownhall.com)
-- Heather Clarkson, Administrative Assistant: [hclarkson@eltownhall.com](mailto:hclarkson@eltownhall.com)
-- Gary Goeschel, Director of Planning: [ggoeschel@eltownhall.com](mailto:ggoeschel@eltownhall.com)
-- Heather Thompson, Administrative Assistant: [hthompson@eltownhall.com](mailto:hthompson@eltownhall.com)
 - Town page: [https://eltownhall.com/government/boards-commissions/planning-commission/](https://eltownhall.com/government/boards-commissions/planning-commission/)
 - Membership page: [https://boards.eltownhall.com/board/4528](https://boards.eltownhall.com/board/4528)
 
@@ -365,17 +354,16 @@ _1 vacant seat._
 
 | Member | Title | Party | Seat | Term | Email (Town page) |
 |---|---|---|---|---|---|
-| Anne Santoro | Member | Republican | Member | 2023-08-02 | [asantoro@eltownboardmember.org](mailto:asantoro@eltownboardmember.org) |
+| Anne Santoro | Member | Republican | Member | 2023-08-02 |  |
 | Anne Thurlow | Member | Unaffiliated (On Elected Board - Republican for Minority Representation Purposes) | Member | 2023-08-02 |  |
 | Paul Formica | Member | Republican | Member | 2023-08-02 |  |
 | Gary Farrugia | Member | Unaffiliated | Member | 2023-08-02 |  |
 | John Cellino | Member | Unaffiliated | Member | 2023-08-02 |  |
-| Gary Cicchiello | Member | Democrat | Member | 2023-08-02 | [gac425x2@gmail.com](mailto:gac425x2@gmail.com) |
+| Gary Cicchiello | Member | Democrat | Member | 2023-08-02 |  |
 | Gregory Mcintire | Member | Democrat | Member | 2023-08-02 |  |
 | Daniel Beachy | Member | Democrat | Member | 2023-08-02 |  |
 
 - Contact: 860-739-5828
-- Town page: [https://eltownhall.com/government/boards-commissions/ad-hoc-short-term-rental-committee/](https://eltownhall.com/government/boards-commissions/ad-hoc-short-term-rental-committee/)
 - Membership page: [https://boards.eltownhall.com/board/5217](https://boards.eltownhall.com/board/5217)
 
 ## Southeastern CT Water Authority Representative Advisory Board
@@ -479,8 +467,6 @@ _2 vacant seats._
 
 - Contact: Jessica Laroco, 860-739-6931 x1114
 - Email the board's contact: [contact form](https://boards.eltownhall.com/board/contact/4812/1)
-- William Mulholland, Zoning Enforcement Officer: [billm@eltownhall.com](mailto:billm@eltownhall.com)
-- Janet Sutherland, Land Use Coordinator: [jsutherland@eltownhall.com](mailto:jsutherland@eltownhall.com)
 - Town page: [https://eltownhall.com/government/boards-commissions/zoning-board-of-appeals/](https://eltownhall.com/government/boards-commissions/zoning-board-of-appeals/)
 - Membership page: [https://boards.eltownhall.com/board/4812](https://boards.eltownhall.com/board/4812)
 
@@ -500,10 +486,6 @@ _2 vacant seats._
 
 - Contact: Jessica Laroco, 860-739-6931 x1114
 - Email the board's contact: [contact form](https://boards.eltownhall.com/board/contact/4813/1)
-- William Mulholland, Zoning Official: [billm@eltownhall.com](mailto:billm@eltownhall.com)
-- Heather Clarkson, Administrative Assistant: [hclarkson@eltownhall.com](mailto:hclarkson@eltownhall.com)
-- Janet Sutherland, Land Use Coordinator: [jsutherland@eltownhall.com](mailto:jsutherland@eltownhall.com)
-- Heather Clarkson, Administrative Assistant: [hthompson@eltownhall.com](mailto:hthompson@eltownhall.com) (the page shows hclarkson@eltownhall.com, but the link opens hthompson@eltownhall.com)
 - Town page: [https://eltownhall.com/government/boards-commissions/zoning-commission/](https://eltownhall.com/government/boards-commissions/zoning-commission/)
 - Town page: [https://eltownhall.com/government/boards-commissions/aquifer-protection-agency/](https://eltownhall.com/government/boards-commissions/aquifer-protection-agency/)
 - Membership page: [https://boards.eltownhall.com/board/4813](https://boards.eltownhall.com/board/4813)

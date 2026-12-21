@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-15T07:24:56+00:00",
+ "updated_utc": "2026-12-21T19:46:59+00:00",
  "source": "https://boards.eltownhall.com",
  "boards": {
   "5509": {
@@ -995,7 +995,7 @@
     {
      "member": "Stephen Dinsmore",
      "member_id": "42340",
-     "title": "Chairman",
+     "title": "Member",
      "party": "Republican",
      "seat": "Seat 2",
      "status": "Active",
@@ -1039,7 +1039,7 @@
     {
      "member": "Craig Mason",
      "member_id": "42458",
-     "title": "Member",
+     "title": "Chairman",
      "party": "Unaffiliated",
      "seat": "Seat 6",
      "status": "Active",
@@ -5018,7 +5018,7 @@
     {
      "board_id": "4448",
      "board": "East Lyme Harbor Management/Shellfish Commission",
-     "seat": "Chairman - Seat 2",
+     "seat": "Member - Seat 2",
      "start": "2024-01-08",
      "end": "2028-01-03"
     },
@@ -7018,7 +7018,7 @@
     {
      "board_id": "4448",
      "board": "East Lyme Harbor Management/Shellfish Commission",
-     "seat": "Member - Seat 6",
+     "seat": "Chairman - Seat 6",
      "start": "2026-01-28",
      "end": "2030-01-07"
     },
@@ -8762,38 +8762,7 @@
    "name": "East Lyme Board of Selectmen",
    "url": "https://eltownhall.com/government/boards-commissions/board-of-selectmen/",
    "onboard_id": "4427",
-   "staff": [
-    {
-     "name": "Daniel R. Cunningham",
-     "role": "First Selectman",
-     "email": "dcunningham@eltownhall.com"
-    },
-    {
-     "name": "Ann M. Cicchiello",
-     "role": "Deputy First Selectman",
-     "email": "acicchiello@eltownboardmember.org"
-    },
-    {
-     "name": "Jason Deeble",
-     "role": "Second Deputy First Selectman",
-     "email": "jdeeble@eltownboardmember.org"
-    },
-    {
-     "name": "Rose Ann S. Hardy",
-     "role": null,
-     "email": "rhardy@eltownboardmember.org"
-    },
-    {
-     "name": "Candace Carlson",
-     "role": null,
-     "email": "ccarlson@eltownboardmember.org"
-    },
-    {
-     "name": "Tony Attanasio",
-     "role": null,
-     "email": "tattanasio@eltownboardmember.org"
-    }
-   ]
+   "staff": []
   },
   "town-meetings": {
    "name": "East Lyme Town Meetings",
@@ -8805,94 +8774,19 @@
    "name": "East Lyme Zoning Commission",
    "url": "https://eltownhall.com/government/boards-commissions/zoning-commission/",
    "onboard_id": "4813",
-   "staff": [
-    {
-     "name": "William Mulholland",
-     "role": "Zoning Official",
-     "email": "billm@eltownhall.com"
-    },
-    {
-     "name": "Heather Clarkson",
-     "role": "Administrative Assistant",
-     "email": "hclarkson@eltownhall.com"
-    },
-    {
-     "name": "Janet Sutherland",
-     "role": "Land Use Coordinator",
-     "email": "jsutherland@eltownhall.com"
-    },
-    {
-     "name": "Heather Clarkson",
-     "role": "Administrative Assistant",
-     "email": "hthompson@eltownhall.com",
-     "link_differs": "hclarkson@eltownhall.com"
-    }
-   ]
+   "staff": []
   },
   "planning-commission": {
    "name": "East Lyme Planning Commission",
    "url": "https://eltownhall.com/government/boards-commissions/planning-commission/",
    "onboard_id": "4528",
-   "staff": [
-    {
-     "name": "Gary A. Goeschel, II",
-     "role": "Director of Planning/Inland Wetlands Agent",
-     "email": "ggoeschel@eltownhall.com"
-    },
-    {
-     "name": "Heather Clarkson",
-     "role": "Administrative Assistant",
-     "email": "hclarkson@eltownhall.com"
-    },
-    {
-     "name": "Gary Goeschel",
-     "role": "Director of Planning",
-     "email": "ggoeschel@eltownhall.com"
-    },
-    {
-     "name": "Heather Thompson",
-     "role": "Administrative Assistant",
-     "email": "hthompson@eltownhall.com"
-    }
-   ]
+   "staff": []
   },
   "board-of-finance": {
    "name": "East Lyme Board of Finance",
    "url": "https://eltownhall.com/government/boards-commissions/board-of-finance/",
    "onboard_id": "4450",
-   "staff": [
-    {
-     "name": "Steven Scott McCallister",
-     "role": "Chair",
-     "email": "smccallister@eltownboardmember.org"
-    },
-    {
-     "name": "Richard Steel",
-     "role": "Vice-Chair",
-     "email": "rsteel@eltownboardmember.org"
-    },
-    {
-     "name": "Lauren McNamara",
-     "role": null,
-     "email": "lmccnamara@eltownboardmember.org"
-    },
-    {
-     "name": "Barry Sheckley",
-     "role": null,
-     "email": "bsheckley@eltownboardmember.org"
-    },
-    {
-     "name": "Kimberly A. Kalajainen",
-     "role": null,
-     "email": "lmcnamara@eltownboardmember.org",
-     "link_differs": "kkalajainen@eltownboardmember.org"
-    },
-    {
-     "name": "Sandra Bullock",
-     "role": null,
-     "email": "sbullock@eltownboardmember.org"
-    }
-   ]
+   "staff": []
   },
   "police-commission": {
    "name": "East Lyme Board of Police Commissioners",
@@ -8910,41 +8804,13 @@
    "name": "East Lyme Zoning Board of Appeals",
    "url": "https://eltownhall.com/government/boards-commissions/zoning-board-of-appeals/",
    "onboard_id": "4812",
-   "staff": [
-    {
-     "name": "William Mulholland",
-     "role": "Zoning Enforcement Officer",
-     "email": "billm@eltownhall.com"
-    },
-    {
-     "name": "Janet Sutherland",
-     "role": "Land Use Coordinator",
-     "email": "jsutherland@eltownhall.com"
-    }
-   ]
+   "staff": []
   },
   "inland-wetlands-agency": {
    "name": "East Lyme Inland Wetlands Agency",
    "url": "https://eltownhall.com/government/boards-commissions/inland-wetlands-agency/",
    "onboard_id": "4453",
-   "staff": [
-    {
-     "name": "Gary A. Goeschel, II",
-     "role": "Director of Planning/Inland Wetlands Agent",
-     "email": "ggoeschel@eltownhall.com"
-    },
-    {
-     "name": "Heather Clarkson",
-     "role": "Administrative Assistant",
-     "email": "hthompson@eltownhall.com",
-     "link_differs": "hclarkson@eltownhall.com"
-    },
-    {
-     "name": "Gary Goeschel II",
-     "role": "Wetlands Enforcement Officer",
-     "email": "ggoeschel@eltownhall.com"
-    }
-   ]
+   "staff": []
   },
   "water-sewer-commission": {
    "name": "East Lyme Water & Sewer Commission",
@@ -8961,19 +8827,8 @@
   "ad-hoc-short-term-rental-committee": {
    "name": "East Lyme Ad Hoc Short-Term Rental Committee",
    "url": "https://eltownhall.com/government/boards-commissions/ad-hoc-short-term-rental-committee/",
-   "onboard_id": "5217",
-   "staff": [
-    {
-     "name": "Anne Santoro",
-     "role": null,
-     "email": "asantoro@eltownboardmember.org"
-    },
-    {
-     "name": "Gary Cicchiello",
-     "role": null,
-     "email": "gac425x2@gmail.com"
-    }
-   ]
+   "onboard_id": null,
+   "staff": []
   },
   "aquifer-protection-agency": {
    "name": "East Lyme Aquifer Protection Agency",
@@ -9003,19 +8858,12 @@
    "name": "East Lyme Commission On Aging",
    "url": "https://eltownhall.com/government/boards-commissions/commission-on-aging/",
    "onboard_id": "4444",
-   "staff": [
-    {
-     "name": null,
-     "role": "Director, Senior Center",
-     "email": "cwilson@eltownhall.com",
-     "link_differs": "kcaramanica@eltownhall.com"
-    }
-   ]
+   "staff": []
   },
   "conservation-of-natural-resources-commission": {
    "name": "East Lyme Conservation of Natural Resources Commission",
    "url": "https://eltownhall.com/government/boards-commissions/conservation-of-natural-resources-commission/",
-   "onboard_id": "4447",
+   "onboard_id": null,
    "staff": []
   },
   "east-lyme-public-library-meetings-page": {
@@ -9034,13 +8882,7 @@
    "name": "East Lyme Fair Rent Commission",
    "url": "https://eltownhall.com/government/boards-commissions/fair-rent-commission/",
    "onboard_id": "6210",
-   "staff": [
-    {
-     "name": "formation about the Town of East Lyme’s Fair Rent Commission",
-     "role": "you may contact",
-     "email": "frc@eltownhall.com"
-    }
-   ]
+   "staff": []
   },
   "harbor-mgt-shellfish-commission": {
    "name": "East Lyme Harbor Management/Shellfish Commission",
@@ -9112,18 +8954,7 @@
    "name": "Town Budget (Finance Department)",
    "url": "https://eltownhall.com/government/departments/finance/budget-information/",
    "onboard_id": null,
-   "staff": [
-    {
-     "name": "Kevin Gervais Jr.",
-     "role": "Finance Director",
-     "email": "kgervais@eltownhall.com"
-    },
-    {
-     "name": "Mitch Nixon",
-     "role": "Deputy Finance Director/Purchasing Agent",
-     "email": "mnixon@eltownhall.com"
-    }
-   ]
+   "staff": []
   }
  }
 }
