@@ -1,0 +1,29 @@
+{
+  "board": "water-sewer-commission",
+  "kind": "minutes",
+  "year": "2026",
+  "subcommittee": false,
+  "link_text": "Water & Sewer December 15 2026 Minutes (pdf)",
+  "filename": "East_Lyme_Water_Sewer_Minutes_12-15-2026_Combined.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2026/12/East_Lyme_Water_Sewer_Minutes_12-15-2026_Combined.pdf",
+  "listing_page": "https://eltownhall.com/government/boards-commissions/water-sewer-commission/water-sewer-commission-2026-minutes/",
+  "upload_folder": "2026-12",
+  "first_seen_utc": "2026-12-22T21:38:33+00:00",
+  "seen_in_initial_import": false,
+  "not_on_site_at_utc": "2026-12-20T21:35:23+00:00",
+  "sha256": "dd48a7a053918eebeabdfea29013d49b23298b6c26d69635976c45b06df7129f",
+  "bytes": 150996,
+  "pages": 0,
+  "http_last_modified": "Mon, 21 Dec 2026 16:01:56 GMT",
+  "etag": "\"17c0206-24dd4-66326fa247553\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/water-sewer-commission-2026/2026-12-15_East_Lyme_Water_Sewer_Minutes_12-15-2026_Combined--dd48a7a05391.pdf",
+  "versions": [
+    {
+      "sha256": "dd48a7a053918eebeabdfea29013d49b23298b6c26d69635976c45b06df7129f",
+      "bytes": 150996,
+      "retrieved_utc": "2026-12-22T21:38:33+00:00",
+      "http_last_modified": "Mon, 21 Dec 2026 16:01:56 GMT"
+    }
+  ]
+}

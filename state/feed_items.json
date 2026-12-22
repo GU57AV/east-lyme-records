@@ -886,5 +886,37 @@
   "message": "Minutes for the Dec 16 meeting should be posted by the end of Wed Dec 23.",
   "link": "https://github.com/GU57AV/east-lyme-records/blob/main/reports/upcoming.md",
   "at": "2026-12-22T11:09:00+00:00"
+ },
+ {
+  "id": "9125eb28775f3e03",
+  "feed": "calendar",
+  "title": "Changed: East Lyme Library BOT",
+  "message": "Changed: East Lyme Library BOT — Mon Jan 4, 2027 7:00 PM (agenda link changed)",
+  "link": "https://github.com/GU57AV/east-lyme-records/blob/main/reports/calendar.md",
+  "at": "2026-12-22T19:29:56+00:00"
+ },
+ {
+  "id": "d9dd3f95f3f7c564",
+  "feed": "calendar",
+  "title": "Added: Water & Sewer Meeting",
+  "message": "Added: Water & Sewer Meeting — Tue Feb 23, 2027 7:00 PM",
+  "link": "https://github.com/GU57AV/east-lyme-records/blob/main/reports/calendar.md",
+  "at": "2026-12-22T20:11:04+00:00"
+ },
+ {
+  "id": "4386ab40bc139f6e",
+  "feed": "alerts",
+  "title": "East Lyme: 1 posting-deadline flag",
+  "message": "Public Library Board of Trustees, 2026-11-09: Minutes not on the Town site within 7 days",
+  "link": "https://github.com/GU57AV/east-lyme-records/blob/main/reports/compliance.md",
+  "at": "2026-12-22T22:45:21+00:00"
+ },
+ {
+  "id": "87f835c212d36d0d",
+  "feed": "alerts",
+  "title": "East Lyme topic alert: executive session",
+  "message": "executive session: Water & Sewer December 15 2026 Minutes (pdf) (Water & Sewer Commission)",
+  "link": "https://github.com/GU57AV/east-lyme-records/blob/main/reports/topics.md",
+  "at": "2026-12-22T22:45:21+00:00"
  }
 ]

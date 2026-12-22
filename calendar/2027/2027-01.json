@@ -1,7 +1,7 @@
 {
  "month": "2027-01",
  "source_url": "https://eltownhall.com/wp-json/my-calendar/v1/events?from=2027-01-01&to=2027-01-31",
- "sha256": "a17ad45e1a63884be736221433f38a0d4dc8622c92c9cb6b8390e7bd499f922f",
+ "sha256": "40008411daeeca17c8a9ba30fa4888d0e251c722737f6e99e5e874bcb5929129",
  "note": "Unofficial snapshot of the Town of East Lyme calendar. Times are local (America/New_York).",
  "events": {
   "5785": {
@@ -23,11 +23,22 @@
    "begin": "2027-01-04 19:00",
    "end": "2027-01-04 20:00",
    "added": "2025-11-25 07:33",
-   "link": "",
+   "link": "https://eltownhall.com/wp-content/uploads/2026/12/East-Lyme-Library-BOT-January-4-2027-Agenda.pdf",
    "location": "",
    "category": "Meetings",
    "first_seen_utc": "2026-11-23T21:06:55+00:00",
-   "seen_in_backfill": true
+   "seen_in_backfill": true,
+   "history": [
+    {
+     "at": "2026-12-22T19:29:15+00:00",
+     "changes": {
+      "link": [
+       "",
+       "https://eltownhall.com/wp-content/uploads/2026/12/East-Lyme-Library-BOT-January-4-2027-Agenda.pdf"
+      ]
+     }
+    }
+   ]
   },
   "5810": {
    "occur_id": "5810",

@@ -1,7 +1,7 @@
 {
  "month": "2027-02",
  "source_url": "https://eltownhall.com/wp-json/my-calendar/v1/events?from=2027-02-01&to=2027-02-28",
- "sha256": "38069e16b4e2f77ba93a667bc8c11e2a5cbfa866bbbf1f0b6062b0e7a343c3b4",
+ "sha256": "83c57e600ab19ade257208d630b1301d001b8aeabe2300fe83483ef51dd0575d",
  "note": "Unofficial snapshot of the Town of East Lyme calendar. Times are local (America/New_York).",
  "events": {
   "5811": {
@@ -231,6 +231,18 @@
    "location": "",
    "category": "Meetings",
    "first_seen_utc": "2026-12-02T03:21:56+00:00"
+  },
+  "5861": {
+   "occur_id": "5861",
+   "event_id": "5122",
+   "title": "Water & Sewer Meeting",
+   "begin": "2027-02-23 19:00",
+   "end": "2027-02-23 21:00",
+   "added": "2026-12-21 09:42",
+   "link": "",
+   "location": "",
+   "category": "Meetings",
+   "first_seen_utc": "2026-12-22T20:09:41+00:00"
   },
   "5589": {
    "occur_id": "5589",

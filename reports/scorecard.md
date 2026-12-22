@@ -1,6 +1,6 @@
 # Transparency scorecard
 
-_Updated Dec 22, 2026 6:08 AM ET. Unofficial and automatic._
+_Updated Dec 22, 2026 5:44 PM ET. Unofficial and automatic._
 
 How reliably and how promptly each board posts agendas and minutes, for boards whose records this archive has fully imported. Connecticut's Freedom of Information Act (CGS § 1-225) requires agendas at least 24 hours before a meeting and minutes within seven days after it.
 
@@ -18,7 +18,7 @@ Meetings from Dec 22, 2025 through yesterday.
 | Board of Selectmen | 29 | 100% (29/29) | 100% (29/29) | 100% (28/28) | 85% (23/27) | 6 | 1 |
 | Brookside Farm Museum Commission | 3 | 67% (2/3) | 100% (2/2) | 67% (2/3) | 0% (0/2) | 17 | 15 |
 | Cable TV Advisory Council | 6 | 100% (6/6) | 100% (6/6) | 100% (6/6) | 100% (6/6) | 0.5 | 0 |
-| Commission On Aging | 10 | 100% (10/10) | 100% (10/10) | 100% (9/9) | 100% (9/9) | 3 | 0 |
+| Commission On Aging | 11 | 91% (10/11) | 100% (10/10) | 100% (9/9) | 100% (9/9) | 3 | 0 |
 | Conservation of Natural Resources Commission | 24 | 100% (24/24) | 96% (23/24) | 79% (19/24) | 56% (10/18) | 7 | 9 |
 | Fair Rent Commission | 1 | 0% (0/1) | — | 0% (0/1) | — | — | 4 |
 | Harbor Management/Shellfish Commission | 11 | 91% (10/11) | 90% (9/10) | 89% (8/9) | 12% (1/8) | 14.5 | 4 |
@@ -30,7 +30,7 @@ Meetings from Dec 22, 2025 through yesterday.
 | Parks & Recreation Commission | 36 | 86% (31/36) | 100% (31/31) | 92% (33/36) | 100% (33/33) | 1 | 3 |
 | Pension Board | 6 | 100% (6/6) | 100% (6/6) | 100% (6/6) | 100% (6/6) | 6 | 1 |
 | Planning Commission | 14 | 100% (14/14) | 100% (14/14) | 93% (13/14) | 54% (7/13) | 7 | 0 |
-| Public Library Board of Trustees | 7 | 0% (0/7) | — | 86% (6/7) | 33% (2/6) | 16.5 | 15 |
+| Public Library Board of Trustees | 7 | 0% (0/7) | — | 100% (7/7) | 29% (2/7) | 22 | 15 |
 | Town Building Committee | 8 | 88% (7/8) | 100% (6/6) | 57% (4/7) | 100% (4/4) | 6 | 3 |
 | Water & Sewer Commission | 22 | 100% (22/22) | 91% (20/22) | 90% (19/21) | 37% (7/19) | 9 | 3 |
 | Waterford-Shellfish Commission | 10 | 100% (10/10) | 100% (10/10) | 100% (9/9) | 100% (9/9) | 4 | 1 |
@@ -51,7 +51,7 @@ Meetings from Dec 22, 2025 through yesterday.
 | Board of Selectmen | 88 | 99% (87/88) | 100% (87/87) | 99% (86/87) | 87% (74/85) | 5.5 | 1 |
 | Brookside Farm Museum Commission | 21 | 57% (12/21) | 92% (11/12) | 62% (13/21) | 69% (9/13) | 6 | 15 |
 | Cable TV Advisory Council | 18 | 100% (18/18) | 100% (18/18) | 100% (18/18) | 88% (15/17) | 0 | 0 |
-| Commission On Aging | 31 | 100% (31/31) | 100% (31/31) | 100% (30/30) | 97% (29/30) | 2 | 0 |
+| Commission On Aging | 32 | 97% (31/32) | 100% (31/31) | 100% (30/30) | 97% (29/30) | 2 | 0 |
 | Conservation of Natural Resources Commission | 70 | 100% (70/70) | 97% (68/70) | 86% (60/70) | 56% (33/59) | 7 | 9 |
 | Fair Rent Commission | 10 | 70% (7/10) | 100% (7/7) | 70% (7/10) | 86% (6/7) | 6 | 4 |
 | Harbor Management/Shellfish Commission | 33 | 97% (32/33) | 94% (30/32) | 90% (28/31) | 57% (16/28) | 7 | 4 |
@@ -63,7 +63,7 @@ Meetings from Dec 22, 2025 through yesterday.
 | Parks & Recreation Commission | 71 | 92% (65/71) | 100% (65/65) | 92% (65/71) | 92% (60/65) | 2 | 3 |
 | Pension Board | 17 | 94% (16/17) | 100% (16/16) | 94% (16/17) | 62% (10/16) | 6.5 | 1 |
 | Planning Commission | 37 | 100% (37/37) | 100% (37/37) | 97% (36/37) | 69% (25/36) | 7 | 0 |
-| Public Library Board of Trustees | 19 | 26% (5/19) | 100% (5/5) | 89% (17/19) | 18% (3/17) | 21 | 15 |
+| Public Library Board of Trustees | 19 | 26% (5/19) | 100% (5/5) | 95% (18/19) | 17% (3/18) | 21.5 | 15 |
 | Town Building Committee | 11 | 91% (10/11) | 89% (8/9) | 60% (6/10) | 100% (6/6) | 5 | 3 |
 | Water & Sewer Commission | 48 | 98% (47/48) | 96% (45/47) | 94% (44/47) | 43% (19/44) | 8 | 3 |
 | Waterford-Shellfish Commission | 34 | 97% (33/34) | 100% (33/33) | 97% (32/33) | 100% (32/32) | 4 | 1 |
@@ -139,6 +139,12 @@ Meetings from Dec 22, 2025 through yesterday.
 - Wed Aug 26, 2026 — Brookside Farm (Zoom): current minutes file uploaded after 13 days ([document](../records/brookside-farm-museum-commission/board/2026/agendas/2026-08-26_Brookside-Farm-August-26-2026-Agenda-With-Zoom-Link.md))
 - Wed Sep 23, 2026 — Brookside Farm Museum Meeting: no minutes found ([document](../records/brookside-farm-museum-commission/board/2026/agendas/2026-09-23_Brookside-Farm-Museum-September-23-2026-Agenda.md))
 - Mon Sep 28, 2026: no agenda found; current minutes file uploaded after 21 days ([document](../records/brookside-farm-museum-commission/board/2026/minutes/2026-09-28_Brookside-Farm-September-28-2026-Minutes.md))
+
+</details>
+
+<details><summary>Commission On Aging (1)</summary>
+
+- Thu Dec 17, 2026: no agenda found ([document](../records/commission-on-aging/board/2026/minutes/2026-12-17_COA-December-17-2026-Minutes.md))
 
 </details>
 
@@ -280,7 +286,7 @@ Meetings from Dec 22, 2025 through yesterday.
 - Mon May 4, 2026 — East Lyme Library BOT: no agenda found ([document](../records/east-lyme-public-library-meetings-page/board/2026/minutes/2026-05-04_Library-May-4-2026-Meeting-Minutes.md))
 - Mon Jul 13, 2026 — East Lyme Library BOT: no agenda found; current minutes file uploaded after 63 days ([document](../records/east-lyme-public-library-meetings-page/board/2026/minutes/2026-07-13_East-Lyme-Library-BOT-July-13-2026-Minutes.md))
 - Mon Sep 14, 2026 — East Lyme Library BOT: no agenda found ([document](../records/east-lyme-public-library-meetings-page/board/2026/minutes/2026-09-14_East-Lyme-Library-BOT-September-14-2026-Minutes.md))
-- Mon Nov 9, 2026 — East Lyme Library BOT: no agenda found; no minutes found
+- Mon Nov 9, 2026 — East Lyme Library BOT: no agenda found; minutes appeared after 43 days ([document](../records/east-lyme-public-library-meetings-page/board/2026/minutes/2026-11-09_East-Lyme-Library-BOT-November-9-2026-Minutes.md))
 
 </details>
 

@@ -11,16 +11,16 @@
 | [East Lyme Board of Education](board-of-education/INDEX.md) | 1513 | complete |
 | [East Lyme Zoning Board of Appeals](zoning-board-of-appeals/INDEX.md) | 141 | complete |
 | [East Lyme Inland Wetlands Agency](inland-wetlands-agency/INDEX.md) | 680 | complete |
-| [East Lyme Water & Sewer Commission](water-sewer-commission/INDEX.md) | 580 | complete |
+| [East Lyme Water & Sewer Commission](water-sewer-commission/INDEX.md) | 581 | complete |
 | [East Lyme Charter Revision Commission](charter-revision-commission/INDEX.md) | 88 | complete |
 | [East Lyme Ad Hoc Short-Term Rental Committee](ad-hoc-short-term-rental-committee/INDEX.md) | 69 | complete |
 | [East Lyme Aquifer Protection Agency](aquifer-protection-agency/INDEX.md) | 69 | complete |
 | [East Lyme Board of Assessment Appeals](board-of-assessment-appeals/INDEX.md) | 187 | complete |
 | [East Lyme Brookside Farm Museum Commission](brookside-farm-museum-commission/INDEX.md) | 271 | complete |
 | [East Lyme Cable TV Advisory Council](cable-tv-advisory-council/INDEX.md) | 165 | complete |
-| [East Lyme Commission On Aging](commission-on-aging/INDEX.md) | 360 | complete |
+| [East Lyme Commission On Aging](commission-on-aging/INDEX.md) | 361 | complete |
 | [East Lyme Conservation of Natural Resources Commission](conservation-of-natural-resources-commission/INDEX.md) | 576 | complete |
-| [East Lyme East Lyme Public Library Board of Trustees](east-lyme-public-library-meetings-page/INDEX.md) | 156 | complete |
+| [East Lyme East Lyme Public Library Board of Trustees](east-lyme-public-library-meetings-page/INDEX.md) | 158 | complete |
 | [East Lyme Economic Development Commission](economic-development-commission/INDEX.md) | 12 | complete |
 | [East Lyme Fair Rent Commission](fair-rent-commission/INDEX.md) | 41 | complete |
 | [East Lyme Harbor Management/Shellfish Commission](harbor-mgt-shellfish-commission/INDEX.md) | 427 | complete |

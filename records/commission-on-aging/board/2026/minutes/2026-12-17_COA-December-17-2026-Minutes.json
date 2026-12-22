@@ -1,0 +1,29 @@
+{
+  "board": "commission-on-aging",
+  "kind": "minutes",
+  "year": "2026",
+  "subcommittee": false,
+  "link_text": "COA December 17 2026 Minutes (pdf)",
+  "filename": "COA-December-17-2026-Minutes.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2026/12/COA-December-17-2026-Minutes.pdf",
+  "listing_page": "https://eltownhall.com/government/boards-commissions/commission-on-aging/commission-on-aging-2026-minutes/",
+  "upload_folder": "2026-12",
+  "first_seen_utc": "2026-12-22T21:56:14+00:00",
+  "seen_in_initial_import": false,
+  "not_on_site_at_utc": "2026-12-20T21:53:28+00:00",
+  "sha256": "7e599be709abeda5446d019761e6cb8689bb0a38ada015c070cd2d8bcf0db3bf",
+  "bytes": 54184,
+  "pages": 0,
+  "http_last_modified": "Mon, 21 Dec 2026 16:08:02 GMT",
+  "etag": "\"17c0207-d3a8-663270fe9e7cc\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/commission-on-aging-2026/2026-12-17_COA-December-17-2026-Minutes--7e599be709ab.pdf",
+  "versions": [
+    {
+      "sha256": "7e599be709abeda5446d019761e6cb8689bb0a38ada015c070cd2d8bcf0db3bf",
+      "bytes": 54184,
+      "retrieved_utc": "2026-12-22T21:56:14+00:00",
+      "http_last_modified": "Mon, 21 Dec 2026 16:08:02 GMT"
+    }
+  ]
+}
