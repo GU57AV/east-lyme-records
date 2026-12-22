@@ -1,11 +1,13 @@
 # Town calendar cross-check
 
-_Updated Dec 21, 2026 6:31 AM ET. Unofficial and automatic._
+_Updated Dec 22, 2026 6:08 AM ET. Unofficial and automatic._
 
 Meetings on the [Town calendar](https://eltownhall.com/news-and-events/calendar/) in the 30 days before and after today, for boards whose records this archive has fully imported, with whether an agenda and minutes have been posted. Snapshots of the calendar, with every change to every entry, are kept in [calendar/](../calendar/). The calendar is not the legal notice of a meeting, and entries can be changed at any time, so this is a cross-check, not proof.
 
 | When | Meeting | Board | Agenda | Minutes |
 |---|---|---|---|---|
+| Thu Jan 21, 2027 7:30 PM | Zoning Commission | Zoning Commission | not found | — |
+| Thu Jan 21, 2027 7:00 PM | WELSCO | Waterford-Shellfish Commission | not found | — |
 | Wed Jan 20, 2027 7:00 PM | BOS | Board of Selectmen | not found | — |
 | Tue Jan 19, 2027 7:00 PM | Harbor Management/Shellfish Commission | Harbor Management/Shellfish Commission | not found | — |
 | Thu Jan 14, 2027 12:00 AM | YFHSC | Youth, Family and Human Services Commission | not found | — |
