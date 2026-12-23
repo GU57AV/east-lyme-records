@@ -2,13 +2,13 @@
 
 | Board or commission | Documents | Status |
 |---|---|---|
-| [East Lyme Board of Selectmen](board-of-selectmen/INDEX.md) | 1725 | complete |
+| [East Lyme Board of Selectmen](board-of-selectmen/INDEX.md) | 1726 | complete |
 | [East Lyme Town Meetings](town-meetings/INDEX.md) | 186 | complete |
 | [East Lyme Zoning Commission](zoning-commission/INDEX.md) | 2012 | complete |
 | [East Lyme Planning Commission](planning-commission/INDEX.md) | 672 | complete |
 | [East Lyme Board of Finance](board-of-finance/INDEX.md) | 877 | complete |
 | [East Lyme Board of Police Commissioners](police-commission/INDEX.md) | 376 | complete |
-| [East Lyme Board of Education](board-of-education/INDEX.md) | 1513 | complete |
+| [East Lyme Board of Education](board-of-education/INDEX.md) | 1515 | complete |
 | [East Lyme Zoning Board of Appeals](zoning-board-of-appeals/INDEX.md) | 141 | complete |
 | [East Lyme Inland Wetlands Agency](inland-wetlands-agency/INDEX.md) | 680 | complete |
 | [East Lyme Water & Sewer Commission](water-sewer-commission/INDEX.md) | 581 | complete |
