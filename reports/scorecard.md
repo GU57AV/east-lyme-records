@@ -1,24 +1,24 @@
 # Transparency scorecard
 
-_Updated Dec 22, 2026 5:44 PM ET. Unofficial and automatic._
+_Updated Dec 23, 2026 6:04 AM ET. Unofficial and automatic._
 
 How reliably and how promptly each board posts agendas and minutes, for boards whose records this archive has fully imported. Connecticut's Freedom of Information Act (CGS § 1-225) requires agendas at least 24 hours before a meeting and minutes within seven days after it.
 
 ## Last 12 months
 
-Meetings from Dec 22, 2025 through yesterday.
+Meetings from Dec 23, 2025 through yesterday.
 
 | Board | Meeting days | Agenda found | Agenda 24 h ahead | Minutes found | Minutes within 7 days | Median days to minutes | Open flags |
 |---|---|---|---|---|---|---|---|
 | Aquifer Protection Agency | 1 | 100% (1/1) | 100% (1/1) | 100% (1/1) | 100% (1/1) | 4 | 0 |
 | Board of Assessment Appeals | 3 | 67% (2/3) | 100% (2/2) | 100% (3/3) | 33% (1/3) | 9 | 0 |
-| Board of Education | 42 | 100% (42/42) | 100% (21/21) | 93% (38/41) | 100% (13/13) | 4 | 1 |
+| Board of Education | 42 | 100% (42/42) | 100% (21/21) | 93% (39/42) | 100% (14/14) | 4.5 | 1 |
 | Board of Finance | 24 | 100% (24/24) | 96% (23/24) | 96% (23/24) | 13% (3/23) | 15 | 1 |
-| Board of Police Commissioners | 14 | 100% (14/14) | 100% (14/14) | 100% (13/13) | 100% (13/13) | 3 | 3 |
+| Board of Police Commissioners | 14 | 100% (14/14) | 100% (14/14) | 100% (14/14) | 100% (14/14) | 3 | 3 |
 | Board of Selectmen | 29 | 100% (29/29) | 100% (29/29) | 100% (28/28) | 85% (23/27) | 6 | 1 |
 | Brookside Farm Museum Commission | 3 | 67% (2/3) | 100% (2/2) | 67% (2/3) | 0% (0/2) | 17 | 15 |
 | Cable TV Advisory Council | 6 | 100% (6/6) | 100% (6/6) | 100% (6/6) | 100% (6/6) | 0.5 | 0 |
-| Commission On Aging | 11 | 91% (10/11) | 100% (10/10) | 100% (9/9) | 100% (9/9) | 3 | 0 |
+| Commission On Aging | 11 | 91% (10/11) | 100% (10/10) | 100% (10/10) | 100% (10/10) | 2.5 | 0 |
 | Conservation of Natural Resources Commission | 24 | 100% (24/24) | 96% (23/24) | 79% (19/24) | 56% (10/18) | 7 | 9 |
 | Fair Rent Commission | 1 | 0% (0/1) | — | 0% (0/1) | — | — | 4 |
 | Harbor Management/Shellfish Commission | 11 | 91% (10/11) | 90% (9/10) | 89% (8/9) | 12% (1/8) | 14.5 | 4 |
@@ -27,7 +27,7 @@ Meetings from Dec 22, 2025 through yesterday.
 | Historic Properties Commission | 12 | 100% (12/12) | 82% (9/11) | 42% (5/12) | 0% (0/5) | 27 | 8 |
 | Inland Wetlands Agency | 17 | 76% (13/17) | 100% (13/13) | 62% (10/16) | 60% (6/10) | 6.5 | 21 |
 | Niantic River Watershed Committee | 13 | 92% (12/13) | 82% (9/11) | 85% (11/13) | 9% (1/11) | 62 | 4 |
-| Parks & Recreation Commission | 36 | 86% (31/36) | 100% (31/31) | 92% (33/36) | 100% (33/33) | 1 | 3 |
+| Parks & Recreation Commission | 37 | 84% (31/37) | 100% (31/31) | 92% (33/36) | 100% (33/33) | 1 | 3 |
 | Pension Board | 6 | 100% (6/6) | 100% (6/6) | 100% (6/6) | 100% (6/6) | 6 | 1 |
 | Planning Commission | 14 | 100% (14/14) | 100% (14/14) | 93% (13/14) | 54% (7/13) | 7 | 0 |
 | Public Library Board of Trustees | 7 | 0% (0/7) | — | 100% (7/7) | 29% (2/7) | 22 | 15 |
@@ -45,13 +45,13 @@ Meetings from Dec 22, 2025 through yesterday.
 | Ad Hoc Short-Term Rental Committee | 16 | 100% (16/16) | 100% (16/16) | 100% (16/16) | 38% (6/16) | 9 | 0 |
 | Aquifer Protection Agency | 2 | 100% (2/2) | 100% (2/2) | 100% (2/2) | 100% (2/2) | 4 | 0 |
 | Board of Assessment Appeals | 9 | 89% (8/9) | 100% (8/8) | 100% (9/9) | 56% (5/9) | 7 | 0 |
-| Board of Education | 108 | 100% (108/108) | 100% (28/28) | 90% (96/107) | 100% (14/14) | 4.5 | 1 |
+| Board of Education | 108 | 100% (108/108) | 100% (28/28) | 90% (97/108) | 100% (15/15) | 5 | 1 |
 | Board of Finance | 63 | 97% (61/63) | 97% (59/61) | 98% (62/63) | 15% (9/61) | 12 | 1 |
-| Board of Police Commissioners | 52 | 94% (49/52) | 98% (48/49) | 94% (48/51) | 100% (48/48) | 3 | 3 |
+| Board of Police Commissioners | 52 | 94% (49/52) | 98% (48/49) | 94% (49/52) | 100% (49/49) | 3 | 3 |
 | Board of Selectmen | 88 | 99% (87/88) | 100% (87/87) | 99% (86/87) | 87% (74/85) | 5.5 | 1 |
 | Brookside Farm Museum Commission | 21 | 57% (12/21) | 92% (11/12) | 62% (13/21) | 69% (9/13) | 6 | 15 |
 | Cable TV Advisory Council | 18 | 100% (18/18) | 100% (18/18) | 100% (18/18) | 88% (15/17) | 0 | 0 |
-| Commission On Aging | 32 | 97% (31/32) | 100% (31/31) | 100% (30/30) | 97% (29/30) | 2 | 0 |
+| Commission On Aging | 32 | 97% (31/32) | 100% (31/31) | 100% (31/31) | 97% (30/31) | 2 | 0 |
 | Conservation of Natural Resources Commission | 70 | 100% (70/70) | 97% (68/70) | 86% (60/70) | 56% (33/59) | 7 | 9 |
 | Fair Rent Commission | 10 | 70% (7/10) | 100% (7/7) | 70% (7/10) | 86% (6/7) | 6 | 4 |
 | Harbor Management/Shellfish Commission | 33 | 97% (32/33) | 94% (30/32) | 90% (28/31) | 57% (16/28) | 7 | 4 |
@@ -60,7 +60,7 @@ Meetings from Dec 22, 2025 through yesterday.
 | Historic Properties Commission | 35 | 100% (35/35) | 88% (30/34) | 77% (27/35) | 0% (0/27) | 27 | 8 |
 | Inland Wetlands Agency | 47 | 87% (41/47) | 98% (40/41) | 67% (31/46) | 65% (20/31) | 7 | 21 |
 | Niantic River Watershed Committee | 37 | 97% (36/37) | 80% (28/35) | 92% (34/37) | 3% (1/34) | 62 | 4 |
-| Parks & Recreation Commission | 71 | 92% (65/71) | 100% (65/65) | 92% (65/71) | 92% (60/65) | 2 | 3 |
+| Parks & Recreation Commission | 72 | 90% (65/72) | 100% (65/65) | 92% (65/71) | 92% (60/65) | 2 | 3 |
 | Pension Board | 17 | 94% (16/17) | 100% (16/16) | 94% (16/17) | 62% (10/16) | 6.5 | 1 |
 | Planning Commission | 37 | 100% (37/37) | 100% (37/37) | 97% (36/37) | 69% (25/36) | 7 | 0 |
 | Public Library Board of Trustees | 19 | 26% (5/19) | 100% (5/5) | 95% (18/19) | 17% (3/18) | 21.5 | 15 |
@@ -255,7 +255,7 @@ Meetings from Dec 22, 2025 through yesterday.
 
 </details>
 
-<details><summary>Parks & Recreation Commission (6)</summary>
+<details><summary>Parks & Recreation Commission (7)</summary>
 
 - Mon Aug 10, 2026: no agenda found ([document](../records/parks-recreation-commission/subcommittee/2026/minutes/2026-08-10_Dog-Park-Subcommittee-August-10-2026-Special-Meeting-Minutes.md))
 - Wed Oct 21, 2026: no agenda found ([document](../records/parks-recreation-commission/subcommittee/2026/minutes/2026-10-21_Multi-Sport-Field-Sub-Committee-October-21-2026-No-Quorum.md))
@@ -263,6 +263,7 @@ Meetings from Dec 22, 2025 through yesterday.
 - Tue Nov 17, 2026: no agenda found ([document](../records/parks-recreation-commission/subcommittee/2026/minutes/2026-11-17_Playground-Subcommittee-November-17-2026-Minutes.md))
 - Tue Nov 24, 2026 — Playground Replacement Sub-Committee: no agenda found; no minutes found
 - Tue Dec 8, 2026 — Playground Replacement Subcommittee: no minutes found ([document](../records/parks-recreation-commission/subcommittee/2026/agendas/2026-12-08_Playground-Replacement-Subcommittee-December-8-2026-Agenda.md))
+- Tue Dec 22, 2026 — Playground Replacement Sub-Committee: no agenda found
 
 </details>
 
