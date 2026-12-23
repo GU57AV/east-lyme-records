@@ -1,6 +1,6 @@
 # Posting-deadline report
 
-_Updated Dec 22, 2026 5:44 PM ET. Unofficial and automatic: each flag is a lead to review, not a finding._
+_Updated Dec 22, 2026 9:08 PM ET. Unofficial and automatic: each flag is a lead to review, not a finding._
 
 **How this works.** For documents first seen after the archive started, the archive records the last check of the Town's page that did *not* show the document and the check that first did. A flag is raised only when the document was provably missing at a check made after its deadline. Documents already online when the archive started are not checked.
 
@@ -122,13 +122,14 @@ _Updated Dec 22, 2026 5:44 PM ET. Unofficial and automatic: each flag is a lead 
 | 2024-02-08 | Board of Police Commissioners | [Calendar: Police Commission](../calendar/2024/2024-02.json) ([calendar](https://eltownhall.com/wp-content/uploads/2024/05/Police-Commission-May-9-2024-Agenda.pdf)) | No minutes found more than 8 days after the meeting | The Town calendar lists “Police Commission” on Feb 8, 2024, and no minutes for that date have appeared on the board's pages (the meeting may not have been held). |
 | 2024-01-11 | Board of Police Commissioners | [Calendar: Police Commission](../calendar/2024/2024-01.json) ([calendar](https://eltownhall.com/wp-content/uploads/2024/05/Police-Commission-May-9-2024-Agenda.pdf)) | No minutes found more than 8 days after the meeting | The Town calendar lists “Police Commission” on Jan 11, 2024, and no minutes for that date have appeared on the board's pages (the meeting may not have been held). |
 
-## For review (47)
+## For review (48)
 
 Amended agendas and cancellations posted late, agendas whose meeting time couldn't be read, and calendar cross-checks that need a person to look (see the [calendar report](calendar.md)).
 
 | Meeting date | Board | Document | Note |
 |---|---|---|---|
 | 2027-01-04 | Public Library Board of Trustees | [East Lyme Library BOT January 4 2027 Agenda (pdf)](../records/east-lyme-public-library-meetings-page/board/2027/agendas/2027-01-04_East-Lyme-Library-BOT-January-4-2027-Agenda.md) | Agenda: meeting time not found in the text; not checked |
+| 2026-12-22 | Parks & Recreation Commission | [Calendar: Playground Replacement Sub-Committee](../calendar/2026/2026-12.json) | Meeting on the Town calendar; no agenda found |
 | 2026-12-17 | Commission On Aging | [COA December 17 2026 Minutes (pdf)](../records/commission-on-aging/board/2026/minutes/2026-12-17_COA-December-17-2026-Minutes.md) | Minutes posted, but no agenda for that date on the board's page or the calendar |
 | 2026-12-16 | Harbor Management/Shellfish Commission | [Harbor Management Shellfish Commission December 16 2025 Minutes (pdf)](../records/harbor-mgt-shellfish-commission/board/2025/minutes/2026-12-16_Harbor-Management-Shellfish-Commission-December-16-2026-Minutes.md) | Minutes posted, but no agenda for that date on the board's page or the calendar |
 | 2026-12-08 | Parks & Recreation Commission | [Calendar: Playground Replacement Subcommittee](../calendar/2026/2026-12.json) | No minutes found more than 8 days after the meeting |

@@ -1,6 +1,6 @@
 # Town calendar cross-check
 
-_Updated Dec 22, 2026 5:44 PM ET. Unofficial and automatic._
+_Updated Dec 22, 2026 9:08 PM ET. Unofficial and automatic._
 
 Meetings on the [Town calendar](https://eltownhall.com/news-and-events/calendar/) in the 30 days before and after today, for boards whose records this archive has fully imported, with whether an agenda and minutes have been posted. Snapshots of the calendar, with every change to every entry, are kept in [calendar/](../calendar/). The calendar is not the legal notice of a meeting, and entries can be changed at any time, so this is a cross-check, not proof.
 
@@ -24,7 +24,7 @@ Meetings on the [Town calendar](https://eltownhall.com/news-and-events/calendar/
 | Mon Jan 4, 2027 7:00 PM | East Lyme Library BOT | Public Library Board of Trustees | [posted](../records/east-lyme-public-library-meetings-page/board/2027/agendas/2027-01-04_East-Lyme-Library-BOT-January-4-2027-Agenda.md) | — |
 | Sat Jan 2, 2027 9:00 AM | IWA Site Walk | Inland Wetlands Agency | not found | — |
 | Wed Dec 23, 2026 6:00 PM | Fair Rent Commission | Fair Rent Commission | [posted](../records/fair-rent-commission/board/2026/agendas/2026-12-23_Fair-Rent-Commission-December-23-2026-Public-Hearing-Minutes.md) | — |
-| Tue Dec 22, 2026 6:00 PM | Playground Replacement Sub-Committee | Parks & Recreation Commission | not found | — |
+| Tue Dec 22, 2026 6:00 PM | Playground Replacement Sub-Committee | Parks & Recreation Commission | not found | not yet |
 | Sat Dec 19, 2026 9:00 AM | IWA Site Walk | Inland Wetlands Agency | not found | not yet |
 | Thu Dec 17, 2026 7:00 PM | WELSCO (Waterford Town Hall) | Waterford-Shellfish Commission | [posted](../records/waterford-east-lyme-shellfish-commission/board/2026/agendas/2026-12-17_WELSCO-December-17-2026-Agenda.md) | posted |
 | Wed Dec 16, 2026 7:00 PM | Board of Selectmen | Board of Selectmen | [posted](../records/board-of-selectmen/board/2026/agendas/2026-12-16_BOS-December-16-2026-Agenda.md) | not yet |
