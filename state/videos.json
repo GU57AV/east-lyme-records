@@ -142,5 +142,13 @@
   "label": "Board of Selectmen",
   "channel": "town",
   "first_seen_utc": "2026-12-17T21:18:43+00:00"
+ },
+ "JPejYpOAVcc": {
+  "title": "East Lyme, CT Fair Rent Commission 12/23/2026",
+  "board": "fair-rent-commission",
+  "date": "2026-12-23",
+  "label": "Fair Rent Commission",
+  "channel": "town",
+  "first_seen_utc": "2026-12-24T11:19:57+00:00"
  }
 }

@@ -934,5 +934,13 @@
   "message": "Agenda for the Dec 23 meeting should be posted at least 24 hours before the meeting.",
   "link": "https://github.com/GU57AV/east-lyme-records/blob/main/reports/upcoming.md",
   "at": "2026-12-24T02:14:32+00:00"
+ },
+ {
+  "id": "79453c354ffd45fd",
+  "feed": "alerts",
+  "title": "East Lyme: 1 posting-deadline flag",
+  "message": "Harbor Management/Shellfish Commission, 2026-12-15: No minutes found more than 8 days after the meeting",
+  "link": "https://github.com/GU57AV/east-lyme-records/blob/main/reports/compliance.md",
+  "at": "2026-12-24T11:19:57+00:00"
  }
 ]
