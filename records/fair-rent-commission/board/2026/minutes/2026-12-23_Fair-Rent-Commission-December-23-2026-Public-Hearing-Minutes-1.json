@@ -1,0 +1,29 @@
+{
+  "board": "fair-rent-commission",
+  "kind": "minutes",
+  "year": "2026",
+  "subcommittee": false,
+  "link_text": "Fair Rent Commission December 23 2026 Public Hearing Minutes (pdf)",
+  "filename": "Fair-Rent-Commission-December-23-2026-Public-Hearing-Minutes-1.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2026/12/Fair-Rent-Commission-December-23-2026-Public-Hearing-Minutes-1.pdf",
+  "listing_page": "https://eltownhall.com/government/boards-commissions/fair-rent-commission/fair-rent-commission-2026-minutes/",
+  "upload_folder": "2026-12",
+  "first_seen_utc": "2026-12-24T21:36:43+00:00",
+  "seen_in_initial_import": false,
+  "not_on_site_at_utc": "2026-12-23T21:49:41+00:00",
+  "sha256": "552ac5dd00138fcfcea41aa3a679e04e6ed5c6a6d8143074ac1f5c75f9ab4d8d",
+  "bytes": 4934672,
+  "pages": 0,
+  "http_last_modified": "Thu, 24 Dec 2026 16:22:51 GMT",
+  "etag": "\"17c0232-4b4c10-663639e6e5991\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/fair-rent-commission-2026/2026-12-23_Fair-Rent-Commission-December-23-2026-Public-Hearing-Minutes-1--552ac5dd0013.pdf",
+  "versions": [
+    {
+      "sha256": "552ac5dd00138fcfcea41aa3a679e04e6ed5c6a6d8143074ac1f5c75f9ab4d8d",
+      "bytes": 4934672,
+      "retrieved_utc": "2026-12-24T21:36:43+00:00",
+      "http_last_modified": "Thu, 24 Dec 2026 16:22:51 GMT"
+    }
+  ]
+}
