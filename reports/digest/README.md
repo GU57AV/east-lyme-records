@@ -6,7 +6,7 @@ What happened each week (Monday to Sunday) in East Lyme's boards and commissions
 
 | Week | At a glance |
 |---|---|
-| [Week of Dec 21–27, 2026](2026-W52.md) | 2 meetings on the calendar · 9 new documents · 2 changed or removed · 4 alerts |
+| [Week of Dec 21–27, 2026](2026-W52.md) | 2 meetings on the calendar · 9 new documents · 2 changed or removed · 5 alerts |
 | [Week of Dec 14–20, 2026](2026-W51.md) | 9 meetings on the calendar · 21 new documents · 0 changed or removed · 6 alerts |
 | [Week of Dec 7–13, 2026](2026-W50.md) | 7 meetings on the calendar · 24 new documents · 0 changed or removed · 7 alerts |
 | [Week of Nov 30–Dec 6, 2026](2026-W49.md) | 7 meetings on the calendar · 15 new documents · 0 changed or removed · 3 alerts |
