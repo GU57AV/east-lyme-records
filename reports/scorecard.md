@@ -1,12 +1,12 @@
 # Transparency scorecard
 
-_Updated Dec 24, 2026 6:19 AM ET. Unofficial and automatic._
+_Updated Dec 25, 2026 6:05 AM ET. Unofficial and automatic._
 
 How reliably and how promptly each board posts agendas and minutes, for boards whose records this archive has fully imported. Connecticut's Freedom of Information Act (CGS § 1-225) requires agendas at least 24 hours before a meeting and minutes within seven days after it.
 
 ## Last 12 months
 
-Meetings from Dec 24, 2025 through yesterday.
+Meetings from Dec 25, 2025 through yesterday.
 
 | Board | Meeting days | Agenda found | Agenda 24 h ahead | Minutes found | Minutes within 7 days | Median days to minutes | Open flags |
 |---|---|---|---|---|---|---|---|
@@ -15,13 +15,13 @@ Meetings from Dec 24, 2025 through yesterday.
 | Board of Education | 42 | 100% (42/42) | 100% (21/21) | 93% (39/42) | 100% (14/14) | 4.5 | 1 |
 | Board of Finance | 24 | 100% (24/24) | 96% (23/24) | 96% (23/24) | 13% (3/23) | 15 | 1 |
 | Board of Police Commissioners | 14 | 100% (14/14) | 100% (14/14) | 100% (14/14) | 100% (14/14) | 3 | 3 |
-| Board of Selectmen | 29 | 100% (29/29) | 100% (29/29) | 100% (28/28) | 85% (23/27) | 6 | 1 |
+| Board of Selectmen | 29 | 100% (29/29) | 100% (29/29) | 100% (29/29) | 86% (24/28) | 6 | 1 |
 | Brookside Farm Museum Commission | 3 | 67% (2/3) | 100% (2/2) | 67% (2/3) | 0% (0/2) | 17 | 15 |
 | Cable TV Advisory Council | 6 | 100% (6/6) | 100% (6/6) | 100% (6/6) | 100% (6/6) | 0.5 | 0 |
 | Commission On Aging | 11 | 91% (10/11) | 100% (10/10) | 100% (10/10) | 100% (10/10) | 2.5 | 0 |
 | Conservation of Natural Resources Commission | 24 | 100% (24/24) | 96% (23/24) | 79% (19/24) | 56% (10/18) | 7 | 9 |
 | Fair Rent Commission | 2 | 50% (1/2) | 100% (1/1) | 0% (0/1) | — | — | 4 |
-| Harbor Management/Shellfish Commission | 11 | 91% (10/11) | 90% (9/10) | 80% (8/10) | 12% (1/8) | 14.5 | 5 |
+| Harbor Management/Shellfish Commission | 11 | 91% (10/11) | 90% (9/10) | 82% (9/11) | 22% (2/9) | 14 | 5 |
 | Hazard Mitigation Plan Committee | 1 | 100% (1/1) | 100% (1/1) | 0% (0/1) | — | — | 2 |
 | Health & Safety Committee | 7 | 100% (7/7) | 57% (4/7) | 100% (7/7) | 57% (4/7) | 6 | 5 |
 | Historic Properties Commission | 12 | 100% (12/12) | 82% (9/11) | 42% (5/12) | 0% (0/5) | 27 | 8 |
@@ -31,7 +31,7 @@ Meetings from Dec 24, 2025 through yesterday.
 | Pension Board | 5 | 100% (5/5) | 100% (5/5) | 100% (5/5) | 100% (5/5) | 6 | 1 |
 | Planning Commission | 14 | 100% (14/14) | 100% (14/14) | 93% (13/14) | 54% (7/13) | 7 | 0 |
 | Public Library Board of Trustees | 7 | 0% (0/7) | — | 100% (7/7) | 29% (2/7) | 22 | 15 |
-| Town Building Committee | 8 | 88% (7/8) | 100% (6/6) | 57% (4/7) | 100% (4/4) | 6 | 3 |
+| Town Building Committee | 8 | 88% (7/8) | 100% (6/6) | 62% (5/8) | 100% (5/5) | 6 | 3 |
 | Water & Sewer Commission | 22 | 100% (22/22) | 91% (20/22) | 91% (20/22) | 40% (8/20) | 8.5 | 3 |
 | Waterford-Shellfish Commission | 10 | 100% (10/10) | 100% (10/10) | 100% (9/9) | 100% (9/9) | 4 | 1 |
 | Youth, Family and Human Services Commission | 7 | 100% (7/7) | 100% (7/7) | 100% (7/7) | 100% (7/7) | 4 | 0 |
@@ -48,13 +48,13 @@ Meetings from Dec 24, 2025 through yesterday.
 | Board of Education | 108 | 100% (108/108) | 100% (28/28) | 90% (97/108) | 100% (15/15) | 5 | 1 |
 | Board of Finance | 63 | 97% (61/63) | 97% (59/61) | 98% (62/63) | 15% (9/61) | 12 | 1 |
 | Board of Police Commissioners | 52 | 94% (49/52) | 98% (48/49) | 94% (49/52) | 100% (49/49) | 3 | 3 |
-| Board of Selectmen | 88 | 99% (87/88) | 100% (87/87) | 99% (86/87) | 87% (74/85) | 5.5 | 1 |
+| Board of Selectmen | 88 | 99% (87/88) | 100% (87/87) | 99% (87/88) | 87% (75/86) | 6 | 1 |
 | Brookside Farm Museum Commission | 21 | 57% (12/21) | 92% (11/12) | 62% (13/21) | 69% (9/13) | 6 | 15 |
 | Cable TV Advisory Council | 18 | 100% (18/18) | 100% (18/18) | 100% (18/18) | 88% (15/17) | 0 | 0 |
 | Commission On Aging | 32 | 97% (31/32) | 100% (31/31) | 100% (31/31) | 97% (30/31) | 2 | 0 |
 | Conservation of Natural Resources Commission | 70 | 100% (70/70) | 97% (68/70) | 86% (60/70) | 56% (33/59) | 7 | 9 |
 | Fair Rent Commission | 11 | 73% (8/11) | 100% (8/8) | 70% (7/10) | 86% (6/7) | 6 | 4 |
-| Harbor Management/Shellfish Commission | 33 | 97% (32/33) | 94% (30/32) | 88% (28/32) | 57% (16/28) | 7 | 5 |
+| Harbor Management/Shellfish Commission | 33 | 97% (32/33) | 94% (30/32) | 88% (29/33) | 59% (17/29) | 7 | 5 |
 | Hazard Mitigation Plan Committee | 4 | 75% (3/4) | 100% (3/3) | 50% (2/4) | 0% (0/2) | 89.5 | 2 |
 | Health & Safety Committee | 32 | 91% (29/32) | 86% (25/29) | 88% (28/32) | 57% (16/28) | 6 | 5 |
 | Historic Properties Commission | 35 | 100% (35/35) | 88% (30/34) | 77% (27/35) | 0% (0/27) | 27 | 8 |
@@ -64,7 +64,7 @@ Meetings from Dec 24, 2025 through yesterday.
 | Pension Board | 17 | 94% (16/17) | 100% (16/16) | 94% (16/17) | 62% (10/16) | 6.5 | 1 |
 | Planning Commission | 37 | 100% (37/37) | 100% (37/37) | 97% (36/37) | 69% (25/36) | 7 | 0 |
 | Public Library Board of Trustees | 19 | 26% (5/19) | 100% (5/5) | 95% (18/19) | 17% (3/18) | 21.5 | 15 |
-| Town Building Committee | 11 | 91% (10/11) | 89% (8/9) | 60% (6/10) | 100% (6/6) | 5 | 3 |
+| Town Building Committee | 11 | 91% (10/11) | 89% (8/9) | 64% (7/11) | 100% (7/7) | 4 | 3 |
 | Water & Sewer Commission | 48 | 98% (47/48) | 96% (45/47) | 94% (45/48) | 44% (20/45) | 8 | 3 |
 | Waterford-Shellfish Commission | 34 | 97% (33/34) | 100% (33/33) | 97% (32/33) | 100% (32/32) | 4 | 1 |
 | Youth, Family and Human Services Commission | 27 | 100% (27/27) | 96% (26/27) | 100% (27/27) | 100% (27/27) | 4 | 0 |
