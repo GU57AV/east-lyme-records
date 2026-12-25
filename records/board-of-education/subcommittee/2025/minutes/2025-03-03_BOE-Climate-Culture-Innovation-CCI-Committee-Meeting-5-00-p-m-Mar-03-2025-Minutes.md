@@ -4,12 +4,12 @@ board: board-of-education
 kind: minutes
 source_url: https://eastlymeschools.community.highbond.com/document/3724
 listing_page: https://eastlymeschools.community.highbond.com/Portal/MeetingInformation.aspx?Org=Cal&Id=53
-sha256: bf77020aa75a363ca24b54b848bf6400e269e31d582335c410e3f0946b381210
+sha256: ad17b48401058ded5c54fa19b1b3803015dd407c82c85c395e32fb50f13ec524
 text_method: html text
 first_seen_utc: 2026-11-26T03:02:37+00:00
 ---
 
-> Unofficial text copy made automatically from the Town's file. OCR may contain errors; the original is authoritative: https://github.com/GU57AV/east-lyme-records/releases/download/board-of-education-2025/2025-03-03_BOE-Climate-Culture-Innovation-CCI-Committee-Meeting-5-00-p-m-Mar-03-2025-Minutes--bf77020aa75a.html
+> Unofficial text copy made automatically from the Town's file. OCR may contain errors; the original is authoritative: https://github.com/GU57AV/east-lyme-records/releases/download/board-of-education-2025/2025-03-03_BOE-Climate-Culture-Innovation-CCI-Committee-Meeting-5-00-p-m-Mar-03-2025-Minutes--ad17b4840105.html
 
 ```text
 BOE Climate, Culture, & Innovation (CCI) Committee Meeting, 5:00 p.m. - Mar 03 2025 - Minutes - Html

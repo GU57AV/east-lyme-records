@@ -4,12 +4,12 @@ board: board-of-education
 kind: minutes
 source_url: https://eastlymeschools.community.highbond.com/document/8731
 listing_page: https://eastlymeschools.community.highbond.com/Portal/MeetingInformation.aspx?Org=Cal&Id=525
-sha256: 8e9ea4069f4bb2b35cc48277e56293571e79f3b3b53f2241add1bf10c15688da
+sha256: 262381e170266cab48e65970fe8d9ee854b29ed5550bd344292238daf7408b96
 text_method: html text
 first_seen_utc: 2026-11-26T02:51:30+00:00
 ---
 
-> Unofficial text copy made automatically from the Town's file. OCR may contain errors; the original is authoritative: https://github.com/GU57AV/east-lyme-records/releases/download/board-of-education-2025/2025-06-09_East-Lyme-Board-of-Education-Special-Meeting-Retreat-Immediately-following-the-Regular-Meeting-Jun-09-2025-Minutes--8e9ea4069f4b.html
+> Unofficial text copy made automatically from the Town's file. OCR may contain errors; the original is authoritative: https://github.com/GU57AV/east-lyme-records/releases/download/board-of-education-2025/2025-06-09_East-Lyme-Board-of-Education-Special-Meeting-Retreat-Immediately-following-the-Regular-Meeting-Jun-09-2025-Minutes--262381e17026.html
 
 ```text
 East Lyme Board of Education Special Meeting - Retreat, Immediately following the Regular Meeting - Jun 09 2025 - Minutes - Html

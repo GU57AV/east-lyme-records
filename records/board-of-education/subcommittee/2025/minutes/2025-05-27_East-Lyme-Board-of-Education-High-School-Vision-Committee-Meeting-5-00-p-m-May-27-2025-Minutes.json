@@ -11,18 +11,24 @@
   "first_seen_utc": "2026-11-26T02:53:51+00:00",
   "seen_in_initial_import": true,
   "not_on_site_at_utc": null,
-  "sha256": "0ffc1a713a4fc4c5856939d89523a36b985a10de51f924473ebc3a74d023b89d",
-  "bytes": 9883,
+  "sha256": "50c81b402ee0695970119c75c90b8f0fa19a85614812355c51a32239902f3269",
+  "bytes": 9977,
   "pages": null,
   "http_last_modified": null,
   "etag": null,
   "text_method": "html text",
-  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/board-of-education-2025/2025-05-27_East-Lyme-Board-of-Education-High-School-Vision-Committee-Meeting-5-00-p-m-May-27-2025-Minutes--0ffc1a713a4f.html",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/board-of-education-2025/2025-05-27_East-Lyme-Board-of-Education-High-School-Vision-Committee-Meeting-5-00-p-m-May-27-2025-Minutes--50c81b402ee0.html",
   "versions": [
     {
       "sha256": "0ffc1a713a4fc4c5856939d89523a36b985a10de51f924473ebc3a74d023b89d",
       "bytes": 9883,
       "retrieved_utc": "2026-11-26T02:53:51+00:00",
+      "http_last_modified": null
+    },
+    {
+      "sha256": "50c81b402ee0695970119c75c90b8f0fa19a85614812355c51a32239902f3269",
+      "bytes": 9977,
+      "retrieved_utc": "2026-12-25T20:37:23+00:00",
       "http_last_modified": null
     }
   ],

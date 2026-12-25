@@ -11,18 +11,24 @@
   "first_seen_utc": "2026-11-26T02:59:55+00:00",
   "seen_in_initial_import": true,
   "not_on_site_at_utc": null,
-  "sha256": "7ffe042808ad1af850bb6b7a4a0b9d4788e4e2d2181a5963f99c92425aa84c94",
-  "bytes": 8329,
+  "sha256": "450a82060133c9610bda1535f14cbb7f2c9640b8c78fbaebe28c147dfa6df777",
+  "bytes": 8423,
   "pages": null,
   "http_last_modified": null,
   "etag": null,
   "text_method": "html text",
-  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/board-of-education-2025/2025-03-20_BOE-Facilities-Asset-Management-Committee-Meeting-5-00-p-m-Mar-20-2025-Minutes--7ffe042808ad.html",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/board-of-education-2025/2025-03-20_BOE-Facilities-Asset-Management-Committee-Meeting-5-00-p-m-Mar-20-2025-Minutes--450a82060133.html",
   "versions": [
     {
       "sha256": "7ffe042808ad1af850bb6b7a4a0b9d4788e4e2d2181a5963f99c92425aa84c94",
       "bytes": 8329,
       "retrieved_utc": "2026-11-26T02:59:55+00:00",
+      "http_last_modified": null
+    },
+    {
+      "sha256": "450a82060133c9610bda1535f14cbb7f2c9640b8c78fbaebe28c147dfa6df777",
+      "bytes": 8423,
+      "retrieved_utc": "2026-12-25T20:43:27+00:00",
       "http_last_modified": null
     }
   ],

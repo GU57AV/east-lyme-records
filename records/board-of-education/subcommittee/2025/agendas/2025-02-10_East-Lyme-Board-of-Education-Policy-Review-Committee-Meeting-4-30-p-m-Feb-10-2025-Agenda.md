@@ -4,12 +4,12 @@ board: board-of-education
 kind: agendas
 source_url: https://eastlymeschools.community.highbond.com/document/3985
 listing_page: https://eastlymeschools.community.highbond.com/Portal/MeetingInformation.aspx?Org=Cal&Id=59
-sha256: 5611c7e31d487751d7fbc1188e30ecdc8df8dc9012aa585a5631fecf0b3c7de2
+sha256: 99c46193ddb27d3bd5b1f3b48d1a514bb92c119ef7627e1f497f170fe569933e
 text_method: html text
 first_seen_utc: 2026-11-26T03:06:20+00:00
 ---
 
-> Unofficial text copy made automatically from the Town's file. OCR may contain errors; the original is authoritative: https://github.com/GU57AV/east-lyme-records/releases/download/board-of-education-2025/2025-02-10_East-Lyme-Board-of-Education-Policy-Review-Committee-Meeting-4-30-p-m-Feb-10-2025-Agenda--5611c7e31d48.html
+> Unofficial text copy made automatically from the Town's file. OCR may contain errors; the original is authoritative: https://github.com/GU57AV/east-lyme-records/releases/download/board-of-education-2025/2025-02-10_East-Lyme-Board-of-Education-Policy-Review-Committee-Meeting-4-30-p-m-Feb-10-2025-Agenda--99c46193ddb2.html
 
 ```text
 East Lyme Board of Education Policy Review Committee Meeting, 4:30 p.m. - Feb 10 2025 - Agenda - Html

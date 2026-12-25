@@ -4,12 +4,12 @@ board: board-of-education
 kind: minutes
 source_url: https://eastlymeschools.community.highbond.com/document/3748
 listing_page: https://eastlymeschools.community.highbond.com/Portal/MeetingInformation.aspx?Org=Cal&Id=56
-sha256: 02426c1680176683cec1e2e3db7b700433c1f11e5cd33728f6ff15b19a68d49b
+sha256: 70dabad4122c51f12eaa26eb4b56400a961e3e63c9bad9ce208617b8903862cd
 text_method: html text
 first_seen_utc: 2026-11-26T03:04:39+00:00
 ---
 
-> Unofficial text copy made automatically from the Town's file. OCR may contain errors; the original is authoritative: https://github.com/GU57AV/east-lyme-records/releases/download/board-of-education-2025/2025-02-24_East-Lyme-Board-of-Education-Special-Meeting-Immediately-Following-Public-Hearing-Feb-24-2025-Minutes--02426c168017.html
+> Unofficial text copy made automatically from the Town's file. OCR may contain errors; the original is authoritative: https://github.com/GU57AV/east-lyme-records/releases/download/board-of-education-2025/2025-02-24_East-Lyme-Board-of-Education-Special-Meeting-Immediately-Following-Public-Hearing-Feb-24-2025-Minutes--70dabad4122c.html
 
 ```text
 East Lyme Board of Education Special Meeting, (Immediately Following Public Hearing) - Feb 24 2025 - Minutes - Html

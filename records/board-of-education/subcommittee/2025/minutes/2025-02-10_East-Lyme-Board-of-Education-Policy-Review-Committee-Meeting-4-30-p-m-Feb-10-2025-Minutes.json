@@ -11,18 +11,24 @@
   "first_seen_utc": "2026-11-26T03:06:40+00:00",
   "seen_in_initial_import": true,
   "not_on_site_at_utc": null,
-  "sha256": "c60dae1eeb7e90b2e1247784da204844f5f3f7325026546dda78ebc47194f265",
-  "bytes": 20165,
+  "sha256": "182d0a080f3e25ba950d6a75d576d9c7e6b72fb9f05fd8a2bc7171aec0da717f",
+  "bytes": 20259,
   "pages": null,
   "http_last_modified": null,
   "etag": null,
   "text_method": "html text",
-  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/board-of-education-2025/2025-02-10_East-Lyme-Board-of-Education-Policy-Review-Committee-Meeting-4-30-p-m-Feb-10-2025-Minutes--c60dae1eeb7e.html",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/board-of-education-2025/2025-02-10_East-Lyme-Board-of-Education-Policy-Review-Committee-Meeting-4-30-p-m-Feb-10-2025-Minutes--182d0a080f3e.html",
   "versions": [
     {
       "sha256": "c60dae1eeb7e90b2e1247784da204844f5f3f7325026546dda78ebc47194f265",
       "bytes": 20165,
       "retrieved_utc": "2026-11-26T03:06:40+00:00",
+      "http_last_modified": null
+    },
+    {
+      "sha256": "182d0a080f3e25ba950d6a75d576d9c7e6b72fb9f05fd8a2bc7171aec0da717f",
+      "bytes": 20259,
+      "retrieved_utc": "2026-12-25T20:50:13+00:00",
       "http_last_modified": null
     }
   ],

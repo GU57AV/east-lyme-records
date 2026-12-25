@@ -4,12 +4,12 @@ board: board-of-education
 kind: minutes
 source_url: https://eastlymeschools.community.highbond.com/document/3734
 listing_page: https://eastlymeschools.community.highbond.com/Portal/MeetingInformation.aspx?Org=Cal&Id=54
-sha256: d84fc7127a710afcd73508df692c8c7e1954a49f5b48b0589b8ea3caf2246a7d
+sha256: 8ced6517402c84fb433f34718fa9c918f61df96602b63114f0a2c80f2a39332d
 text_method: html text
 first_seen_utc: 2026-11-26T03:03:18+00:00
 ---
 
-> Unofficial text copy made automatically from the Town's file. OCR may contain errors; the original is authoritative: https://github.com/GU57AV/east-lyme-records/releases/download/board-of-education-2025/2025-03-03_East-Lyme-BOE-Committee-of-the-Whole-Meeting-Immediately-Following-Regular-Meeting-Mar-03-2025-Minutes--d84fc7127a71.html
+> Unofficial text copy made automatically from the Town's file. OCR may contain errors; the original is authoritative: https://github.com/GU57AV/east-lyme-records/releases/download/board-of-education-2025/2025-03-03_East-Lyme-BOE-Committee-of-the-Whole-Meeting-Immediately-Following-Regular-Meeting-Mar-03-2025-Minutes--8ced6517402c.html
 
 ```text
 East Lyme BOE Committee of the Whole Meeting (Immediately Following Regular Meeting) - Mar 03 2025 - Minutes - Html

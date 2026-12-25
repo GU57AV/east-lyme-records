@@ -11,18 +11,24 @@
   "first_seen_utc": "2026-11-26T02:49:48+00:00",
   "seen_in_initial_import": true,
   "not_on_site_at_utc": null,
-  "sha256": "67635345b11bdea6a55ade73a9918da71b73c671dda4893e04325f598463f6db",
-  "bytes": 12310,
+  "sha256": "09e26de956ff30904c9ac487771673232db5ad53a891b7f882342df675b777f7",
+  "bytes": 12404,
   "pages": null,
   "http_last_modified": null,
   "etag": null,
   "text_method": "html text",
-  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/board-of-education-2025/2025-07-21_East-Lyme-BOE-Committee-of-the-Whole-Meeting-Goals-Discussion-Jul-21-2025-Minutes--67635345b11b.html",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/board-of-education-2025/2025-07-21_East-Lyme-BOE-Committee-of-the-Whole-Meeting-Goals-Discussion-Jul-21-2025-Minutes--09e26de956ff.html",
   "versions": [
     {
       "sha256": "67635345b11bdea6a55ade73a9918da71b73c671dda4893e04325f598463f6db",
       "bytes": 12310,
       "retrieved_utc": "2026-11-26T02:49:48+00:00",
+      "http_last_modified": null
+    },
+    {
+      "sha256": "09e26de956ff30904c9ac487771673232db5ad53a891b7f882342df675b777f7",
+      "bytes": 12404,
+      "retrieved_utc": "2026-12-25T20:33:19+00:00",
       "http_last_modified": null
     }
   ],

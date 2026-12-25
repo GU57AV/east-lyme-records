@@ -4,12 +4,12 @@ board: board-of-education
 kind: minutes
 source_url: https://eastlymeschools.community.highbond.com/document/8735
 listing_page: https://eastlymeschools.community.highbond.com/Portal/MeetingInformation.aspx?Org=Cal&Id=528
-sha256: 0c1b72fe138283987afb3ecf530e68d4fa2a4df266aebce73f5c11afc9805f4a
+sha256: 5be9bbb7bd9b6e8aa99b8d8ee89e7cbe8278277d2095642ee40de63501f604ab
 text_method: html text
 first_seen_utc: 2026-11-26T02:53:11+00:00
 ---
 
-> Unofficial text copy made automatically from the Town's file. OCR may contain errors; the original is authoritative: https://github.com/GU57AV/east-lyme-records/releases/download/board-of-education-2025/2025-06-02_East-Lyme-Board-of-Education-Policy-Review-Committee-Meeting-4-30-p-m-Jun-02-2025-Minutes--0c1b72fe1382.html
+> Unofficial text copy made automatically from the Town's file. OCR may contain errors; the original is authoritative: https://github.com/GU57AV/east-lyme-records/releases/download/board-of-education-2025/2025-06-02_East-Lyme-Board-of-Education-Policy-Review-Committee-Meeting-4-30-p-m-Jun-02-2025-Minutes--5be9bbb7bd9b.html
 
 ```text
 East Lyme Board of Education Policy Review Committee Meeting, 4:30 p.m. - Jun 02 2025 - Minutes - Html

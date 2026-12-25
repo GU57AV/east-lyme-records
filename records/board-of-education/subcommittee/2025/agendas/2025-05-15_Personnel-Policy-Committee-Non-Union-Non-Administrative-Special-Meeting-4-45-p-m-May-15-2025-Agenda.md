@@ -4,12 +4,12 @@ board: board-of-education
 kind: agendas
 source_url: https://eastlymeschools.community.highbond.com/document/8854
 listing_page: https://eastlymeschools.community.highbond.com/Portal/MeetingInformation.aspx?Org=Cal&Id=532
-sha256: 679fad892c0a6504cfa45aa42e7110672bb2010c3187425d61f8be9c795ca539
+sha256: ee5155ef603cb40aa1e934acf6d5b305fbe4a33694f8ff1d4ca330eae76594ea
 text_method: html text
 first_seen_utc: 2026-11-26T02:55:12+00:00
 ---
 
-> Unofficial text copy made automatically from the Town's file. OCR may contain errors; the original is authoritative: https://github.com/GU57AV/east-lyme-records/releases/download/board-of-education-2025/2025-05-15_Personnel-Policy-Committee-Non-Union-Non-Administrative-Special-Meeting-4-45-p-m-May-15-2025-Agenda--679fad892c0a.html
+> Unofficial text copy made automatically from the Town's file. OCR may contain errors; the original is authoritative: https://github.com/GU57AV/east-lyme-records/releases/download/board-of-education-2025/2025-05-15_Personnel-Policy-Committee-Non-Union-Non-Administrative-Special-Meeting-4-45-p-m-May-15-2025-Agenda--ee5155ef603c.html
 
 ```text
 Personnel Policy Committee (Non-Union/Non-Administrative) Special Meeting, 4:45 p.m. - May 15 2025 - Agenda - Html

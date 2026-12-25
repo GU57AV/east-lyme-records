@@ -4,12 +4,12 @@ board: board-of-education
 kind: agendas
 source_url: https://eastlymeschools.community.highbond.com/document/3896
 listing_page: https://eastlymeschools.community.highbond.com/Portal/MeetingInformation.aspx?Org=Cal&Id=58
-sha256: 30081ec8556868ce60a7d2c7847c4461f7eaae850a30f395b4974427b942150d
+sha256: 5b8008e362d397c40952dddc20bcfd9f764802b7ac2a19ffba5c0e81c7c45f96
 text_method: html text
 first_seen_utc: 2026-11-26T03:05:39+00:00
 ---
 
-> Unofficial text copy made automatically from the Town's file. OCR may contain errors; the original is authoritative: https://github.com/GU57AV/east-lyme-records/releases/download/board-of-education-2025/2025-02-10_East-Lyme-Board-of-Education-Regular-Meeting-6-00-p-m-Feb-10-2025-Agenda--30081ec85568.html
+> Unofficial text copy made automatically from the Town's file. OCR may contain errors; the original is authoritative: https://github.com/GU57AV/east-lyme-records/releases/download/board-of-education-2025/2025-02-10_East-Lyme-Board-of-Education-Regular-Meeting-6-00-p-m-Feb-10-2025-Agenda--5b8008e362d3.html
 
 ```text
 East Lyme Board of Education Regular Meeting, 6:00 p.m. - Feb 10 2025 - Agenda - Html

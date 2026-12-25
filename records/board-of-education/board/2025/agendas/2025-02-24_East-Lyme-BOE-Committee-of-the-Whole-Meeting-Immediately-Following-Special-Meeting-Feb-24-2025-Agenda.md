@@ -4,12 +4,12 @@ board: board-of-education
 kind: agendas
 source_url: https://eastlymeschools.community.highbond.com/document/3825
 listing_page: https://eastlymeschools.community.highbond.com/Portal/MeetingInformation.aspx?Org=Cal&Id=57
-sha256: d2672a4917720a2684db21ab58937f87c8880bae7e3dc7586fc6da0bbfeba2f6
+sha256: ca034e97c30cad3a6754d628abcdca6ee16a2e3c6730a26351f4d0ac80eb48cb
 text_method: html text
 first_seen_utc: 2026-11-26T03:04:59+00:00
 ---
 
-> Unofficial text copy made automatically from the Town's file. OCR may contain errors; the original is authoritative: https://github.com/GU57AV/east-lyme-records/releases/download/board-of-education-2025/2025-02-24_East-Lyme-BOE-Committee-of-the-Whole-Meeting-Immediately-Following-Special-Meeting-Feb-24-2025-Agenda--d2672a491772.html
+> Unofficial text copy made automatically from the Town's file. OCR may contain errors; the original is authoritative: https://github.com/GU57AV/east-lyme-records/releases/download/board-of-education-2025/2025-02-24_East-Lyme-BOE-Committee-of-the-Whole-Meeting-Immediately-Following-Special-Meeting-Feb-24-2025-Agenda--ca034e97c30c.html
 
 ```text
 East Lyme BOE Committee of the Whole Meeting (Immediately Following Special Meeting) - Feb 24 2025 - Agenda - Html

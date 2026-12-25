@@ -11,18 +11,24 @@
   "first_seen_utc": "2026-11-26T03:02:37+00:00",
   "seen_in_initial_import": true,
   "not_on_site_at_utc": null,
-  "sha256": "bf77020aa75a363ca24b54b848bf6400e269e31d582335c410e3f0946b381210",
-  "bytes": 9353,
+  "sha256": "ad17b48401058ded5c54fa19b1b3803015dd407c82c85c395e32fb50f13ec524",
+  "bytes": 9447,
   "pages": null,
   "http_last_modified": null,
   "etag": null,
   "text_method": "html text",
-  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/board-of-education-2025/2025-03-03_BOE-Climate-Culture-Innovation-CCI-Committee-Meeting-5-00-p-m-Mar-03-2025-Minutes--bf77020aa75a.html",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/board-of-education-2025/2025-03-03_BOE-Climate-Culture-Innovation-CCI-Committee-Meeting-5-00-p-m-Mar-03-2025-Minutes--ad17b4840105.html",
   "versions": [
     {
       "sha256": "bf77020aa75a363ca24b54b848bf6400e269e31d582335c410e3f0946b381210",
       "bytes": 9353,
       "retrieved_utc": "2026-11-26T03:02:37+00:00",
+      "http_last_modified": null
+    },
+    {
+      "sha256": "ad17b48401058ded5c54fa19b1b3803015dd407c82c85c395e32fb50f13ec524",
+      "bytes": 9447,
+      "retrieved_utc": "2026-12-25T20:46:09+00:00",
       "http_last_modified": null
     }
   ],

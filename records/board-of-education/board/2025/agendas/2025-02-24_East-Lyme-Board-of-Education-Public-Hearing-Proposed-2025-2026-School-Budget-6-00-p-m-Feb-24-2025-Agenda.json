@@ -11,18 +11,24 @@
   "first_seen_utc": "2026-11-26T03:03:38+00:00",
   "seen_in_initial_import": true,
   "not_on_site_at_utc": null,
-  "sha256": "6184e37679df3b8bbed8ddd4e47c43732fc5aaccb7cd45f4b626dac06e92105a",
-  "bytes": 13133,
+  "sha256": "db1eb3714cddd767f1959b602207c0a9b7f96daa96bff21e1ae40910195626db",
+  "bytes": 13227,
   "pages": null,
   "http_last_modified": null,
   "etag": null,
   "text_method": "html text",
-  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/board-of-education-2025/2025-02-24_East-Lyme-Board-of-Education-Public-Hearing-Proposed-2025-2026-School-Budget-6-00-p-m-Feb-24-2025-Agenda--6184e37679df.html",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/board-of-education-2025/2025-02-24_East-Lyme-Board-of-Education-Public-Hearing-Proposed-2025-2026-School-Budget-6-00-p-m-Feb-24-2025-Agenda--db1eb3714cdd.html",
   "versions": [
     {
       "sha256": "6184e37679df3b8bbed8ddd4e47c43732fc5aaccb7cd45f4b626dac06e92105a",
       "bytes": 13133,
       "retrieved_utc": "2026-11-26T03:03:38+00:00",
+      "http_last_modified": null
+    },
+    {
+      "sha256": "db1eb3714cddd767f1959b602207c0a9b7f96daa96bff21e1ae40910195626db",
+      "bytes": 13227,
+      "retrieved_utc": "2026-12-25T20:47:10+00:00",
       "http_last_modified": null
     }
   ],

@@ -4,12 +4,12 @@ board: board-of-education
 kind: agendas
 source_url: https://eastlymeschools.community.highbond.com/document/3686
 listing_page: https://eastlymeschools.community.highbond.com/Portal/MeetingInformation.aspx?Org=Cal&Id=49
-sha256: 6d35c67ce6512b6cc1e374b6f5c73175806def2429877839ea81599020d05dfc
+sha256: 180e6935f771d01cc24a4af515868190721cfaaf3b4a6988580858ac6bcef720
 text_method: html text
 first_seen_utc: 2026-11-26T02:59:35+00:00
 ---
 
-> Unofficial text copy made automatically from the Town's file. OCR may contain errors; the original is authoritative: https://github.com/GU57AV/east-lyme-records/releases/download/board-of-education-2025/2025-03-20_BOE-Facilities-Asset-Management-Committee-Meeting-5-00-p-m-Mar-20-2025-Agenda--6d35c67ce651.html
+> Unofficial text copy made automatically from the Town's file. OCR may contain errors; the original is authoritative: https://github.com/GU57AV/east-lyme-records/releases/download/board-of-education-2025/2025-03-20_BOE-Facilities-Asset-Management-Committee-Meeting-5-00-p-m-Mar-20-2025-Agenda--180e6935f771.html
 
 ```text
 BOE Facilities Asset Management Committee Meeting, 5:00 p.m. - Mar 20 2025 - Agenda - Html

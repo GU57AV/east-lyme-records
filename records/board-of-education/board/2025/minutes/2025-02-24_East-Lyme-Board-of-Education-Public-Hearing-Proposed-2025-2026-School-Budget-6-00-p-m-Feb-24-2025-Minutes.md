@@ -4,12 +4,12 @@ board: board-of-education
 kind: minutes
 source_url: https://eastlymeschools.community.highbond.com/document/3739
 listing_page: https://eastlymeschools.community.highbond.com/Portal/MeetingInformation.aspx?Org=Cal&Id=55
-sha256: 8a0ed484763c991a280e61b7540035079462e6d437b417e5e0c7cf3cd9e25f4f
+sha256: 8d9fb81ac73abd92ddcc95c656523b30891648f5f29f7ac9f05a2bffa28521ee
 text_method: html text
 first_seen_utc: 2026-11-26T03:03:58+00:00
 ---
 
-> Unofficial text copy made automatically from the Town's file. OCR may contain errors; the original is authoritative: https://github.com/GU57AV/east-lyme-records/releases/download/board-of-education-2025/2025-02-24_East-Lyme-Board-of-Education-Public-Hearing-Proposed-2025-2026-School-Budget-6-00-p-m-Feb-24-2025-Minutes--8a0ed484763c.html
+> Unofficial text copy made automatically from the Town's file. OCR may contain errors; the original is authoritative: https://github.com/GU57AV/east-lyme-records/releases/download/board-of-education-2025/2025-02-24_East-Lyme-Board-of-Education-Public-Hearing-Proposed-2025-2026-School-Budget-6-00-p-m-Feb-24-2025-Minutes--8d9fb81ac73a.html
 
 ```text
 East Lyme Board of Education Public Hearing, Proposed 2025-2026 School Budget, 6:00 p.m. - Feb 24 2025 - Minutes - Html

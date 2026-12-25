@@ -11,18 +11,24 @@
   "first_seen_utc": "2026-11-26T03:04:19+00:00",
   "seen_in_initial_import": true,
   "not_on_site_at_utc": null,
-  "sha256": "911f582250480bdca2f313ca9652be24df60f13cc5c7efc62ef3759c4239b85b",
-  "bytes": 11807,
+  "sha256": "ba3a988a22a496ec2b7a5cf9e726105cd4a6cbffc4efc117a82e430f2f85e076",
+  "bytes": 11901,
   "pages": null,
   "http_last_modified": null,
   "etag": null,
   "text_method": "html text",
-  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/board-of-education-2025/2025-02-24_East-Lyme-Board-of-Education-Special-Meeting-Immediately-Following-Public-Hearing-Feb-24-2025-Agenda--911f58225048.html",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/board-of-education-2025/2025-02-24_East-Lyme-Board-of-Education-Special-Meeting-Immediately-Following-Public-Hearing-Feb-24-2025-Agenda--ba3a988a22a4.html",
   "versions": [
     {
       "sha256": "911f582250480bdca2f313ca9652be24df60f13cc5c7efc62ef3759c4239b85b",
       "bytes": 11807,
       "retrieved_utc": "2026-11-26T03:04:19+00:00",
+      "http_last_modified": null
+    },
+    {
+      "sha256": "ba3a988a22a496ec2b7a5cf9e726105cd4a6cbffc4efc117a82e430f2f85e076",
+      "bytes": 11901,
+      "retrieved_utc": "2026-12-25T20:47:51+00:00",
       "http_last_modified": null
     }
   ],

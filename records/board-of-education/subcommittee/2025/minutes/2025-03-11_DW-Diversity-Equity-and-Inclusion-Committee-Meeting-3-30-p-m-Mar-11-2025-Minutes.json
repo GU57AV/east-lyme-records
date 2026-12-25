@@ -11,18 +11,24 @@
   "first_seen_utc": "2026-11-26T03:00:36+00:00",
   "seen_in_initial_import": true,
   "not_on_site_at_utc": null,
-  "sha256": "d048be1a38d92f4eb10228f8b431a56ee201c9d2c036f9f6632d4650d10cbd88",
-  "bytes": 9531,
+  "sha256": "36a348f33fb3d30c317f3d8480c56525a98eaf2c981fc09e92b219450d6eef63",
+  "bytes": 9625,
   "pages": null,
   "http_last_modified": null,
   "etag": null,
   "text_method": "html text",
-  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/board-of-education-2025/2025-03-11_DW-Diversity-Equity-and-Inclusion-Committee-Meeting-3-30-p-m-Mar-11-2025-Minutes--d048be1a38d9.html",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/board-of-education-2025/2025-03-11_DW-Diversity-Equity-and-Inclusion-Committee-Meeting-3-30-p-m-Mar-11-2025-Minutes--36a348f33fb3.html",
   "versions": [
     {
       "sha256": "d048be1a38d92f4eb10228f8b431a56ee201c9d2c036f9f6632d4650d10cbd88",
       "bytes": 9531,
       "retrieved_utc": "2026-11-26T03:00:36+00:00",
+      "http_last_modified": null
+    },
+    {
+      "sha256": "36a348f33fb3d30c317f3d8480c56525a98eaf2c981fc09e92b219450d6eef63",
+      "bytes": 9625,
+      "retrieved_utc": "2026-12-25T20:44:08+00:00",
       "http_last_modified": null
     }
   ],

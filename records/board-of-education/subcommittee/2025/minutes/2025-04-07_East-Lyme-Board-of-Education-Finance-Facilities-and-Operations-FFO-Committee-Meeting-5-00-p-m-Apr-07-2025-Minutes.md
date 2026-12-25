@@ -4,12 +4,12 @@ board: board-of-education
 kind: minutes
 source_url: https://eastlymeschools.community.highbond.com/document/8751
 listing_page: https://eastlymeschools.community.highbond.com/Portal/MeetingInformation.aspx?Org=Cal&Id=538
-sha256: 0c7f4c0392fa7dcb424d95e135d9ffc292b373185bc1cb5f01e6940e8d0da326
+sha256: 97e75252565cbce2f996cd06b4ca4a28fb668b73dde91a2f0aed7869476f86f8
 text_method: html text
 first_seen_utc: 2026-11-26T02:59:15+00:00
 ---
 
-> Unofficial text copy made automatically from the Town's file. OCR may contain errors; the original is authoritative: https://github.com/GU57AV/east-lyme-records/releases/download/board-of-education-2025/2025-04-07_East-Lyme-Board-of-Education-Finance-Facilities-and-Operations-FFO-Committee-Meeting-5-00-p-m-Apr-07-2025-Minutes--0c7f4c0392fa.html
+> Unofficial text copy made automatically from the Town's file. OCR may contain errors; the original is authoritative: https://github.com/GU57AV/east-lyme-records/releases/download/board-of-education-2025/2025-04-07_East-Lyme-Board-of-Education-Finance-Facilities-and-Operations-FFO-Committee-Meeting-5-00-p-m-Apr-07-2025-Minutes--97e75252565c.html
 
 ```text
 East Lyme Board of Education Finance, Facilities, and Operations (FFO) Committee Meeting, 5:00 p.m. - Apr 07 2025 - Minutes - Html

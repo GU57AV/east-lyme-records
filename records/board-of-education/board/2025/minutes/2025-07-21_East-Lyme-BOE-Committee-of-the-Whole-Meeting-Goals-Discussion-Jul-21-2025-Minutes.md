@@ -4,12 +4,12 @@ board: board-of-education
 kind: minutes
 source_url: https://eastlymeschools.community.highbond.com/document/8727
 listing_page: https://eastlymeschools.community.highbond.com/Portal/MeetingInformation.aspx?Org=Cal&Id=522
-sha256: 67635345b11bdea6a55ade73a9918da71b73c671dda4893e04325f598463f6db
+sha256: 09e26de956ff30904c9ac487771673232db5ad53a891b7f882342df675b777f7
 text_method: html text
 first_seen_utc: 2026-11-26T02:49:48+00:00
 ---
 
-> Unofficial text copy made automatically from the Town's file. OCR may contain errors; the original is authoritative: https://github.com/GU57AV/east-lyme-records/releases/download/board-of-education-2025/2025-07-21_East-Lyme-BOE-Committee-of-the-Whole-Meeting-Goals-Discussion-Jul-21-2025-Minutes--67635345b11b.html
+> Unofficial text copy made automatically from the Town's file. OCR may contain errors; the original is authoritative: https://github.com/GU57AV/east-lyme-records/releases/download/board-of-education-2025/2025-07-21_East-Lyme-BOE-Committee-of-the-Whole-Meeting-Goals-Discussion-Jul-21-2025-Minutes--09e26de956ff.html
 
 ```text
 East Lyme BOE Committee of the Whole Meeting - Goals Discussion - Jul 21 2025 - Minutes - Html

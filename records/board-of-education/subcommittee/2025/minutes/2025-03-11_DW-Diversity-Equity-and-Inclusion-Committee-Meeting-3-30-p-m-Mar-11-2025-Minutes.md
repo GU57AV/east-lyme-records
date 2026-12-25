@@ -4,12 +4,12 @@ board: board-of-education
 kind: minutes
 source_url: https://eastlymeschools.community.highbond.com/document/3690
 listing_page: https://eastlymeschools.community.highbond.com/Portal/MeetingInformation.aspx?Org=Cal&Id=50
-sha256: d048be1a38d92f4eb10228f8b431a56ee201c9d2c036f9f6632d4650d10cbd88
+sha256: 36a348f33fb3d30c317f3d8480c56525a98eaf2c981fc09e92b219450d6eef63
 text_method: html text
 first_seen_utc: 2026-11-26T03:00:36+00:00
 ---
 
-> Unofficial text copy made automatically from the Town's file. OCR may contain errors; the original is authoritative: https://github.com/GU57AV/east-lyme-records/releases/download/board-of-education-2025/2025-03-11_DW-Diversity-Equity-and-Inclusion-Committee-Meeting-3-30-p-m-Mar-11-2025-Minutes--d048be1a38d9.html
+> Unofficial text copy made automatically from the Town's file. OCR may contain errors; the original is authoritative: https://github.com/GU57AV/east-lyme-records/releases/download/board-of-education-2025/2025-03-11_DW-Diversity-Equity-and-Inclusion-Committee-Meeting-3-30-p-m-Mar-11-2025-Minutes--36a348f33fb3.html
 
 ```text
 DW Diversity, Equity and Inclusion Committee Meeting, 3:30 p.m. - Mar 11 2025 - Minutes - Html

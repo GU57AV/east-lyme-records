@@ -4,12 +4,12 @@ board: board-of-education
 kind: minutes
 source_url: https://eastlymeschools.community.highbond.com/document/8750
 listing_page: https://eastlymeschools.community.highbond.com/Portal/MeetingInformation.aspx?Org=Cal&Id=537
-sha256: 4c009e2441031dae37bb55a72419258b498757988b0688484ada0911ca91d2b6
+sha256: 38d0767246088df9789c0fb79cb7d4742d22627b773d1d4dcca3bc4caa3ebcea
 text_method: html text
 first_seen_utc: 2026-11-26T02:58:35+00:00
 ---
 
-> Unofficial text copy made automatically from the Town's file. OCR may contain errors; the original is authoritative: https://github.com/GU57AV/east-lyme-records/releases/download/board-of-education-2025/2025-04-07_East-Lyme-Board-of-Education-Regular-Meeting-6-00-p-m-Apr-07-2025-Minutes--4c009e244103.html
+> Unofficial text copy made automatically from the Town's file. OCR may contain errors; the original is authoritative: https://github.com/GU57AV/east-lyme-records/releases/download/board-of-education-2025/2025-04-07_East-Lyme-Board-of-Education-Regular-Meeting-6-00-p-m-Apr-07-2025-Minutes--38d076724608.html
 
 ```text
 East Lyme Board of Education Regular Meeting, 6:00 p.m. - Apr 07 2025 - Minutes - Html

@@ -4,12 +4,12 @@ board: board-of-education
 kind: minutes
 source_url: https://eastlymeschools.community.highbond.com/document/8746
 listing_page: https://eastlymeschools.community.highbond.com/Portal/MeetingInformation.aspx?Org=Cal&Id=536
-sha256: 16f50762b1c2a6d9cc0e4efb74e6be09917293aecdc7560d41e9971e62ecb4d4
+sha256: c5b7b69db0ab94e0647ce54d8140ff7edbf0991e634f1307f994e9b40183a49a
 text_method: html text
 first_seen_utc: 2026-11-26T02:57:54+00:00
 ---
 
-> Unofficial text copy made automatically from the Town's file. OCR may contain errors; the original is authoritative: https://github.com/GU57AV/east-lyme-records/releases/download/board-of-education-2025/2025-04-08_East-Lyme-Board-of-Education-High-School-Vision-Committee-Meeting-5-00-p-m-Apr-08-2025-Minutes--16f50762b1c2.html
+> Unofficial text copy made automatically from the Town's file. OCR may contain errors; the original is authoritative: https://github.com/GU57AV/east-lyme-records/releases/download/board-of-education-2025/2025-04-08_East-Lyme-Board-of-Education-High-School-Vision-Committee-Meeting-5-00-p-m-Apr-08-2025-Minutes--c5b7b69db0ab.html
 
 ```text
 East Lyme Board of Education High School Vision Committee Meeting, 5:00 p.m. - Apr 08 2025 - Minutes - Html

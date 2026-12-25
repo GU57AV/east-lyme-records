@@ -11,18 +11,24 @@
   "first_seen_utc": "2026-11-26T02:52:30+00:00",
   "seen_in_initial_import": true,
   "not_on_site_at_utc": null,
-  "sha256": "1409de0153577e1fa818d0641948c4a24a01b97df07487ccecdc0589dca58ea3",
-  "bytes": 25589,
+  "sha256": "b9905b343de83129a8a46630bdfc53abc75d0ee6d655216b71c764a5ef4ff389",
+  "bytes": 25683,
   "pages": null,
   "http_last_modified": null,
   "etag": null,
   "text_method": "html text",
-  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/board-of-education-2025/2025-06-02_East-Lyme-Board-of-Education-Regular-Meeting-6-00-p-m-Jun-02-2025-Minutes--1409de015357.html",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/board-of-education-2025/2025-06-02_East-Lyme-Board-of-Education-Regular-Meeting-6-00-p-m-Jun-02-2025-Minutes--b9905b343de8.html",
   "versions": [
     {
       "sha256": "1409de0153577e1fa818d0641948c4a24a01b97df07487ccecdc0589dca58ea3",
       "bytes": 25589,
       "retrieved_utc": "2026-11-26T02:52:30+00:00",
+      "http_last_modified": null
+    },
+    {
+      "sha256": "b9905b343de83129a8a46630bdfc53abc75d0ee6d655216b71c764a5ef4ff389",
+      "bytes": 25683,
+      "retrieved_utc": "2026-12-25T20:36:02+00:00",
       "http_last_modified": null
     }
   ],

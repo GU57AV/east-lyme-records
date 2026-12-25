@@ -11,18 +11,24 @@
   "first_seen_utc": "2026-11-26T02:54:52+00:00",
   "seen_in_initial_import": true,
   "not_on_site_at_utc": null,
-  "sha256": "8c4df0f837ac1b03eb5ee702ad0ed93adb59efa900f792930070880f3b8d4301",
-  "bytes": 5661,
+  "sha256": "f9263ca25aa614ad74be83709f7fc46a7f6190bd38e607faddcf95ae2e10c020",
+  "bytes": 5755,
   "pages": null,
   "http_last_modified": null,
   "etag": null,
   "text_method": "html text",
-  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/board-of-education-2025/2025-05-19_BOE-Climate-Culture-Innovation-CCI-Committee-Meeting-CANCELLED-May-19-2025-Agenda--8c4df0f837ac.html",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/board-of-education-2025/2025-05-19_BOE-Climate-Culture-Innovation-CCI-Committee-Meeting-CANCELLED-May-19-2025-Agenda--f9263ca25aa6.html",
   "versions": [
     {
       "sha256": "8c4df0f837ac1b03eb5ee702ad0ed93adb59efa900f792930070880f3b8d4301",
       "bytes": 5661,
       "retrieved_utc": "2026-11-26T02:54:52+00:00",
+      "http_last_modified": null
+    },
+    {
+      "sha256": "f9263ca25aa614ad74be83709f7fc46a7f6190bd38e607faddcf95ae2e10c020",
+      "bytes": 5755,
+      "retrieved_utc": "2026-12-25T20:38:24+00:00",
       "http_last_modified": null
     }
   ],
