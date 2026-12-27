@@ -4,12 +4,12 @@ board: board-of-education
 kind: agendas
 source_url: https://eastlymeschools.community.highbond.com/document/3975
 listing_page: https://eastlymeschools.community.highbond.com/Portal/MeetingInformation.aspx?Org=Cal&Id=62
-sha256: 7f69b3441d94eb93601c33d43384a143968bcd826ed3df3e79db7155ccf3ce94
+sha256: 01ca459493b7ec81c16dbe3e7a171fdd2d392ec4ab074713872f5c62b01bd2c0
 text_method: html text
 first_seen_utc: 2026-11-26T03:08:21+00:00
 ---
 
-> Unofficial text copy made automatically from the Town's file. OCR may contain errors; the original is authoritative: https://github.com/GU57AV/east-lyme-records/releases/download/board-of-education-2025/2025-01-27_East-Lyme-Board-of-Education-Special-Meeting-EL-Salem-Cooperative-Committee-Meeting-5-00-p-m-Jan-27-2025-Agenda--7f69b3441d94.html
+> Unofficial text copy made automatically from the Town's file. OCR may contain errors; the original is authoritative: https://github.com/GU57AV/east-lyme-records/releases/download/board-of-education-2025/2025-01-27_East-Lyme-Board-of-Education-Special-Meeting-EL-Salem-Cooperative-Committee-Meeting-5-00-p-m-Jan-27-2025-Agenda--01ca459493b7.html
 
 ```text
 East Lyme Board of Education Special Meeting - EL/Salem Cooperative Committee Meeting, 5:00 p.m. - Jan 27 2025 - Agenda - Html

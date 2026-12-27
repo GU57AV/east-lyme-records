@@ -11,18 +11,24 @@
   "first_seen_utc": "2026-11-26T03:08:41+00:00",
   "seen_in_initial_import": true,
   "not_on_site_at_utc": null,
-  "sha256": "2b07d851d93086f71f653a45ba48ffc429c3be310c625e3e1854e40ac1e1345f",
-  "bytes": 19376,
+  "sha256": "2d3f376c9dddd833321c3bf033118d9fc8bbe56e01afc588cc1838d63592999b",
+  "bytes": 19470,
   "pages": null,
   "http_last_modified": null,
   "etag": null,
   "text_method": "html text",
-  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/board-of-education-2025/2025-01-27_East-Lyme-Board-of-Education-Special-Meeting-EL-Salem-Cooperative-Committee-Meeting-5-00-p-m-Jan-27-2025-Minutes--2b07d851d930.html",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/board-of-education-2025/2025-01-27_East-Lyme-Board-of-Education-Special-Meeting-EL-Salem-Cooperative-Committee-Meeting-5-00-p-m-Jan-27-2025-Minutes--2d3f376c9ddd.html",
   "versions": [
     {
       "sha256": "2b07d851d93086f71f653a45ba48ffc429c3be310c625e3e1854e40ac1e1345f",
       "bytes": 19376,
       "retrieved_utc": "2026-11-26T03:08:41+00:00",
+      "http_last_modified": null
+    },
+    {
+      "sha256": "2d3f376c9dddd833321c3bf033118d9fc8bbe56e01afc588cc1838d63592999b",
+      "bytes": 19470,
+      "retrieved_utc": "2026-12-26T23:13:57+00:00",
       "http_last_modified": null
     }
   ],
