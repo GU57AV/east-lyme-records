@@ -5,6 +5,7 @@ Unofficial archive, newest meeting first. **Date** is the meeting date taken fro
 
 | Date | Body | Type | Document | Text | Original | Archived |
 |---|---|---|---|---|---|---|
+| Jan 5, 2027 | Board | agendas | IWA January 5 2027 Agenda (pdf) | [text](board/2027/agendas/2027-01-05_IWA-January-5-2027-Agenda.md) | [original](https://github.com/GU57AV/east-lyme-records/releases/download/inland-wetlands-agency-2027/2027-01-05_IWA-January-5-2027-Agenda--02f0c0d11217.pdf) | 2026-12-28 |
 | Dec 1, 2026 | Board | agendas | IWA December 1 2026 Agenda (pdf) | [text](board/2026/agendas/2026-12-01_IWA-December-1-2026-Agenda.md) | [original](https://github.com/GU57AV/east-lyme-records/releases/download/inland-wetlands-agency-2026/2026-12-01_IWA-December-1-2026-Agenda--8093b6a65279.pdf) | 2026-11-25 |
 | Dec 1, 2026 | Board | minutes | IWA December 1 2026 Minutes (pdf) | [text](board/2026/minutes/2026-12-01_IWA-December-1-2026-Minutes.md) | [original](https://github.com/GU57AV/east-lyme-records/releases/download/inland-wetlands-agency-2026/2026-12-01_IWA-December-1-2026-Minutes--5f9c49c64928.pdf) | 2026-12-04 |
 | Nov 9, 2026 | Board | agendas | IWA November 9 2026 3rd Amended Special Meeting Agenda (pdf) | [text](board/2026/agendas/2026-11-09_IWA-November-9-2026-3rd-Amended-Special-Meeting-Agenda.md) | [original](https://github.com/GU57AV/east-lyme-records/releases/download/inland-wetlands-agency-2026/2026-11-09_IWA-November-9-2026-3rd-Amended-Special-Meeting-Agenda--f8dcf48c7fc7.pdf) | 2026-11-25 |
