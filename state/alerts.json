@@ -35,7 +35,7 @@
   "zoning-commission"
  ],
  "calendar_seeded": "2026-11-24T17:08:30+00:00",
- "digest_announced": "2026-W51",
+ "digest_announced": "2026-W52",
  "flags": [
   "cal-noagenda:brookside-farm-museum-commission:2024-02-28:4233|Meeting on the Town calendar; no agenda found",
   "cal-noagenda:brookside-farm-museum-commission:2024-03-27:4234|Meeting on the Town calendar; no agenda found",
@@ -130,6 +130,7 @@
   "missing-minutes:inland-wetlands-agency:False:2026-08-29:meeting|No minutes found more than 8 days after the meeting",
   "missing-minutes:inland-wetlands-agency:False:2026-10-03:meeting|No minutes found more than 8 days after the meeting",
   "missing-minutes:inland-wetlands-agency:False:2026-11-28:meeting|No minutes found more than 8 days after the meeting",
+  "missing-minutes:inland-wetlands-agency:False:2026-12-19:meeting|No minutes found more than 8 days after the meeting",
   "missing-minutes:niantic-river-watershed-committee:False:2025-12-04:meeting|No minutes found more than 8 days after the meeting",
   "missing-minutes:niantic-river-watershed-committee:False:2026-10-01:meeting|No minutes found more than 8 days after the meeting",
   "missing-minutes:niantic-river-watershed-committee:False:2026-11-05:meeting|No minutes found more than 8 days after the meeting",
