@@ -555,7 +555,7 @@ def build(out, base):
     toggle = "".join(f'<button type="button" class="ptab" data-period="{i}" aria-pressed="{"true" if i == 0 else "false"}">'
                      f'{esc(label)}</button>' for i, (label, _) in enumerate(periods))
     bcards = "".join(bcard(b) for b in sorted(blist, key=lambda b: -counts[b]))
-    home = HOME_BODY.format(mill=home_mill(), recap=latest_budget(), recap_top=latest_recap(), budget_banner=budget_banner(), numbers=numbers_band(docs, periods, site), n=f"{len(docs):,}", nb=len(blist), added=f"{added30:,}", fy=first_year, ly=today.year,
+    home = HOME_BODY.format(mill=home_mill(), recap=latest_recap() + latest_budget(), budget_banner=budget_banner(), numbers=numbers_band(docs, periods, site), n=f"{len(docs):,}", nb=len(blist), added=f"{added30:,}", fy=first_year, ly=today.year,
                             cards=cards, bcards=bcards, asof=esc(site.built), toggle=toggle)
     site.write("/", SITE_NAME, home)
 
@@ -1474,7 +1474,7 @@ HOME_BODY = """
 <h1>What is East Lyme deciding?</h1>
 <p class="lede">Every agenda and set of minutes from the Town's boards and commissions and the Board of Education,
 saved the moment they're posted and kept even if they're later changed or taken down. Every page links to the original.</p>
-{recap_top}<form action="/search/" class="big-search" role="search">
+<form action="/search/" class="big-search" role="search">
 <label for="hq">Find a document</label>
 <div><input id="hq" name="q" type="search" placeholder="e.g. zoning minutes 2026, budget, Niantic" aria-label="Search">
 <button>Search</button></div></form>
@@ -1485,10 +1485,11 @@ saved the moment they're posted and kept even if they're later changed or taken 
 <div class="stat"><b>{fy}–{ly}</b><span>years of meetings covered</span></div>
 </div>
 </section>
-{budget_banner}{numbers}<section class="band">
+<section class="band thisweek">
 <div class="band-head"><h2>This week</h2><span class="asof">Updated {asof}</span></div>
 {recap}<div class="cards">{cards}</div>
 </section>
+{budget_banner}{numbers}
 <section class="band">
 <div class="band-head"><h2>Boards and commissions</h2><a class="asof" href="/records/">Full list</a></div>
 <p class="small scorenote"><b>Grades</b> show the share of each board's agendas and minutes posted on time, from the

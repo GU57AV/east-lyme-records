@@ -348,6 +348,5 @@ a.stat.millcard:hover { border-color: var(--rust-hi); }
 .mill-log li { padding: .55rem 0; border-top: 1px solid var(--line); }
 .mill-log li:last-child { border-bottom: 1px solid var(--line); }
 
-/* Newest weekly recap, under the home page intro */
-.hero-main .recap { margin: 1rem 0 1.2rem; }
-.hero-main .recap h3 { font-size: 1.15rem; }
+/* This week (weekly recap + new documents) sits right under the home page intro */
+.band.thisweek { margin-top: .5rem; }
