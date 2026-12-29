@@ -465,9 +465,9 @@ and its time, on a public Bitcoin block explorer. Every proof is listed on the
 <!-- proofs:start -->
 | Manifest | Documents | Bitcoin block | Block time | Proof |
 |---|---|---|---|---|
-| [2026-12-28T232106Z](manifests/2026-12-28T232106Z.txt) | 14598 | pending (usually confirms within a few hours) | | [.ots](manifests/2026-12-28T232106Z.txt.ots) |
-| [2026-12-28T224346Z](manifests/2026-12-28T224346Z.txt) | 14597 | pending (usually confirms within a few hours) | | [.ots](manifests/2026-12-28T224346Z.txt.ots) |
-| [2026-12-27T011451Z](manifests/2026-12-27T011451Z.txt) | 14597 | [981,770](https://mempool.space/block/981770) | 2026-12-27 01:36 UTC | [.ots](manifests/2026-12-27T011451Z.txt.ots) |
+| [2026-12-29T103658Z](manifests/2026-12-29T103658Z.txt) | 14599 | pending (usually confirms within a few hours) | | [.ots](manifests/2026-12-29T103658Z.txt.ots) |
+| [2026-12-28T232106Z](manifests/2026-12-28T232106Z.txt) | 14598 | [982,077](https://mempool.space/block/982077) | 2026-12-28 23:47 UTC | [.ots](manifests/2026-12-28T232106Z.txt.ots) |
+| [2026-12-28T224346Z](manifests/2026-12-28T224346Z.txt) | 14597 | [982,077](https://mempool.space/block/982077) | 2026-12-28 23:47 UTC | [.ots](manifests/2026-12-28T224346Z.txt.ots) |
 
 [All proofs](manifests/PROOFS.md)
 <!-- proofs:end -->

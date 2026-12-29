@@ -6,7 +6,7 @@
 | [East Lyme Town Meetings](town-meetings/INDEX.md) | 186 | complete |
 | [East Lyme Zoning Commission](zoning-commission/INDEX.md) | 2012 | complete |
 | [East Lyme Planning Commission](planning-commission/INDEX.md) | 672 | complete |
-| [East Lyme Board of Finance](board-of-finance/INDEX.md) | 877 | complete |
+| [East Lyme Board of Finance](board-of-finance/INDEX.md) | 878 | complete |
 | [East Lyme Board of Police Commissioners](police-commission/INDEX.md) | 376 | complete |
 | [East Lyme Board of Education](board-of-education/INDEX.md) | 1515 | complete |
 | [East Lyme Zoning Board of Appeals](zoning-board-of-appeals/INDEX.md) | 141 | complete |

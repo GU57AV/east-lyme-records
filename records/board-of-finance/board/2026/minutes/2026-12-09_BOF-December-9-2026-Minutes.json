@@ -1,0 +1,29 @@
+{
+  "board": "board-of-finance",
+  "kind": "minutes",
+  "year": "2026",
+  "subcommittee": false,
+  "link_text": "BOF December 9 2026 Minutes (pdf)",
+  "filename": "BOF-December-9-2026-Minutes.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2026/12/BOF-December-9-2026-Minutes.pdf",
+  "listing_page": "https://eltownhall.com/government/boards-commissions/board-of-finance/board-of-finance-2026-minutes/",
+  "upload_folder": "2026-12",
+  "first_seen_utc": "2026-12-29T08:28:34+00:00",
+  "seen_in_initial_import": false,
+  "not_on_site_at_utc": "2026-12-28T02:23:57+00:00",
+  "sha256": "0cd22f8bf104b48b7715eab6ae6d687d742edb08aa446872465d70b3daf02be8",
+  "bytes": 119624,
+  "pages": 0,
+  "http_last_modified": "Mon, 28 Dec 2026 19:48:25 GMT",
+  "etag": "\"17c0233-1d348-663b6f4f64ee1\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/board-of-finance-2026/2026-12-09_BOF-December-9-2026-Minutes--0cd22f8bf104.pdf",
+  "versions": [
+    {
+      "sha256": "0cd22f8bf104b48b7715eab6ae6d687d742edb08aa446872465d70b3daf02be8",
+      "bytes": 119624,
+      "retrieved_utc": "2026-12-29T08:28:34+00:00",
+      "http_last_modified": "Mon, 28 Dec 2026 19:48:25 GMT"
+    }
+  ]
+}

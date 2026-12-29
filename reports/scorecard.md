@@ -1,19 +1,19 @@
 # Transparency scorecard
 
-_Updated Dec 28, 2026 7:30 AM ET. Unofficial and automatic._
+_Updated Dec 29, 2026 5:37 AM ET. Unofficial and automatic._
 
 How reliably and how promptly each board posts agendas and minutes, for boards whose records this archive has fully imported. Connecticut's Freedom of Information Act (CGS § 1-225) requires agendas at least 24 hours before a meeting and minutes within seven days after it.
 
 ## Last 12 months
 
-Meetings from Dec 28, 2025 through yesterday.
+Meetings from Dec 29, 2025 through yesterday.
 
 | Board | Meeting days | Agenda found | Agenda 24 h ahead | Minutes found | Minutes within 7 days | Median days to minutes | Open flags |
 |---|---|---|---|---|---|---|---|
 | Aquifer Protection Agency | 1 | 100% (1/1) | 100% (1/1) | 100% (1/1) | 100% (1/1) | 4 | 0 |
 | Board of Assessment Appeals | 3 | 67% (2/3) | 100% (2/2) | 100% (3/3) | 33% (1/3) | 9 | 0 |
 | Board of Education | 42 | 100% (42/42) | 100% (21/21) | 93% (39/42) | 100% (14/14) | 4.5 | 1 |
-| Board of Finance | 24 | 100% (24/24) | 96% (23/24) | 96% (23/24) | 13% (3/23) | 15 | 1 |
+| Board of Finance | 24 | 100% (24/24) | 96% (23/24) | 100% (24/24) | 12% (3/24) | 15 | 1 |
 | Board of Police Commissioners | 14 | 100% (14/14) | 100% (14/14) | 100% (14/14) | 100% (14/14) | 3 | 3 |
 | Board of Selectmen | 29 | 100% (29/29) | 100% (29/29) | 100% (29/29) | 86% (24/28) | 6 | 1 |
 | Brookside Farm Museum Commission | 3 | 67% (2/3) | 100% (2/2) | 67% (2/3) | 0% (0/2) | 17 | 15 |
@@ -46,7 +46,7 @@ Meetings from Dec 28, 2025 through yesterday.
 | Aquifer Protection Agency | 2 | 100% (2/2) | 100% (2/2) | 100% (2/2) | 100% (2/2) | 4 | 0 |
 | Board of Assessment Appeals | 9 | 89% (8/9) | 100% (8/8) | 100% (9/9) | 56% (5/9) | 7 | 0 |
 | Board of Education | 108 | 100% (108/108) | 100% (28/28) | 90% (97/108) | 100% (15/15) | 5 | 1 |
-| Board of Finance | 63 | 97% (61/63) | 97% (59/61) | 98% (62/63) | 15% (9/61) | 12 | 1 |
+| Board of Finance | 63 | 97% (61/63) | 97% (59/61) | 100% (63/63) | 15% (9/62) | 12 | 1 |
 | Board of Police Commissioners | 52 | 94% (49/52) | 98% (48/49) | 94% (49/52) | 100% (49/49) | 3 | 3 |
 | Board of Selectmen | 88 | 99% (87/88) | 100% (87/87) | 99% (87/88) | 87% (75/86) | 6 | 1 |
 | Brookside Farm Museum Commission | 21 | 57% (12/21) | 92% (11/12) | 62% (13/21) | 69% (9/13) | 6 | 15 |
@@ -121,7 +121,7 @@ Meetings from Dec 28, 2025 through yesterday.
 - Wed Sep 9, 2026 — Board of Finance: current minutes file uploaded after 29 days ([document](../records/board-of-finance/board/2026/agendas/2026-09-09_BOF-September-9-2026-Agenda-With-Zoom-Link.md))
 - Wed Oct 14, 2026 — Board of Finance: current minutes file uploaded after 27 days ([document](../records/board-of-finance/board/2026/agendas/2026-10-14_BOF-October-14-2026-Agenda-With-Zoom-Link.md))
 - Thu Nov 12, 2026 — BOF Hybrid Meeting: current minutes file uploaded after 11 days ([document](../records/board-of-finance/board/2026/agendas/2026-11-12_BOF-November-12-2026-Agenda-with-Zoom-Link.md))
-- Wed Dec 9, 2026 — Board of Finance: no minutes found ([document](../records/board-of-finance/board/2026/agendas/2026-12-09_BOF-December-9-2026-Agenda-With-Zoom-Link.md))
+- Wed Dec 9, 2026 — Board of Finance: minutes appeared after 20 days ([document](../records/board-of-finance/board/2026/agendas/2026-12-09_BOF-December-9-2026-Agenda-With-Zoom-Link.md))
 
 </details>
 
