@@ -464,7 +464,13 @@ def run(args) -> int:
             }
             new_meta.update(d.get("extra", {}))
             side.write_text(json.dumps(new_meta, indent=2) + "\n", encoding="utf-8")
-            write_text_copy(folder / f"{stem}.md", new_meta, text)
+            old_md = folder / f"{stem}.md"
+            if meta and old_md.exists() and meta.get("sha256"):
+                # Keep the replaced version's text for the document auditor (archiver/changes.py).
+                keep = ROOT / "versions" / f"{old_md.relative_to(ROOT).with_suffix('')}--{meta['sha256'][:12]}.md"
+                keep.parent.mkdir(parents=True, exist_ok=True)
+                keep.write_text(old_md.read_text(encoding="utf-8"), encoding="utf-8")
+            write_text_copy(old_md, new_meta, text)
             (brep["changed"] if meta else brep["new"]).append(
                 f"{d['link_text'] or c['filename']} — {d['url']}")
             log(f"  {'changed' if meta else 'new'}: {d['url']} ({method})")
