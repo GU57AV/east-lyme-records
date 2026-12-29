@@ -453,7 +453,7 @@ def build(out, base):
                    "<h1>Reports</h1><p>Produced automatically from the archive and updated with every run.</p>"
                    f"<ul>{items}</ul>"
                    + (f'<h2>Weekly recaps</h2><p class="small">Written automatically from the week\'s agendas and '
-                      f'minutes and checked before publishing. <a href="/reports/recap/">About the recaps</a> · <a href="/recap.xml">RSS feed</a></p>'
+                      f'minutes and published automatically; every statement links to its source. <a href="/reports/recap/">About the recaps</a> · <a href="/recap.xml">RSS feed</a></p>'
                       f"<ul>{rec}</ul>" if rec else "")
                    + (f'<h2>Budget updates</h2><p class="small">What changed when new Town or school budget documents '
                       f'were posted, and what explanation the documents give. Written automatically and checked before '
@@ -580,7 +580,7 @@ def build(out, base):
 
 def build_recap_feed(site):
     """RSS feed of the published weekly recaps (reports/recap/), newest first, with each recap's full text and
-    absolute links, at /recap.xml. Rebuilt with the site, so a recap enters the feed when its pull request is merged."""
+    absolute links, at /recap.xml. Rebuilt with the site, so a recap enters the feed as soon as it reaches main."""
     from email.utils import format_datetime
     files = sorted((ROOT / "reports" / "recap").glob("20*-W*.md"), reverse=True)[:20]
     items = []
@@ -601,7 +601,7 @@ def build_recap_feed(site):
     xml = ('<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0"><channel>'
            f"<title>East Lyme Watch: weekly recap</title><link>{esc(site.base)}/reports/recap/</link>"
            "<description>A short article each week about what East Lyme's boards and commissions did, drafted "
-           "automatically from the meeting agendas and minutes and checked before publishing. Unofficial; the "
+           "automatically from the meeting agendas and minutes and published without an editor's review. Unofficial; the "
            "Town's records are the official source.</description><language>en-us</language>"
            + "".join(items) + "</channel></rss>\n")
     (site.out / "recap.xml").write_text(xml, encoding="utf-8")
@@ -1369,8 +1369,8 @@ def latest_budget():
 
 
 def latest_recap():
-    """Home page block for the newest weekly recap (reports/recap/). Recaps reach main only when the editor
-    merges the pull request with the draft, so whatever is here has been approved."""
+    """Home page block for the newest weekly recap (reports/recap/). A draft whose every passage cites a source
+    is pushed straight to main by the weekly task; a flagged draft waits in a pull request for the editor."""
     files = sorted((ROOT / "reports" / "recap").glob("20*-W*.md"), reverse=True)
     if not files:
         return ""
@@ -1380,7 +1380,7 @@ def latest_recap():
     m = re.search(r"^## Highlights[ \t]*\n(.*?)(?=^## |\Z)", text, re.M | re.S)
     hl = rewrite_links(rel, md_to_html(m.group(1).strip())) if m else ""
     url = site_path(rel)
-    return (f'<div class="recap"><p class="kicker">Weekly recap · written automatically, checked before publishing</p>'
+    return (f'<div class="recap"><p class="kicker">Weekly recap · written and published automatically</p>'
             f'<h3><a href="{url}">{esc(title)}</a></h3>{hl}'
             f'<p class="small"><a href="{url}">Read the recap</a> (numbers in brackets link to each source) · '
             f'<a href="/reports/recap/">All recaps</a> · <a href="/recap.xml">RSS feed</a></p></div>')

@@ -8,11 +8,13 @@ Two steps around a writer (Claude, run weekly as a Claude Code scheduled task in
           and writes a brief: the writing rules, then every document as a numbered source [S1], [S2], ...
   finish  reads the writer's draft, turns its [S#] tags into numbered links to the archive pages, marks
           every line that has no source, writes reports/recap/<week>.md and the index, and a description
-          for the pull request. Nothing is published until the editor merges that pull request.
+          for the pull request. A draft with no flagged lines is published straight to main; a flagged one goes
+          to a pull request for the editor.
 
 Usage:
   python archiver/recap.py brief [--week 2026-W49] [--out recap-brief.md]   (also writes recap-brief.json)
   python archiver/recap.py finish --brief recap-brief.md --body draft.md [--pr-body pr.md]
+          (exits 5 if any passage has no source or an unknown tag)
   python archiver/recap.py videos      (run by the archive workflow: saves new meeting videos to state/videos.json)
 --week defaults to the last full week before today. "brief" exits with code 3 if the week had no meetings.
 """
@@ -401,8 +403,9 @@ def write_page(meta: dict, body: str) -> str:
     now = dt.datetime.now(ET)
     L = [f"# This week in East Lyme: {span(monday)}", "",
          "> **Written automatically.** An AI model (Claude, by Anthropic) drafted this recap from the agendas and "
-         "minutes linked in it; numbers in brackets link to the document each statement comes from. The site's "
-         "editor checked the draft before publishing, but it can still contain mistakes. The Town's own records "
+         "minutes linked in it; numbers in brackets link to the document each statement comes from. Every statement "
+         "is checked automatically for a source, but the recap is published without an editor's review and can "
+         "contain mistakes. The Town's own records "
          "are the official source. Unofficial; not affiliated with the Town of East Lyme.", "",
          body, "", "## Documents and videos", "",
          "| Meeting | Agenda | Minutes | Video |", "|---|---|---|---|"]
@@ -430,8 +433,8 @@ def write_index() -> None:
     (OUT / "README.md").write_text("\n".join(
         ["# Weekly recaps", "",
          "A short article each week about what East Lyme's boards and commissions did, drafted automatically by "
-         "an AI model from the meeting agendas and minutes in this archive and checked by the site's editor "
-         "before it is published. Every statement links to the document it comes from. For the full list of "
+         "an AI model from the meeting agendas and minutes in this archive and published automatically, without "
+         "an editor's review. Every statement is checked automatically for a source and links to the document it comes from. For the full list of "
          "documents posted each week, see the [weekly digests](../digest/README.md).", "",
          "**Follow by RSS:** paste [https://eastlyme.org/recap.xml](https://eastlyme.org/recap.xml) into any news-reader "
          "app, or into a free RSS-to-email service such as [follow.it](https://follow.it) to get each recap by email.",
@@ -514,7 +517,7 @@ def main() -> int:
           f"{len(flagged)} passage(s) without a source, {len(set(bad))} unknown tag(s).")
     for s in flagged:
         print("  no source:", s[:160])
-    return 0
+    return 5 if (flagged or bad) else 0  # 5: needs the editor (the draft goes to a pull request, not main)
 
 
 if __name__ == "__main__":
