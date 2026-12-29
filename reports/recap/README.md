@@ -4,5 +4,6 @@ A short article each week about what East Lyme's boards and commissions did, dra
 
 **Follow by RSS:** paste [https://eastlyme.org/recap.xml](https://eastlyme.org/recap.xml) into any news-reader app, or into a free RSS-to-email service such as [follow.it](https://follow.it) to get each recap by email.
 
+- [Week of Dec 14–20, 2026](2026-W51.md)
 - [Week of Dec 7–13, 2026](2026-W50.md)
 - [Week of Nov 30–Dec 6, 2026](2026-W49.md)
