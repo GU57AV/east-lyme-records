@@ -1,6 +1,6 @@
 # Changed documents
 
-When the Town replaces a file it has already posted, the archive keeps both versions. This page compares the text of each pair and summarizes what changed. It is produced automatically from the archive's text copies, which can contain OCR errors; open the two originals to confirm any change before relying on it. Many replacements are routine, such as draft minutes replaced with approved minutes or attachments added to a packet. The "What changed" summaries are written by an AI model from the two versions and labeled; the counts, excerpts and links below them are computed directly.
+When the Town replaces a file it has already posted, the archive keeps both versions. This page compares the text of each pair and summarizes what changed. It is produced automatically from the archive's text copies, which can contain OCR errors; open the two originals to confirm any change before relying on it. Many replacements are routine, such as draft minutes replaced with approved minutes or attachments added to a packet. The "What changed" summaries are written by an AI model from the two versions and labeled; the counts, excerpts and links below them are computed directly. The archive began watching the Town's pages in November 2026, so only replacements since then appear here; a file replaced or removed before then can't be compared.
 
 70 replacement(s) of 70 document(s): 1 with changed text, 69 with the same text in a re-saved file.
 

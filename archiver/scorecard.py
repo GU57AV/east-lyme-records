@@ -188,6 +188,13 @@ def write(data: dict, now: dt.datetime, cfg: dict) -> Path:
          "How reliably and how promptly each board posts agendas and minutes, for boards whose records this "
          "archive has fully imported. Connecticut's Freedom of Information Act (CGS § 1-225) requires agendas "
          "at least 24 hours before a meeting and minutes within seven days after it.", "",
+         "> **A limit on older timings.** This archive began watching the Town's pages in November 2026. For "
+         "documents posted since then, it knows when each one first appeared, and a board that posted draft minutes "
+         "on time keeps credit when the approved version replaces them. For anything posted earlier, the archive "
+         "can see only the file online now. If the Town later replaced a document, for example draft minutes with "
+         "the approved version, or removed an earlier draft, its timing may reflect the replacement, so older "
+         "figures can make a board look slower than it actually was. See [How to read this](#how-to-read-this) "
+         "for how those dates are handled.", "",
          "## Last 12 months", "", f"Meetings from {year_ago:%b %-d, %Y} through yesterday.", ""]
     L += table(data, year_ago) + ["", "## Since January 1, 2024", ""] + table(data, SINCE) + [""]
     L += ["## How to read this", "",
