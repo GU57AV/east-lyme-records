@@ -1,8 +1,10 @@
 # Transparency scorecard
 
-_Updated Dec 29, 2026 5:37 AM ET. Unofficial and automatic._
+_Updated Dec 29, 2026 1:03 PM ET. Unofficial and automatic._
 
 How reliably and how promptly each board posts agendas and minutes, for boards whose records this archive has fully imported. Connecticut's Freedom of Information Act (CGS § 1-225) requires agendas at least 24 hours before a meeting and minutes within seven days after it.
+
+> **A limit on older timings.** This archive began watching the Town's pages in November 2026. For documents posted since then, it knows when each one first appeared, and a board that posted draft minutes on time keeps credit when the approved version replaces them. For anything posted earlier, the archive can see only the file online now. If the Town later replaced a document, for example draft minutes with the approved version, or removed an earlier draft, its timing may reflect the replacement, so older figures can make a board look slower than it actually was. See [How to read this](#how-to-read-this) for how those dates are handled.
 
 ## Last 12 months
 
@@ -76,6 +78,7 @@ Meetings from Dec 29, 2025 through yesterday.
 - **Meeting days** are dates when the Town calendar, an agenda or minutes show the board meeting. A hearing and a meeting on the same date count once, and cancelled meetings are left out.
 - **Agenda found** counts an agenda or notice on the board's pages, or one linked from the Town calendar.
 - **Agenda 24 h ahead** and **minutes within 7 days** count only meetings where the posting time could be judged. For documents that appeared after this archive started watching, the archive's own checks show when they went up. For older files the server's file date is used: that is when the file was uploaded, and a file replaced later (for example draft minutes replaced by the approved version) shows the later date. When the Town website's upload folder shows the file first went up in an earlier month, that month is used instead, or the timing is left out if it can't settle the question. Even so, older figures can make a board look slower than it was.
+- **Replaced minutes don't count against a board.** When draft minutes are later replaced with the approved version, at the same address or under a new file name, the grade uses the earliest time the archive saw minutes for that meeting, so a board that posted draft minutes on time keeps its on-time mark. [Changed documents](document-changes.md) shows what each replacement changed.
 - **Draft minutes may not show.** If draft minutes were posted on time and later deleted when the approved version went up under a new file name, only the later file can be seen here (the archive can't see files removed before it started watching). "Current minutes file uploaded after N days" means the file online now; the Wayback Machine may show whether an earlier draft existed.
 - **Minutes found** counts only meetings more than eight days ago. A meeting that was announced but not held can show as missing minutes.
 - **Open flags** are this run's [deadline flags](compliance.md) for that board.
