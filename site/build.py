@@ -516,7 +516,7 @@ def build(out, base):
         f'<ul class="mini">{items(recent, 5)}</ul></div>'
         '<div class="card"><p class="kicker">Transparency</p><h3><a href="/reports/scorecard.html">Scorecard</a></h3>'
         '<p>How reliably each board posts agendas 24 hours ahead and minutes within 7 days, as state law requires.</p>'
-        '<p><a href="/reports/">All reports</a> · <a href="/changes/">Daily change logs</a></p></div>'
+        '<p><a href="/reports/">All reports</a> · <a href="/reports/document-changes.html">Changed documents</a> · <a href="/changes/">Daily change logs</a></p></div>'
         '<div class="card"><p class="kicker">The law</p><h3><a href="/charter_code/">Charter &amp; Code</a></h3>'
         '<p>The Town Charter and Code of Ordinances, with every section linkable, plus ordinances adopted since.</p>'
         '<p><a href="/charter_code/new-ordinances.html">New ordinances</a></p></div>'
