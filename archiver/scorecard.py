@@ -201,6 +201,10 @@ def write(data: dict, now: dt.datetime, cfg: dict) -> Path:
           "later date. When the Town website's upload folder shows the file first went up in an earlier month, "
           "that month is used instead, or the timing is left out if it can't settle the question. Even so, "
           "older figures can make a board look slower than it was.",
+          "- **Replaced minutes don't count against a board.** When draft minutes are later replaced with the "
+          "approved version, at the same address or under a new file name, the grade uses the earliest time the "
+          "archive saw minutes for that meeting, so a board that posted draft minutes on time keeps its on-time mark. "
+          "[Changed documents](document-changes.md) shows what each replacement changed.",
           "- **Draft minutes may not show.** If draft minutes were posted on time and later deleted when the "
           "approved version went up under a new file name, only the later file can be seen here (the archive can't "
           "see files removed before it started watching). \"Current minutes file uploaded after N days\" means "

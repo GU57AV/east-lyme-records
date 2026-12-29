@@ -1,6 +1,6 @@
 # Changed documents
 
-When the Town replaces a file it has already posted, the archive keeps both versions. This page compares the text of each pair and summarizes what changed. It is produced automatically from the archive's text copies, which can contain OCR errors; open the two originals to confirm any change before relying on it.
+When the Town replaces a file it has already posted, the archive keeps both versions. This page compares the text of each pair and summarizes what changed. It is produced automatically from the archive's text copies, which can contain OCR errors; open the two originals to confirm any change before relying on it. Many replacements are routine, such as draft minutes replaced with approved minutes or attachments added to a packet. The "What changed" summaries are written by an AI model from the two versions and labeled; the counts, excerpts and links below them are computed directly.
 
 70 replacement(s) of 70 document(s): 1 with changed text, 69 with the same text in a re-saved file.
 
@@ -9,6 +9,8 @@ When the Town replaces a file it has already posted, the archive keeps both vers
 ### Board of Education Regular Meeting - Dec 07 2026 - Agenda Packet
 
 Board: board-of-education · other · first version saved Dec 4, 2026, replacement found Dec 21, 2026 · content changed
+
+**What changed:** The minutes of the Board's November 16 meeting included in the packet were replaced. The first version had rough shorthand notes of public comment and reports; the new version has the finished minutes, with fuller summaries of public comment, staff and student reports, the 2027/28 budget discussion, a wireless access point budget transfer, and the 8-0 vote. The rest of the packet is unchanged apart from page numbers. _(Draft or rough minutes replaced with the approved (or finished) minutes; expected. Summary written by an AI model.)_
 
 282 word(s) removed and 1340 added in 81 place(s); 97% of the text is the same. 201 page or item number(s) also shifted (not listed). Figures and dates removed: sept 20, 4.97 %, 11/30/26. Added: December 7, 2026, 6:00 p.m., September 20, 8-0, November 30, December 3, 50%, $83,411, December 10, December 1.
 

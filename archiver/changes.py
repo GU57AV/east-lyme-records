@@ -9,7 +9,18 @@ The text of each earlier version is kept in versions/ (the crawler saves it ther
 text copy). For changes found before that folder existed, the old text is recovered once from the git history.
 
   python archiver/changes.py            rebuild the report
+  python archiver/changes.py brief [--out /tmp/changes-brief.md]
+          write a brief of the changes that have no plain-English summary yet (exit 3: none)
+  python archiver/changes.py apply --brief /tmp/changes-brief.md --records summaries.json
+          check the writer's summaries, save them to reports/document-changes-summaries.json and rebuild the report
+          (exit 5: some summaries were rejected; the accepted ones are still saved)
+
+The plain-English summaries are written by an AI model from the brief (the scheduled task that runs `brief` and
+`apply` each day) and shown on the page labeled as such.
 """
+
+import argparse
+import sys
 
 import datetime as dt
 import difflib
@@ -22,6 +33,17 @@ ROOT = Path(__file__).resolve().parent.parent
 VERSIONS = ROOT / "versions"
 OUT_MD = ROOT / "reports" / "document-changes.md"
 OUT_JSON = ROOT / "reports" / "document-changes.json"
+SUMMARIES = ROOT / "reports" / "document-changes-summaries.json"
+CATEGORIES = {
+    "approved-minutes": "Draft or rough minutes replaced with the approved (or finished) minutes",
+    "material-added": "Material added, such as attachments, reports or later minutes",
+    "material-removed": "Material removed",
+    "correction": "Corrections or revisions to existing wording, names or figures",
+    "agenda-change": "Agenda items added, removed or changed",
+    "ocr-or-formatting": "Differences in text extraction or layout only; the content appears the same",
+    "other": "Other",
+}
+EXPECTED = {"approved-minutes", "material-added", "ocr-or-formatting"}
 SITE = "https://github.com/GU57AV/east-lyme-records"
 
 NUM = re.compile(r"\$\s?\d[\d,]*(?:\.\d+)?|\b\d+(?:\.\d+)?\s?%|\b\d{1,2}[-–]\d{1,2}(?:[-–]\d{1,2})?\b|"
@@ -112,6 +134,17 @@ def compare(old: str, new: str) -> dict:
             "renumbered": renumbered}
 
 
+def change_id(r: dict) -> str:
+    return f"{r['old']['sha256'][:12]}-{r['new']['sha256'][:12]}"
+
+
+def load_summaries() -> dict:
+    try:
+        return json.loads(SUMMARIES.read_text(encoding="utf-8"))
+    except Exception:
+        return {}
+
+
 def clip(s: str, n: int = 220) -> str:
     s = s.replace("|", "\\|").replace("`", "'")
     return s if len(s) <= n else s[:n].rsplit(" ", 1)[0] + " …"
@@ -177,13 +210,17 @@ def day(iso: str | None) -> str:
 
 
 def write(rows: list[dict]) -> None:
+    sums = load_summaries()
     content = [r for r in rows if r["comparison"] and r["comparison"]["kind"] not in ("same text", "renumbered only")]
     same = [r for r in rows if r["comparison"] and r["comparison"]["kind"] in ("same text", "renumbered only")]
     unknown = [r for r in rows if not r["comparison"]]
     L = ["# Changed documents", "",
          "When the Town replaces a file it has already posted, the archive keeps both versions. This page compares "
          "the text of each pair and summarizes what changed. It is produced automatically from the archive's text "
-         "copies, which can contain OCR errors; open the two originals to confirm any change before relying on it.", "",
+         "copies, which can contain OCR errors; open the two originals to confirm any change before relying on it. "
+         "Many replacements are routine, such as draft minutes replaced with approved minutes or attachments added "
+         "to a packet. The \"What changed\" summaries are written by an AI model from the two versions and labeled; "
+         "the counts, excerpts and links below them are computed directly.", "",
          f"{len(rows)} replacement(s) of {len({r['page'] for r in rows})} document(s): {len(content)} with changed "
          f"text, {len(same)} with the same text in a re-saved file"
          + (f", {len(unknown)} not yet compared" if unknown else "") + ".", ""]
@@ -197,10 +234,14 @@ def write(rows: list[dict]) -> None:
                 f"[earlier original]({o['original']})" if o["original"] else "",
                 f"[newer original]({n['original']})" if n["original"] else "",
                 f"[Town's file]({r['source_url']})" if r["source_url"] else ""] if x)
+            s = sums.get(change_id(r))
+            plain = ([f"**What changed:** {s['summary']} _({CATEGORIES.get(s['category'], 'Other')}"
+                      + ("; expected" if s['category'] in EXPECTED else "") + ". Summary written by an AI model.)_", ""]
+                     if s else [])
             L += [f"### {clip(r['document'], 160)}", "",
                   f"Board: {r['board']} · {r['kind']} · first version saved {day(o['retrieved_utc'])}, "
                   f"replacement found {day(n['retrieved_utc'])} · {c['kind']}", "",
-                  summary_line(c), "", links, "",
+                  *plain, summary_line(c), "", links, "",
                   "| Before | After |", "|---|---|"]
             shown = sorted(sorted(c["edits"], key=lambda e: -e["size"])[:8], key=c["edits"].index)
             for e in shown:
@@ -228,7 +269,93 @@ def write(rows: list[dict]) -> None:
     OUT_JSON.write_text(json.dumps(rows, indent=1) + "\n", encoding="utf-8")
 
 
+RULES = """You are summarizing, for residents, how a document the Town of East Lyme had already posted was changed when
+the Town replaced it. For each change [C#] below you get the document's name, its board and kind, the dates, and the
+edits found by comparing the text of the two versions word for word: the words before and after each edit, what was
+removed and what was added. The text comes from PDFs and OCR, so it can contain errors and odd line breaks.
+
+For each change write:
+- "summary": one to three plain sentences, at most 450 characters, saying what changed in the document, as the edits
+  show it. Be concrete (which section, what kind of material) and neutral. Describe, don't judge: no words like
+  "suspicious", "secretly", "hid" or "fixed a mistake" unless the edits plainly show a correction of a figure or name.
+  Many replacements are routine: draft minutes replaced with approved minutes, rough notes replaced with finished
+  minutes, attachments or later minutes added to a packet. Say so when that is what the edits show.
+  Don't quote more than a few words, don't include links, and don't name members of the public.
+- "category": exactly one of: """ + ", ".join(f"{k} ({v})" for k, v in CATEGORIES.items()) + """.
+
+If the edits are too garbled to tell what changed, say that the text extraction differs and use ocr-or-formatting.
+Write only what the edits support.
+"""
+
+
+def brief(out: Path) -> int:
+    rows = audit()
+    write(rows)
+    sums = load_summaries()
+    todo = [r for r in rows if r["comparison"] and r["comparison"]["kind"] not in ("same text", "renumbered only")
+            and change_id(r) not in sums]
+    if not todo:
+        print("No changes waiting for a summary.")
+        return 3
+    L = ["# Brief: summaries of changed documents", "", "## Rules", "", RULES, "## Changes", ""]
+    ids = {}
+    for i, r in enumerate(todo, 1):
+        c = r["comparison"]
+        ids[f"C{i}"] = change_id(r)
+        L += [f"### [C{i}] {r['document']}", "",
+              f"Board: {r['board']} · kind: {r['kind']} · first version saved {day(r['old']['retrieved_utc'])} · "
+              f"replacement found {day(r['new']['retrieved_utc'])}", "",
+              summary_line(c), "", f"Edits ({len(c['edits'])}, largest first, up to 40):", ""]
+        for e in sorted(c["edits"], key=lambda e: -e["size"])[:40]:
+            L += [f"- before: …{clip(e['before'], 120)}", f"  removed: {clip(e['old'], 700) or '(nothing)'}",
+                  f"  added: {clip(e['new'], 700) or '(nothing)'}", f"  after: {clip(e['after'], 120)}…"]
+        L.append("")
+    L += ["## Output", "", "Write a JSON array to the records file, one object per change, like",
+          '[{"id": "C1", "summary": "...", "category": "approved-minutes"}]', ""]
+    out.write_text("\n".join(L), encoding="utf-8")
+    out.with_suffix(".json").write_text(json.dumps(ids, indent=1), encoding="utf-8")
+    print(f"{len(todo)} change(s) to summarize: {out}")
+    return 0
+
+
+BANNED = re.compile(r"https?://|\b(suspicious|secretly|hid|hidden|cover[- ]?up|scrub)", re.I)
+
+
+def apply(brief_path: Path, records_path: Path) -> int:
+    ids = json.loads(brief_path.with_suffix(".json").read_text(encoding="utf-8"))
+    recs = json.loads(records_path.read_text(encoding="utf-8"))
+    sums, bad = load_summaries(), []
+    for rec in recs if isinstance(recs, list) else []:
+        cid, s, cat = ids.get(str(rec.get("id"))), str(rec.get("summary", "")).strip(), rec.get("category")
+        why = ("unknown id" if not cid else "category not in the list" if cat not in CATEGORIES else
+               "empty or longer than 450 characters" if not s or len(s) > 450 else
+               "contains a link or a judgment word" if BANNED.search(s) else "")
+        if why:
+            bad.append(f"{rec.get('id')}: {why}")
+            continue
+        sums[cid] = {"summary": s, "category": cat, "written_utc": dt.datetime.now(dt.timezone.utc).isoformat(
+            timespec="seconds")}
+    SUMMARIES.write_text(json.dumps(sums, indent=1, sort_keys=True) + "\n", encoding="utf-8")
+    write(audit())
+    print(f"Saved {len(recs) - len(bad) if isinstance(recs, list) else 0} summary(ies); {len(bad)} rejected.")
+    for b in bad:
+        print("  rejected:", b)
+    missing = set(ids) - {str(r.get("id")) for r in recs if isinstance(r, dict)} if isinstance(recs, list) else set(ids)
+    if missing:
+        print("  no summary for:", ", ".join(sorted(missing)))
+    return 5 if bad or missing else 0
+
+
 def main() -> int:
+    ap = argparse.ArgumentParser()
+    sp = ap.add_subparsers(dest="cmd")
+    b = sp.add_parser("brief"); b.add_argument("--out", default="/tmp/changes-brief.md")
+    a = sp.add_parser("apply"); a.add_argument("--brief", default="/tmp/changes-brief.md"); a.add_argument("--records", required=True)
+    args = ap.parse_args()
+    if args.cmd == "brief":
+        return brief(Path(args.out))
+    if args.cmd == "apply":
+        return apply(Path(args.brief), Path(args.records))
     rows = audit()
     write(rows)
     n = sum(1 for r in rows if r["comparison"] and r["comparison"]["kind"] not in ("same text", "renumbered only"))
