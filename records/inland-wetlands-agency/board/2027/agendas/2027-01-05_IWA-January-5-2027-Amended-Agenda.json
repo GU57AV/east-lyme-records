@@ -1,0 +1,29 @@
+{
+  "board": "inland-wetlands-agency",
+  "kind": "agendas",
+  "year": "2027",
+  "subcommittee": false,
+  "link_text": "IWA January 5 2027 Amended Agenda (pdf)",
+  "filename": "IWA-January-5-2027-Amended-Agenda.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2026/12/IWA-January-5-2027-Amended-Agenda.pdf",
+  "listing_page": "https://eltownhall.com/government/boards-commissions/inland-wetlands-agency/inland-wetlands-agency-2027-agendas/",
+  "upload_folder": "2026-12",
+  "first_seen_utc": "2026-12-30T00:03:41+00:00",
+  "seen_in_initial_import": false,
+  "not_on_site_at_utc": "2026-12-29T17:40:11+00:00",
+  "sha256": "b4fc29f2014e3ed7ac959b5a36b4d1a4d20eb6bc235ef5f6fd89b5f359b0035c",
+  "bytes": 84949,
+  "pages": 0,
+  "http_last_modified": "Tue, 29 Dec 2026 20:00:47 GMT",
+  "etag": "\"17c0237-14bd5-663cb3f097989\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/inland-wetlands-agency-2027/2027-01-05_IWA-January-5-2027-Amended-Agenda--b4fc29f2014e.pdf",
+  "versions": [
+    {
+      "sha256": "b4fc29f2014e3ed7ac959b5a36b4d1a4d20eb6bc235ef5f6fd89b5f359b0035c",
+      "bytes": 84949,
+      "retrieved_utc": "2026-12-30T00:03:41+00:00",
+      "http_last_modified": "Tue, 29 Dec 2026 20:00:47 GMT"
+    }
+  ]
+}

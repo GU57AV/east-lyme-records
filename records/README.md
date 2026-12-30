@@ -10,7 +10,7 @@
 | [East Lyme Board of Police Commissioners](police-commission/INDEX.md) | 376 | complete |
 | [East Lyme Board of Education](board-of-education/INDEX.md) | 1515 | complete |
 | [East Lyme Zoning Board of Appeals](zoning-board-of-appeals/INDEX.md) | 141 | complete |
-| [East Lyme Inland Wetlands Agency](inland-wetlands-agency/INDEX.md) | 681 | complete |
+| [East Lyme Inland Wetlands Agency](inland-wetlands-agency/INDEX.md) | 682 | complete |
 | [East Lyme Water & Sewer Commission](water-sewer-commission/INDEX.md) | 581 | complete |
 | [East Lyme Charter Revision Commission](charter-revision-commission/INDEX.md) | 88 | complete |
 | [East Lyme Ad Hoc Short-Term Rental Committee](ad-hoc-short-term-rental-committee/INDEX.md) | 69 | complete |
