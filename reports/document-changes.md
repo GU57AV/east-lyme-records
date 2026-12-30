@@ -10,6 +10,8 @@ When the Town replaces a file it has already posted, the archive keeps both vers
 
 Board: board-of-education · other · first version saved Dec 12, 2026, replacement found Dec 30, 2026 · content changed
 
+**What changed:** The packet grew from 23 to 24 pages. A new page summarizes school and department budget requests, Superintendent reductions and variances, and the budget-driver and other-category tables gained a department request column. Class-size averages were added to the enrollment table, a technology lab computer item was added, and some headings were relabeled or moved. _(Material added, such as attachments, reports or later minutes; expected. Summary written by an AI model.)_
+
 17 word(s) removed and 212 added in 37 place(s); 90% of the text is the same. 40 page or item number(s) also shifted (not listed). Figures and dates removed: none. Added: $ 68,585, $ 68,875, $ 66,160, 3.54%, $ 102,172, $ 111,890, $ 101,879, 0.29%, $ 65,307, $ 62,825, $ 59,516, 8.87%.
 
 [archive page](../records/board-of-education/board/2026/other/2026-12-14_Committee-of-the-Whole-Budget-Workshop-Dec-14-2026-Agenda-Packet.md) · [earlier original](https://github.com/GU57AV/east-lyme-records/releases/download/board-of-education-2026/2026-12-14_Committee-of-the-Whole-Budget-Workshop-Dec-14-2026-Agenda-Packet--1122030b8025.pdf) · [newer original](https://github.com/GU57AV/east-lyme-records/releases/download/board-of-education-2026/2026-12-14_Committee-of-the-Whole-Budget-Workshop-Dec-14-2026-Agenda-Packet--916c639bc3d4.pdf) · [Town's file](https://eastlymeschools.community.highbond.com/document/19899)
@@ -29,6 +31,8 @@ Board: board-of-education · other · first version saved Dec 12, 2026, replacem
 ### Committee of the Whole Budget Workshop - Dec 14 2026 - Agenda
 
 Board: board-of-education · agendas · first version saved Dec 12, 2026, replacement found Dec 30, 2026 · small edit
+
+**What changed:** The only change is the name of the presentation file listed under the 2027/28 budget review item, which now reads Budget Workshop Presentation rather than Workshop Presentation. The rest of the agenda is unchanged. _(Corrections or revisions to existing wording, names or figures. Summary written by an AI model.)_
 
 0 word(s) removed and 1 added in 1 place(s); 99% of the text is the same.
 
