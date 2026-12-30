@@ -1147,6 +1147,142 @@ def finance_section():
             f'{growth_summary(fin)}{finance_table(fin)}')
 
 
+FOIA_FINANCE = "/foia/2026-12-29_finance_fy2025-26-financial-records/"
+
+
+def debt_section():
+    """Town debt: debt payments by year, what the records say is owed, borrowing against repayment, and a
+    calculated scenario for turning the bond anticipation notes into bonds. Facts come from site/data/town_debt.json
+    (each with its source); the scenario is calculated here and labeled as an estimate."""
+    f = ROOT / "site" / "data" / "town_debt.json"
+    if not f.exists():
+        return ""
+    d = json.loads(f.read_text(encoding="utf-8"))
+    bud = adopted_budgets()
+    ys = sorted(bud)
+    first, last = ys[0], ys[-1]
+    src = lambda path, text: f'<a href="{esc(site_path(path) or "", quote=True)}">{text}</a>'
+    m = lambda v: "$" + format(round(v), ",")
+
+    # 1. Debt payments by year
+    items = [(f"FY{y[2:]}", bud[y]["debt_service"]) for y in ys]
+    shares = [100 * bud[y]["debt_service"] / bud[y]["total"] for y in ys]
+    chart_label = "Debt payments in the adopted budget by fiscal year: " + ", ".join(
+        f"{lab} {charts.money(v)}" for lab, v in items)
+    pay = (f'<p>Debt payments (principal and interest on the Town\'s bonds and notes) are <b>{charts.money(bud[last]["debt_service"])}</b> '
+           f'in the fiscal year {last} budget, up {pct(bud[first]["debt_service"], bud[last]["debt_service"]):.0f}% from '
+           f'{charts.money(bud[first]["debt_service"])} in {first}. They have stayed between {min(shares):.1f}% and '
+           f'{max(shares):.1f}% of the whole budget each year. Cash capital (projects paid for outright) was '
+           f'{charts.money(bud[last]["capital"])} in {last}.</p>'
+           f'<div class="chartbox">{charts.responsive(charts.bars(items, chart_label, fmt=charts.money), charts.bars(items, chart_label, fmt=charts.money, w=380, h=260))}</div>')
+
+    # 2. Bonds and notes, and what is owed
+    n = d["notes_outstanding"]
+    c = n["fy2027_cost"]
+    carry = c["interest"] + c["fees"] + c["paydown"]
+    explain = ('<h3 id="debt-kinds">Bonds and notes</h3>'
+               '<p>The Town borrows in two ways. <b>Bonds</b> are long-term loans, usually repaid over about 20 years, '
+               'principal and interest each year, like a mortgage. <b>Bond anticipation notes</b> are short-term loans, '
+               'usually for one year, taken out while projects are under way and their final cost is not known; the '
+               'Town pays interest on them but little principal, and when they come due it either pays them off with '
+               'a bond sale or rolls them into new notes. Connecticut limits how long notes can be rolled over and '
+               'requires some principal to be paid after the first two years.</p>')
+    rows = "".join(f'<tr><td style="white-space:normal">{esc(o["label"])}<br><span class="small">{esc(o["note"])}</span></td>'
+                   f'<td class="nw"><b>{charts.money(o["amount"])}</b></td><td class="nw">{src(o["path"], esc(o["as_of"]))}</td></tr>'
+                   for o in d["outstanding"])
+    rows += (f'<tr><td style="white-space:normal">Bond anticipation notes<br><span class="small">{esc(n["detail"])}</span></td>'
+             f'<td class="nw"><b>{charts.money(n["amount"])}</b></td><td class="nw">{src(n["path"], "sold " + esc(n["sold"]))}</td></tr>')
+    owed = (explain + '<h3 id="debt-owed">How much is owed</h3>'
+            '<p>The records give different totals for the Town\'s long-term debt, and none of them explains the '
+            'others. The likeliest reasons are that the Town\'s debt service schedule covers only the general fund\'s '
+            'bonds, not all water and sewer debt, and that some totals include future interest. On top of the bonds '
+            f'are about <b>{charts.money(n["amount"])}</b> of bond anticipation notes (up from about '
+            f'{charts.money(n["earlier"]["amount"])} in {src(n["earlier"]["path"], "January 2025")}).</p>'
+            '<div class="tbl"><table><tr><th>What the records say</th><th>Amount</th><th>Source</th></tr>'
+            f'{rows}</table></div>'
+            f'<p class="small">The notes sold in August 2025 were for one year, so they came due around August 2026. '
+            f'The archive does not yet show whether they were rolled over or turned into bonds. The fiscal year 2027 '
+            f'budget sets aside {m(c["interest"])} for note interest, {m(c["fees"])} for fees and {m(c["paydown"])} '
+            f'of required note paydown, about {charts.money(carry)} in all.</p>')
+
+    # 3. Borrowing against repayment
+    frows = "".join(f'<tr><td style="white-space:normal">{src(r["path"], esc(r["what"]))}</td><td class="nw">{charts.money(r["amount"])}</td></tr>'
+                    for r in d["flow"])
+    arows = "".join(f'<li>{esc(a["what"])}: {m(a["amount"])}</li>' for a in d["authorized_2026"])
+    atot = sum(a["amount"] for a in d["authorized_2026"])
+    flow = ('<h3 id="debt-flow">Borrowing more than it repays</h3>'
+            '<p>The Board of Finance has been told that the Town repays about $4.9 million of principal a year but '
+            'borrows about $6 million, so its debt grows by about $1 million a year. In March 2026 the budget '
+            'discussion called it a "debt spiral". The stated goal is an "inflection point" where the Town repays '
+            'more each year than it borrows, by spending more cash on capital projects and limiting new borrowing '
+            'to about what is repaid.</p>'
+            f'<div class="tbl"><table><tr><th>Figure from the records</th><th>Amount</th></tr>{frows}</table></div>'
+            f'<p>The four bond authorizations voted on July 1, 2026 total <b>{m(atot)}</b>:</p><ul>{arows}</ul>'
+            f'<p class="small">{esc(d["authorized_2026_note"])}</p>')
+
+    # 4. Scenario: turning the notes into bonds
+    pr = json.loads((ROOT / "site" / "data" / "mill_rate_projection.json").read_text(encoding="utf-8"))["prior"]
+    P, cv = d["conversion"]["principal"], d["conversion"]
+    srows = ""
+    incs = []
+    for k in cv["cases"]:
+        r, yrs = k["rate"], k["years"]
+        yearly = P * r / (1 - (1 + r) ** -yrs) if k["shape"] == "level" else P / yrs + P * r
+        inc = yearly - carry
+        incs.append(inc)
+        srows += (f'<tr><th>{esc(k["label"])}</th><td class="nw">{charts.money(yearly)}</td>'
+                  f'<td class="nw">{"+" if inc >= 0 else ""}{charts.money(inc)}</td>'
+                  f'<td class="nw">{100 * inc / pr["levy"]:.1f}%</td>'
+                  f'<td class="nw">{1000 * inc / pr["grand_list"]["net_total"]:.2f}</td></tr>')
+    scen = ('<h3 id="debt-notes-bonded">If the notes are turned into bonds: an estimate</h3>'
+            f'<p>Bonding about {charts.money(P)} of notes means repaying principal every year instead of mostly '
+            f'interest. Compared with the about {charts.money(carry)} the notes cost in the fiscal year {pr["fiscal_year"]} '
+            f'budget, yearly debt payments would rise by about <b>{charts.money(min(incs))} to {charts.money(max(incs))}</b>, '
+            f'depending on the interest rate and how repayment is spread out.</p>'
+            '<div class="tbl"><table><tr><th>How the bonds are structured</th><th>Yearly payment</th>'
+            f'<th>Change</th><th>Share of FY{pr["fiscal_year"] % 100} tax</th>'
+            f'<th>Mills</th></tr>{srows}</table></div>'
+            f'<p class="small">Calculated by East Lyme Watch, not by the Town. "Level payments" means the same total '
+            f'each year; "equal principal" pays the same principal each year, so the first year is the highest. '
+            f'"Change" is against what the notes cost today. Share of tax is against the fiscal year {pr["fiscal_year"]} '
+            f'property tax levy of {charts.money(pr["levy"])}; mills are at the fiscal year {pr["fiscal_year"]} grand list. '
+            f'The October 2026 revaluation will change what a mill is worth from fiscal year 2028, so the share of '
+            f'property tax is the steadier measure. {esc(cv["note"])} Bonds that are repaid at the same time also '
+            f'retire, which offsets part of the increase; the archive does not have the full repayment schedules to '
+            f'show by how much.</p>')
+
+    # 5. Ratios, as ranges
+    fin = town_finance()
+    eq = fin.get("series", {}).get("equalized_grand_list", {})
+    ratio = ""
+    if eq:
+        ey = max(eq)
+        lo = min(o["amount"] for o in d["outstanding"]) + n["amount"]
+        hi = max(o["amount"] for o in d["outstanding"]) + n["amount"]
+        res = d["residents"]
+        ratio = ('<h3 id="debt-ratios">Debt measured against the town</h3>'
+                 f'<p>Bonds plus notes come to about {charts.money(lo)} to {charts.money(hi)}, depending on which '
+                 f'bond figure is right. That is about <b>{100 * lo / eq[ey]:.1f}% to {100 * hi / eq[ey]:.1f}%</b> of '
+                 f'the state\'s estimate of the full market value of taxable property in town (the equalized grand '
+                 f'list for fiscal year {ey}, {charts.money(eq[ey])}), and about <b>{m(round(lo / res, -2))} to {m(round(hi / res, -2))} '
+                 f'per resident</b> (about {res:,} residents, the figure the {src(d["residents_path"], "Finance Director used in June 2026")}). '
+                 'Connecticut\'s legal limit on town debt is a multiple of the Town\'s yearly tax collections, far '
+                 'above these amounts; the limit that matters in practice is what the budget can carry. If the '
+                 'larger bond figures already include the notes, the top of each range is too high.</p>')
+
+    srcs = "".join(f'<li>{src(s_["path"], esc(s_["title"]))}</li>' for s_ in d["sources_extra"])
+    wait = ('<h3 id="debt-next">What would settle the numbers</h3>'
+            '<p>The Town\'s <b>official statement</b> for a bond or note sale lists every bond and note it owes, its '
+            'water and sewer debt, borrowing that is authorized but not yet issued, and its legal debt limit. The one '
+            'for the August 2025 notes was an attachment to the Board of Finance minutes but is not in the archive. '
+            f'A <a href="{FOIA_FINANCE}">records request for the Town\'s fiscal year 2025-26 financial records</a> is '
+            'pending; this section will be updated with the official figures when they arrive.</p>'
+            f'<p class="small">Figures read from the records listed in each table, last checked '
+            f'{esc(pretty_date(d["updated"]))}. Debt payments by year: the adopted budgets in the section above. '
+            f'Other sources:</p><ul class="small">{srcs}</ul>')
+    return '<h2 id="debt">Town debt</h2>' + pay + owed + flow + scen + ratio + wait
+
+
 def build_budget_page(site):
     docs = budget_documents()
     upd = budget_files()
@@ -1158,7 +1294,7 @@ def build_budget_page(site):
              '<p class="lede">Where the money goes, year by year: the budget documents the Town and the Board of '
              'Education post, saved here as they are posted, and short updates on what changed each time new ones '
              'appear. Every document links to the Town\'s original file. The fiscal year runs July 1 to June 30.</p>',
-             finance_section(), mill_section(mill),
+             finance_section(), mill_section(mill), debt_section(),
              '<h2>Budget updates</h2>',
              '<p class="small">Written automatically when new budget documents are posted: what changed, and what '
              'explanation, if any, the documents give, with charts over the years. Every statement and number links '

@@ -1,0 +1,69 @@
+{
+ "_how_to_update": "Figures here are read by hand from the archived records; each has a source path. When the Town releases an official statement or full debt schedules (see the FOIA request), replace the 'outstanding' estimates with its figures and update 'updated'. The conversion scenario is calculated by site/build.py from 'conversion'.",
+ "updated": "2026-12-30",
+ "outstanding": [
+  {
+   "label": "General obligation bonds on the Town's FY2027 debt service schedule (nine issues, 2016 to 2023)",
+   "amount": 48180000,
+   "as_of": "January 19, 2026",
+   "note": "Sum of the schedule's ending balances. The schedule covers the general fund's debt payments; it lists Drinking Water Fund loans without balances.",
+   "path": "records/town-budget/board/2026/other/2026-03-00_1054801-FY2027-Debt-Service.md"
+  },
+  {
+   "label": "\"The existing $70 million\" of debt, said by the Finance Director",
+   "amount": 70000000,
+   "as_of": "May 14, 2025",
+   "note": "Described with about $86 million of total debt service as of August 2024, including $16 million of interest.",
+   "path": "records/board-of-finance/board/2025/minutes/2025-05-14_BOF-May-14-2025-Minutes.md"
+  },
+  {
+   "label": "\"$82.5 million in bonds\", said by the Finance Director",
+   "amount": 82500000,
+   "as_of": "February 11, 2026",
+   "note": "Said alongside \"$30 million in bond anticipation notes\". The minutes do not say whether it includes future interest or water and sewer debt.",
+   "path": "records/board-of-finance/board/2026/minutes/2026-02-11_BOF-February-11-2026-Meeting-Minutes.md"
+  }
+ ],
+ "notes_outstanding": {
+  "amount": 29700000,
+  "sold": "August 2025",
+  "detail": "one-year notes sold to Vanguard at a 2.9% yield (4% coupon): $19.3 million of 2022 notes rolled over (roads, Board of Education, water, open space) and $10.5 million of 2023 projects. The Finance Director said they \"must be bonded before addressing additional CIP\".",
+  "path": "records/board-of-finance/board/2025/minutes/2025-08-13_BOF-Augustr-13-2025-Minutes.md",
+  "earlier": {"amount": 19000000, "as_of": "January 15, 2025", "path": "records/board-of-finance/board/2025/minutes/2025-01-15_Minutes-of-Board-of-Finance-January-15th-2025-Regular-Meeting-01_15_25.md"},
+  "fy2027_cost": {"interest": 986000, "fees": 30000, "paydown": 179250}
+ },
+ "flow": [
+  {"what": "Principal repaid each year (as described in February 2026)", "amount": 4900000, "path": "records/board-of-finance/board/2026/minutes/2026-02-11_BOF-February-11-2026-Meeting-Minutes.md"},
+  {"what": "New borrowing each year (as described in February 2026)", "amount": 6000000, "path": "records/board-of-finance/board/2026/minutes/2026-02-11_BOF-February-11-2026-Meeting-Minutes.md"},
+  {"what": "Principal in the FY2027 budget (general fund, after the water bond is taken out)", "amount": 4646071, "path": "records/town-budget/board/2026/other/2026-03-00_1054801-FY2027-Debt-Service.md"},
+  {"what": "Bonds authorized at the July 1, 2026 Special Town Meeting (four resolutions)", "amount": 5311126, "path": "records/town-meetings/board/2026/minutes/2026-07-01_Special-Town-Meeting-July-1-2026-Minutes.md"},
+  {"what": "Principal expected to be repaid next year (estimate, December 2026)", "amount": 5600000, "path": "records/board-of-finance/board/2026/minutes/2026-12-09_BOF-December-9-2026-Minutes.md"},
+  {"what": "Proposed limit on new capital spending: principal repaid plus about $1 million of cash (December 2026)", "amount": 6500000, "path": "records/board-of-finance/board/2026/minutes/2026-12-09_BOF-December-9-2026-Minutes.md"},
+  {"what": "Capital projects anticipated over the next five years (August 2025)", "amount": 78000000, "path": "records/board-of-finance/board/2025/minutes/2025-08-13_BOF-Augustr-13-2025-Minutes.md"}
+ ],
+ "authorized_2026": [
+  {"what": "Various public improvements (includes $1.365 million for the town-wide radio system)", "amount": 3974425},
+  {"what": "Board of Education capital improvements (HVAC, technology)", "amount": 586701},
+  {"what": "PFAS removal facility design, Well 4A (water; Drinking Water Fund)", "amount": 378000},
+  {"what": "PFAS removal facility design, Wells 1A/6 (water; Drinking Water Fund)", "amount": 372000}
+ ],
+ "authorized_2026_note": "At the Board of Finance on June 11, 2026, the Finance Director said the Town planned to pay these costs from cash for at least six months and to borrow about a year later, to avoid interest. A separate $6 million authorization for the Colony Road Bridge (February 2026) is expected to be paid by federal and state funds.",
+ "conversion": {
+  "principal": 29700000,
+  "cases": [
+   {"label": "20 years, level payments, 3.5%", "years": 20, "rate": 0.035, "shape": "level"},
+   {"label": "20 years, level payments, 4.5%", "years": 20, "rate": 0.045, "shape": "level"},
+   {"label": "20 years, equal principal, 4% (first year)", "years": 20, "rate": 0.04, "shape": "principal"},
+   {"label": "15 years, level payments, 4%", "years": 15, "rate": 0.04, "shape": "level"}
+  ],
+  "note": "Interest rates are assumptions for a AA-rated Connecticut town (S&P rated East Lyme AA/Stable, per an April 2024 Board of Finance presentation); the notes themselves sold at 2.9% in 2025. Part of the notes paid for water projects, which the Town charges to water ratepayers rather than taxpayers; the archive does not show that share, so the tax impact is somewhat lower than shown."
+ },
+ "residents": 18000,
+ "residents_path": "records/board-of-finance/board/2026/minutes/2026-06-11_BOF-June-11-2026-Special-Meeting-Minutes.md",
+ "sources_extra": [
+  {"title": "Board of Finance, March 11, 2026: borrowing more than it repays, about $1 million a year", "path": "records/board-of-finance/board/2026/minutes/2026-03-11_BOF-March-11-2026-Minutes.md"},
+  {"title": "Board of Finance, March 16, 2026: debt service review (last new bonds issued in 2023)", "path": "records/board-of-finance/board/2026/minutes/2026-03-16_BOF-March-16-2026-Minutes.md"},
+  {"title": "Board of Finance, June 11, 2026: the four bond authorizations", "path": "records/board-of-finance/board/2026/minutes/2026-06-11_BOF-June-11-2026-Special-Meeting-Minutes.md"},
+  {"title": "Board of Finance, April 29, 2024: S&P rating AA/Stable", "path": "records/board-of-finance/board/2024/minutes/2024-04-29_BOF-April-29-2024-Public-Hearing-Meeting-Minutes.md"}
+ ]
+}
