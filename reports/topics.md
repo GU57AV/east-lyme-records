@@ -1,6 +1,6 @@
 # Topic index
 
-_Updated Dec 23, 2026 5:24 PM ET. Every archived document that mentions each watched topic, newest meeting first. Edit `topics` in config.json to change the list._
+_Updated Dec 30, 2026 5:00 AM ET. Every archived document that mentions each watched topic, newest meeting first. Edit `topics` in config.json to change the list._
 
 ## speed camera (22)
 
@@ -158,7 +158,7 @@ _Updated Dec 23, 2026 5:24 PM ET. Every archived document that mentions each wat
 
 ## surveillance (42)
 
-- 2026-12-14 — Board of Education: [Committee of the Whole Budget Workshop - Dec 14 2026 - Agenda Packet](../records/board-of-education/board/2026/other/2026-12-14_Committee-of-the-Whole-Budget-Workshop-Dec-14-2026-Agenda-Packet.md) — “…Page 18 of 23 Security • Maintain and proactively replace aging surveillance cameras, electronic door access controls and other Budget Prioritie…”
+- 2026-12-14 — Board of Education: [Committee of the Whole Budget Workshop - Dec 14 2026 - Agenda Packet](../records/board-of-education/board/2026/other/2026-12-14_Committee-of-the-Whole-Budget-Workshop-Dec-14-2026-Agenda-Packet.md) — “…Page 19 of 24 Security • Maintain and proactively replace aging surveillance cameras, electronic door access controls and other Budget Prioritie…”
 - 2026-11-18 — Board of Selectmen: [BOS November 18 2026 Public Hearing Minutes (pdf)](../records/board-of-selectmen/board/2026/minutes/2026-11-18_BOS-November-18-2026-Public-Hearing-Minutes.md) — “…rs, Sept 16 - Ordinance 974.02(f): a plate with its time and location is "Not surveillance" Nov 4 perso…”
 - 2026-09-15 — Harbor Management/Shellfish Commission: [Harbor Management Shellfish Commission September 15 2026 Minutes (pdf)](../records/harbor-mgt-shellfish-commission/board/2026/minutes/2026-09-15_Harbor-Management-September-15-2026-Minutes.md) — “…cameras already installed at three locations and concerns have arisen regarding surveillance creep and privacy. 4-3. Harbormaster , the Harbor patr…”
 - 2026-09-02 — Board of Selectmen: [BOS September 2 2026 Regular Meeting Minutes (pdf)](../records/board-of-selectmen/board/2026/minutes/2026-09-02_BOS-September-2-2026-Minutes.md) — “…rst Selectmen met with several residents on September 1,2026 to discuss issues related to surveillance technology within the Town. Among the several matters discussed, two specific matters wer…”

@@ -11,19 +11,25 @@
   "first_seen_utc": "2026-12-12T06:15:13+00:00",
   "seen_in_initial_import": false,
   "not_on_site_at_utc": null,
-  "sha256": "1122030b80254a474e6e193e2eee9262063d4af60830a3ca9445389010e76c00",
-  "bytes": 3971652,
+  "sha256": "916c639bc3d47446020977b7a7f1520acd5d6f552ad9456712ec33bad1ec35de",
+  "bytes": 3447204,
   "pages": 0,
-  "http_last_modified": "Fri, 11 Dec 2026 21:09:10",
+  "http_last_modified": "Mon, 14 Dec 2026 20:01:28",
   "etag": null,
   "text_method": "pdftotext",
-  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/board-of-education-2026/2026-12-14_Committee-of-the-Whole-Budget-Workshop-Dec-14-2026-Agenda-Packet--1122030b8025.pdf",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/board-of-education-2026/2026-12-14_Committee-of-the-Whole-Budget-Workshop-Dec-14-2026-Agenda-Packet--916c639bc3d4.pdf",
   "versions": [
     {
       "sha256": "1122030b80254a474e6e193e2eee9262063d4af60830a3ca9445389010e76c00",
       "bytes": 3971652,
       "retrieved_utc": "2026-12-12T06:15:13+00:00",
       "http_last_modified": "Fri, 11 Dec 2026 21:09:10"
+    },
+    {
+      "sha256": "916c639bc3d47446020977b7a7f1520acd5d6f552ad9456712ec33bad1ec35de",
+      "bytes": 3447204,
+      "retrieved_utc": "2026-12-30T07:59:46+00:00",
+      "http_last_modified": "Mon, 14 Dec 2026 20:01:28"
     }
   ],
   "source": "highbond",
@@ -31,5 +37,5 @@
   "meeting_date": "2026-12-14",
   "meeting_type": "Ad Hoc Committee Meeting",
   "portal_document_id": 19899,
-  "portal_last_modified_utc": "2026-12-11T21:09:10+00:00"
+  "portal_last_modified_utc": "2026-12-14T20:01:28+00:00"
 }

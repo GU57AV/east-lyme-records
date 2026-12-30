@@ -1,5 +1,390 @@
 [
  {
+  "document": "Committee of the Whole Budget Workshop - Dec 14 2026 - Agenda Packet",
+  "board": "board-of-education",
+  "kind": "other",
+  "page": "records/board-of-education/board/2026/other/2026-12-14_Committee-of-the-Whole-Budget-Workshop-Dec-14-2026-Agenda-Packet.md",
+  "source_url": "https://eastlymeschools.community.highbond.com/document/19899",
+  "old": {
+   "sha256": "1122030b80254a474e6e193e2eee9262063d4af60830a3ca9445389010e76c00",
+   "bytes": 3971652,
+   "retrieved_utc": "2026-12-12T06:15:13+00:00",
+   "http_last_modified": "Fri, 11 Dec 2026 21:09:10",
+   "original": "https://github.com/GU57AV/east-lyme-records/releases/download/board-of-education-2026/2026-12-14_Committee-of-the-Whole-Budget-Workshop-Dec-14-2026-Agenda-Packet--1122030b8025.pdf"
+  },
+  "new": {
+   "sha256": "916c639bc3d47446020977b7a7f1520acd5d6f552ad9456712ec33bad1ec35de",
+   "bytes": 3447204,
+   "retrieved_utc": "2026-12-30T07:59:46+00:00",
+   "http_last_modified": "Mon, 14 Dec 2026 20:01:28",
+   "original": "https://github.com/GU57AV/east-lyme-records/releases/download/board-of-education-2026/2026-12-14_Committee-of-the-Whole-Budget-Workshop-Dec-14-2026-Agenda-Packet--916c639bc3d4.pdf"
+  },
+  "comparison": {
+   "kind": "content changed",
+   "similarity": 0.898,
+   "removed": 17,
+   "added": 212,
+   "edits": [
+    {
+     "op": "insert",
+     "before": "A. Discussion: 2027/28 Budget Review 2",
+     "old": "",
+     "new": "Budget",
+     "after": "Workshop Presentation - December 2026.pdf 3.",
+     "size": 1
+    },
+    {
+     "op": "insert",
+     "before": "(9.28%) 2027-2028 Department Budget Request after",
+     "old": "",
+     "new": "Superintendent",
+     "after": "$ 71,235,026 Superintendent Adjustments (7.89%) Salary",
+     "size": 1
+    },
+    {
+     "op": "delete",
+     "before": "Department Budget Request after $ 71,235,026",
+     "old": "Superintendent",
+     "new": "",
+     "after": "Adjustments (7.89%) Salary Increase $ 2,240,490",
+     "size": 1
+    },
+    {
+     "op": "replace",
+     "before": "INSURANCE INCREASE 5.89% Page 4 of",
+     "old": "23",
+     "new": "24 SCHOOL/DEPT SUMMARY DEPARTMENT 2026-2027 REQUESTS SCHOOL/DEPARTMENT ADOPTED 2027-2028 DEPT SUPERINTENDENT AFTER BUDGET AMOUNT PERCENT SUMMARY BUDGET REQUEST REDUCTIONS MEETINGS VARIANCE VARIANCE FLANDERS SCHOOL $ 68,585 $ 68,875 $ (2,715) $ 66,160 $ (2,425) -3.54% LILLIE B HAYNES $ 102,172 $ 111,890 $ (10,011) $ 101,879 $ (293) -0.29% NIANTIC CENTER $ 65,307 $ 62,825 $ (3,309) $ 59,516 $ (5,791) -8.87% MIDDLE SCHOOL $ 199,642 $ 203,565 $ (4,299) $ 199,266 $ (376) -0.19% HIGH SCHOOL $ 354,259 $ 404,619 $ (32,302) $ 372,317 $ 18,058 5.10% ATHLETICS $ 381,800 $ 470,300 $ (31,245) $ 439,055 $ 57,255 15.00% TECHNOLOGY $ 867,396 $ 1,130,977 $ (144,075) $ 986,902 $ 119,506 13.78% CURRICULUM, INSTRUCTION & ASSESSMENT $ 567,870 $ 626,944 $ 5,000 $ 631,944 $ 64,074 11.28% SECURITY $ 142,825 $ 142,450 $ (1,500) $ 140,950 $ (1,875) -1.31% SPECIAL EDUCATION $ 5,949,747 $ 6,471,182 $ (13,920) $ 6,457,262 $ 507,515 8.53% Page 5 of 24",
+     "after": "MAJOR BUDGET DRIVERS 2028 DEPT 2027",
+     "size": 157
+    },
+    {
+     "op": "insert",
+     "before": "BUDGET DRIVERS 2028 DEPT 2027 REQUEST",
+     "old": "",
+     "new": "MAJOR BUDGET",
+     "after": "ADOPTED (after Superintendent $ % %",
+     "size": 2
+    },
+    {
+     "op": "insert",
+     "before": "DRIVERS 2028 DEPT 2027 REQUEST ADOPTED",
+     "old": "",
+     "new": "2028 DEPT",
+     "after": "(after Superintendent $ % % OF",
+     "size": 2
+    },
+    {
+     "op": "replace",
+     "before": "2028 DEPT 2027 REQUEST ADOPTED (after",
+     "old": "Superintendent $",
+     "new": "AMT",
+     "after": "% % OF BUDGET MAJOR BUDGET",
+     "size": 3
+    },
+    {
+     "op": "delete",
+     "before": "Superintendent $ % % OF BUDGET",
+     "old": "MAJOR BUDGET",
+     "new": "",
+     "after": "DRIVERS BUDGET Adj) VARIANCE VARIANCE INCREASE",
+     "size": 2
+    },
+    {
+     "op": "insert",
+     "before": "OF BUDGET MAJOR BUDGET DRIVERS BUDGET",
+     "old": "",
+     "new": "REQUEST Superintendent",
+     "after": "Adj) VARIANCE VARIANCE INCREASE SALARIES $",
+     "size": 2
+    },
+    {
+     "op": "insert",
+     "before": "VARIANCE VARIANCE INCREASE SALARIES $ 39,815,180",
+     "old": "",
+     "new": "$ 42,055,269",
+     "after": "$ 42,055,670 $ 2,240,490 5.63% 43.02%",
+     "size": 2
+    },
+    {
+     "op": "insert",
+     "before": "5.63% 43.02% BENEFITS $ 12,263,173 $",
+     "old": "",
+     "new": "14,179,509 $",
+     "after": "13,789,509 $ 1,526,336 12.45% 29.31% TRANSPORTATION",
+     "size": 2
+    },
+    {
+     "op": "insert",
+     "before": "1,526,336 12.45% 29.31% TRANSPORTATION $ 2,962,138",
+     "old": "",
+     "new": "$ 3,428,580",
+     "after": "$ 3,414,660 $ 452,522 15.28% 8.69%",
+     "size": 2
+    },
+    {
+     "op": "insert",
+     "before": "15.28% 8.69% UTILITIES $ 2,215,322 $",
+     "old": "",
+     "new": "2,499,829 $",
+     "after": "2,487,079 $ 271,757 12.27% 5.22% SOFTWARE",
+     "size": 2
+    },
+    {
+     "op": "insert",
+     "before": "12.27% 5.22% SOFTWARE $ 949,389 $",
+     "old": "",
+     "new": "1,216,225 $",
+     "after": "1,142,709 $ 193,320 20.36% 3.71% SUPPLIES/EQUIP",
+     "size": 2
+    },
+    {
+     "op": "insert",
+     "before": "193,320 20.36% 3.71% SUPPLIES/EQUIP $ 1,318,286",
+     "old": "",
+     "new": "$ 1,661,997",
+     "after": "$ 1,511,908 $ 193,622 14.69% 3.72%",
+     "size": 2
+    },
+    {
+     "op": "insert",
+     "before": "MAJOR BUDGET DRIVERS $ 59,523,488 $",
+     "old": "",
+     "new": "65,041,409 $",
+     "after": "64,401,535 $ 4,878,047 8.20% 93.67% Page",
+     "size": 2
+    },
+    {
+     "op": "delete",
+     "before": "5 of 23 OTHER BUDGET CATEGORIES",
+     "old": "2027",
+     "new": "",
+     "after": "2028 DEPT % OF OTHER BUDGET",
+     "size": 1
+    },
+    {
+     "op": "insert",
+     "before": "OTHER BUDGET CATEGORIES 2027 2028 DEPT",
+     "old": "",
+     "new": "2027 REQUEST (after",
+     "after": "% OF OTHER BUDGET ADOPTED REQUEST",
+     "size": 3
+    },
+    {
+     "op": "replace",
+     "before": "DEPT % OF OTHER BUDGET ADOPTED",
+     "old": "REQUEST (after",
+     "new": "2028 DEPT Superintendent",
+     "after": "$ % BUDGET CATEGORIES BUDGET Superintendent",
+     "size": 5
+    },
+    {
+     "op": "replace",
+     "before": "(after $ % BUDGET CATEGORIES BUDGET",
+     "old": "Superintendent",
+     "new": "REQUEST",
+     "after": "Adj) VARIANCE VARIANCE INCREASE CONTRACTED SERVICES",
+     "size": 2
+    },
+    {
+     "op": "insert",
+     "before": "VARIANCE INCREASE CONTRACTED SERVICES $ 2,742,907.00",
+     "old": "",
+     "new": "$ 2,956,838",
+     "after": "$ 2,913,049 $ 170,142 6.20% 3.27%",
+     "size": 2
+    },
+    {
+     "op": "insert",
+     "before": "REPAIRS AND MAINTENANCE $ 655,305 $",
+     "old": "",
+     "new": "982,975 $",
+     "after": "793,099 $ 137,794 21.03% 2.65% TUITION",
+     "size": 2
+    },
+    {
+     "op": "insert",
+     "before": "TUITION $ 2,144,846 $ 2,256,445 $",
+     "old": "",
+     "new": "2,256,445 $",
+     "after": "111,599 5.20% 2.14% OTHER1 $ 960,340",
+     "size": 2
+    },
+    {
+     "op": "insert",
+     "before": "111,599 5.20% 2.14% OTHER1 $ 960,340",
+     "old": "",
+     "new": "$ 916,201",
+     "after": "$ 870,898 $ (89,442) -9.31% -1.73%",
+     "size": 2
+    },
+    {
+     "op": "insert",
+     "before": "$ (89,442) -9.31% -1.73% $ 6,503,398",
+     "old": "",
+     "new": "$ 7,112,459",
+     "after": "$ 6,833,489 $ 330,093 5.08% 6.34%",
+     "size": 2
+    },
+    {
+     "op": "replace",
+     "before": "B HAYNES ELEM TEACHER DEPT STAFF",
+     "old": "REQUEST",
+     "new": "REQUESTS/CONSIDERATIONS",
+     "after": "Not included in the Preliminary Budget",
+     "size": 2
+    },
+    {
+     "op": "insert",
+     "before": "32 2 16 Total 183 11",
+     "old": "",
+     "new": "16.6",
+     "after": "Lillie B. Haynes K 481 4",
+     "size": 1
+    },
+    {
+     "op": "insert",
+     "before": "73 4 18.3 Total 318 20",
+     "old": "",
+     "new": "15.9",
+     "after": "Flanders K 351 2 17.5 1",
+     "size": 1
+    },
+    {
+     "op": "insert",
+     "before": "48 3 16 Total 205 12",
+     "old": "",
+     "new": "17",
+     "after": "1 Preliminary Estimates only include numbers",
+     "size": 1
+    },
+    {
+     "op": "insert",
+     "before": "IMPROVEMENT PROJECTS FISCAL YEAR 2027-2028 PROPOSED",
+     "old": "",
+     "new": "BUDGET",
+     "after": "PROJECT NAME BUDGET AMOUNT ELHS -",
+     "size": 1
+    },
+    {
+     "op": "delete",
+     "before": "FISCAL YEAR 2027-2028 PROPOSED PROJECT NAME",
+     "old": "BUDGET",
+     "new": "",
+     "after": "AMOUNT ELHS - HVAC/BMS COMPONENT RECAPITALIZATION",
+     "size": 1
+    },
+    {
+     "op": "replace",
+     "before": "Materials \u2022 Phase 3 Wellness Center",
+     "old": "equipment.",
+     "new": "Equipment",
+     "after": "\u2022 Machine/Equipment Maintenance and Repairs for",
+     "size": 2
+    },
+    {
+     "op": "replace",
+     "before": "FACS, and PE Page 15 of",
+     "old": "23 High School",
+     "new": "24",
+     "after": "\u2022 Equipment Upgrades in the Technology",
+     "size": 4
+    },
+    {
+     "op": "insert",
+     "before": "Equipment Upgrades in the Technology Classrooms",
+     "old": "",
+     "new": "High School",
+     "after": "\u2022 Academic Rigor & Programming- Academic",
+     "size": 2
+    },
+    {
+     "op": "delete",
+     "before": "Page 20 of 23 Facilities &",
+     "old": "Technology",
+     "new": "",
+     "after": "\u2022 Repairs and Maintenance Due to",
+     "size": 1
+    },
+    {
+     "op": "insert",
+     "before": "and Maintenance Due to Aging Buildings",
+     "old": "",
+     "new": "Technology",
+     "after": "\u2022 Updated Equipment Budget Priorities Page",
+     "size": 1
+    },
+    {
+     "op": "insert",
+     "before": "Stations Middle School \u2022 Classroom Furniture",
+     "old": "",
+     "new": "\u2022 New Computers for Technology Lab",
+     "after": "High School \u2022 Updates to Facilities",
+     "size": 6
+    }
+   ],
+   "numbers": [
+    [],
+    [
+     "$ 68,585",
+     "$ 68,875",
+     "$ 66,160",
+     "3.54%",
+     "$ 102,172",
+     "$ 111,890",
+     "$ 101,879",
+     "0.29%",
+     "$ 65,307",
+     "$ 62,825",
+     "$ 59,516",
+     "8.87%"
+    ]
+   ],
+   "renumbered": 40
+  }
+ },
+ {
+  "document": "Committee of the Whole Budget Workshop - Dec 14 2026 - Agenda",
+  "board": "board-of-education",
+  "kind": "agendas",
+  "page": "records/board-of-education/board/2026/agendas/2026-12-14_Committee-of-the-Whole-Budget-Workshop-Dec-14-2026-Agenda.md",
+  "source_url": "https://eastlymeschools.community.highbond.com/document/19898/?printPdf=true",
+  "old": {
+   "sha256": "0cf52097869a0ea4c5432e1b0775ac05cd1d28d80872a8e65dc8af73a74bdf83",
+   "bytes": 50797,
+   "retrieved_utc": "2026-12-12T06:14:52+00:00",
+   "http_last_modified": null,
+   "original": "https://github.com/GU57AV/east-lyme-records/releases/download/board-of-education-2026/2026-12-14_Committee-of-the-Whole-Budget-Workshop-Dec-14-2026-Agenda--0cf52097869a.pdf"
+  },
+  "new": {
+   "sha256": "86729ca478e5ecef869e68f6330fbbfe713f6fd2e7d6c3520b9b60e0a4838690",
+   "bytes": 50800,
+   "retrieved_utc": "2026-12-30T07:59:25+00:00",
+   "http_last_modified": null,
+   "original": "https://github.com/GU57AV/east-lyme-records/releases/download/board-of-education-2026/2026-12-14_Committee-of-the-Whole-Budget-Workshop-Dec-14-2026-Agenda--86729ca478e5.pdf"
+  },
+  "comparison": {
+   "kind": "small edit",
+   "similarity": 0.994,
+   "removed": 0,
+   "added": 1,
+   "edits": [
+    {
+     "op": "insert",
+     "before": "ITEMS A. Discussion: 2027/28 Budget Review",
+     "old": "",
+     "new": "Budget",
+     "after": "Workshop Presentation - December 2026.pdf 3.",
+     "size": 1
+    }
+   ],
+   "numbers": [
+    [],
+    []
+   ],
+   "renumbered": 0
+  }
+ },
+ {
   "document": "East Lyme Board of Education High School Vision Committee Meeting, 5:00 p.m. - Jan 06 2025 - Minutes",
   "board": "board-of-education",
   "kind": "minutes",

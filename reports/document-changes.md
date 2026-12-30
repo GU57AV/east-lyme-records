@@ -2,9 +2,41 @@
 
 When the Town replaces a file it has already posted, the archive keeps both versions. This page compares the text of each pair and summarizes what changed. It is produced automatically from the archive's text copies, which can contain OCR errors; open the two originals to confirm any change before relying on it. Many replacements are routine, such as draft minutes replaced with approved minutes or attachments added to a packet. The "What changed" summaries are written by an AI model from the two versions and labeled; the counts, excerpts and links below them are computed directly. The archive began watching the Town's pages in November 2026, so only replacements since then appear here; a file replaced or removed before then can't be compared.
 
-70 replacement(s) of 70 document(s): 1 with changed text, 69 with the same text in a re-saved file.
+72 replacement(s) of 72 document(s): 3 with changed text, 69 with the same text in a re-saved file.
 
 ## Text changed
+
+### Committee of the Whole Budget Workshop - Dec 14 2026 - Agenda Packet
+
+Board: board-of-education · other · first version saved Dec 12, 2026, replacement found Dec 30, 2026 · content changed
+
+17 word(s) removed and 212 added in 37 place(s); 90% of the text is the same. 40 page or item number(s) also shifted (not listed). Figures and dates removed: none. Added: $ 68,585, $ 68,875, $ 66,160, 3.54%, $ 102,172, $ 111,890, $ 101,879, 0.29%, $ 65,307, $ 62,825, $ 59,516, 8.87%.
+
+[archive page](../records/board-of-education/board/2026/other/2026-12-14_Committee-of-the-Whole-Budget-Workshop-Dec-14-2026-Agenda-Packet.md) · [earlier original](https://github.com/GU57AV/east-lyme-records/releases/download/board-of-education-2026/2026-12-14_Committee-of-the-Whole-Budget-Workshop-Dec-14-2026-Agenda-Packet--1122030b8025.pdf) · [newer original](https://github.com/GU57AV/east-lyme-records/releases/download/board-of-education-2026/2026-12-14_Committee-of-the-Whole-Budget-Workshop-Dec-14-2026-Agenda-Packet--916c639bc3d4.pdf) · [Town's file](https://eastlymeschools.community.highbond.com/document/19899)
+
+| Before | After |
+|---|---|
+| …INSURANCE INCREASE 5.89% Page 4 of **23** MAJOR BUDGET DRIVERS 2028 DEPT 2027… | …INSURANCE INCREASE 5.89% Page 4 of **24 SCHOOL/DEPT SUMMARY DEPARTMENT 2026-2027 REQUESTS SCHOOL/DEPARTMENT ADOPTED 2027-2028 DEPT SUPERINTENDENT AFTER BUDGET AMOUNT PERCENT SUMMARY BUDGET REQUEST REDUCTIONS MEETINGS VARIANCE VARIANCE FLANDERS SCHOOL $ …** MAJOR BUDGET DRIVERS 2028 DEPT 2027… |
+| …BUDGET DRIVERS 2028 DEPT 2027 REQUEST **(nothing)** ADOPTED (after Superintendent $ % %… | …BUDGET DRIVERS 2028 DEPT 2027 REQUEST **MAJOR BUDGET** ADOPTED (after Superintendent $ % %… |
+| …DRIVERS 2028 DEPT 2027 REQUEST ADOPTED **(nothing)** (after Superintendent $ % % OF… | …DRIVERS 2028 DEPT 2027 REQUEST ADOPTED **2028 DEPT** (after Superintendent $ % % OF… |
+| …2028 DEPT 2027 REQUEST ADOPTED (after **Superintendent $** % % OF BUDGET MAJOR BUDGET… | …2028 DEPT 2027 REQUEST ADOPTED (after **AMT** % % OF BUDGET MAJOR BUDGET… |
+| …OTHER BUDGET CATEGORIES 2027 2028 DEPT **(nothing)** % OF OTHER BUDGET ADOPTED REQUEST… | …OTHER BUDGET CATEGORIES 2027 2028 DEPT **2027 REQUEST (after** % OF OTHER BUDGET ADOPTED REQUEST… |
+| …DEPT % OF OTHER BUDGET ADOPTED **REQUEST (after** $ % BUDGET CATEGORIES BUDGET Superintendent… | …DEPT % OF OTHER BUDGET ADOPTED **2028 DEPT Superintendent** $ % BUDGET CATEGORIES BUDGET Superintendent… |
+| …FACS, and PE Page 15 of **23 High School** • Equipment Upgrades in the Technology… | …FACS, and PE Page 15 of **24** • Equipment Upgrades in the Technology… |
+| …Stations Middle School • Classroom Furniture **(nothing)** High School • Updates to Facilities… | …Stations Middle School • Classroom Furniture **• New Computers for Technology Lab** High School • Updates to Facilities… |
+| 29 smaller change(s) not shown: see the two originals | |
+
+### Committee of the Whole Budget Workshop - Dec 14 2026 - Agenda
+
+Board: board-of-education · agendas · first version saved Dec 12, 2026, replacement found Dec 30, 2026 · small edit
+
+0 word(s) removed and 1 added in 1 place(s); 99% of the text is the same.
+
+[archive page](../records/board-of-education/board/2026/agendas/2026-12-14_Committee-of-the-Whole-Budget-Workshop-Dec-14-2026-Agenda.md) · [earlier original](https://github.com/GU57AV/east-lyme-records/releases/download/board-of-education-2026/2026-12-14_Committee-of-the-Whole-Budget-Workshop-Dec-14-2026-Agenda--0cf52097869a.pdf) · [newer original](https://github.com/GU57AV/east-lyme-records/releases/download/board-of-education-2026/2026-12-14_Committee-of-the-Whole-Budget-Workshop-Dec-14-2026-Agenda--86729ca478e5.pdf) · [Town's file](https://eastlymeschools.community.highbond.com/document/19898/?printPdf=true)
+
+| Before | After |
+|---|---|
+| …ITEMS A. Discussion: 2027/28 Budget Review **(nothing)** Workshop Presentation - December 2026.pdf 3.… | …ITEMS A. Discussion: 2027/28 Budget Review **Budget** Workshop Presentation - December 2026.pdf 3.… |
 
 ### Board of Education Regular Meeting - Dec 07 2026 - Agenda Packet
 
