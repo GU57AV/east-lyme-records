@@ -1546,22 +1546,55 @@ def region_section(cfg, d):
     words = {1: "highest", 2: "second-highest", 3: "third-highest", 4: "fourth-highest", 5: "fifth-highest",
              6: "sixth-highest", 7: "seventh-highest"}
     words_n = {4: "four", 5: "five", 6: "six", 7: "seven", 8: "eight"}
-    tax27 = {t: d[t]["2027"]["levy_total"] / pop[t] for t in R}
+    dfile = ROOT / cfg["districts"] if cfg.get("districts") else None
+    dist = json.loads(dfile.read_text(encoding="utf-8")) if dfile and dfile.exists() else {"districts": [], "notes": {}}
+    dtot = {t: sum(x["levy"] for x in dist["districts"] if x["town"] == t) for t in R}
+    town27 = {t: d[t]["2027"]["levy_total"] / pop[t] for t in R}
+    tax27 = {t: (d[t]["2027"]["levy_total"] + dtot[t]) / pop[t] for t in R}
     order27 = sorted(R, key=lambda t: -tax27[t])
-    tl = "Property tax billed per resident, 2026-27: " + "; ".join(f"{nm[t]} {m(tax27[t])}" for t in order27)
+    tl = "Town and district property tax billed per resident, 2026-27: " + "; ".join(f"{nm[t]} {m(tax27[t])}" for t in order27)
     t_rows = [(nm[t], tax27[t], "ch-s0" if t == "EAST LYME" else "ch-s3") for t in order27]
     t_top = -(-max(tax27.values()) // 1000) * 1000
     chart_tax = charts.responsive(charts.hbars(t_rows, tl, maxv=t_top, fmt=m),
                                   charts.hbars(t_rows, tl, maxv=t_top, w=380, fmt=m))
     biz_share = {t: (lambda g: (g["gl_commercial"] + g["gl_industrial"] + g["gl_personal_property"]) / g["gl_total"])(d[t]["GL2024"]) for t in R}
     rank27 = order27.index("EAST LYME") + 1
+    kinds = {"fire": "fire district", "borough": "borough", "beach": "beach association"}
+    drows = ""
+    for t in sorted(R, key=lambda t: -dtot[t] / pop[t]):
+        xs = [x for x in dist["districts"] if x["town"] == t]
+        if xs:
+            ks = sorted({x["kind"] for x in xs}, key=list(kinds).index)
+            desc = ", ".join(f'{sum(1 for x in xs if x["kind"] == k)} {kinds[k]}{"" if sum(1 for x in xs if x["kind"] == k) == 1 else ("s" if k != "beach" else "s")}'
+                             for k in ks)
+            ms = [x["mill"] for x in xs if x["mill"] is not None]
+            rng = (f'{min(ms):g} to {max(ms):g}' if len(ms) > 1 else f'{ms[0]:g}') if ms else "—"
+            drows += (f'<tr><td>{nm[t]}</td><td>{desc}</td><td class="nw">{rng}</td><td class="nw">{m(dtot[t])}</td>'
+                      f'<td class="nw">{m(dtot[t] / pop[t])}</td></tr>')
+        else:
+            drows += f'<tr><td>{nm[t]}</td><td>none listed</td><td>—</td><td>—</td><td>—</td></tr>'
+    dnotes = "".join(f' {esc(v)}' for k, v in dist.get("notes", {}).items() if k in R)
+    st = "STONINGTON"
+    st_up = tax27[st] > tax27["EAST LYME"] if st in R else False
     per_res = ('<h4 id="neighbors-tax-per-resident">Tax billed per resident</h4>'
-               '<p>The mill rate is a rate; what a town actually collects is its levy. Dividing each town\'s 2026-27 '
-               f'levy by its population, East Lyme bills about <b>{m(tax27["EAST LYME"])}</b> per resident, '
-               f'{words[rank27]} of these {words_n[len(R)]} towns, against {m(tax27["OLD LYME"])} in Old Lyme and '
-               f'{m(tax27["WATERFORD"])} in Waterford, the two towns with lower mill rates people point to most.</p>'
+               '<p>The mill rate is a rate; what a town actually collects is its levy. In some towns, property owners in '
+               'a fire district, borough or beach association also pay that district\'s own tax, billed with or '
+               'alongside the town\'s. Adding those district taxes to each town\'s 2026-27 levy and dividing by '
+               f'population, East Lyme bills about <b>{m(tax27["EAST LYME"])}</b> per resident, {words[rank27]} of these '
+               f'{words_n[len(R)]} towns, against {m(tax27["OLD LYME"])} in Old Lyme and {m(tax27["WATERFORD"])} in '
+               'Waterford, the two towns with lower mill rates people point to most.'
+               + (f' Stonington moves above East Lyme once its districts are counted: {m(town27[st])} per resident '
+                  f'for the town alone, {m(tax27[st])} with its borough and fire districts.' if st_up else '')
+               + '</p>'
                f'<div class="chartbox">{chart_tax}</div>'
-               '<p class="small">This is all property tax billed, divided by residents (2024 State population estimates), '
+               '<h4 id="neighbors-districts">Fire districts and other taxing districts, 2026-27</h4>'
+               '<div class="tbl"><table><tr><th>Town</th><th>Districts</th><th>Extra mills</th><th>Billed</th>'
+               f'<th>Per resident, town-wide</th></tr>{drows}</table></div>'
+               '<p class="small">Only owners of property inside a district pay its tax, so the extra mills apply to '
+               'part of each town; "per resident" spreads the total over the whole town. East Lyme\'s and Old Lyme\'s '
+               'are beach associations; Stonington\'s are mostly fire districts. From the State\'s mill rate and tax levy datasets, '
+               f'which list districts that bill through the town.{dnotes}</p>'
+               '<p class="small">This is all property tax billed, town and district, divided by residents (2024 State population estimates), '
                'not what a typical household pays. It includes tax on business property and on homes owned by people '
                f'who live elsewhere, which matters most in Waterford, where business property is '
                f'{100 * biz_share["WATERFORD"]:.0f}% of the grand list, and in any town with many second homes.</p>')

@@ -1,0 +1,36 @@
+{
+ "_about": "Special taxing districts (fire districts, boroughs, beach associations) in the comparison towns, fiscal year 2026-27, as listed in the State's Mill Rates FY2014-2027 (emyx-j53e, mill_rate_real_personal) and Tax Levy FY2019-2027 (he33-brru, total_tax_levy) datasets, downloaded 2026-12-31. Montville and North Stonington have no districts in either dataset.",
+ "fiscal_year": "2027",
+ "districts": [
+  {"town": "EAST LYME", "name": "Attawan Beach Association", "kind": "beach", "mill": 1.09, "levy": 37149.79},
+  {"town": "EAST LYME", "name": "Black Point Beach Club Association", "kind": "beach", "mill": 2.28, "levy": 422530.82},
+  {"town": "EAST LYME", "name": "Crescent Beach Association", "kind": "beach", "mill": 1.0656, "levy": 109551},
+  {"town": "EAST LYME", "name": "Giants Neck Beach Association", "kind": "beach", "mill": 1.84, "levy": 165953.96},
+  {"town": "EAST LYME", "name": "Giants Neck Heights Association", "kind": "beach", "mill": 3, "levy": 137640.39},
+  {"town": "EAST LYME", "name": "Oak Grove Beach Community Association", "kind": "beach", "mill": 1.75, "levy": 56683.4},
+  {"town": "EAST LYME", "name": "Pine Grove Niantic Association", "kind": "beach", "mill": 1.4939, "levy": 44656},
+  {"town": "LEDYARD", "name": "Gales Ferry Fire District", "kind": "fire", "mill": 0.3, "levy": 43227.78},
+  {"town": "OLD LYME", "name": "Miami Beach Association", "kind": "beach", "mill": 3, "levy": 311489.16},
+  {"town": "OLD LYME", "name": "Old Colony Beach Club Association", "kind": "beach", "mill": 2.45, "levy": 247592},
+  {"town": "OLD LYME", "name": "Old Lyme Shores Beach Association", "kind": "beach", "mill": 2.8, "levy": 298370},
+  {"town": "OLD LYME", "name": "Point O'Woods Association", "kind": "beach", "mill": 2.13, "levy": 503342},
+  {"town": "OLD LYME", "name": "Rogers Lake West Shores", "kind": "beach", "mill": 0.9, "levy": 61477},
+  {"town": "OLD LYME", "name": "White Sand Beach Association", "kind": "beach", "mill": 3.197, "levy": 208766},
+  {"town": "STONINGTON", "name": "Stonington Borough", "kind": "borough", "mill": 2.49, "levy": 782455.75},
+  {"town": "STONINGTON", "name": "Latimer Point Fire District", "kind": "fire", "mill": 2.7, "levy": 125744.94},
+  {"town": "STONINGTON", "name": "Lords Point Association", "kind": "beach", "mill": 2.02, "levy": 224074.38},
+  {"town": "STONINGTON", "name": "Masons Island Fire District", "kind": "fire", "mill": 3.4, "levy": 710794.66},
+  {"town": "STONINGTON", "name": "Pawcatuck Fire District", "kind": "fire", "mill": 1.7, "levy": 1523536.41},
+  {"town": "STONINGTON", "name": "Quiambaug Fire District", "kind": "fire", "mill": 1.2, "levy": 556088.4},
+  {"town": "STONINGTON", "name": "Stonington Fire District", "kind": "fire", "mill": 0.6, "levy": 138757.01},
+  {"town": "STONINGTON", "name": "Mystic Fire District", "kind": "fire", "mill": 2.12, "levy": 1129450.22},
+  {"town": "STONINGTON", "name": "Old Mystic Fire District", "kind": "fire", "mill": 2.65, "levy": 1612325.77},
+  {"town": "STONINGTON", "name": "Wamphassuc Point Association", "kind": "beach", "mill": 0.35, "levy": 32454.54},
+  {"town": "STONINGTON", "name": "Wequetequock Fire District", "kind": "fire", "mill": 1.25, "levy": 705028.96},
+  {"town": "WATERFORD", "name": "Mago Point Beach Association", "kind": "beach", "mill": null, "levy": 2935.97}
+ ],
+ "notes": {
+  "LEDYARD": "The State lists Gales Ferry Fire District's 2026-27 rate as 0.3 mills, down from 3 in 2025-26, but its levy rose from $29,500 to $43,228, so the 0.3 may be a typo for 3.",
+  "WATERFORD": "The State lists Mago Point Beach Association's rate as 24.54, the same as Waterford's town rate, which looks like an error; its levy is $2,936."
+ }
+}

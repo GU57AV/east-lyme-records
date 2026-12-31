@@ -112,5 +112,6 @@
   "LEDYARD",
   "MONTVILLE",
   "NORTH STONINGTON"
- ]
+ ],
+ "districts": "site/data/neighbors/districts-2026-12-31.json"
 }
