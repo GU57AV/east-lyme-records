@@ -32,6 +32,10 @@
     return e;
   }
 
+  // replaceChildren() turns a null or false child into the text "null"/"false", so drop them first
+  const fill = (root, ...kids) =>
+    root.replaceChildren(...kids.flat().filter(k => k !== null && k !== undefined && k !== false));
+
   const MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
   function when(iso) {
     const d = new Date(iso), s = (Date.now() - d) / 1000;
@@ -302,7 +306,7 @@
   // ---- forum index
   async function forumIndex(root) {
     const data = await api("threads");
-    root.replaceChildren(accountBar());
+    fill(root, accountBar());
     const q = await approvalQueue();
     if (q) root.append(q);
     const c = composer({ withTitle: true, placeholder: "What would you like to discuss?", submitLabel: "Start topic",
@@ -329,7 +333,7 @@
     if (!/^\d+$/.test(id || "")) { root.textContent = "Topic not found."; return; }
     const { thread } = await api("threads/" + id);
     document.title = thread.title + " · Forum · East Lyme Watch";
-    root.replaceChildren(
+    fill(root, 
       el("p", { class: "kicker" }, thread.page ? "Discussion of a document" : "Forum topic"),
       el("h1", {}, thread.title),
       thread.pending ? el("p", { class: "small" }, "This topic appears to everyone once a moderator approves it.") : null,
@@ -347,14 +351,14 @@
     const { thread, waiting } = await api("threads?page=" + encodeURIComponent(page));
     const head = el("h2", {}, "Discussion");
     if (!thread) {
-      root.replaceChildren(head,
+      fill(root, head,
         el("p", { class: "small" }, waiting ? "A discussion of this document is waiting for a moderator's approval."
           : "No one has commented on this document yet."), accountBar(),
         waiting ? null : composer({ placeholder: "Start the discussion of this document", submitLabel: "Post",
           onSubmit: async (_, body) => { afterPost(await post("threads", { page, title, body })); location.reload(); } }));
       return;
     }
-    root.replaceChildren(head,
+    fill(root, head,
       el("p", { class: "small" }, thread.posts.length + (thread.posts.length === 1 ? " post · " : " posts · "),
         el("a", { href: "/forum/t/?id=" + thread.id }, "open in the forum")),
       threadMod(thread), postList(thread), accountBar(),
@@ -371,14 +375,14 @@
     try { me = await api("me"); }
     catch (x) {
       const soon = /set up yet/.test(x.message || "");
-      for (const [r] of roots) r.replaceChildren(
+      for (const [r] of roots) fill(r, 
         r.id === "discuss" ? el("h2", {}, "Discussion") : "",
         el("p", { class: "small" }, soon ? "Discussion opens soon." : "Discussion isn't available right now."));
       return;
     }
     for (const [r, fn] of roots) {
       try { await fn(r); }
-      catch (x) { r.replaceChildren(el("p", { class: "small" }, x.message || "Discussion isn't available right now.")); }
+      catch (x) { fill(r, el("p", { class: "small" }, x.message || "Discussion isn't available right now.")); }
     }
   }
   main();
