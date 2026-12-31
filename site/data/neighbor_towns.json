@@ -1,0 +1,29 @@
+{
+ "_how_to_update": "State figures are read from site/data/neighbors/raw-<date>.json, downloaded from data.ct.gov (see sources). To refresh, download the same datasets for EAST LYME, OLD LYME and WATERFORD into a new raw file and point 'raw' at it. Each year: add the new fiscal year's mill rates and levies when OPM posts them (usually by fall); add new equalized grand lists and Municipal Fiscal Indicators when a new edition appears. Corrections to State data go in 'corrections', each with its reason and source. Change 'updated'.",
+ "updated": "2026-12-31",
+ "raw": "site/data/neighbors/raw-2026-12-31.json",
+ "towns": {
+  "EAST LYME": {"name": "East Lyme", "last_reval": "October 1, 2021", "next_reval": "October 1, 2026 (rates from July 2027)"},
+  "OLD LYME": {"name": "Old Lyme", "last_reval": "October 1, 2024", "next_reval": "October 1, 2029"},
+  "WATERFORD": {"name": "Waterford", "last_reval": "October 1, 2022", "next_reval": "October 1, 2026 (rates from July 2027)"}
+ },
+ "corrections": [
+  {"town": "WATERFORD", "fiscal_year": "2026", "field": "mill_rate", "value": 23.36,
+   "why": "The State's mill rate dataset lists 22.36 for Waterford in 2025-26, but Waterford's 2025-26 levy divided by its grand list gives 23.36, which is also the rate Smart MLS reports.",
+   "url": "https://smartmls.com/wp-content/uploads/2025/07/7.18.25-Week-28-towns-with-updates.pdf"}
+ ],
+ "notes": {
+  "old_lyme_reval": {"text": "Old Lyme's finance board said that after the 2024 revaluation, with no change in spending, its rate would have fallen from 24.4 to about 15.5 mills.", "url": "https://lymeline.com/?p=5574"},
+  "waterford_rate_drop": {"text": "Waterford's rate fell 6.36 mills, to 21.20, for 2023-24.", "url": "https://www.theday.com/?p=415602"},
+  "waterford_reval_2017": {"text": "Waterford's revaluation before that was for its 2017 grand list.", "url": "https://ctexaminer.com/?p=7205"},
+  "dominion": {"text": "Dominion Energy, owner of the Millstone nuclear plant, was Waterford's top taxpayer on the 2020 grand list.", "url": "https://www.pressreader.com/usa/the-day/20210228/281792811755736"},
+  "old_lyme_schools": {"text": "Old Lyme's schools are run with Lyme by Regional School District 18; Old Lyme's school spending is its share of the regional budget."}
+ },
+ "sources": [
+  {"title": "Mill Rates for FY 2014-2027 (State Office of Policy and Management)", "url": "https://data.ct.gov/d/emyx-j53e"},
+  {"title": "Tax Levy by Municipality and Special Tax District, FY 2019-2027", "url": "https://data.ct.gov/d/he33-brru"},
+  {"title": "Summary Financial Information from Adopted Municipal Budgets, 2022-present", "url": "https://data.ct.gov/d/pcg4-s5rc"},
+  {"title": "Municipal Fiscal Indicators: Individual Town Data, 2014-2023 (from audited financial statements)", "url": "https://data.ct.gov/d/ej6f-y2wf"},
+  {"title": "Municipal Fiscal Indicators: Economic and Grand List Data, 2019-2025", "url": "https://data.ct.gov/d/xgef-f6jp"}
+ ]
+}

@@ -1283,6 +1283,188 @@ def debt_section():
     return '<h2 id="debt">Town debt</h2>' + pay + owed + flow + scen + ratio + wait
 
 
+
+def neighbor_data():
+    """Mill rates and tax base for East Lyme, Old Lyme and Waterford from the State's open data
+    (site/data/neighbor_towns.json points at the downloaded raw file), with any corrections applied."""
+    f = ROOT / "site" / "data" / "neighbor_towns.json"
+    if not f.exists():
+        return None
+    cfg = json.loads(f.read_text(encoding="utf-8"))
+    raw = json.loads((ROOT / cfg["raw"]).read_text(encoding="utf-8"))
+    for c in cfg.get("corrections", []):
+        raw[c["town"]].setdefault(c["fiscal_year"], {})[c["field"]] = c["value"]
+    return cfg, raw
+
+
+def neighbors_section():
+    """Why Old Lyme's and Waterford's mill rates are lower than East Lyme's: the rate each town sets, the rate
+    on market value (equalized), tax and spending per resident, the mix of property, and State aid."""
+    nd = neighbor_data()
+    if not nd:
+        return ""
+    cfg, d = nd
+    T = ["EAST LYME", "OLD LYME", "WATERFORD"]
+    nm = {t: cfg["towns"][t]["name"] for t in T}
+    m = lambda v: "$" + format(round(v), ",")
+    pop = {t: d[t]["CY2024"]["population"] for t in T}
+    note = cfg["notes"]
+    link = lambda key, txt: f'<a href="{esc(note[key]["url"], quote=True)}">{txt}</a>'
+
+    # 1. Today's rates
+    rows = "".join(
+        f'<tr><td>{nm[t]}</td><td class="nw"><b>{d[t]["2027"]["mill_rate"]:.2f}</b></td>'
+        f'<td class="nw">{m(d[t]["2027"]["levy_total"])}</td><td class="nw">{m(d[t]["2027"]["levy_total"] / pop[t])}</td>'
+        f'<td>{esc(cfg["towns"][t]["last_reval"])}</td></tr>' for t in T)
+    ol_jump = pct(d["OLD LYME"]["2025"]["levy_total"], d["OLD LYME"]["2026"]["levy_total"])
+    today = ('<p>For 2026-27, East Lyme\'s mill rate is the highest of the three. But a mill rate is only the total '
+             'tax a town needs divided by the assessed value of its property, and two things that have nothing to do '
+             'with spending move it: <b>how much taxable property a town has per resident</b>, and <b>how long ago '
+             'it last revalued</b>. East Lyme actually collects less property tax per resident than either neighbor.</p>'
+             '<div class="tbl"><table><tr><th>2026-27</th><th>Mill rate</th><th>Property tax billed</th>'
+             f'<th>Per resident</th><th>Last revaluation</th></tr>{rows}</table></div>')
+
+    # 2. Revaluation resets the rate
+    def mill_series(t):
+        s = {}
+        for y in range(2014, 2028):
+            x = d[t].get(str(y), {})
+            v = x.get("mill_rate") or x.get("mfi_mill_rate_real_estate_personal")
+            if v:
+                s[f"FY{str(y)[2:]}"] = v
+        return s
+    ser = [(nm[t], mill_series(t)) for t in T]
+    lab = "Mill rate by fiscal year: " + "; ".join(
+        f'{n} ' + ", ".join(f"{k} {v:.2f}" for k, v in sorted(s.items())) for n, s in ser)
+    chart1 = charts.responsive(charts.line(ser, lab, fmt=lambda v: f"{v:.0f}"),
+                               charts.line(ser, lab, fmt=lambda v: f"{v:.0f}", w=380, h=280))
+    proj = mill_projection()
+    proj_txt = (f' East Lyme\'s own revaluation, for the October 1, 2026 grand list, takes effect in July 2027; '
+                f'<a href="#mill-rate">our projection</a> puts its rate at about <b>{proj["cases"]["mid"]["mill"]:.1f}</b>.'
+                if proj else "")
+    reval = ('<h3 id="neighbors-reval">Revaluation resets the rate</h3>'
+             '<p>Every five years each town revalues its homes and land at current market prices. When values rise, '
+             'the rate falls, even though the town collects as much as before or more. '
+             f'Old Lyme\'s rate dropped from {d["OLD LYME"]["2025"]["mill_rate"]:.2f} to '
+             f'{d["OLD LYME"]["2026"]["mill_rate"]:.2f} in 2025-26 after its October 2024 revaluation, while the tax it '
+             f'billed went <i>up</i> {ol_jump:.1f}%. {link("old_lyme_reval", "Its finance board said")} that with no '
+             f'change in spending the rate would have been about 15.5. {link("waterford_rate_drop", "Waterford\'s rate fell")} '
+             f'from {d["WATERFORD"]["2023"]["mill_rate"]:.2f} to {d["WATERFORD"]["2024"]["mill_rate"]:.2f} in 2023-24, '
+             f'and East Lyme\'s from {d["EAST LYME"]["2022"]["mill_rate"]:.2f} to {d["EAST LYME"]["2023"]["mill_rate"]:.2f} '
+             f'in 2022-23, each after a revaluation.{proj_txt} Waterford has also revalued for October 2026.</p>'
+             f'<div class="chartbox">{chart1}</div>'
+             '<p class="small">So comparing mill rates in a year when one town has just revalued and another has '
+             'not mostly compares how old their assessments are.</p>')
+
+    # 3. Equalized: tax per $1,000 of market value
+    def eq_series(t):
+        s = {}
+        for y in range(2014, 2024):
+            x = d[t][str(y)]
+            s[f"FY{str(y)[2:]}"] = 1000 * x["mfi_current_year_adjusted_tax"] / x["mfi_equalized_net_grand_list"]
+        for y in (2024, 2025):
+            s[f"FY{str(y)[2:]}"] = 1000 * d[t][str(y)]["levy_total"] / d[t][f"FY{y}"]["engl"]
+        return s
+    eser = [(nm[t], eq_series(t)) for t in T]
+    eq = {t: dict(eser[i][1]) for i, t in enumerate(T)}
+    elab = "Property tax per $1,000 of market value (equalized mill rate) by fiscal year: " + "; ".join(
+        f'{n} ' + ", ".join(f"{k} {v:.1f}" for k, v in sorted(s.items())) for n, s in eser)
+    chart2 = charts.responsive(charts.line(eser, elab, fmt=lambda v: f"{v:.0f}"),
+                               charts.line(eser, elab, fmt=lambda v: f"{v:.0f}", w=380, h=280))
+    e25 = {t: eq[t]["FY25"] for t in T}
+    fair = ('<h3 id="neighbors-equalized">The fair comparison: tax per $1,000 of market value</h3>'
+            '<p>The State estimates what all the taxable property in each town is actually worth, from sales, every '
+            'year. Dividing the tax each town bills by that market value gives an <b>equalized mill rate</b>: the tax '
+            'per $1,000 of real value, whatever year a town last revalued. On that basis, in 2024-25 (the latest year '
+            f'the State has estimated), East Lyme\'s rate was <b>{e25["EAST LYME"]:.1f}</b>, Old Lyme\'s '
+            f'<b>{e25["OLD LYME"]:.1f}</b> and Waterford\'s <b>{e25["WATERFORD"]:.1f}</b>. In dollars, that is about '
+            f'{m(100 * e25["EAST LYME"])}, {m(100 * e25["OLD LYME"])} and {m(100 * e25["WATERFORD"])} a year for each '
+            '$100,000 of market value. Over the past twelve years East Lyme and Waterford have stayed close, sometimes '
+            'one higher and sometimes the other, while Old Lyme has been lower every year.</p>'
+            f'<div class="chartbox">{chart2}</div>'
+            '<p class="small">2013-14 to 2022-23: the State\'s Municipal Fiscal Indicators (adjusted tax levy divided by '
+            'the equalized net grand list). 2023-24 and 2024-25: calculated here from the State\'s tax levy and '
+            'equalized grand list figures. These are town-wide averages; an individual bill also depends on how '
+            'close a property\'s assessment is to its market value.</p>')
+
+    # 4. Per resident
+    g_ol = d["OLD LYME"]["GL2024"]
+    mx_ol = g_ol["gl_residential"] / g_ol["gl_total"]
+    def per(t, k, y="2025"):
+        return d[t][y][k] / pop[t]
+    rows = [("Market value of taxable property", lambda t: d[t]["FY2025"]["engl"] / pop[t]),
+            ("Property tax billed", lambda t: per(t, "levy_total")),
+            ("Budgeted spending", lambda t: per(t, "budget_total_expenditures")),
+            ("State aid in the budget", lambda t: per(t, "budget_revenues_from_state_of_ct"))]
+    trs = "".join(f'<tr><td>{lab_}</td>' + "".join(f'<td class="nw">{m(fn(t))}</td>' for t in T) + '</tr>'
+                  for lab_, fn in rows)
+    debt = {t: d[t]["2023"]["mfi_bonded_long_term_debt"] / d[t]["2023"]["mfi_population_state_dept_of_public_health"] for t in T}
+    trs += '<tr><td>Long-term debt (June 2023)</td>' + "".join(f'<td class="nw">{m(debt[t])}</td>' for t in T) + '</tr>'
+    pp = {t: d[t]["FY2023"]["education_per_pupil"] for t in T}
+    trs += '<tr><td>School spending per pupil (2022-23)</td>' + "".join(f'<td class="nw">{m(pp[t])}</td>' for t in T) + '</tr>'
+    perres = ('<h3 id="neighbors-per-resident">Per resident, East Lyme taxes and spends the least</h3>'
+              '<div class="tbl"><table><tr><th>2024-25, per resident</th>' + "".join(f'<th>{nm[t]}</th>' for t in T)
+              + f'</tr>{trs}</table></div>'
+              '<p><b>Old Lyme</b> has about '
+              f'{d["OLD LYME"]["FY2025"]["engl"] / pop["OLD LYME"] / (d["EAST LYME"]["FY2025"]["engl"] / pop["EAST LYME"]):.1f} '
+              f'times as much taxable property per resident as East Lyme, nearly all of it homes ({100 * mx_ol:.0f}% of its grand list). Its '
+              'residents pay more tax per person and the town spends more per person, but the cost is spread over far '
+              'more property value, so the rate is lower. It also carries much less debt per resident. '
+              f'{esc(note["old_lyme_schools"]["text"])}</p>')
+
+    # 5. Business property
+    def mix(t):
+        g = d[t]["GL2024"]
+        tot = g["gl_total"]
+        return {"Homes": g["gl_residential"] / tot, "Business": (g["gl_commercial"] + g["gl_industrial"] + g["gl_personal_property"]) / tot,
+                "Personal property": g["gl_personal_property"] / tot}
+    mx = {t: mix(t) for t in T}
+    parts_ = [(nm[t], [100 * mx[t]["Homes"], 100 * mx[t]["Business"], 100 * (1 - mx[t]["Homes"] - mx[t]["Business"])]) for t in T]
+    names_ = ["Homes", "Business property", "Apartments, vehicles and other"]
+    slab = "Make-up of each town's October 2024 grand list, percent: " + "; ".join(
+        f'{n}: ' + ", ".join(f'{k} {v:.0f}%' for k, v in zip(names_, vals)) for n, vals in parts_)
+    pfmt = lambda v: f"{v:.0f}%"
+    hb = charts.responsive(charts.stacked(parts_, names_, slab, fmt=pfmt),
+                           charts.stacked(parts_, names_, slab, fmt=pfmt, w=380, h=300))
+    wpp = d["WATERFORD"]["2027"]["levy_personal_property"]
+    biz = ('<h3 id="neighbors-business">Waterford\'s businesses carry much of its tax</h3>'
+           f'<p>Homes make up {100 * mx["EAST LYME"]["Homes"]:.0f}% of East Lyme\'s grand list and '
+           f'{100 * mx["OLD LYME"]["Homes"]:.0f}% of Old Lyme\'s, but only {100 * mx["WATERFORD"]["Homes"]:.0f}% of Waterford\'s. '
+           f'Business property (stores, offices, industry and business equipment) is {100 * mx["WATERFORD"]["Business"]:.0f}% '
+           f'of Waterford\'s, against {100 * mx["EAST LYME"]["Business"]:.0f}% of East Lyme\'s. Business equipment and '
+           f'other personal property alone is {100 * mx["WATERFORD"]["Personal property"]:.0f}% of Waterford\'s grand list, '
+           f'and its tax on it is {m(wpp)} in 2026-27, {100 * wpp / d["WATERFORD"]["2027"]["levy_total"]:.0f}% of all the '
+           f'property tax it bills. {link("dominion", "Dominion Energy")}, which owns the Millstone nuclear plant, '
+           'has long been its largest taxpayer. Waterford spends more per resident than East Lyme, and its rate on '
+           'market value is a little higher, but it can keep its mill rate lower because so much of the bill falls '
+           'on business property.</p>'
+           f'<div class="chartbox">{hb}</div>')
+
+    # 6. State aid
+    st = d["EAST LYME"]["2025"]["budget_revenues_from_state_of_ct"]
+    aid_mills = 1000 * st / d["EAST LYME"]["FY2025"]["net_grand_list"]
+    aid = ('<h3 id="neighbors-aid">State aid helps East Lyme more</h3>'
+           f'<p>East Lyme\'s 2024-25 budget counted on {m(st)} from the State, against '
+           f'{m(d["OLD LYME"]["2025"]["budget_revenues_from_state_of_ct"])} for Old Lyme and '
+           f'{m(d["WATERFORD"]["2025"]["budget_revenues_from_state_of_ct"])} for Waterford, much of it school aid, which the '
+           'State gives more of to towns with less property wealth per resident. Without it, East Lyme\'s rate that '
+           f'year would have been about {aid_mills:.1f} mills higher (calculated).</p>')
+
+    bottom = ('<p><b>In short:</b> East Lyme\'s higher mill rate comes mainly from having less taxable property '
+              'per resident than Old Lyme, and far less business property than Waterford, plus the timing of '
+              'revaluations; on these figures, not from spending more. That also means the levers are different here: the rate falls '
+              'when the budget grows more slowly than the grand list, and more taxable property, residential or '
+              'business, spreads the cost further.</p>')
+    srcs = "".join(f'<li><a href="{esc(s_["url"], quote=True)}">{esc(s_["title"])}</a></li>' for s_ in cfg["sources"])
+    fix = "".join(f'<li>{esc(c["why"])} <a href="{esc(c["url"], quote=True)}">Source</a>.</li>' for c in cfg.get("corrections", []))
+    foot = ('<p class="small">Calculated by East Lyme Watch from State of Connecticut data; budget figures are '
+            'adopted budgets, not final spending. Population: State Department of Public Health estimates for 2024. '
+            f'Updated {esc(pretty_date(cfg["updated"]))}.</p>'
+            + (f'<p class="small">Correction to State data used here:</p><ul class="small">{fix}</ul>' if fix else "")
+            + f'<p class="small">Sources:</p><ul class="small">{srcs}</ul>')
+    return ('<h2 id="neighbors">Why are Old Lyme\'s and Waterford\'s mill rates lower?</h2>'
+            + today + reval + fair + perres + biz + aid + bottom + foot)
+
 def build_budget_page(site):
     docs = budget_documents()
     upd = budget_files()
@@ -1294,7 +1476,7 @@ def build_budget_page(site):
              '<p class="lede">Where the money goes, year by year: the budget documents the Town and the Board of '
              'Education post, saved here as they are posted, and short updates on what changed each time new ones '
              'appear. Every document links to the Town\'s original file. The fiscal year runs July 1 to June 30.</p>',
-             finance_section(), mill_section(mill), debt_section(),
+             finance_section(), mill_section(mill), neighbors_section(), debt_section(),
              '<h2>Budget updates</h2>',
              '<p class="small">Written automatically when new budget documents are posted: what changed, and what '
              'explanation, if any, the documents give, with charts over the years. Every statement and number links '
