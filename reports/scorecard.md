@@ -1,6 +1,6 @@
 # Transparency scorecard
 
-_Updated Dec 30, 2026 5:00 AM ET. Unofficial and automatic._
+_Updated Dec 31, 2026 5:00 AM ET. Unofficial and automatic._
 
 How reliably and how promptly each board posts agendas and minutes, for boards whose records this archive has fully imported. Connecticut's Freedom of Information Act (CGS § 1-225) requires agendas at least 24 hours before a meeting and minutes within seven days after it.
 
@@ -8,7 +8,7 @@ How reliably and how promptly each board posts agendas and minutes, for boards w
 
 ## Last 12 months
 
-Meetings from Dec 30, 2025 through yesterday.
+Meetings from Dec 31, 2025 through yesterday.
 
 | Board | Meeting days | Agenda found | Agenda 24 h ahead | Minutes found | Minutes within 7 days | Median days to minutes | Open flags |
 |---|---|---|---|---|---|---|---|
@@ -29,7 +29,7 @@ Meetings from Dec 30, 2025 through yesterday.
 | Historic Properties Commission | 12 | 100% (12/12) | 82% (9/11) | 42% (5/12) | 0% (0/5) | 27 | 8 |
 | Inland Wetlands Agency | 17 | 76% (13/17) | 100% (13/13) | 59% (10/17) | 60% (6/10) | 6.5 | 22 |
 | Niantic River Watershed Committee | 13 | 92% (12/13) | 82% (9/11) | 85% (11/13) | 9% (1/11) | 62 | 4 |
-| Parks & Recreation Commission | 37 | 84% (31/37) | 100% (31/31) | 92% (33/36) | 100% (33/33) | 1 | 3 |
+| Parks & Recreation Commission | 37 | 84% (31/37) | 100% (31/31) | 89% (33/37) | 100% (33/33) | 1 | 3 |
 | Pension Board | 5 | 100% (5/5) | 100% (5/5) | 100% (5/5) | 100% (5/5) | 6 | 1 |
 | Planning Commission | 14 | 100% (14/14) | 100% (14/14) | 93% (13/14) | 54% (7/13) | 7 | 0 |
 | Public Library Board of Trustees | 7 | 0% (0/7) | — | 100% (7/7) | 29% (2/7) | 22 | 15 |
@@ -62,7 +62,7 @@ Meetings from Dec 30, 2025 through yesterday.
 | Historic Properties Commission | 35 | 100% (35/35) | 88% (30/34) | 77% (27/35) | 0% (0/27) | 27 | 8 |
 | Inland Wetlands Agency | 47 | 87% (41/47) | 98% (40/41) | 66% (31/47) | 65% (20/31) | 7 | 22 |
 | Niantic River Watershed Committee | 37 | 97% (36/37) | 80% (28/35) | 92% (34/37) | 3% (1/34) | 62 | 4 |
-| Parks & Recreation Commission | 72 | 90% (65/72) | 100% (65/65) | 92% (65/71) | 92% (60/65) | 2 | 3 |
+| Parks & Recreation Commission | 72 | 90% (65/72) | 100% (65/65) | 90% (65/72) | 92% (60/65) | 2 | 3 |
 | Pension Board | 17 | 94% (16/17) | 100% (16/16) | 94% (16/17) | 62% (10/16) | 6.5 | 1 |
 | Planning Commission | 37 | 100% (37/37) | 100% (37/37) | 97% (36/37) | 69% (25/36) | 7 | 0 |
 | Public Library Board of Trustees | 19 | 26% (5/19) | 100% (5/5) | 95% (18/19) | 17% (3/18) | 21.5 | 15 |
@@ -266,7 +266,7 @@ Meetings from Dec 30, 2025 through yesterday.
 - Tue Nov 17, 2026: no agenda found ([document](../records/parks-recreation-commission/subcommittee/2026/minutes/2026-11-17_Playground-Subcommittee-November-17-2026-Minutes.md))
 - Tue Nov 24, 2026 — Playground Replacement Sub-Committee: no agenda found; no minutes found
 - Tue Dec 8, 2026 — Playground Replacement Subcommittee: no minutes found ([document](../records/parks-recreation-commission/subcommittee/2026/agendas/2026-12-08_Playground-Replacement-Subcommittee-December-8-2026-Agenda.md))
-- Tue Dec 22, 2026 — Playground Replacement Sub-Committee: no agenda found
+- Tue Dec 22, 2026 — Playground Replacement Sub-Committee: no agenda found; no minutes found
 
 </details>
 

@@ -5,6 +5,7 @@ Unofficial archive, newest meeting first. **Date** is the meeting date taken fro
 
 | Date | Body | Type | Document | Text | Original | Archived |
 |---|---|---|---|---|---|---|
+| Jan 6, 2027 | Board | agendas | BOS January 6 2027 Agenda (pdf) | [text](board/2027/agendas/2027-01-06_BOS-January-6-2027-Agenda.md) | [original](https://github.com/GU57AV/east-lyme-records/releases/download/board-of-selectmen-2027/2027-01-06_BOS-January-6-2027-Agenda--30f2b15adc47.pdf) | 2026-12-31 |
 | Dec 16, 2026 | Board | agendas | BOS December 16 2026 Agenda (pdf) | [text](board/2026/agendas/2026-12-16_BOS-December-16-2026-Agenda.md) | [original](https://github.com/GU57AV/east-lyme-records/releases/download/board-of-selectmen-2026/2026-12-16_BOS-December-16-2026-Agenda--823d2938a70a.pdf) | 2026-12-10 |
 | Dec 16, 2026 | Board | minutes | BOS December 16 2026 Minutes (pdf) | [text](board/2026/minutes/2026-12-16_BOS-December-16-2026-Minutes.md) | [original](https://github.com/GU57AV/east-lyme-records/releases/download/board-of-selectmen-2026/2026-12-16_BOS-December-16-2026-Minutes--23235cf4ccf4.pdf) | 2026-12-23 |
 | Dec 2, 2026 | Board | agendas | BOS December 2 2026 Agenda (pdf) | [text](board/2026/agendas/2026-12-02_BOS-December-2-2026-Agenda.md) | [original](https://github.com/GU57AV/east-lyme-records/releases/download/board-of-selectmen-2026/2026-12-02_BOS-December-2-2026-Agenda--1c9f2d564408.pdf) | 2026-11-24 |

@@ -1,11 +1,12 @@
 # Town calendar cross-check
 
-_Updated Dec 29, 2026 7:27 PM ET. Unofficial and automatic._
+_Updated Dec 31, 2026 5:00 AM ET. Unofficial and automatic._
 
 Meetings on the [Town calendar](https://eltownhall.com/news-and-events/calendar/) in the 30 days before and after today, for boards whose records this archive has fully imported, with whether an agenda and minutes have been posted. Snapshots of the calendar, with every change to every entry, are kept in [calendar/](../calendar/). The calendar is not the legal notice of a meeting, and entries can be changed at any time, so this is a cross-check, not proof.
 
 | When | Meeting | Board | Agenda | Minutes |
 |---|---|---|---|---|
+| Sat Jan 30, 2027 9:00 AM | IWA Site Walk | Inland Wetlands Agency | not found | — |
 | Wed Jan 27, 2027 7:00 PM | Brookside Farm | Brookside Farm Museum Commission | not found | — |
 | Wed Jan 27, 2027 6:00 PM | Fair Rent Commission | Fair Rent Commission | not found | — |
 | Tue Jan 26, 2027 7:00 PM | Water & Sewer Meeting | Water & Sewer Commission | not found | — |
@@ -22,7 +23,7 @@ Meetings on the [Town calendar](https://eltownhall.com/news-and-events/calendar/
 | Fri Jan 8, 2027 7:00 PM | Parks & Rec Commission | Parks & Recreation Commission | not found | — |
 | Thu Jan 7, 2027 7:30 PM | Zoning Commission | Zoning Commission | not found | — |
 | Thu Jan 7, 2027 6:00 PM | Niantic River Watershed | Niantic River Watershed Committee | not found | — |
-| Wed Jan 6, 2027 7:00 PM | BOS | Board of Selectmen | not found | — |
+| Wed Jan 6, 2027 7:00 PM | BOS | Board of Selectmen | [posted](../records/board-of-selectmen/board/2027/agendas/2027-01-06_BOS-January-6-2027-Agenda.md) | — |
 | Tue Jan 5, 2027 7:00 PM | IWA | Inland Wetlands Agency | [posted](../records/inland-wetlands-agency/board/2027/agendas/2027-01-05_IWA-January-5-2027-Amended-Agenda.md) | — |
 | Tue Jan 5, 2027 6:30 PM | Historic Properties | Historic Properties Commission | not found | — |
 | Mon Jan 4, 2027 7:00 PM | East Lyme Library BOT | Public Library Board of Trustees | [posted](../records/east-lyme-public-library-meetings-page/board/2027/agendas/2027-01-04_East-Lyme-Library-BOT-January-4-2027-Agenda.md) | — |

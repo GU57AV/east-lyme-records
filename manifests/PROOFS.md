@@ -7,6 +7,8 @@ automatically on a later run, usually within a few hours. How to check one yours
 
 | Manifest | Documents | Bitcoin block | Block time | Proof |
 |---|---|---|---|---|
+| [2026-12-31T072722Z](2026-12-31T072722Z.txt) | 14603 | pending (usually confirms within a few hours) | | [.ots](2026-12-31T072722Z.txt.ots) |
+| [2026-12-31T065011Z](2026-12-31T065011Z.txt) | 14602 | pending (usually confirms within a few hours) | | [.ots](2026-12-31T065011Z.txt.ots) |
 | [2026-12-30T095948Z](2026-12-30T095948Z.txt) | 14602 | [982,295](https://mempool.space/block/982295) | 2026-12-30 11:06 UTC | [.ots](2026-12-30T095948Z.txt.ots) |
 | [2026-12-30T002627Z](2026-12-30T002627Z.txt) | 14602 | [982,230](https://mempool.space/block/982230) | 2026-12-30 00:48 UTC | [.ots](2026-12-30T002627Z.txt.ots) |
 | [2026-12-29T234917Z](2026-12-29T234917Z.txt) | 14601 | [982,230](https://mempool.space/block/982230) | 2026-12-30 00:48 UTC | [.ots](2026-12-29T234917Z.txt.ots) |

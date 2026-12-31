@@ -1,6 +1,6 @@
 # Upcoming posting deadlines
 
-_Updated Dec 30, 2026 5:00 AM ET. Unofficial and automatic._
+_Updated Dec 31, 2026 5:00 AM ET. Unofficial and automatic._
 
 Meetings come from the Town calendar (including special meetings, once they are on it) and from each board's published schedule of meetings. Agendas and special-meeting notices are due at least 24 hours before the meeting; minutes are due within seven days after a meeting (Connecticut FOI Act, CGS § 1-225). A special meeting not yet on the calendar can't be predicted, and a scheduled meeting may be cancelled. Schedules are often scanned, so a date can occasionally be misread or missed.
 
@@ -12,4 +12,6 @@ Meetings come from the Town calendar (including special meetings, once they are 
 | by Mon Jan 4, 6:30 PM | Agenda | Historic Properties Commission | Tue Jan 5, 2027 | not posted yet |
 | by Mon Jan 4, 7:00 PM | Agenda | Inland Wetlands Agency | Tue Jan 5, 2027 | posted |
 | by the end of Tue Jan 5 | Minutes | Board of Education (subcommittee) | Tue Dec 29, 2026 | not posted yet |
-| by Tue Jan 5, 7:00 PM | Agenda | Board of Selectmen | Wed Jan 6, 2027 | not posted yet |
+| by Tue Jan 5, 7:00 PM | Agenda | Board of Selectmen | Wed Jan 6, 2027 | posted |
+| by Wed Jan 6, 6:00 PM | Agenda | Niantic River Watershed Committee | Thu Jan 7, 2027 | not posted yet |
+| by Wed Jan 6, 7:30 PM | Agenda | Zoning Commission | Thu Jan 7, 2027 | not posted yet |
