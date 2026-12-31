@@ -506,12 +506,44 @@ def build(out, base):
     def items(lst, n):
         return "".join(f'<li><a href="{d["u"]}">{esc(d["t"])}</a><span>{esc(site.short_name(d["b"]))} · '
                        f'{esc(pretty_date(d["d"]))}</span></li>' for d in lst[:n]) or "<li>Nothing yet.</li>"
-    nxt = upcoming[0] if upcoming else None
+    # Meetings in the next 7 days with an agenda posted, one line per meeting (an amended agenda is listed with it)
+    week_end = (today + dt.timedelta(days=7)).isoformat()
+    meets = {}
+    for d in upcoming:
+        if d["d"] <= week_end:
+            meets.setdefault((d["d"], d["b"]), []).append(d)
+    # Scheduled meetings whose agenda isn't posted yet, from the deadlines report (reports/upcoming.md)
+    pending = []
+    up = ROOT / "reports" / "upcoming.md"
+    if up.exists():
+        for row in re.findall(r"^\| [^|]+ \| Agenda \| ([^|]+) \| ([^|]+) \| not posted yet \|$",
+                              up.read_text(encoding="utf-8"), re.M):
+            try:
+                md = dt.datetime.strptime(row[1].strip(), "%a %b %d, %Y").date()
+            except ValueError:
+                continue
+            # weekend dates read from scanned schedules are usually misreads; shown only once an agenda is posted
+            if today <= md <= today + dt.timedelta(days=7) and md.weekday() < 5:
+                pending.append((md.isoformat(), row[0].strip()))
+    lines = []
+    entries = [(dd, 0, b, ds) for (dd, b), ds in meets.items()] + [(dd, 1, n, None) for dd, n in pending]
+    for dd, kind, b, ds in sorted(entries, key=lambda e: (e[0], e[1])):
+        if kind:
+            lines.append(f'<li><span class="cd">{esc(pretty_date(dd))}</span><b>{esc(b)}</b>'
+                         '<span class="cs">agenda not posted yet</span></li>')
+            continue
+        links = " · ".join(f'<a href="{x["u"]}">{"Amended agenda" if "amend" in x["t"].lower() else "Agenda"}</a>'
+                           for x in ds[:3])
+        lines.append(f'<li><span class="cd">{esc(pretty_date(dd))}</span><b>{esc(site.short_name(b))}</b>'
+                     f'<span class="cs">{links}</span></li>')
+    coming = ('<div class="recap coming"><p class="kicker">Coming up · the next seven days</p>'
+              + (f'<ul class="coming-list">{"".join(lines)}</ul>' if lines else
+                 '<p>No meetings known yet for the next seven days.</p>')
+              + '<p class="small">From posted agendas and each board\'s published schedule; special meetings appear once '
+                'they are noticed, and a scheduled meeting may be cancelled. '
+                '<a href="/reports/upcoming.html">Upcoming posting deadlines</a> · '
+                '<a href="/reports/calendar.html">Calendar</a></p></div>')
     cards = (
-        '<div class="card"><p class="kicker">Coming up</p>'
-        + (f'<h3><a href="{nxt["u"]}">{esc(site.short_name(nxt["b"]))}</a></h3><p class="when">{esc(pretty_date(nxt["d"]))}</p>'
-           if nxt else "<h3>No agendas posted yet</h3>")
-        + f'<ul class="mini">{items(upcoming[1:], 4)}</ul></div>'
         f'<div class="card"><p class="kicker">Just added</p><h3>{added30:,} new in 30 days</h3>'
         f'<ul class="mini">{items(recent, 5)}</ul></div>'
         '<div class="card"><p class="kicker">Transparency</p><h3><a href="/reports/scorecard.html">Scorecard</a></h3>'
@@ -555,7 +587,7 @@ def build(out, base):
     toggle = "".join(f'<button type="button" class="ptab" data-period="{i}" aria-pressed="{"true" if i == 0 else "false"}">'
                      f'{esc(label)}</button>' for i, (label, _) in enumerate(periods))
     bcards = "".join(bcard(b) for b in sorted(blist, key=lambda b: -counts[b]))
-    home = HOME_BODY.format(mill=home_mill(), recap=latest_recap() + latest_budget(), budget_banner=budget_banner(), numbers=numbers_band(docs, periods, site), n=f"{len(docs):,}", nb=len(blist), added=f"{added30:,}", fy=first_year, ly=today.year,
+    home = HOME_BODY.format(mill=home_mill(), recap=latest_recap() + coming + latest_budget(), budget_banner=budget_banner(), numbers=numbers_band(docs, periods, site), n=f"{len(docs):,}", nb=len(blist), added=f"{added30:,}", fy=first_year, ly=today.year,
                             cards=cards, bcards=bcards, asof=esc(site.built), toggle=toggle)
     site.write("/", SITE_NAME, home)
 

@@ -350,3 +350,12 @@ a.stat.millcard:hover { border-color: var(--rust-hi); }
 
 /* This week (weekly recap + new documents) sits right under the home page intro */
 .band.thisweek { margin-top: .5rem; }
+
+/* Home: meetings in the next seven days */
+.recap ul.coming-list { list-style: none; margin: .4rem 0 .8rem; padding: 0; }
+.coming-list .cs a { font-size: inherit; }
+.coming-list li { display: grid; grid-template-columns: 9.5rem 1fr auto; gap: .2rem 1rem; align-items: baseline;
+  padding: .45rem 0; border-top: 1px solid var(--line); }
+.coming-list .cd { color: var(--muted); font-size: .9rem; }
+.coming-list .cs { font-size: .9rem; color: var(--muted); text-align: right; }
+@media (max-width: 600px) { .coming-list li { grid-template-columns: 1fr; } .coming-list .cs { text-align: left; } }
