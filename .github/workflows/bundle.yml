@@ -4,6 +4,9 @@ on:
   schedule:
     - cron: "41 7 * * *"
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [".github/workflows/bundle.yml"]   # a change to this workflow rebuilds the downloads right away
 
 permissions:
   contents: write
@@ -39,4 +42,12 @@ jobs:
           Text copies are automatic and scanned pages were read by OCR, so errors are possible. The Town's original files are authoritative and are linked from the index.
           EOF
           fi
-          gh release upload download dist/east-lyme-records-index.csv dist/east-lyme-records-text.zip dist/east-lyme-records.sqlite --clobber
+          # GitHub's release API sometimes answers 500 mid-upload; retry each file so the downloads aren't left empty.
+          for f in dist/east-lyme-records-index.csv dist/east-lyme-records-text.zip dist/east-lyme-records.sqlite; do
+            for try in 1 2 3 4 5; do
+              if gh release upload download "$f" --clobber; then break; fi
+              if [ "$try" = 5 ]; then echo "::error::Could not upload $f"; exit 1; fi
+              echo "Upload of $f failed (try $try); retrying in $((try * 20)) seconds"
+              sleep $((try * 20))
+            done
+          done
