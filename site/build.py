@@ -1285,13 +1285,15 @@ def debt_section():
 
 
 def neighbor_data():
-    """Mill rates and tax base for East Lyme, Old Lyme and Waterford from the State's open data
-    (site/data/neighbor_towns.json points at the downloaded raw file), with any corrections applied."""
+    """Mill rates and tax base for East Lyme and nearby towns from the State's open data
+    (site/data/neighbor_towns.json points at the downloaded raw files), with any corrections applied."""
     f = ROOT / "site" / "data" / "neighbor_towns.json"
     if not f.exists():
         return None
     cfg = json.loads(f.read_text(encoding="utf-8"))
-    raw = json.loads((ROOT / cfg["raw"]).read_text(encoding="utf-8"))
+    raw = {}
+    for r in ([cfg["raw"]] if isinstance(cfg["raw"], str) else cfg["raw"]):
+        raw.update(json.loads((ROOT / r).read_text(encoding="utf-8")))
     for c in cfg.get("corrections", []):
         raw[c["town"]].setdefault(c["fiscal_year"], {})[c["field"]] = c["value"]
     return cfg, raw
@@ -1450,6 +1452,7 @@ def neighbors_section():
            'State gives more of to towns with less property wealth per resident. Without it, East Lyme\'s rate that '
            f'year would have been about {aid_mills:.1f} mills higher (calculated).</p>')
 
+    region = region_section(cfg, d)
     bottom = ('<p><b>In short:</b> East Lyme\'s higher mill rate comes mainly from having less taxable property '
               'per resident than Old Lyme, and far less business property than Waterford, plus the timing of '
               'revaluations; on these figures, not from spending more. That also means the levers are different here: the rate falls '
@@ -1463,7 +1466,85 @@ def neighbors_section():
             + (f'<p class="small">Correction to State data used here:</p><ul class="small">{fix}</ul>' if fix else "")
             + f'<p class="small">Sources:</p><ul class="small">{srcs}</ul>')
     return ('<h2 id="neighbors">Why are Old Lyme\'s and Waterford\'s mill rates lower?</h2>'
-            + today + reval + fair + perres + biz + aid + bottom + foot)
+            + today + reval + fair + perres + biz + aid + bottom + region + foot)
+
+
+def region_section(cfg, d):
+    """The same measures for other nearby towns people compare East Lyme with: one table and a bar chart of the
+    rate on market value, with a few plain-English points drawn from the figures."""
+    R = [t for t in cfg.get("region", []) if t in d]
+    if len(R) <= 3:
+        return ""
+    tw = cfg["towns"]
+    nm = {t: tw[t]["name"] for t in R}
+    m = lambda v: "$" + format(round(v), ",")
+    pop = {t: d[t]["CY2024"]["population"] for t in R}
+    note = cfg["notes"]
+    link = lambda key, txt: f'<a href="{esc(note[key]["url"], quote=True)}">{txt}</a>'
+    eq = {t: 1000 * d[t]["2025"]["levy_total"] / d[t]["FY2025"]["engl"] for t in R}
+    mv = {t: d[t]["FY2025"]["engl"] / pop[t] for t in R}
+    tax = {t: d[t]["2025"]["levy_total"] / pop[t] for t in R}
+    aid = {t: d[t]["2025"]["budget_revenues_from_state_of_ct"] / pop[t] for t in R}
+    spend = {t: d[t]["2025"]["budget_total_expenditures"] / pop[t] for t in R}
+    order = sorted(R, key=lambda t: -eq[t])
+
+    def rv(t):
+        x = tw[t]
+        txt = esc(x["last_reval"].replace("October 1, ", "Oct. "))
+        return f'<a href="{esc(x["reval_url"], quote=True)}">{txt}</a>' if x.get("reval_url") else txt
+    rows = "".join(
+        f'<tr><td>{"<b>" + nm[t] + "</b>" if t == "EAST LYME" else nm[t]}</td>'
+        f'<td class="nw">{d[t]["2027"]["mill_rate"]:.2f}</td><td class="nw">{rv(t)}</td>'
+        f'<td class="nw"><b>{eq[t]:.1f}</b></td><td class="nw">{m(mv[t])}</td><td class="nw">{m(tax[t])}</td>'
+        f'<td class="nw">{m(spend[t])}</td><td class="nw">{m(aid[t])}</td></tr>' for t in order)
+    table = ('<div class="tbl"><table><tr><th>Town</th><th>Mill rate 2026-27</th><th>Revalued</th>'
+             '<th>Tax per $1,000 of value</th><th>Value per resident</th>'
+             '<th>Tax per resident</th><th>Spending per resident</th>'
+             f'<th>State aid per resident</th></tr>{rows}</table></div>'
+             '<p class="small">Sorted by tax per $1,000 of market value. All columns but the mill rate are for 2024-25: '
+             'value is the State\'s estimate of market value; spending and State aid are from adopted budgets.</p>')
+    hmax = max(eq.values())
+    top = -(-hmax // 5) * 5
+    bl = "Property tax per $1,000 of market value, 2024-25: " + "; ".join(f"{nm[t]} {eq[t]:.1f}" for t in order)
+    bar_rows = [(nm[t], eq[t], "ch-s0" if t == "EAST LYME" else "ch-s3") for t in order]
+    f1 = lambda v: f"{v:.1f}"
+    chart = charts.responsive(charts.hbars(bar_rows, bl, maxv=top, fmt=f1),
+                              charts.hbars(bar_rows, bl, maxv=top, w=380, fmt=f1))
+    rank = order.index("EAST LYME") + 1
+    words = {1: "highest", 2: "second-highest", 3: "third-highest", 4: "fourth-highest", 5: "fifth-highest",
+             6: "sixth-highest", 7: "seventh-highest"}
+    words_n = {4: "four", 5: "five", 6: "six", 7: "seven", 8: "eight"}
+    st, nst, led, mon = "STONINGTON", "NORTH STONINGTON", "LEDYARD", "MONTVILLE"
+    pts = []
+    if st in R:
+        pts.append(f'<li><b>Stonington</b>, like Old Lyme, has more property value per resident: about '
+                   f'{mv[st] / mv["EAST LYME"]:.1f} times East Lyme\'s ({m(mv[st])} against {m(mv["EAST LYME"])}). Its '
+                   f'residents paid a little less property tax per person ({m(tax[st])} against {m(tax["EAST LYME"])}), '
+                   'but spread over more value, and with assessments a year newer, its rate is far lower. '
+                   f'{link("stonington_districts", "Its property owners also pay a separate fire district tax")}, '
+                   'not counted here.</li>')
+    if nst in R and led in R:
+        pts.append(f'<li><b>North Stonington</b> and <b>Ledyard</b> both revalued for October 2025, so their rates fell '
+                   f'for 2026-27: North Stonington\'s from {d[nst]["2026"]["mill_rate"]:.2f} to '
+                   f'{d[nst]["2027"]["mill_rate"]:.2f}, and Ledyard\'s from {d[led]["2026"]["mill_rate"]:.2f} to '
+                   f'{d[led]["2027"]["mill_rate"]:.2f}. A year earlier both were higher than East Lyme\'s '
+                   f'{d["EAST LYME"]["2026"]["mill_rate"]:.2f}. On market value, North Stonington was a little below East '
+                   f'Lyme in 2024-25 and Ledyard was the highest of these towns.</li>')
+    if mon in R:
+        pts.append(f'<li><b>Montville</b>\'s rate ({d[mon]["2027"]["mill_rate"]:.2f}) is higher than East Lyme\'s, but '
+                   f'on market value the two were about the same in 2024-25 ({eq[mon]:.1f} and {eq["EAST LYME"]:.1f}). '
+                   'Like East Lyme it last revalued in October 2021 and revalues again for October 2026.</li>')
+    if all(t in R for t in (nst, led, mon)):
+        pts.append(f'<li>Ledyard, Montville and North Stonington have less property value per resident than East Lyme or '
+                   f'close to it, and get much more State aid per resident ({m(aid[led])}, {m(aid[mon])} and '
+                   f'{m(aid[nst])}, against {m(aid["EAST LYME"])}). Their residents also paid less property tax per person.</li>')
+    return ('<h3 id="neighbors-region">And other nearby towns?</h3>'
+            '<p>The same measures for four more towns people often compare with East Lyme. On the fair measure, tax per '
+            f'$1,000 of market value, East Lyme had the {words[rank]} rate of these {words_n[len(R)]} towns in 2024-25, near the middle.</p>'
+            + table + f'<div class="chartbox">{chart}</div><ul>{"".join(pts)}</ul>'
+            '<p class="small">Mill rates here are each town\'s own rate; in some towns, property owners in special '
+            'districts pay more on top. Groton is left out because its city and districts tax separately, which makes '
+            'town-wide figures hard to compare.</p>')
 
 def build_budget_page(site):
     docs = budget_documents()

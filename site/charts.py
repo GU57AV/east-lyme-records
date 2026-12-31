@@ -240,8 +240,10 @@ def stacked(items: list[tuple[str, list[float]]], names: list[str], label: str, 
     return _fallback("".join(o))
 
 
-def hbars(rows: list[tuple[str, float, str]], label: str, maxv: float = 100, suffix: str = "%", w=640) -> str:
-    """Horizontal bars: (label, value, css class) per row, e.g. on-time share by board with a grade color."""
+def hbars(rows: list[tuple[str, float, str]], label: str, maxv: float = 100, suffix: str = "%", w=640, fmt=None) -> str:
+    """Horizontal bars: (label, value, css class) per row, e.g. on-time share by board with a grade color.
+    `fmt` formats the value labels (default: whole number plus `suffix`)."""
+    fmt = fmt or (lambda v: f"{v:.0f}{suffix}")
     if not rows:
         return ""
     rh, R = 26, 48
@@ -255,7 +257,7 @@ def hbars(rows: list[tuple[str, float, str]], label: str, maxv: float = 100, suf
         o.append(f'<text class="ch-t ch-lab" x="{L - 8}" y="{y + 16}">{esc(lab if len(lab) <= room else lab[:room - 1].rstrip() + "…")}</text>'
                  f'<rect class="ch-track" x="{L}" y="{y + 5}" width="{w - L - R}" height="14" rx="7"/>'
                  f'<rect class="{cls}" x="{L}" y="{y + 5}" width="{bw:.1f}" height="14" rx="7">'
-                 f'<title>{esc(lab)}: {val:.0f}{suffix}</title></rect>'
-                 f'<text class="ch-t" x="{L + bw + 6:.1f}" y="{y + 16}">{val:.0f}{suffix}</text>')
+                 f'<title>{esc(lab)}: {fmt(val)}</title></rect>'
+                 f'<text class="ch-t" x="{L + bw + 6:.1f}" y="{y + 16}">{fmt(val)}</text>')
     o.append("</svg>")
     return _fallback("".join(o))
