@@ -963,6 +963,30 @@ def finance_table(fin):
 
 
 
+def notes_caveat(m):
+    """One sentence for the projection: it does not include turning the bond anticipation notes into bonds.
+    The effect is the debt section's conversion estimate, less the debt increase the projection already assumes."""
+    f = ROOT / "site" / "data" / "town_debt.json"
+    if not f.exists():
+        return ""
+    d = json.loads(f.read_text(encoding="utf-8"))
+    cv, n = d.get("conversion"), d.get("notes_outstanding", {}).get("fy2027_cost")
+    if not cv or not n:
+        return ""
+    P, carry = cv["principal"], n["interest"] + n["fees"] + n["paydown"]
+    yearly = [P * k["rate"] / (1 - (1 + k["rate"]) ** -k["years"]) if k["shape"] == "level"
+              else P / k["years"] + P * k["rate"] for k in cv["cases"]]
+    bd, rv = m["p"]["budget"], m["p"]["revenue"]
+    assumed = bd.get("debt_service_increase", {}).get("mid", 0)
+    gl = m["cases"]["mid"]["grand_list"]
+    mills = sorted(1000 * max(0, y - carry - assumed) / rv["collection_rate"] / gl for y in yearly)
+    return (f' <b>Not included:</b> turning the Town\'s about {charts.money(P)} of bond anticipation notes into '
+            'long-term bonds. The archived records don\'t show a bond sale scheduled yet. If it happens in time for '
+            f'FY{m["p"]["fiscal_year"]}, our estimate is that it would add about {mills[0]:.1f} to {mills[-1]:.1f} mills '
+            '(see <a href="#debt-notes-bonded">the debt section</a>); part of the notes paid for water projects '
+            'charged to ratepayers, so the effect on taxes may be smaller.')
+
+
 def mill_projection():
     """FY2028 mill-rate projection from site/data/mill_rate_projection.json: low, current and high cases.
     Each case: (grand list, budget, levy, mill rate, change in real-property taxes)."""
@@ -1119,7 +1143,7 @@ def mill_section(m):
               f'<p><b>The school figure is a request, not an adopted budget, and may be cut.</b> At the same stage last '
               f'year the schools asked for {100 * ly["requested"]:.2f}% and {100 * ly["adopted"]:.2f}% was adopted. If the '
               f'schools also came in at the {100 * bd["target_growth"]:.2f}% target, the rate would be about '
-              f'<b>{m["at_target"]:.1f}</b>.')
+              f'<b>{m["at_target"]:.1f}</b>.' + notes_caveat(m))
     rows = "".join(f'<tr><th>{lbl}</th><td class="nw">{charts.money(x["grand_list"])} ({x["gl_change"]:+.0f}%)</td>'
                    f'<td class="nw">{charts.money(x["budget"])}</td><td class="nw">{charts.money(x["levy"])}</td>'
                    f'<td class="nw"><b>{x["mill"]:.2f}</b></td><td class="nw">{x["re_tax_change"]:+.0f}%</td></tr>'
