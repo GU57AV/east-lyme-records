@@ -1514,6 +1514,25 @@ def region_section(cfg, d):
     words = {1: "highest", 2: "second-highest", 3: "third-highest", 4: "fourth-highest", 5: "fifth-highest",
              6: "sixth-highest", 7: "seventh-highest"}
     words_n = {4: "four", 5: "five", 6: "six", 7: "seven", 8: "eight"}
+    tax27 = {t: d[t]["2027"]["levy_total"] / pop[t] for t in R}
+    order27 = sorted(R, key=lambda t: -tax27[t])
+    tl = "Property tax billed per resident, 2026-27: " + "; ".join(f"{nm[t]} {m(tax27[t])}" for t in order27)
+    t_rows = [(nm[t], tax27[t], "ch-s0" if t == "EAST LYME" else "ch-s3") for t in order27]
+    t_top = -(-max(tax27.values()) // 1000) * 1000
+    chart_tax = charts.responsive(charts.hbars(t_rows, tl, maxv=t_top, fmt=m),
+                                  charts.hbars(t_rows, tl, maxv=t_top, w=380, fmt=m))
+    biz_share = {t: (lambda g: (g["gl_commercial"] + g["gl_industrial"] + g["gl_personal_property"]) / g["gl_total"])(d[t]["GL2024"]) for t in R}
+    rank27 = order27.index("EAST LYME") + 1
+    per_res = ('<h4 id="neighbors-tax-per-resident">Tax billed per resident</h4>'
+               '<p>The mill rate is a rate; what a town actually collects is its levy. Dividing each town\'s 2026-27 '
+               f'levy by its population, East Lyme bills about <b>{m(tax27["EAST LYME"])}</b> per resident, '
+               f'{words[rank27]} of these {words_n[len(R)]} towns, against {m(tax27["OLD LYME"])} in Old Lyme and '
+               f'{m(tax27["WATERFORD"])} in Waterford, the two towns with lower mill rates people point to most.</p>'
+               f'<div class="chartbox">{chart_tax}</div>'
+               '<p class="small">This is all property tax billed, divided by residents (2024 State population estimates), '
+               'not what a typical household pays. It includes tax on business property and on homes owned by people '
+               f'who live elsewhere, which matters most in Waterford, where business property is '
+               f'{100 * biz_share["WATERFORD"]:.0f}% of the grand list, and in any town with many second homes.</p>')
     st, nst, led, mon = "STONINGTON", "NORTH STONINGTON", "LEDYARD", "MONTVILLE"
     pts = []
     if st in R:
@@ -1541,8 +1560,8 @@ def region_section(cfg, d):
     return ('<h3 id="neighbors-region">And other nearby towns?</h3>'
             '<p>The same measures for four more towns people often compare with East Lyme. On the fair measure, tax per '
             f'$1,000 of market value, East Lyme had the {words[rank]} rate of these {words_n[len(R)]} towns in 2024-25, near the middle.</p>'
-            + table + f'<div class="chartbox">{chart}</div><ul>{"".join(pts)}</ul>'
-            '<p class="small">Mill rates here are each town\'s own rate; in some towns, property owners in special '
+            + table + f'<div class="chartbox">{chart}</div><ul>{"".join(pts)}</ul>' + per_res
+            + '<p class="small">Mill rates here are each town\'s own rate; in some towns, property owners in special '
             'districts pay more on top. Groton is left out because its city and districts tax separately, which makes '
             'town-wide figures hard to compare.</p>')
 
