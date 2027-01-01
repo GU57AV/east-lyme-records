@@ -108,16 +108,18 @@ jobs:
 
       - name: Timestamp manifests on the Bitcoin blockchain (OpenTimestamps)
         continue-on-error: true
+        # a calendar server that stops answering once held a run for hours; unfinished proofs retry next run
+        timeout-minutes: 15
         run: |
           shopt -s nullglob
           # Stamp any new manifest.
           for f in manifests/*.txt; do
-            [ -e "$f.ots" ] || ots stamp "$f" || echo "stamp failed for $f (will retry next run)"
+            [ -e "$f.ots" ] || timeout 120 ots stamp "$f" || echo "stamp failed for $f (will retry next run)"
           done
           # Complete earlier proofs once Bitcoin has confirmed them.
           for p in manifests/*.ots; do
-            if ! ots info "$p" 2>/dev/null | grep -q "BitcoinBlockHeaderAttestation"; then
-              ots upgrade "$p" || true
+            if ! timeout 30 ots info "$p" 2>/dev/null | grep -q "BitcoinBlockHeaderAttestation"; then
+              timeout 60 ots upgrade "$p" || true
             fi
           done
           rm -f manifests/*.bak
