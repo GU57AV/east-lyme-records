@@ -1,6 +1,6 @@
 # Posting-deadline report
 
-_Updated Dec 31, 2026 7:16 PM ET. Unofficial and automatic: each flag is a lead to review, not a finding._
+_Updated Jan 1, 2027 2:49 AM ET. Unofficial and automatic: each flag is a lead to review, not a finding._
 
 **How this works.** For documents first seen after the archive started, the archive records the last check of the Town's page that did *not* show the document and the check that first did. A flag is raised only when the document was provably missing at a check made after its deadline. Documents already online when the archive started are not checked.
 
@@ -8,10 +8,11 @@ _Updated Dec 31, 2026 7:16 PM ET. Unofficial and automatic: each flag is a lead 
 
 **Limits.** The archive sees only the board pages it watches; a document posted somewhere else, or a meeting that was cancelled, can produce a flag. Times are only as precise as the checks.
 
-## Flags (113)
+## Flags (114)
 
 | Meeting date | Board | Document | Issue | Evidence |
 |---|---|---|---|---|
+| 2026-12-23 | Fair Rent Commission | [Calendar: Fair Rent Commission](../calendar/2026/2026-12.json) ([calendar](https://eltownhall.com/wp-content/uploads/2026/12/Fair-Rent-Commission-December-23-2026-Public-Hearing-Minutes.pdf)) | No minutes found more than 8 days after the meeting | The Town calendar lists “Fair Rent Commission” on Dec 23, 2026, and no minutes for that date have appeared on the board's pages (the meeting may not have been held). |
 | 2026-12-19 | Inland Wetlands Agency | [Calendar: IWA Site Walk](../calendar/2026/2026-12.json) ([calendar](https://eltownhall.com/news-and-events/calendar/)) | Meeting on the Town calendar; no agenda found | The calendar lists “IWA Site Walk” on Dec 19, 2026 9:00 AM (entry created Dec 12, 2025). No agenda or notice for that date was found on the board's pages, and the calendar entry links none. |
 | 2026-12-19 | Inland Wetlands Agency | [Calendar: IWA Site Walk](../calendar/2026/2026-12.json) ([calendar](https://eltownhall.com/news-and-events/calendar/)) | No minutes found more than 8 days after the meeting | The Town calendar lists “IWA Site Walk” on Dec 19, 2026, and no minutes for that date have appeared on the board's pages (the meeting may not have been held). |
 | 2026-12-15 | Harbor Management/Shellfish Commission | [Harbor Management Shellfish Commission December 15 2026 Agenda (pdf)](../records/harbor-mgt-shellfish-commission/board/2026/agendas/2026-12-15_Harbor-Management-Decemebr-15-2026-Agenda.md) ([Town](https://eltownhall.com/wp-content/uploads/2026/12/Harbor-Management-Decemebr-15-2026-Agenda.pdf)) | Agenda not on the Town site 24 hours before the meeting | Meeting Dec 15, 2026 7:00 PM ET; not on the site at Dec 14, 2026 11:02 PM ET, 20.0 h before the meeting. |

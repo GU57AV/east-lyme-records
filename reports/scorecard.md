@@ -1,6 +1,6 @@
 # Transparency scorecard
 
-_Updated Dec 31, 2026 7:16 PM ET. Unofficial and automatic._
+_Updated Jan 1, 2027 2:49 AM ET. Unofficial and automatic._
 
 How reliably and how promptly each board posts agendas and minutes, for boards whose records this archive has fully imported. Connecticut's Freedom of Information Act (CGS § 1-225) requires agendas at least 24 hours before a meeting and minutes within seven days after it.
 
@@ -8,7 +8,7 @@ How reliably and how promptly each board posts agendas and minutes, for boards w
 
 ## Last 12 months
 
-Meetings from Dec 31, 2025 through yesterday.
+Meetings from Jan 1, 2026 through yesterday.
 
 | Board | Meeting days | Agenda found | Agenda 24 h ahead | Minutes found | Minutes within 7 days | Median days to minutes | Open flags |
 |---|---|---|---|---|---|---|---|
@@ -22,7 +22,7 @@ Meetings from Dec 31, 2025 through yesterday.
 | Cable TV Advisory Council | 6 | 100% (6/6) | 100% (6/6) | 100% (6/6) | 100% (6/6) | 0.5 | 0 |
 | Commission On Aging | 11 | 91% (10/11) | 100% (10/10) | 100% (11/11) | 100% (11/11) | 3 | 0 |
 | Conservation of Natural Resources Commission | 24 | 100% (24/24) | 96% (23/24) | 79% (19/24) | 56% (10/18) | 7 | 9 |
-| Fair Rent Commission | 2 | 50% (1/2) | 100% (1/1) | 0% (0/1) | — | — | 4 |
+| Fair Rent Commission | 2 | 50% (1/2) | 100% (1/1) | 50% (1/2) | 100% (1/1) | 1 | 5 |
 | Harbor Management/Shellfish Commission | 11 | 91% (10/11) | 90% (9/10) | 82% (9/11) | 22% (2/9) | 14 | 5 |
 | Hazard Mitigation Plan Committee | 1 | 100% (1/1) | 100% (1/1) | 0% (0/1) | — | — | 2 |
 | Health & Safety Committee | 7 | 100% (7/7) | 57% (4/7) | 100% (7/7) | 57% (4/7) | 6 | 5 |
@@ -55,7 +55,7 @@ Meetings from Dec 31, 2025 through yesterday.
 | Cable TV Advisory Council | 18 | 100% (18/18) | 100% (18/18) | 100% (18/18) | 88% (15/17) | 0 | 0 |
 | Commission On Aging | 32 | 97% (31/32) | 100% (31/31) | 100% (32/32) | 97% (31/32) | 2 | 0 |
 | Conservation of Natural Resources Commission | 70 | 100% (70/70) | 97% (68/70) | 86% (60/70) | 56% (33/59) | 7 | 9 |
-| Fair Rent Commission | 11 | 73% (8/11) | 100% (8/8) | 70% (7/10) | 86% (6/7) | 6 | 4 |
+| Fair Rent Commission | 11 | 73% (8/11) | 100% (8/8) | 73% (8/11) | 88% (7/8) | 5 | 5 |
 | Harbor Management/Shellfish Commission | 33 | 97% (32/33) | 94% (30/32) | 88% (29/33) | 59% (17/29) | 7 | 5 |
 | Hazard Mitigation Plan Committee | 4 | 75% (3/4) | 100% (3/3) | 50% (2/4) | 0% (0/2) | 89.5 | 2 |
 | Health & Safety Committee | 32 | 91% (29/32) | 86% (25/29) | 88% (28/32) | 57% (16/28) | 6 | 5 |
