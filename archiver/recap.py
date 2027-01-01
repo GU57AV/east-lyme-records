@@ -53,12 +53,14 @@ VIDEO_BOARDS = [
     (r"zoning commission", "zoning-commission"),
     (r"inland wetlands", "inland-wetlands-agency"),
     (r"water\s*(&|and)?\s*sewer", "water-sewer-commission"),
-    (r"town meeting", "town-meetings"),
+    (r"town (special )?meeting", "town-meetings"),
     (r"conservation of natural", "conservation-of-natural-resources-commission"),
     (r"fair rent", "fair-rent-commission"),
     (r"shellfish", "waterford-east-lyme-shellfish-commission"),
     (r"police", "police-commission"),
-    (r"board of education", "board-of-education"),
+    (r"board of education|\bBOE\b", "board-of-education"),
+    (r"\bBOF\b", "board-of-finance"),
+    (r"\bBOS\b", "board-of-selectmen"),
     (r"board of assessment appeals", "board-of-assessment-appeals"),
     (r"historic properties", "historic-properties-commission"),
     (r"parks (&|and) rec", "parks-recreation-commission"),
@@ -74,6 +76,8 @@ VIDEO_BOARDS = [
 MONTHS = {m: i for i, m in enumerate(
     ["january", "february", "march", "april", "may", "june", "july", "august", "september", "october",
      "november", "december"], 1)}
+MONTHS.update({m[:3]: i for m, i in list(MONTHS.items())})  # Jan, Feb, ... as some titles abbreviate
+MONTHS["sept"] = 9
 
 RULES = """You are writing the weekly recap of the Town of East Lyme, Connecticut's public meetings for \
 eastlyme.org, a resident-run archive of the Town's meeting records. Readers are residents who want to know what their \
