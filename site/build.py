@@ -293,6 +293,13 @@ class Site:
             ("Meeting date", esc(pretty_date(date))),
             ("First archived", esc(meta.get("first_seen_utc", "")[:10])),
         ]
+        vids = meeting_videos(board, date) if meta.get("kind") in ("agendas", "minutes") else []
+        if vids:
+            many = len(vids) > 1
+            rows.append(("Video", " · ".join(
+                f'<a href="https://www.youtube.com/watch?v={esc(v["id"], quote=True)}">'
+                f'{esc(v["label"]) if many else "Watch the meeting on YouTube"}</a>' for v in vids)
+                + '<br><span class="small">Matched to this meeting by board and date in the video\'s title.</span>'))
         links = []
         if info.get("original_copy"):
             links.append(f'<a href="{esc(info["original_copy"], quote=True)}">Saved copy of the original</a>')
@@ -374,6 +381,24 @@ def load_scores(site):
             short = re.sub(r"^Since January 1, (\d{4})$", r"Since \1", label.strip())
             periods.append((short, out))
     return periods
+
+
+_VIDEOS = None
+
+
+def meeting_videos(board, date):
+    """YouTube videos of a board's meeting on a date, from state/videos.json (saved by archiver/recap.py from the
+    Town's and the schools' channels). Matched by board and date from the video title."""
+    global _VIDEOS
+    if _VIDEOS is None:
+        _VIDEOS = {}
+        try:
+            saved = json.loads((ROOT / "state" / "videos.json").read_text(encoding="utf-8"))
+        except (OSError, ValueError):
+            saved = {}
+        for vid, v in saved.items():
+            _VIDEOS.setdefault((v["board"], v["date"]), []).append({"id": vid, "label": v.get("label") or v["title"]})
+    return _VIDEOS.get((board, date), [])
 
 
 def record_date(rel, info):

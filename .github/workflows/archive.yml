@@ -86,7 +86,9 @@ jobs:
       # The weekly recap (written in a sandbox that can't reach YouTube) reads this saved list of meeting videos.
       - name: Save new meeting videos from the YouTube channel feeds
         continue-on-error: true
-        run: python archiver/recap.py videos
+        run: |
+          pip install --quiet yt-dlp
+          python archiver/recap.py videos --full
 
       - name: Grand list and spending figures from the state's open data (for the Budget page)
         continue-on-error: true

@@ -58,6 +58,18 @@ VIDEO_BOARDS = [
     (r"fair rent", "fair-rent-commission"),
     (r"shellfish", "waterford-east-lyme-shellfish-commission"),
     (r"police", "police-commission"),
+    (r"board of education", "board-of-education"),
+    (r"board of assessment appeals", "board-of-assessment-appeals"),
+    (r"historic properties", "historic-properties-commission"),
+    (r"parks (&|and) rec", "parks-recreation-commission"),
+    (r"economic development", "economic-development-commission"),
+    (r"harbor", "harbor-mgt-shellfish-commission"),
+    (r"aquifer", "aquifer-protection-agency"),
+    (r"charter revision", "charter-revision-commission"),
+    (r"pension", "pension-board"),
+    (r"commission on aging", "commission-on-aging"),
+    (r"niantic river watershed", "niantic-river-watershed-committee"),
+    (r"town building committee", "town-building-committee"),
 ]
 MONTHS = {m: i for i, m in enumerate(
     ["january", "february", "march", "april", "may", "june", "july", "august", "september", "october",
@@ -238,6 +250,26 @@ def parse_video(title: str) -> tuple[str, dt.date, str] | None:
     m = re.match(r"Board of Education:\s*([A-Za-z]+)\s+(\d{1,2})(?:st|nd|rd|th)?,?\s+(\d{4})", title)
     if m and m.group(1).lower() in MONTHS:
         return "board-of-education", dt.date(int(m.group(3)), MONTHS[m.group(1).lower()], int(m.group(2))), title
+    # Other titles that name a board and a date (older Town videos, other school formats)
+    d = None
+    m = re.search(r"\b(\d{1,2})[/-](\d{1,2})[/-](\d{4}|\d{2})\b", title)
+    if m:
+        y = int(m.group(3)) + (2000 if len(m.group(3)) == 2 else 0)
+        try:
+            d = dt.date(y, int(m.group(1)), int(m.group(2)))
+        except ValueError:
+            d = None
+    if not d:
+        m = re.search(r"\b([A-Za-z]+)\.?\s+(\d{1,2})(?:st|nd|rd|th)?,?\s+(\d{4})\b", title)
+        if m and m.group(1).lower() in MONTHS:
+            try:
+                d = dt.date(int(m.group(3)), MONTHS[m.group(1).lower()], int(m.group(2)))
+            except ValueError:
+                d = None
+    if d:
+        for pat, slug in VIDEO_BOARDS:
+            if re.search(pat, title, re.I):
+                return slug, d, re.sub(r"^East Lyme,? CT\s*", "", title).strip()
     return None
 
 
@@ -270,6 +302,67 @@ def save_videos() -> int:
             added += 1
     VIDEOS.write_text(json.dumps(dict(sorted(saved.items(), key=lambda kv: (kv[1]["date"], kv[0]))),
                                  indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
+    return added
+
+
+CHANNEL_PAGES = {  # full channel listings, read with yt-dlp (titles and ids only; no video is downloaded)
+    "town": ["https://www.youtube.com/channel/UC8UsDJHPyDKg5zEGXd0uRXg/videos"],
+    "schools": ["https://www.youtube.com/channel/UC-XhfB7nhyQUw5oSIECvvFg/videos",
+                "https://www.youtube.com/channel/UC-XhfB7nhyQUw5oSIECvvFg/streams"],
+}
+FULL_STAMP = ROOT / "state" / "videos_full.json"  # when the full listing last ran, and titles it couldn't match
+
+
+def save_videos_full(days: int = 7) -> int:
+    """Add every meeting video on both channels to state/videos.json, from the channels' full listings (the
+    feeds only show the latest 15). Runs at most once every `days` days. Lists titles and ids only, the same
+    as browsing the channel page; nothing is downloaded. If YouTube refuses the listing, it waits for the next
+    run: no cookies, proxies or other workarounds. Returns the number of new videos."""
+    import shutil, subprocess
+    try:
+        stamp = json.loads(FULL_STAMP.read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        stamp = {}
+    now = dt.datetime.now(dt.timezone.utc).replace(microsecond=0)
+    last = stamp.get("last_full_utc")
+    if last and now - dt.datetime.fromisoformat(last) < dt.timedelta(days=days):
+        print(f"full channel listing ran {last[:10]}; next after {days} days")
+        return 0
+    if not shutil.which("yt-dlp"):
+        print("yt-dlp is not installed; skipping the full channel listing")
+        return 0
+    try:
+        saved = json.loads(VIDEOS.read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        saved = {}
+    added, unmatched, ok = 0, [], False
+    for name, pages in CHANNEL_PAGES.items():
+        for url in pages:
+            r = subprocess.run(["yt-dlp", "--flat-playlist", "--ignore-errors", "--print", "%(id)s\t%(title)s", url],
+                               capture_output=True, text=True, timeout=600)
+            lines = [l for l in r.stdout.splitlines() if "\t" in l]
+            print(f"{name}: {len(lines)} videos listed from {url.rsplit('/', 1)[-1]}")
+            ok = ok or bool(lines)
+            for line in lines:
+                vid, title = line.split("\t", 1)
+                p = parse_video(title)
+                if not p:
+                    unmatched.append(title)
+                    continue
+                if vid in saved:
+                    continue
+                slug, d, label = p
+                saved[vid] = {"title": title, "board": slug, "date": d.isoformat(), "label": label,
+                              "channel": name, "first_seen_utc": now.isoformat(), "from": "channel listing"}
+                added += 1
+    if not ok:
+        print("no videos listed (YouTube may have refused); will try again next run")
+        return 0
+    VIDEOS.write_text(json.dumps(dict(sorted(saved.items(), key=lambda kv: (kv[1]["date"], kv[0]))),
+                                 indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
+    FULL_STAMP.write_text(json.dumps({"last_full_utc": now.isoformat(),
+                                      "unmatched_titles": sorted(set(unmatched))}, indent=1,
+                                     ensure_ascii=False) + "\n", encoding="utf-8")
     return added
 
 
@@ -474,7 +567,8 @@ def main() -> int:
     b = sp.add_parser("brief", help="gather a week's documents into a brief for the writer")
     b.add_argument("--week")
     b.add_argument("--out", default="recap-brief.md")
-    sp.add_parser("videos", help="save the meeting videos now in the channel feeds to state/videos.json")
+    v = sp.add_parser("videos", help="save the meeting videos now in the channel feeds to state/videos.json")
+    v.add_argument("--full", action="store_true", help="also read the full channel listings (at most weekly)")
     f = sp.add_parser("finish", help="check the draft, link its sources, write reports/recap/<week>.md")
     f.add_argument("--brief", default="recap-brief.md")
     f.add_argument("--body", required=True, help="the draft: Markdown with [S#] source tags")
@@ -483,6 +577,8 @@ def main() -> int:
 
     if a.cmd == "videos":
         print(f"{save_videos()} new meeting video(s) saved to state/{VIDEOS.name}")
+        if a.full:
+            print(f"{save_videos_full()} more from the full channel listings")
         return 0
 
     if a.cmd == "brief":
