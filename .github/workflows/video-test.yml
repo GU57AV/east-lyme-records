@@ -20,7 +20,7 @@ jobs:
         run: yt-dlp --flat-playlist --playlist-end 5 --print "%(id)s | %(title)s" https://www.youtube.com/@EastLymePublicSchools/streams 2>&1 | tail -6
       - name: Captions for the newest Town stream (captions only, no video)
         run: |
-          id=$(yt-dlp --flat-playlist --playlist-end 1 --print "%(id)s" https://www.youtube.com/@eltownhall/streams 2>/dev/null | head -1)
+          id=P4zIRyLcKf8
           echo "video: $id"
           yt-dlp --skip-download --write-auto-subs --sub-langs "en.*" --sub-format vtt -o "cap.%(ext)s" "https://www.youtube.com/watch?v=$id" 2>&1 | tail -8
           ls -la cap* 2>/dev/null && head -c 1500 cap*.vtt
@@ -31,5 +31,5 @@ jobs:
           " 2>&1 | tail -5
       - name: Audio download test (first 60 seconds only)
         run: |
-          id=$(yt-dlp --flat-playlist --playlist-end 1 --print "%(id)s" https://www.youtube.com/@eltownhall/streams 2>/dev/null | head -1)
+          id=P4zIRyLcKf8
           yt-dlp -f bestaudio --download-sections "*0-60" -o "a.%(ext)s" "https://www.youtube.com/watch?v=$id" 2>&1 | tail -5; ls -la a.* 2>/dev/null
