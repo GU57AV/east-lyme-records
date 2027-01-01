@@ -1,6 +1,6 @@
 # Transparency scorecard
 
-_Updated Dec 31, 2026 5:00 AM ET. Unofficial and automatic._
+_Updated Dec 31, 2026 7:16 PM ET. Unofficial and automatic._
 
 How reliably and how promptly each board posts agendas and minutes, for boards whose records this archive has fully imported. Connecticut's Freedom of Information Act (CGS § 1-225) requires agendas at least 24 hours before a meeting and minutes within seven days after it.
 
@@ -38,7 +38,7 @@ Meetings from Dec 31, 2025 through yesterday.
 | Waterford-Shellfish Commission | 10 | 100% (10/10) | 100% (10/10) | 100% (10/10) | 100% (10/10) | 4 | 1 |
 | Youth, Family and Human Services Commission | 7 | 100% (7/7) | 100% (7/7) | 100% (7/7) | 100% (7/7) | 4 | 0 |
 | Zoning Board of Appeals | 2 | 100% (2/2) | 100% (2/2) | 50% (1/2) | 0% (0/1) | 9 | 2 |
-| Zoning Commission | 22 | 95% (21/22) | 100% (21/21) | 95% (21/22) | 52% (11/21) | 7 | 2 |
+| Zoning Commission | 23 | 96% (22/23) | 95% (21/22) | 91% (21/23) | 52% (11/21) | 7 | 4 |
 
 ## Since January 1, 2024
 
@@ -71,7 +71,7 @@ Meetings from Dec 31, 2025 through yesterday.
 | Waterford-Shellfish Commission | 34 | 97% (33/34) | 100% (33/33) | 97% (33/34) | 100% (33/33) | 4 | 1 |
 | Youth, Family and Human Services Commission | 27 | 100% (27/27) | 96% (26/27) | 100% (27/27) | 100% (27/27) | 4 | 0 |
 | Zoning Board of Appeals | 10 | 90% (9/10) | 100% (9/9) | 90% (9/10) | 89% (8/9) | 2 | 2 |
-| Zoning Commission | 66 | 92% (61/66) | 100% (61/61) | 98% (65/66) | 82% (53/65) | 4 | 2 |
+| Zoning Commission | 67 | 93% (62/67) | 98% (61/62) | 97% (65/67) | 82% (53/65) | 4 | 4 |
 
 ## How to read this
 
@@ -330,8 +330,9 @@ Meetings from Dec 31, 2025 through yesterday.
 
 </details>
 
-<details><summary>Zoning Commission (12)</summary>
+<details><summary>Zoning Commission (13)</summary>
 
+- Wed Jan 7, 2026: agenda not online 24 h ahead; no minutes found ([document](../records/zoning-commission/board/2027/agendas/2026-01-07_Zoning-January-7-2026-Agenda.md))
 - Thu Jan 22, 2026 — Zoning Commission: current minutes file uploaded after 187 days ([document](../records/zoning-commission/board/2026/agendas/2026-01-22_Zoning-Commission-January-22-2026-Agenda.md))
 - Thu Feb 5, 2026 — Zoning Commission: current minutes file uploaded after 173 days ([document](../records/zoning-commission/board/2026/agendas/2026-02-05_Zoning-Commission-February-5-2026-Agenda.md))
 - Thu Feb 19, 2026 — Zoning Commission: current minutes file uploaded after 11 days ([document](../records/zoning-commission/board/2026/agendas/2026-02-19_Zoning-Commission-February-19-2026-Agenda.md))

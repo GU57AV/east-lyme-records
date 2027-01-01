@@ -1,7 +1,7 @@
 {
  "month": "2027-01",
  "source_url": "https://eltownhall.com/wp-json/my-calendar/v1/events?from=2027-01-01&to=2027-01-31",
- "sha256": "7fc625bcdb0b0f62d931d479a71ae7c7cd450ca8a2958c915f97ce45a52dae53",
+ "sha256": "a0254f7f6bd2b9baabe9ec89f35935d476d3f407609b4a55364ba9f276824045",
  "note": "Unofficial snapshot of the Town of East Lyme calendar. Times are local (America/New_York).",
  "events": {
   "5785": {
@@ -140,10 +140,21 @@
    "begin": "2027-01-07 19:30",
    "end": "2027-01-07 20:30",
    "added": "2026-11-24 07:45",
-   "link": "",
+   "link": "https://eltownhall.com/wp-content/uploads/2026/12/Zoning-January-7-2026-Agenda.pdf",
    "location": "",
    "category": "Meetings",
-   "first_seen_utc": "2026-11-24T17:11:39+00:00"
+   "first_seen_utc": "2026-11-24T17:11:39+00:00",
+   "history": [
+    {
+     "at": "2026-12-31T23:45:13+00:00",
+     "changes": {
+      "link": [
+       "",
+       "https://eltownhall.com/wp-content/uploads/2026/12/Zoning-January-7-2026-Agenda.pdf"
+      ]
+     }
+    }
+   ]
   },
   "5667": {
    "occur_id": "5667",

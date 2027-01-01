@@ -1038,5 +1038,21 @@
   "message": "Agenda for the Jan 2 meeting should be posted by Fri Jan 1, 9:00 AM.",
   "link": "https://github.com/GU57AV/east-lyme-records/blob/main/reports/upcoming.md",
   "at": "2026-12-31T10:01:13+00:00"
+ },
+ {
+  "id": "b32054c1dc38cd18",
+  "feed": "calendar",
+  "title": "Changed: Zoning Commission",
+  "message": "Changed: Zoning Commission — Thu Jan 7, 2027 7:30 PM (agenda link changed)",
+  "link": "https://github.com/GU57AV/east-lyme-records/blob/main/reports/calendar.md",
+  "at": "2026-12-31T23:45:55+00:00"
+ },
+ {
+  "id": "9016bf0e4218406f",
+  "feed": "alerts",
+  "title": "East Lyme: 2 posting-deadline flags",
+  "message": "Zoning Commission, 2026-01-07: Agenda not on the Town site 24 hours before the meeting\nZoning Commission, 2026-01-07: No minutes found more than 8 days after the meeting",
+  "link": "https://github.com/GU57AV/east-lyme-records/blob/main/reports/compliance.md",
+  "at": "2027-01-01T00:16:39+00:00"
  }
 ]

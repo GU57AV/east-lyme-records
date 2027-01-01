@@ -1,6 +1,6 @@
 # Posting-deadline report
 
-_Updated Dec 31, 2026 5:00 AM ET. Unofficial and automatic: each flag is a lead to review, not a finding._
+_Updated Dec 31, 2026 7:16 PM ET. Unofficial and automatic: each flag is a lead to review, not a finding._
 
 **How this works.** For documents first seen after the archive started, the archive records the last check of the Town's page that did *not* show the document and the check that first did. A flag is raised only when the document was provably missing at a check made after its deadline. Documents already online when the archive started are not checked.
 
@@ -8,7 +8,7 @@ _Updated Dec 31, 2026 5:00 AM ET. Unofficial and automatic: each flag is a lead 
 
 **Limits.** The archive sees only the board pages it watches; a document posted somewhere else, or a meeting that was cancelled, can produce a flag. Times are only as precise as the checks.
 
-## Flags (111)
+## Flags (113)
 
 | Meeting date | Board | Document | Issue | Evidence |
 |---|---|---|---|---|
@@ -61,6 +61,8 @@ _Updated Dec 31, 2026 5:00 AM ET. Unofficial and automatic: each flag is a lead 
 | 2026-04-04 | Inland Wetlands Agency | [Calendar: IWA Site Walk](../calendar/2026/2026-04.json) ([calendar](https://eltownhall.com/news-and-events/calendar/)) | No minutes found more than 8 days after the meeting | The Town calendar lists “IWA Site Walk” on Apr 4, 2026, and no minutes for that date have appeared on the board's pages (the meeting may not have been held). |
 | 2026-03-02 | Public Library Board of Trustees | [Calendar: East Lyme Library BOT](../calendar/2026/2026-03.json) ([calendar](https://eltownhall.com/news-and-events/calendar/)) | Meeting on the Town calendar; no agenda found | The calendar lists “East Lyme Library BOT” on Mar 2, 2026 7:00 PM (entry created Nov 25, 2025). No agenda or notice for that date was found on the board's pages, and the calendar entry links none. |
 | 2026-01-10 | Conservation of Natural Resources Commission | [Calendar: Agri-Business](../calendar/2026/2026-01.json) ([calendar](https://eltownhall.com/wp-content/uploads/2025/12/Agri-Business-January-10-2026-Agenda.pdf)) | No minutes found more than 8 days after the meeting | The Town calendar lists “Agri-Business” on Jan 10, 2026, and no minutes for that date have appeared on the board's pages (the meeting may not have been held). |
+| 2026-01-07 | Zoning Commission | [Zoning Commission January 7 2027 Agenda (pdf)](../records/zoning-commission/board/2027/agendas/2026-01-07_Zoning-January-7-2026-Agenda.md) ([Town](https://eltownhall.com/wp-content/uploads/2026/12/Zoning-January-7-2026-Agenda.pdf)) | Agenda not on the Town site 24 hours before the meeting | Meeting Jan 7, 2026 7:30 PM ET; not on the site at Dec 31, 2026 2:38 AM ET, -8575.1 h before the meeting. |
+| 2026-01-07 | Zoning Commission | [Zoning Commission January 7 2027 Agenda (pdf)](../records/zoning-commission/board/2027/agendas/2026-01-07_Zoning-January-7-2026-Agenda.md) ([Town](https://eltownhall.com/wp-content/uploads/2026/12/Zoning-January-7-2026-Agenda.pdf)) | No minutes found more than 8 days after the meeting | An agenda was posted but no minutes for that date have appeared on the board's pages (the meeting may have been cancelled). |
 | 2026-01-05 | Public Library Board of Trustees | [Calendar: East Lyme Library BOT](../calendar/2026/2026-01.json) ([calendar](https://eltownhall.com/news-and-events/calendar/)) | Meeting on the Town calendar; no agenda found | The calendar lists “East Lyme Library BOT” on Jan 5, 2026 7:00 PM (entry created Nov 21, 2024). No agenda or notice for that date was found on the board's pages, and the calendar entry links none. |
 | 2025-12-18 | Hazard Mitigation Plan Committee | [Calendar: Hazard Mitigation Plan Committee](../calendar/2025/2025-12.json) ([calendar](https://eltownhall.com/wp-content/uploads/2025/12/Hazard-Mitigation-Plan-Committee-December-18-2025-Agenda.pdf)) | No minutes found more than 8 days after the meeting | The Town calendar lists “Hazard Mitigation Plan Committee” on Dec 18, 2025, and no minutes for that date have appeared on the board's pages (the meeting may not have been held). |
 | 2025-12-16 | Harbor Management/Shellfish Commission | [Calendar: Harbor Management Shellfish Commission](../calendar/2025/2025-12.json) ([calendar](https://eltownhall.com/wp-content/uploads/2025/12/Harbor-Management-Shellfish-Commission-December-16-2025-Agenda.pdf)) | No minutes found more than 8 days after the meeting | The Town calendar lists “Harbor Management Shellfish Commission” on Dec 16, 2025, and no minutes for that date have appeared on the board's pages (the meeting may not have been held). |

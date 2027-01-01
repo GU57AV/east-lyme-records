@@ -1,0 +1,29 @@
+{
+  "board": "zoning-commission",
+  "kind": "agendas",
+  "year": "2027",
+  "subcommittee": false,
+  "link_text": "Zoning Commission January 7 2027 Agenda (pdf)",
+  "filename": "Zoning-January-7-2026-Agenda.pdf",
+  "source_url": "https://eltownhall.com/wp-content/uploads/2026/12/Zoning-January-7-2026-Agenda.pdf",
+  "listing_page": "https://eltownhall.com/government/boards-commissions/zoning-commission/zoning-commission-2027-agendas/",
+  "upload_folder": "2026-12",
+  "first_seen_utc": "2026-12-31T23:50:02+00:00",
+  "seen_in_initial_import": false,
+  "not_on_site_at_utc": "2026-12-31T07:38:40+00:00",
+  "sha256": "833a515d1bd98fa976a4636c98ef4b00c98d6b2b4621914af326698515aa93f6",
+  "bytes": 100521,
+  "pages": 0,
+  "http_last_modified": "Thu, 31 Dec 2026 15:10:43 GMT",
+  "etag": "\"17c023c-188a9-663ef6d58d500\"",
+  "text_method": "pdftotext",
+  "original_copy": "https://github.com/GU57AV/east-lyme-records/releases/download/zoning-commission-2027/2026-01-07_Zoning-January-7-2026-Agenda--833a515d1bd9.pdf",
+  "versions": [
+    {
+      "sha256": "833a515d1bd98fa976a4636c98ef4b00c98d6b2b4621914af326698515aa93f6",
+      "bytes": 100521,
+      "retrieved_utc": "2026-12-31T23:50:02+00:00",
+      "http_last_modified": "Thu, 31 Dec 2026 15:10:43 GMT"
+    }
+  ]
+}
