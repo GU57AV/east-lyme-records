@@ -1,0 +1,35 @@
+name: video-test
+on:
+  push:
+    branches: [video-test]
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -q yt-dlp youtube-transcript-api
+      - name: List recent videos (Town channel)
+        run: |
+          for u in https://www.youtube.com/@eltownhall/videos https://www.youtube.com/@eltownhall/streams https://www.youtube.com/user/eltownhall/videos; do
+            echo "== $u"; yt-dlp --flat-playlist --playlist-end 8 --print "%(id)s | %(upload_date)s | %(title)s" "$u" 2>&1 | tail -10
+          done
+      - name: List recent videos (schools channel)
+        run: yt-dlp --flat-playlist --playlist-end 5 --print "%(id)s | %(title)s" https://www.youtube.com/@EastLymePublicSchools/streams 2>&1 | tail -6
+      - name: Captions for the newest Town stream (captions only, no video)
+        run: |
+          id=$(yt-dlp --flat-playlist --playlist-end 1 --print "%(id)s" https://www.youtube.com/@eltownhall/streams 2>/dev/null | head -1)
+          echo "video: $id"
+          yt-dlp --skip-download --write-auto-subs --sub-langs "en.*" --sub-format vtt -o "cap.%(ext)s" "https://www.youtube.com/watch?v=$id" 2>&1 | tail -8
+          ls -la cap* 2>/dev/null && head -c 1500 cap*.vtt
+          echo "== transcript api"
+          python -c "
+          from youtube_transcript_api import YouTubeTranscriptApi as A
+          t=A().fetch('$id'); s=list(t); print(len(s),'segments'); print(' '.join(x.text for x in s[:60]))
+          " 2>&1 | tail -5
+      - name: Audio download test (first 60 seconds only)
+        run: |
+          id=$(yt-dlp --flat-playlist --playlist-end 1 --print "%(id)s" https://www.youtube.com/@eltownhall/streams 2>/dev/null | head -1)
+          yt-dlp -f bestaudio --download-sections "*0-60" -o "a.%(ext)s" "https://www.youtube.com/watch?v=$id" 2>&1 | tail -5; ls -la a.* 2>/dev/null
